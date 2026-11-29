@@ -1,319 +1,617 @@
-# News Digest - 2026-11-28
+# News Digest - 2026-11-29
 
-**60 stories** · 27 covered by 2+ outlets · 11 blindspots (4 missed by the left, 7 missed by the right)
+**60 stories** · 30 covered by 2+ outlets · 14 blindspots (5 missed by the left, 9 missed by the right)
 
 Ranked by how widely each story was covered. Bias ratings: AllSides (outlet level).
 
 ---
 
-## 1. 🔍 Argentina's bid to stop Falklands oil drilling rejected
+## 1. Netanyahu, Eisenkot meet to discuss unity government
 
-**Politics** · Argentina, UK, US · 6 sources · Coverage: L 66% · C 17% · R 17%
+**Politics** · Israel · 13 sources · Coverage: L 54% · C 23% · R 23%
+
+- Israeli Prime Minister Benjamin Netanyahu has held talks with his rival Gadi Eisenkot after offering to temporarily relinquish power in a unity government.
+- Israeli Prime Minister Benjamin Netanyahu and Yashar party leader Gadi Eisenkot held government unity talks in hopes of breaking the deadlock born from the split results of October’s elections.
+- Benjamin Netanyahu offers to let rival Gadi Eisenkot lead first in a rotating unity government as the Likud leader fights for power amid coalition talks.
+
+**Headlines by outlet:**
+
+- Sky News (Lean Left): [Netanyahu holds talks with rival after offer to alternate as Israel's PM](https://news.sky.com/story/netanyahu-offers-to-step-down-and-let-eisenkot-rule-first-13617758)
+- Deutsche Welle (Center): [Israel: Netanyahu, Eisenkot to meet for coalition talks after rotating premiership offer](https://www.dw.com/en/israel-netanyahu-eisenkot-to-meet-for-coalition-talks-after-rotating-premiership-offer/a-80088422?maca=en-rss-en-top-1022-rdf)
+- New York Post (Lean Right): [Netanyahu offers to temporarily step aside in power sharing deal with rival Eisenkot](https://nypost.com/2026/11/28/world-news/benjamin-netanyahu-offers-to-temporarily-step-aside-in-power-sharing-deal-with-rival-gadi-eisenkot/)
+- HuffPost (Left): [At Risk Of Losing Power, Netanyahu Makes Unity Appeal To Rival Eisenkot](https://www.huffpost.com/entry/netanyahu-unity-appeal-eisenkot_n_6b0b51afe4b084fa2e1858ae)
+- The Independent (Lean Left): [Israel’s Netanyahu offers rival rotating premiership to break election deadlock](https://www.independent.co.uk/news/world/middle-east/israel-netanyahu-eisenkot-rotating-premiership-election-deal-b3093367.html)
+- Fox News (Right): [Netanyahu offers to temporarily relinquish power in proposed unity government deal](https://www.foxnews.com/world/netanyahu-offers-power-sharing-unity-government-eisenkot)
+- NPR (Lean Left): [Israel's Netanyahu and Eisenkot met to discuss forming 'national unity government'](https://www.npr.org/2026/11/29/nx-s1-6057115/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government)
+- The Hill (Center): [Netanyahu, Eisenkot meet to discuss unity government](https://thehill.com/policy/international/6246485-netanyahu-eisenkot-unity-gov-offer/)
+- Al Jazeera (Lean Left): [Eisenkot, Netanyahu hold talks: Can they agree on a unity government?](https://www.aljazeera.com/news/2026/11/29/eisenkot-netanyahu-hold-talks-can-they-agree-on-a-unity-government?traffic_source=rss)
+- New York Times (Lean Left): [Netanyahu, Under Pressure, Offers Rival Lead in Unity Government](https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html)
+- CBC News (Lean Left): [Israel's Gadi Eisenkot downplays reports of possible unity government after meeting Benjamin Netanyahu](https://www.cbc.ca/news/world/israel-eisenkot-netanyahu-9.7440920?cmp=rss)
+- BBC News (Center): [Israeli leadership rivals discuss differences but no more talks planned, reports say](https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss)
+- Washington Examiner (Lean Right): [Netanyahu and Eisenkot hold unity government talks in hopes of breaking deadlock](https://www.washingtonexaminer.com/news/world/4817076/netanyahu-eisenkot-unity-government-talks/)
+- The Independent (Lean Left): [Gadi Eisenkot plays down Israeli unity government talk after meeting Netanyahu](https://www.independent.co.uk/news/world/middle-east/israel-gadi-eisenkot-yashar-netanyahu-b3093467.html)
+- Deutsche Welle (Center): [Israel: Eisenkot, Netanyahu hold 'unity government' talks](https://www.dw.com/en/israel-eisenkot-netanyahu-hold-unity-government-talks/a-80090741?maca=en-rss-en-top-1022-rdf)
+
+## 2. 🔍 Why Spain's election is so important
+
+**Politics** · Spain · 8 sources · Coverage: L 63% · C 25% · R 12%
 
 **Blindspot for the Right:** covered mostly by left-leaning outlets.
 
+- After eight years in power, Pedro Sánchez, Spain’s left-wing prime minister, faces a strong challenge from a conservative and far-right bloc.
+- Millions of Spaniards are heading to the polls in an election that could see the far-right return to power.
+- A possible defeat for Socialist Prime Minister Pedro Sanchez would reflect a broader rise of the far right across Europe amid concerns over immigration.
+
+**Headlines by outlet:**
+
+- HuffPost (Left): [Spain Heads To Polls With Far Right In Sight Of Power](https://www.huffpost.com/entry/spain-election_n_6b0b9d5de4b094408824ef7d)
+- Deutsche Welle (Center): [Spain goes to the polls as right-wing bloc eyes victory](https://www.dw.com/en/spain-goes-to-the-polls-as-right-wing-bloc-eyes-victory/live-80088854?maca=en-rss-en-top-1022-rdf)
+- BBC News (Center): [Why Spain's election is so important](https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss)
+- NPR (Lean Left): [Spaniards vote in contentious election that could see far-right gains](https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez)
+- Fox News (Right): [Spain's right eyes election victory to end Socialist PM Sánchez's eight-year rule](https://www.foxnews.com/world/spains-right-eyes-election-victory-end-socialist-pm-sanchezs-eight-year-rule)
+- Al Jazeera (Lean Left): [Spanish Prime Minister Pedro Sanchez votes in snap election](https://www.aljazeera.com/video/newsfeed/2026/11/29/spanish-prime-minister-pedro-sanchez-votes-in-snap-election?traffic_source=rss)
+- Al Jazeera (Lean Left): [Spanish far-right leader tells people to ‘vote without fear’](https://www.aljazeera.com/video/newsfeed/2026/11/29/spanish-far-right-leader-tells-people-to-vote-without?traffic_source=rss)
+- New York Times (Lean Left): [Spain’s Far Right Could Break Through in Elections on Sunday: What to Know](https://www.nytimes.com/2026/11/29/world/europe/spain-election-what-to-know.html)
+- CBC News (Lean Left): [Spain voting in snap election dominated by housing concerns, possible far-right gains](https://www.cbc.ca/news/world/spain-election-housing-9.7441027?cmp=rss)
+
+## 3. Russian attacks kill at least 3 in Ukraine as Moscow says it downed over 1,000 drones again
+
+**Conflict** · Ukraine, Russia · 6 sources · Coverage: L 33% · C 0% · R 67%
+
+- Attacks in Ukraine and Russia killed at least four people and wounded more than 20, authorities said Sunday, while Moscow said it had shot down more than 1,000 Ukrainian drones for the second night in a row.
+- Russia said it had shot down more than 1,000 Ukrainian drones for the second night in a row.
+- KYIV, Ukraine — At least nine civilians across Ukraine were reported killed on Saturday, while Russia said it had downed a near-record number of Ukrainian drones during the night.
+
+**Headlines by outlet:**
+
+- New York Post (Lean Right): [At least 9 reported killed across Ukraine, while Russia downs near-record number of drones](https://nypost.com/2026/11/28/world-news/at-least-9-reported-killed-across-ukraine-while-russia-downs-near-record-number-of-drones/)
+- HuffPost (Left): [Russian Drone Attacks Kill At Least 10 Civilians Across Ukraine](https://www.huffpost.com/entry/russian-attacks-kill-at-least-9-civilians-across-ukraine_n_6b0ad9f6e4b094408824cc6b)
+- New York Post (Lean Right): [Russian attacks kill at least 3 in Ukraine as Moscow says it downed over 1,000 drones again](https://nypost.com/2026/11/29/world-news/russian-attacks-kill-at-least-3-in-ukraine-as-moscow-says-it-downed-over-1000-drones-again/)
+- Al Jazeera (Lean Left): [Russian strikes on Ukraine kill three as Moscow claims to capture village](https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village?traffic_source=rss)
+- Breitbart (Right): [Russian Attacks Kill at Least Three in Ukraine as Moscow Downs 2,000 Drones in Two Days](https://www.breitbart.com/europe/2026/11/29/russian-attacks-kill-at-least-three-in-ukraine-as-moscow-downs-2000-drones-in-two-days/)
+- Washington Examiner (Lean Right): [Attacks kill at least 4 in Ukraine and Russia as Moscow says it downed over 1,000 drones](https://www.washingtonexaminer.com/news/world/4817089/attacks-kill-ukraine-russia-moscow-drones/)
+- Fox News (Right): [Russia and Ukraine trade massive drone barrages, killing 4 as US peace talks continue](https://www.foxnews.com/world/russia-ukraine-trade-massive-drone-barrages-killing-4-us-peace-talks-continue)
+
+## 4. 🔍 Argentina's bid to stop Falklands oil drilling rejected
+
+**Politics** · Argentina, UK, Israel · 5 sources · Coverage: L 60% · C 40% · R 0%
+
+**Blindspot for the Right:** covered mostly by left-leaning outlets.
+
+- An international tribunal has refused Argentina’s request to stop a US-Israeli oil drilling project.
 - Argentina's president has claimed the Falklands "are Argentine" after an international court rejected his bid to block oil drilling off the disputed islands.
-- Argentina's bid to temporarily block oil drilling off the nearby U.K.-held Falkland Islands was rejected Saturday by an international tribunal that rules on maritime disputes.
-- President Javier Milei of Argentina has taken aim at an oil project planned near the British territory.
+- Argentina vowed to continue its efforts to stop the British-Israeli oil project off the coast of the Falkland Islands after an international court rejected its request for a temporary block.
 
 **Headlines by outlet:**
 
 - Sky News (Lean Left): [UK makes demand to Argentina after court rejects Milei's bid to block Falklands oil project](https://news.sky.com/story/court-rejects-argentinas-bid-to-block-falklands-oil-drilling-project-13615287)
-- Al Jazeera (Lean Left): [Court rejects Argentina’s request to stop UK oil activity near Falklands](https://www.aljazeera.com/news/2026/11/28/court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands?traffic_source=rss)
-- BBC News (Center): [Argentina's bid to stop Falklands oil drilling rejected](https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss)
-- Breitbart (Right): [Argentina Loses Bid to Halt Oil Drilling Off Nearby British Falkland Islands](https://www.breitbart.com/europe/2026/11/28/argentina-loses-bid-to-halt-oil-drilling-off-nearby-british-falkland-islands/)
 - New York Times (Lean Left): [Argentina Ramps Up Its Claim to the Falklands. Here’s What to Know.](https://www.nytimes.com/article/falkland-islands-trump-uk-argentina-malvinas.html)
-- The Independent (Lean Left): [Argentina fails in bid to block UK-led oil drilling off Falkland Islands](https://www.independent.co.uk/news/world/americas/falkland-islands-oil-drilling-argentina-b3093182.html)
+- Deutsche Welle (Center): [Argentina loses bid to stop Falklands oil project, vows to continue](https://www.dw.com/en/argentina-loses-bid-to-stop-falklands-oil-project-vows-to-continue/a-80086936?maca=en-rss-en-top-1022-rdf)
+- BBC News (Center): [Argentina's bid to stop Falklands oil drilling rejected](https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss)
+- Al Jazeera (Lean Left): [Argentina loses bid to stop Falkland oil drilling](https://www.aljazeera.com/video/newsfeed/2026/11/29/argentina-loses-bid-to-stop-falkland-oil-drilling?traffic_source=rss)
 
-## 2. Zelensky on Trump calling Putin 'friend': Same as somebody saying that 'about Hitler' in WWII
+## 5. 🔍 Mike Love, Beach Boys co-founder, has died aged 85
 
-**Politics** · Russia, Ukraine, US · 7 sources · Coverage: L 29% · C 29% · R 42%
+**World** · US · 4 sources · Coverage: L 0% · C 50% · R 50%
 
-- Ukrainian President Volodymyr Zelensky said President Trump calling Russian President Vladimir Putin a “friend” was the “same as somebody saying about Hitler” in World War II.
-- Being friends with Putin is like cosying up to Adolf Hitler , Zelensky said in a calculated snub of President Trump.
-- Volodymyr Zelensky called President Donald Trump’s close relationship with Vladimir Putin “strange” — and even likened it to being friends with Adolf Hiter.
+**Blindspot for the Left:** covered mostly by right-leaning outlets.
 
-**Headlines by outlet:**
-
-- BBC News (Center): [Zelensky questions 'strange' Trump-Putin friendship in BBC interview](https://www.bbc.co.uk/news/videos/cm9309nwk7x9o?at_medium=RSS&at_campaign=rss)
-- The Hill (Center): [Zelensky on Trump calling Putin 'friend': Same as somebody saying that 'about Hitler' in WWII](https://thehill.com/policy/international/6245089-zelensky-calls-for-us-peace-progress/)
-- New York Post (Lean Right): [Zelensky rips Trump for embracing Putin, comparing it to being friends with Hitler](https://nypost.com/2026/11/27/world-news/zelensky-rips-trump-for-embracing-putin-comparing-it-to-being-friends-with-hitler/)
-- CBC News (Lean Left): [Zelenskyy criticizes Trump for cozying up to Putin as EU kicks Ukraine funding down the road](https://www.cbc.ca/news/world/zelensky-eu-ukraine-funding-9.7438377?cmp=rss)
-- BBC News (Center): [Zelensky criticises 'strange' Trump-Putin friendship in BBC interview](https://www.bbc.co.uk/news/articles/c820q9wgrpyyo?at_medium=RSS&at_campaign=rss)
-- The Independent (Lean Left): [Zelensky compares Trump cosying up to Putin to being friends with Hitler in the Second World War: ‘He’s a killer’](https://www.independent.co.uk/news/world/europe/zelensky-trump-putin-hitler-ukraine-russia-war-b3092578.html)
-- Breitbart (Right): [Trump Calling Putin 'My Friend' Is Like Cosying up to Hitler, Says Zelensky](https://www.breitbart.com/europe/2026/11/28/trump-calling-putin-my-friend-is-like-cosying-up-to-hitler-says-zelensky/)
-- Fox News (Right): [Zelenskyy compares Putin to Hitler as Trump pushes to end Ukraine war: 'He's an aggressor and a killer'](https://www.foxnews.com/world/zelenskyy-compares-putin-hitler-trump-pushes-end-ukraine-war-aggressor-killer)
-
-## 3. Explosion at a middle school in Afghanistan kills at least 10, injures 110
-
-**Conflict** · Afghanistan · 6 sources · Coverage: L 50% · C 33% · R 17%
-
-- An explosion at a primary and middle school in the eastern Afghan province of Kunar Saturday killed 10 people and wounded another 110, most of them children, officials said, adding that the blast appeared to have originated in a neighbouring depot for explosives.
-- At least six students have been killed and 97 injured in an explosion beside a middle school in Asadabad, Afghanistan.
-- The Taliban Interior Ministry says a school explosion in Kunar province killed 10 and injured 110, with video showing children rushed to hospital.
+- Mike Love, a founding member of the Beach Boys who co-wrote and sang lead on such classics as “Surfin’ USA” and “California Girls,” and was the group’s longtime frontman on stage, has died.
+- The Beach Boys were known for hits such as "Surfin' USA" and "California Girls," among many others.
+- Love, who had called off numerous Beach Boys shows this year, died Saturday, his publicist Katie Altman said in a
 
 **Headlines by outlet:**
 
-- Al Jazeera (Lean Left): [Several students killed in blast beside Afghan school](https://www.aljazeera.com/video/newsfeed/2026/11/28/several-students-killed-in-blast-beside-afghan-school?traffic_source=rss)
-- Deutsche Welle (Center): [Afghanistan: Several killed in blast near middle school](https://www.dw.com/en/afghanistan-several-killed-in-blast-near-middle-school/a-80084227?maca=en-rss-en-top-1022-rdf)
-- CBC News (Lean Left): [Explosion at a middle school in Afghanistan kills at least 10, injures 110](https://www.cbc.ca/news/world/afghanistan-school-explosion-9.7440205?cmp=rss)
-- NPR (Lean Left): [An explosion at a school in eastern Afghanistan kills 10, wounds 110](https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan)
-- BBC News (Center): [Afghanistan explosion kills 10 students and injures more than 100, official says](https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss)
-- Fox News (Right): [Explosion near Afghan school kills at least 10, injures 110 as children rushed to hospital](https://www.foxnews.com/world/explosion-near-afghan-school-kills-least-10-injures-110-children-rushed-hospital)
+- Deutsche Welle (Center): [Mike Love, Beach Boys co-founder, has died aged 85](https://www.dw.com/en/mike-love-beach-boys-co-founder-has-died-aged-85/a-80089029?maca=en-rss-en-top-1022-rdf)
+- Breitbart (Right): [Mike Love, co-Founder of Beach Boys and Lead Singer of ‘California Girls,’ Has Died at 85](https://www.breitbart.com/entertainment/2026/11/29/mike-love-co-founder-of-beach-boys-and-lead-singer-of-california-girls-has-died-at-85/)
+- BBC News (Center): [The Beach Boys co-founder Mike Love dies aged 85](https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss)
+- Washington Examiner (Lean Right): [Mike Love, co-founder of Beach Boys and lead singer of ‘California Girls,’ dead at 85](https://www.washingtonexaminer.com/news/entertainment/4817099/mike-love-beach-boys-california-girls-dead/)
 
-## 4. 🔍 Student-led protests in Albania turn violent as thousands call for prime minister to resign
+## 6. 🔍 UK pensions department confirms cyberattack
 
-**Politics** · US · 5 sources · Coverage: L 80% · C 20% · R 0%
+**World** · UK · 4 sources · Coverage: L 0% · C 25% · R 75%
+
+**Blindspot for the Left:** covered mostly by right-leaning outlets.
+
+- The Department for Work and Pensions pulled systems offline after a cyberattack, saying there's no evidence personal information was compromised.
+- The UK Department for Work and Pensions was hit by a cyberattack, but officials say no personal data was compromised and payments continue.
+- Britain's biggest-spending government department confirmed on Saturday that the cyber incident that prompted it to take its systems offline over the past couple of days was a deliberate cyberattack.
+
+**Headlines by outlet:**
+
+- Breitbart (Right): [Major UK Gov't Ministry Hit With Deliberate Cyberattack](https://www.breitbart.com/europe/2026/11/28/major-uk-govt-ministry-hit-with-deliberate-cyberattack/)
+- Deutsche Welle (Center): [UK pensions department confirms cyberattack](https://www.dw.com/en/uk-pensions-department-confirms-cyberattack/a-80087224?maca=en-rss-en-top-1022-rdf)
+- Fox News (Right): [British government confirms cyberattack on welfare department, systems pulled offline as precaution](https://www.foxnews.com/world/british-government-confirms-cyberattack-welfare-department-systems-pulled-offline-precaution)
+- New York Post (Lean Right): [UK’s welfare department hit by cyberattack, systems pulled offline for safety](https://nypost.com/2026/11/29/world-news/uk-hit-by-cyberattack-welfare-systems-pulled-offline/)
+
+## 7. 🔍 Elon Musk ‘enraged’ after learning Iran used Starlink for retaliatory attacks on US forces
+
+**Conflict** · Iran, US · 4 sources · Coverage: L 75% · C 0% · R 25%
 
 **Blindspot for the Right:** covered mostly by left-leaning outlets.
 
-- Clashes broke out Saturday between police and protesters in the Albanian capital, Tirana, as thousands of people called for the resignation of Prime Minister Edi Rama, the latest in a long series of anti-government protests.
-- Police in Albania have clashed with protesters during a demonstration by thousands who are demanding Prime Minister Edi Rama's resignation
-- Thousands of people have protested in Albania's capital, Tirana, demanding Prime Minister Edi Rama's resignation.
+- Elon Musk was reportedly enraged over intelligence that showed Iran had used his Starlink satellites to attack US troops in March.
+- Elon Musk became enraged upon learning of two unauthorized uses of Starlink that his team concluded were related to Iran’s efforts against U.S. forces, the report said.
+- The Washington Post reports Iran used the Starlink satellite internet service in the early days of the war.
 
 **Headlines by outlet:**
 
-- The Independent (Lean Left): [Clashes erupt in Albania's capital as protesters call for Prime Minister Edi Rama to resign](https://www.independent.co.uk/news/world/europe/edi-rama-clashes-albania-tirana-protesters-b3093207.html)
-- Al Jazeera (Lean Left): [Albania police, protesters clash as thousands rally against the government](https://www.aljazeera.com/news/2026/11/28/albania-police-protesters-clash-as-thousands-rally-against-the-government?traffic_source=rss)
-- Al Jazeera (Lean Left): [Violence erupts at anti-government protests in Albania](https://www.aljazeera.com/video/newsfeed/2026/11/28/violence-erupts-at-anti-government-protests-in-albania?traffic_source=rss)
-- The Independent (Lean Left): [Major student protests against Albania’s government turn violent as petrol bombs hurled at police](https://www.independent.co.uk/news/world/europe/albania-protest-student-government-violent-b3093212.html)
-- CBC News (Lean Left): [Student-led protests in Albania turn violent as thousands call for prime minister to resign](https://www.cbc.ca/news/world/albania-student-protest-violence-9.7440320?cmp=rss)
-- New York Times (Lean Left): [Violent Protests in Albania: What to Know](https://www.nytimes.com/2026/10/17/world/europe/albania-protests-what-to-know.html)
-- Deutsche Welle (Center): [Albania: Clashes erupt at anti-government protest in Tirana](https://www.dw.com/en/albania-clashes-erupt-at-anti-government-protest-in-tirana/a-80086581?maca=en-rss-en-top-1022-rdf)
+- HuffPost (Left): [Iran Used Starlink In Attacks On U.S. Forces, Washington Post Reports](https://www.huffpost.com/entry/iran-starlink-attacks-elon-musk_n_6b0b62bfe4b084fa2e1858f3)
+- New York Post (Lean Right): [Elon Musk furious to learn that Iran used Starlink to attack US troops: report](https://nypost.com/2026/11/28/world-news/elon-musk-furious-to-learn-that-iran-used-starlink-to-attack-us-troops-report/)
+- The Independent (Lean Left): [Elon Musk ‘enraged’ after learning Iran used Starlink for retaliatory attacks on US forces](https://www.independent.co.uk/news/world/middle-east/iran-war-starlink-attacks-us-forces-elon-musk-b3093360.html)
+- Al Jazeera (Lean Left): [Did Iran use Musk’s Starlink in attacks against US forces?](https://www.aljazeera.com/news/2026/11/29/did-iran-use-musks-starlink-in-attacks-against-us-forces?traffic_source=rss)
 
-## 5. 🔍 Two staff killed in Israeli strike on Gaza medical clinic, MSF says
+## 8. 🔍 Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks
 
-**Conflict** · Israel, Gaza · 5 sources · Coverage: L 80% · C 20% · R 0%
+**Conflict** · Saudi Arabia, Yemen, Pakistan · 3 sources · Coverage: L 100% · C 0% · R 0%
+
+**Blindspot for the Right:** covered mostly by left-leaning outlets.
+
+- Pakistan's military announced Sunday that it will send troops to help strengthen Saudi Arabia's defenses amid relentless attacks by Yemen's Iran-backed Houthi rebels.
+- Exclusive: The family of Tiago Alves say they fear for his life after he was moved to a prison near Houthi bombardment, Alex Croft reports.
+- Islamabad doesn’t disclose number of troops, their specific assignments or duration of deployment.
+
+**Headlines by outlet:**
+
+- The Independent (Lean Left): [Pakistan deploys troops to Saudi Arabia as Houthi attacks escalate](https://www.independent.co.uk/news/world/middle-east/pakistan-saudi-arabia-defence-pact-houthi-attack-b3093393.html)
+- NPR (Lean Left): [Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks](https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks)
+- New York Times (Lean Left): [Pakistan Sends Troops to Saudi Arabia for Defense Amid War With Houthis](https://www.nytimes.com/2026/11/29/world/middleeast/pakistan-defending-saudi-arabia-houthis.html)
+- The Independent (Lean Left): [British family ‘heartbroken’ as father detained in Saudi Arabia for 11 months with unknown charge](https://www.independent.co.uk/news/world/middle-east/tiago-alves-detained-saudi-arabia-british-family-b3092231.html)
+
+## 9. 🔍 U.S. Forces Repelled Drones From British Air Base Amid Suspected Iranian Operation
+
+**Conflict** · US, UK, Iran · 3 sources · Coverage: L 0% · C 0% · R 100%
+
+**Blindspot for the Left:** covered mostly by right-leaning outlets.
+
+- The US military repelled a half dozen drones swarming Britain's RAF Lakenheath base earlier this month.
+- Six drones were spotted over RAF Lakenheath and repelled by U.S. counter-drone technology, with Iran suspected of involvement, per Financial Times report.
+- American security services have confirmed that they responded to suspected drone activity over a military base in Britain earlier this month, which reports have linked to Iran.
+
+**Headlines by outlet:**
+
+- New York Post (Lean Right): [US military repelled suspected Iranian drones over UK airbase: report](https://nypost.com/2026/11/28/world-news/us-military-repelled-suspected-iranian-drones-over-uk-raf-lakenheath-base/)
+- Fox News (Right): [US forces reportedly repel suspected Iranian drone incursion at British air base](https://www.foxnews.com/world/us-forces-repel-suspected-iranian-drone-incursion-british-air-base)
+- Breitbart (Right): [U.S. Forces Repelled Drones From British Air Base Amid Suspected Iranian Operation](https://www.breitbart.com/europe/2026/11/29/u-s-forces-repelled-drones-from-british-air-base-in-suspected-iranian-operation/)
+
+## 10. 🔍 Two staff killed in Israeli strike on Gaza medical clinic, MSF says
+
+**Conflict** · Gaza, Israel · 5 sources · Coverage: L 80% · C 20% · R 0%
 
 **Blindspot for the Right:** covered mostly by left-leaning outlets.
 
 - A humanitarian medical charity says it is "devastated and outraged" after two civil guards at one of its offices in Gaza were killed in an Israeli strike.
 - Medical charity Médecins Sans Frontières has voiced outrage after an Israeli strike killed two of its staff outside a medical clinic in Gaza ‌late on Friday.
-- The Israeli military says it targeted "Hamas terrorists" in the strike which has been condemned by the World Health Organization.
+- The Israeli military stated on Saturday, without offering evidence, that it had killed two Hamas militants in Gaza City who were working as security guards at an MSF-operated clinic.
 
 **Headlines by outlet:**
 
 - Sky News (Lean Left): [Doctors Without Borders 'outraged' after staff killed in Gaza](https://news.sky.com/story/son-of-hamas-chief-and-his-family-survive-israeli-airstrike-group-says-13617394)
 - BBC News (Center): [Two staff killed in Israeli strike on Gaza medical clinic, MSF says](https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss)
 - CBC News (Lean Left): [Israeli strike kills 2 staff outside Gaza medical clinic, MSF says](https://www.cbc.ca/news/world/israeli-strike-killed-two-msf-staff-9.7440201?cmp=rss)
-- The Independent (Lean Left): [MSF ‘outraged’ over Israeli strike on Gaza clinic that killed two](https://www.independent.co.uk/news/world/middle-east/israel-strike-msf-doctors-without-borders-clinic-gaza-b3093134.html)
 - New York Times (Lean Left): [Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says](https://www.nytimes.com/2026/11/28/world/middleeast/israeli-strike-kills-two-workers-at-gaza-clinic.html)
+- The Independent (Lean Left): [Israeli strike kills two Doctors Without Borders staff at Gaza clinic sparking outrage](https://www.independent.co.uk/news/world/middle-east/doctors-without-borders-gaza-israel-b3093320.html)
 
-## 6. 🔍 Mexican leader rebukes US over DEA tip line, claims 'interference'
+## 11. Bondi beach attack hero receives Australia's civilian bravery award
 
-**Crime & Justice** · Mexico, US · 4 sources · Coverage: L 0% · C 25% · R 75%
+**Conflict** · Australia · 3 sources · Coverage: L 33% · C 67% · R 0%
+
+- Ahmed Al-Amed has received the Cross of Valor for saving lives during the Bondi Beach attack in December 2025.
+- Ahmed al Ahmed tackled and disarmed one of the gunmen during the Bondi Beach shooting in Sydney last December.
+- Governor-General Sam Mostyn says Ahmed al-Ahmed awarded Cross of Valour for displaying 'the most conspicuous courage'.
+
+**Headlines by outlet:**
+
+- Deutsche Welle (Center): [Bondi beach attack hero receives Australia's civilian bravery award](https://www.dw.com/en/bondi-beach-attack-hero-receives-australia-s-civilian-bravery-award/a-80088957?maca=en-rss-en-top-1022-rdf)
+- BBC News (Center): [Bondi Beach shooting hero awarded top bravery honour in Australia](https://www.bbc.co.uk/news/articles/cmge320wven1o?at_medium=RSS&at_campaign=rss)
+- Al Jazeera (Lean Left): [Bondi Beach attack hero receives Australia’s highest bravery award](https://www.aljazeera.com/news/2026/11/29/bondi-beach-attack-hero-receives-australias-highest-bravery-award?traffic_source=rss)
+
+## 12. Explosion at a middle school in Afghanistan kills at least 10, injures 110
+
+**Conflict** · Afghanistan · 5 sources · Coverage: L 40% · C 40% · R 20%
+
+- An explosion at a primary and middle school in the eastern Afghan province of Kunar Saturday killed 10 people and wounded another 110, most of them children, officials said, adding that the blast appeared to have originated in a neighbouring depot for explosives.
+- An explosion near a school in eastern Afghanistan has killed at least 10 students and injured 110 people.
+- The Taliban Interior Ministry says a school explosion in Kunar province killed 10 and injured 110, and showed children being rushed to hospitals.
+
+**Headlines by outlet:**
+
+- CBC News (Lean Left): [Explosion at a middle school in Afghanistan kills at least 10, injures 110](https://www.cbc.ca/news/world/afghanistan-school-explosion-9.7440205?cmp=rss)
+- NPR (Lean Left): [An explosion at a school in eastern Afghanistan kills 10, wounds 110](https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan)
+- BBC News (Center): [Afghanistan explosion kills 10 students and injures more than 100, official says](https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss)
+- Fox News (Right): [Explosion near Afghan school kills at least 10, injures 110; children rushed to hospital](https://www.foxnews.com/world/explosion-near-afghan-school-kills-least-10-injures-110-children-rushed-hospital)
+- Deutsche Welle (Center): [Afghanistan: Several killed in blast near middle school](https://www.dw.com/en/afghanistan-several-killed-in-blast-near-middle-school/a-80084227?maca=en-rss-en-top-1022-rdf)
+
+## 13. SAT College Board cyberattack leaves student financial aid info at risk
+
+**World** · 2 sources · Coverage: L 50% · C 0% · R 50%
+
+- A nonprofit organization managing SAT, AP testing and financial aid for millions of students has been targeted by a cyberattack.
+- In response to the incident, the New York-based organization temporarily halted new account registrations.
+
+**Headlines by outlet:**
+
+- The Independent (Lean Left): [SAT College Board cyberattack leaves student financial aid info at risk](https://www.independent.co.uk/news/world/americas/sats-college-board-financial-aid-risk-cyberattack-b3093333.html)
+- Breitbart (Right): [College Board: Cyberattack Involved 'Sophisticated AI Tools' Targeting Millions of Students](https://www.breitbart.com/tech/2026/11/29/college-board-cyberattack-involved-sophisticated-ai-tools-targeting-millions-of-students/)
+
+## 14. Zelensky rejects US-mediated peace deal with Russia that 'makes Ukraine pay'
+
+**Conflict** · Ukraine, US, Russia · 2 sources · Coverage: L 50% · C 50% · R 0%
+
+- Ukrainian President Volodymyr Zelensky said he would reject a U.S.-mediated peace deal with Russia if it made his country pay amid growing pressure from American leaders to end the conflict.
+- Ukrainian president says Kyiv ready to accept ceasefire along line of contact to pave way for diplomatic negotiations.
+- We say ceasefire on the contact line.
+
+**Headlines by outlet:**
+
+- The Hill (Center): [Zelensky rejects US-mediated peace deal with Russia that 'makes Ukraine pay'](https://thehill.com/policy/international/6246517-ukraine-russia-diplomacy-talks/)
+- The Independent (Lean Left): [Ukraine-Russia war latest: Kyiv hits Putin’s elite drone unit as Zelensky says he could accept ceasefire](https://www.independent.co.uk/news/world/europe/russia-ukraine-war-live-latest-putin-rubicon-drone-base-casualties-b3093397.html)
+
+## 15. Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks
+
+**Climate & Environment** · 3 sources · Coverage: L 34% · C 33% · R 33%
+
+- A magnitude 5 earthquake rocked Los Angeles Saturday, one of the largest to strike Southern California in the past decade, according to news reports.
+- Windows at Los Angeles International Airport (LAX) were shattered, while some stores and residents have reported damage.
+- The earthquake was first detected approximately 4 miles southwest of Manhattan Beach, a town of 35,000 south of El Segundo, and was followed by multiple aftershocks.
+
+**Headlines by outlet:**
+
+- Breitbart (Right): [Earthquake, Aftershocks Rock Los Angeles, Shatter Glass at LAX](https://www.breitbart.com/local/2026/11/28/earthquake-aftershocks-rock-los-angeles-southern-california/)
+- The Independent (Lean Left): [Los Angeles shaken by a 4.7-magnitude earthquake](https://www.independent.co.uk/news/world/americas/earthquake-los-angeles-manhattan-beach-b3093275.html)
+- BBC News (Center): [Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks](https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&at_campaign=rss)
+
+## 16. 'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war
+
+**Crime & Justice** · 2 sources · Coverage: L 50% · C 50% · R 0%
+
+- Former Philippine president Rodrigo Duterte goes on trial Monday at the International Criminal Court on charges of overseeing a campaign of extrajudicial killings in his anti-drug crackdowns that prosecutors say amount to crimes against humanity.
+- It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began.
+
+**Headlines by outlet:**
+
+- BBC News (Center): ['They just kept killing': Ex-president's murder trial to re-open memories of violent drug war](https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss)
+- CBC News (Lean Left): [Ex-Philippine president Rodrigo Duterte faces ICC trial over drug war killings](https://www.cbc.ca/news/world/philippines-duterte-icc-trial-9.7440918?cmp=rss)
+
+## 17. 🔍 Indian police disperse protest outside Meta offices amid concern the company is censoring political opposition
+
+**Politics** · India, US · 2 sources · Coverage: L 100% · C 0% · R 0%
+
+**Blindspot for the Right:** covered mostly by left-leaning outlets.
+
+- Police in the northern Indian state of Haryana used water cannon to disperse activists from the main opposition Congress party protesting outside Meta's offices over allegations that the company is censoring opposition voices.
+- Congress party accuses social media giant of censoring content, Meta says it is following India's IT laws.
+
+**Headlines by outlet:**
+
+- CBC News (Lean Left): [Indian police disperse protest outside Meta offices amid concern the company is censoring political opposition](https://www.cbc.ca/news/world/india-modi-meta-protest-9.7440253?cmp=rss)
+- Al Jazeera (Lean Left): [Why is India’s main opposition party protesting against Meta?](https://www.aljazeera.com/news/2026/11/29/why-is-indias-main-opposition-party-protesting-against-meta?traffic_source=rss)
+
+## 18. 🔍 Congo Ebola death toll soars past 6,000 in nation’s deadliest outbreak on record
+
+**Health** · DR Congo · 2 sources · Coverage: L 100% · C 0% · R 0%
+
+**Blindspot for the Right:** covered mostly by left-leaning outlets.
+
+- The fatality rate stays high at 49 per cent, with many individuals presenting late at medical centres or avoiding care altogether.
+- Armed conflict and gaps in healthcare hamper containment efforts as researchers race to develop vaccines.
+
+**Headlines by outlet:**
+
+- Al Jazeera (Lean Left): [Ebola deaths surpass 6,000 in DR Congo’s worst outbreak](https://www.aljazeera.com/news/2026/11/29/ebola-deaths-surpass-6000-in-dr-congos-worst-outbreak?traffic_source=rss)
+- The Independent (Lean Left): [Congo Ebola death toll soars past 6,000 in nation’s deadliest outbreak on record](https://www.independent.co.uk/news/world/africa/ebola-outbreak-deaths-deadliest-bundibugyo-b3093470.html)
+
+## 19. Amid Russian strikes, Ukraine restricts reporting on their impact
+
+**Conflict** · Ukraine, Russia · 2 sources · Coverage: L 50% · C 50% · R 0%
+
+- Kyiv will bar journalists from reporting details of Russian strikes against critical infrastructure.
+- As Russian strikes continue, the Ukrainian authorities have announced restrictions on media outlets reporting on damage to critical infrastructure.
+
+**Headlines by outlet:**
+
+- Deutsche Welle (Center): [Amid Russian strikes, Ukraine restricts reporting on their impact](https://www.dw.com/en/amid-russian-strikes-ukraine-restricts-reporting-on-their-impact/a-80088461?maca=en-rss-en-top-1022-rdf)
+- New York Times (Lean Left): [New Restrictions on War Coverage Stir Press Freedom Concerns in Ukraine](https://www.nytimes.com/2026/11/29/world/europe/ukraine-press-freedom.html)
+
+## 20. 🔍 'Cancer does change you': Princess of Wales shares a personal story of diagnosis and recovery in documentary
+
+**Health** · UK · 2 sources · Coverage: L 100% · C 0% · R 0%
+
+**Blindspot for the Right:** covered mostly by left-leaning outlets.
+
+- Royal documentaries are nothing new, but an upcoming film that presents a personal look at what a cancer diagnosis and recovery have meant for Catherine, Princess of Wales, is being seen as a production with few precedents.
+- ‘Heal,’ a 30-minute authorized documentary released this week, offers glimpses into Catherine’s recovery since her 2024 cancer diagnosis and treatment.
+
+**Headlines by outlet:**
+
+- New York Times (Lean Left): [Princess Catherine’s Cancer Documentary ‘Heal’: 3 Takeaways](https://www.nytimes.com/2026/11/27/world/europe/princess-catherine-kate-heal-cancer-documentary.html)
+- CBC News (Lean Left): ['Cancer does change you': Princess of Wales shares a personal story of diagnosis and recovery in documentary](https://www.cbc.ca/news/world/princess-of-wales-documentary-cancer-india-visit-security-breach-9.7439254?cmp=rss)
+
+## 21. 🔍 Student-led protests in Albania turn violent as thousands call for prime minister to resign
+
+**Politics** · 3 sources · Coverage: L 67% · C 33% · R 0%
+
+**Blindspot for the Right:** covered mostly by left-leaning outlets.
+
+- Clashes broke out Saturday between police and protesters in the Albanian capital, Tirana, as thousands of people called for the resignation of Prime Minister Edi Rama, the latest in a long series of anti-government protests.
+- Thousands of people have protested in Albania's capital, Tirana, demanding Prime Minister Edi Rama's resignation.
+- Clashes broke out as police used tear gas and water cannons against demonstrators.
+
+**Headlines by outlet:**
+
+- HuffPost (Left): [Violence Breaks Out In Student-Led Protest Against Government In Albania](https://www.huffpost.com/entry/violence-breaks-out-in-student-led-protest-against-government-in-albania_n_6b0ae602e4b084fa2e18461b)
+- CBC News (Lean Left): [Student-led protests in Albania turn violent as thousands call for prime minister to resign](https://www.cbc.ca/news/world/albania-student-protest-violence-9.7440320?cmp=rss)
+- Deutsche Welle (Center): [Albania: Clashes erupt at anti-government protest in Tirana](https://www.dw.com/en/albania-clashes-erupt-at-anti-government-protest-in-tirana/a-80086581?maca=en-rss-en-top-1022-rdf)
+
+## 22. Switzerland votes to ease strict arms export rules
+
+**World** · 2 sources · Coverage: L 0% · C 100% · R 0%
+
+- Amendments to weapons export legislation reportedly passed by 54% in a referendum, seen as a test of Switzerland's tradition of neutrality.
+- The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.
+- Critics fear the possibility of Swiss-made weapons being sent to conflict zones.
+
+**Headlines by outlet:**
+
+- Deutsche Welle (Center): [Switzerland votes to ease weapons export rules — exit polls](https://www.dw.com/en/switzerland-votes-to-ease-weapons-export-rules-exit-polls/a-80089598?maca=en-rss-en-top-1022-rdf)
+- BBC News (Center): [Switzerland votes to ease strict arms export rules](https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss)
+
+## 23. Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty
+
+**Politics** · China · 2 sources · Coverage: L 50% · C 50% · R 0%
+
+- But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition.
+- The result in the capital was part of broader local elections and will probably bring a sigh of relief in China, which claims the island as its territory.
+
+**Headlines by outlet:**
+
+- New York Times (Lean Left): [A Critic of Beijing Falls Short in Taiwan’s Key Mayoral Election](https://www.nytimes.com/2026/11/28/world/asia/taiwan-election-taipei-china.html)
+- BBC News (Center): [Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty](https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss)
+
+## 24. Australian wrestler Bronson Reed dies aged 38, WWE says
+
+**World** · Australia · 2 sources · Coverage: L 0% · C 50% · R 50%
+
+- World Wrestling Entertainment (WWE) announced Friday that Jermaine Haley, the Australian wrestler known to fans as Bronson Reed, died at the age of 38 due to medical complications, according to a statement the company posted to X.
+- Tributes have flooded in for the 38-year-old Australian who is survived by his pregnant wife, Paige, their daughter.
+
+**Headlines by outlet:**
+
+- BBC News (Center): [Australian wrestler Bronson Reed dies aged 38, WWE says](https://www.bbc.co.uk/news/articles/cvwy08g70ldko?at_medium=RSS&at_campaign=rss)
+- Breitbart (Right): [WWE Star, Bronson Reed, 38, Dies Weeks After Riyadh Injury](https://www.breitbart.com/sports/2026/11/28/wwe-star-bronson-reed-38-dies-weeks-after-riyadh-injury/)
+
+## 25. UN expert Albanese arrives in Mexico after Costa Rica denied entry
+
+**World** · Israel, Mexico, Gaza · 2 sources · Coverage: L 50% · C 50% · R 0%
+
+- Francesca Albanese, a United Nations expert for the Palestinian territories, was denied entry to Costa Rica after immigration authorities said she was the subject of an "alert" over links to terrorist acts.
+- Israel’s U.N. ambassador, Danny Danon, praised the move, suggesting on X that she was facing consequences for using her U.N. mandate to spread “vile propaganda” about Israel.
+
+**Headlines by outlet:**
+
+- HuffPost (Left): [UN Expert Albanese Leaves Costa Rica After Being Denied Entry, Stuck At Airport](https://www.huffpost.com/entry/un-expert-barred-from-entering-costa-rica-to-accept-honorary-degree_n_6b0b266ce4b084fa2e1855f0)
+- Deutsche Welle (Center): [UN expert Albanese arrives in Mexico after Costa Rica denied entry](https://www.dw.com/en/un-expert-albanese-arrives-in-mexico-after-costa-rica-denied-entry/a-80088482?maca=en-rss-en-top-1022-rdf)
+
+## 26. 🔍 Military says it disabled vessel that 'attempted to run the U.S. naval blockade' against Iran
+
+**Conflict** · US, Iran · 3 sources · Coverage: L 0% · C 33% · R 67%
 
 **Blindspot for the Left:** covered mostly by right-leaning outlets.
 
-- Mexican President Claudia Sheinbaum rebuked U.S. Drug Enforcement Administration (DEA) officials over its tip line, claiming it interfered with her country’s work.
-- Mexican President Claudia Sheinbaum criticized the U.S. Drug Enforcement Administration for establishing and promoting a series of secure tip lines in Mexico, calling it foreign interference and telling them to butt out.
-- Mexico filed a formal complaint with the United States over the Drug Enforcement Administration’s new tip lines for reporting cartel members or corrupt government officials.
-
-**Headlines by outlet:**
-
-- The Hill (Center): [Mexican leader rebukes US over DEA tip line, claims 'interference'](https://thehill.com/policy/international/6244966-sheinbaum-rebukes-dea-tip-line/)
-- The Hill (Center): [Mexican president blasts DEA over tip lines, accusing it of not fighting fentanyl enough inside US](https://thehill.com/policy/international/ap-mexican-president-blasts-dea-over-tip-lines-accusing-it-of-not-fighting-fentanyl-enough-inside-us/)
-- Breitbart (Right): [Mexican President Tells DEA to Butt Out After It Opened Secure Tip Line in Mexico](https://www.breitbart.com/border/2026/11/27/mexican-president-tells-dea-to-butt-out-after-opening-secure-tip-line-in-mexico/)
-- Breitbart (Right): [Mexican Journalist Announces Use of DEA’s Tip Line in Mexico](https://www.breitbart.com/border/2026/11/27/mexican-journalist-announces-use-of-deas-tip-line-in-mexico/)
-- New York Post (Lean Right): [Mexican President Claudia Sheinbaum protests new DEA tip line for reporting criminals, corrupt officials](https://nypost.com/2026/11/28/world-news/mexico-president-sheinbaum-protests-us-dea-tip-line-to-report-criminals/)
-- Washington Examiner (Lean Right): [Mexico files complaint over DEA tip lines for reporting cartel members and corrupt officials](https://www.washingtonexaminer.com/news/world/4816886/mexico-complain-dea-tip-line-cartel-corrupt-official/)
-
-## 7. 🔍 Taiwan election: DPP gains ground but loses Taipei race
-
-**Politics** · China · 3 sources · Coverage: L 67% · C 33% · R 0%
-
-**Blindspot for the Right:** covered mostly by left-leaning outlets.
-
-- Taiwan's ruling DPP has made gains in local elections, winning nine of 22 local governments.
-- Puma Shen, who has been sanctioned by China for his efforts to prepare civilians for an invasion, could become Taiwan’s next political star if he wins.
-- Voters across Taiwan have cast ballots for mayors, council members and other local leaders.
-
-**Headlines by outlet:**
-
-- New York Times (Lean Left): [Puma Shen, Critic of China, Could be the Next Mayor of Taipei](https://www.nytimes.com/2026/11/27/world/asia/puma-shen-taiwan-election-china.html)
-- Deutsche Welle (Center): [Taiwan election: DPP gains ground but loses Taipei race](https://www.dw.com/en/taiwan-election-dpp-gains-ground-but-loses-taipei-race/a-80083086?maca=en-rss-en-top-1022-rdf)
-- Al Jazeera (Lean Left): [Taiwan opposition party wins re-election in Taipei mayoral race](https://www.aljazeera.com/news/2026/11/28/taiwan-opposition-party-wins-re-election-in-taipei-mayoral-race?traffic_source=rss)
-- New York Times (Lean Left): [A Critic of Beijing Falls Short in Taiwan’s Key Mayoral Election](https://www.nytimes.com/2026/11/28/world/asia/taiwan-election-taipei-china.html)
-
-## 8. No elevation of lead detected in drinking water after detonations in Iowa, EPA says
-
-**Conflict** · US · 3 sources · Coverage: L 67% · C 0% · R 33%
-
-- The Environmental Protection Agency said there was no increase in lead levels in drinking water sources after the Army conducted two controlled detonations of five tons of lead azide in Iowa this week.
-- Nearly 70 barrels of lead azide were detonated in the controlled blast on Wednesday.
-- US Army blew up five tonnes of dangerous outdated lead azide used to make munitions.
-
-**Headlines by outlet:**
-
-- The Independent (Lean Left): [EPA releases preliminary air and soil tests after Army detonates Iowa toxic lead supply](https://www.independent.co.uk/news/world/americas/iowa-army-detonation-lead-epa-b3093209.html)
-- Washington Examiner (Lean Right): [No elevation of lead detected in drinking water after detonations in Iowa, EPA says](https://www.washingtonexaminer.com/policy/energy-and-environment/4816843/no-elevation-lead-drinking-water-iowa-epa/)
-- Al Jazeera (Lean Left): [US environmental agency says no rise in contamination after Iowa detonation](https://www.aljazeera.com/news/2026/11/28/us-environmental-agency-says-no-rise-in-contamination-after-iowa-detonation?traffic_source=rss)
-
-## 9. 🔍 As Spain votes, what could change for Europe?
-
-**Politics** · Spain, EU, Gaza · 3 sources · Coverage: L 67% · C 33% · R 0%
-
-**Blindspot for the Right:** covered mostly by left-leaning outlets.
-
-- Spain faces political shift as far right gains ground
-- If the polls are right, Santiago Abascal’s Vox party could become the first far-right group to join a Spanish government since the days of Franco.
-- A loss for Pedro Sanchez and a shift to the right in Madrid could affect how one of the EU's largest countries approaches migration, defense and the war in Gaza.
-
-**Headlines by outlet:**
-
-- New York Times (Lean Left): [Spain’s Far-Right Era Ended in 1975. Will This Man Change That?](https://www.nytimes.com/2026/11/27/world/europe/santiago-abascal-vox-spain-far-right.html)
-- Al Jazeera (Lean Left): [Spain faces political shift as far right gains ground](https://www.aljazeera.com/video/newsfeed/2026/11/28/spain-faces-political-shift-as-far-right-gains-ground?traffic_source=rss)
-- Deutsche Welle (Center): [As Spain votes, what could change for Europe?](https://www.dw.com/en/as-spain-votes-what-could-change-for-europe/a-80035381?maca=en-rss-en-top-1022-rdf)
-
-## 10. US military disables tanker ship attempting to slip through Iran blockade on Thanksgiving Day
-
-**Conflict** · US, Iran, Italy · 5 sources · Coverage: L 20% · C 40% · R 40%
-
 - American forces on Thursday disabled a commercial vessel attempting to bypass the U.S. naval blockade of Iranian ports, U.S. Central Command (Centcom) said Friday.
-- The U.S. military shot at and disabled a commercial ship in the Gulf of Oman on Thursday after its crew "refused to comply" with the ongoing U.S. naval blockade, officials announced.
 - CENTCOM video shows a U.S. strike disabling a commercial vessel in the Gulf of Oman after it tried to evade the naval blockade of all Iranian ports.
+- The crew of the bulk carrier “attempted to run the U.S. naval blockade, despite multiple warnings” after departing the southern port city of Bandar Abbas, Iran, Centcom said in a release....
 
 **Headlines by outlet:**
 
 - The Hill (Center): [Military says it disabled vessel that 'attempted to run the U.S. naval blockade' against Iran](https://thehill.com/policy/defense/6245428-us-naval-blockade-iran-ship-disabled/)
 - Fox News (Right): [US military disables tanker ship attempting to slip through Iran blockade on Thanksgiving Day](https://www.foxnews.com/world/us-military-disables-tanker-ship-attempting-slip-through-iran-blockade-thanksgiving-day)
-- The Independent (Lean Left): [US military disables another ship in Gulf of Oman after attempt to breach Iranian ports blockade](https://www.independent.co.uk/news/world/americas/usa-military-gulf-of-oman-ship-iran-blockade-b3093017.html)
-- Breitbart (Right): [WATCH: U.S. Military Strikes Commercial Ship that 'Refused to Comply' with Naval Blockade Near Strait of Hormuz](https://www.breitbart.com/middle-east/2026/11/27/watch-u-s-military-strikes-commercial-ship-that-refused-to-comply-with-naval-blockade-near-strait-of-hormuz/)
-- Deutsche Welle (Center): [US disables ship in Gulf of Oman under Iran blockade](https://www.dw.com/en/us-disables-ship-in-gulf-of-oman-under-iran-blockade/a-80082950?maca=en-rss-en-top-1022-rdf)
 - Breitbart (Right): [U.S. Disables Ship Attempting to Breach Iran Blockade — Tehran Threatens Military Action from ‘Air and Sea’](https://www.breitbart.com/politics/2026/11/27/u-s-disables-ship-attempting-to-breach-iran-blockade-tehran-threatens-military-action-from-air-and-sea/)
 
-## 11. Iran warns Iraq against siding with Trump as US tightens economic chokehold
+## 27. Record Gold Prices Are Fueling Deadly Disease Outbreaks
+
+**Health** · 1 source · Coverage: L 100% · C 0% · R 0%
+
+- Rising demand for gold is fueling a boom in illegal and informal mines in Madagascar.
+- Illegal mining has boomed to meet a record-breaking demand for the precious metal.
+- Our reporter Justin Scheck investigates how conditions in those mines are contributing to a surge in tuberculosis among miners.
+
+**Headlines by outlet:**
+
+- New York Times (Lean Left): [Record Gold Prices Are Fueling Deadly Disease Outbreaks](https://www.nytimes.com/2026/11/29/world/asia/gold-prices-mining-disease-tuberculosis-malaria-ebola.html)
+- New York Times (Lean Left): [How Demand for Gold Is Fueling Tuberculosis](https://www.nytimes.com/video/world/africa/100000011274986/how-demand-for-gold-is-fueling-tuberculosis.html)
+
+## 28. December Supplemental Security direct payment worth up to $994 goes out in 2 days
+
+**World** · 1 source · Coverage: L 0% · C 0% · R 100%
+
+- The first round of December Social Security payments for retirees, now capped at $5,181, will be issued in 10 days.
+- The December 2026 Supplemental Security Income payments, worth up to $994 for an individual filer, will be sent to recipients in two days.
+- Retirees born on or before the 10th of a month will receive this payment on Wednesday, Dec. 9.
+
+**Headlines by outlet:**
+
+- Washington Examiner (Lean Right): [First round of December Social Security payments goes out in 10 days](https://www.washingtonexaminer.com/news/4805946/first-round-december-social-security-payments-goes-out-10-days/)
+- Washington Examiner (Lean Right): [December Supplemental Security direct payment worth up to $994 goes out in 2 days](https://www.washingtonexaminer.com/news/4806133/december-supplemental-security-income-direct-payment-goes-out-in-2-days/)
+
+## 29. Italy issues warning to Zelenskyy after Ukrainian attack on Russian ships in Libya
+
+**Conflict** · Ukraine, Russia, Italy · 2 sources · Coverage: L 50% · C 0% · R 50%
+
+- The Italian prime minister has warned Ukraine not to allow its conflict with Russia to spill over into the Mediterranean after Kyiv attacked two Russian ships in Libya.
+- Ukraine says it also destroyed a helicopter and a Russian cargo ship in addition to the $200 million corvette, which was launched in 2023.
+
+**Headlines by outlet:**
+
+- Sky News (Lean Left): [Italy issues warning to Zelenskyy after Ukrainian attack on Russian ships in Libya](https://news.sky.com/story/keep-russia-ukraine-war-out-of-the-mediterranean-italys-giorgia-meloni-tells-volodymyr-zelenskyy-13617434)
+- New York Post (Lean Right): [Meloni warns Zelensky after Ukrainian drones sink Russian warship off Libya](https://nypost.com/2026/11/28/world-news/giorgia-meloni-warns-ukrainian-president-volodymyr-zelensky-to-stay-out-of-the-med/)
+
+## 30. Kevin Hassett defends Trump administration’s mixed messaging on Nvidia scandal
+
+**Politics** · US · 1 source · Coverage: L 0% · C 0% · R 100%
+
+- National Economic Council Director Kevin Hassett defended the Trump administration’s mixed messaging on the scandal around Nvidia CEO Jensen Huang’s affairs, blaming it on different personalities.
+- Speaking in an appearance on CNN’s State of the Union, Hassett was confronted over the Trump administration’s messaging around Huang, initially boosting the accusations that he was having an
+
+**Source:** [Washington Examiner](https://www.washingtonexaminer.com/news/white-house/4817088/kevin-hassett-defends-mixed-messaging-nvidia-scandal/) (Lean Right)
+
+## 31. Canadian FM: We’re entering this new world in a position of strength
+
+**World** · Canada, US · 1 source · Coverage: L 100% · C 0% · R 0%
+
+- Canada's finance minister says his country is building bridges abroad, as US trade war drags on
+
+**Source:** [Al Jazeera](https://www.aljazeera.com/video/talk-to-al-jazeera/2026/11/29/canadian-fm-were-entering-this-new-world-in-a-position-of-strength?traffic_source=rss) (Lean Left)
+
+## 32. Israeli settlers assault Spanish journalist as troops stand by
+
+**Conflict** · Israel, Spain · 1 source · Coverage: L 100% · C 0% · R 0%
+
+- Video published by Telecinco shows a reporter pushed into a wall by a settler in Jericho as Israeli soldiers look on.
+
+**Source:** [Al Jazeera](https://www.aljazeera.com/news/2026/11/29/israeli-settlers-assault-spanish-journalist-as-troops-stand-by?traffic_source=rss) (Lean Left)
+
+## 33. Democratic Governor Urges Parents to Overcome Hatred and Open Trump Accounts for Kids
+
+**Politics** · US · 1 source · Coverage: L 0% · C 0% · R 100%
+
+- Colorado Democratic Gov. Jared Polis admitted he signed his kids up for President Donald Trump’s new savings program and urged his liberal supporters to overcome their hatred of America’s chief executive and sign their kids up as well.
+
+**Source:** [Breitbart](https://www.breitbart.com/economy/2026/11/29/34259747democratic-governor-urges-parents-to-overcome-hatred-and-open-trump-accounts-for-kids/) (Right)
+
+## 34. Trump lost it over Fox News not calling AI his favored ‘SI.’ All it got him was flamed by the right
+
+**Politics** · US · 1 source · Coverage: L 100% · C 0% · R 0%
+
+- Several Fox News correspondents criticized the president for lashing out at their colleague.
+
+**Source:** [The Independent](https://www.independent.co.uk/news/world/americas/us-politics/trump-fox-news-ai-super-intelligence-b3093474.html) (Lean Left)
+
+## 35. Emergency incident sparks Eurostar travel chaos for London and Paris passengers
+
+**World** · UK, France · 1 source · Coverage: L 100% · C 0% · R 0%
+
+- Passengers booked on to cancelled afternoon departures were advised that they could not travel on evening services.
+
+**Source:** [The Independent](https://www.independent.co.uk/news/world/europe/eurostar-cancellations-london-paris-emergency-b3093477.html) (Lean Left)
+
+## 36. Plane forced to return to airport four hours into flight after discovery on runway
+
+**Science** · 1 source · Coverage: L 100% · C 0% · R 0%
+
+- The flight to Dallas was airborne for hours before debris was reportedly found on the departing runway.
+
+**Source:** [The Independent](https://www.independent.co.uk/news/world/australasia/qantas-boeing-787-dallas-melbourne-debris-runway-b3093442.html) (Lean Left)
+
+## 37. Iran warns Iraq against siding with Trump as US tightens economic chokehold
 
 **Politics** · US, Iran, Iraq · 2 sources · Coverage: L 50% · C 0% · R 50%
 
 - Iran warned neighboring Iraq against cooperating with President Trump’s crackdown on cross-border smuggling as the US naval blockade chokes Tehran’s oil exports and Iranian military officials say they are awaiting orders to break the blockade.
-- Baghdad's push to seize control of smuggling routes, border crossings and oilfields has Washington's support.
+- Adviser to Iran's supreme leader warns Iraq not to become 'tool of Trump' on X.
 
 **Headlines by outlet:**
 
-- Al Jazeera (Lean Left): [Why is Trump backing Iraq’s anti-smuggling campaign?](https://www.aljazeera.com/news/2026/11/28/why-is-trump-backing-iraqs-anti-smuggling-campaign?traffic_source=rss)
+- HuffPost (Left): [Adviser To Iran's Supreme Leader Warns Iraq Not To Become 'Tool Of Trump' On X](https://www.huffpost.com/entry/adviser-to-irans-supreme-leader-warns-iraq-not-to-become-tool-of-trump-on-x_n_6b0ac0cae4b094408824cb4e)
 - New York Post (Lean Right): [Iran warns Iraq against siding with Trump as US tightens economic chokehold](https://nypost.com/2026/11/28/world-news/iran-warns-iraq-against-cooperating-with-trump-as-us-naval-blockade-hurts-oil-exports/)
 
-## 12. Trump, NATO chief urge Russia not to expand war in Ukraine
+## 38. MotoGP champion Marc Marquez bows out with second-place finish at Valencia
 
-**Conflict** · Ukraine, Russia, US · 2 sources · Coverage: L 50% · C 50% · R 0%
+**World** · Spain · 1 source · Coverage: L 100% · C 0% · R 0%
 
-- Russia and Ukraine have been at war for nearly five years.
-- President Trump and NATO Secretary-General Mark Rutte urged Russia not to expand its war with Ukraine, as peace talks between the countries have made little headway in recent weeks and as the conflict nears five years.
-- Trump and Rutte, following a meeting Wednesday at the president's Mar-a-Lago resort in Florida, released a joint statement calling...
+- Trackhouse's Raul Fernandez won the season-ending Valencia GP on an all-Spanish podium ahead of Ducati's champ Marquez.
 
-**Headlines by outlet:**
+**Source:** [Al Jazeera](https://www.aljazeera.com/sports/2026/11/29/motogp-champion-marc-marquez-bows-out-with-second-place-finish-at-valencia?traffic_source=rss) (Lean Left)
 
-- The Hill (Center): [Trump, NATO chief urge Russia not to expand war in Ukraine](https://thehill.com/policy/international/6244695-donald-trump-mark-rutte-meeting-russia-ukraine-war/)
-- The Independent (Lean Left): [Mapped: The 21 countries dragged into the Russia Ukraine war](https://www.independent.co.uk/news/world/europe/ukraine-russia-war-mapped-countries-affected-b3092284.html)
+## 39. Christian sentenced to death over workplace conversation in Pakistan as US group fights to save him
 
-## 13. At least 9 reported killed across Ukraine, while Russia downs near-record number of drones
+**Crime & Justice** · Pakistan, US · 1 source · Coverage: L 0% · C 0% · R 100%
 
-**Conflict** · Ukraine, Russia · 2 sources · Coverage: L 50% · C 0% · R 50%
+- Christian man Shahzad Masih faces blasphemy appeals as the ACLJ urges intervention after the Pakistani Supreme Court upheld a Christian's death sentence.
 
-- KYIV, Ukraine — At least nine civilians across Ukraine were reported killed on Saturday, while Russia said it had downed a near-record number of Ukrainian drones during the night.
-- Blysk laser system successfully intercepts Geran drone.
+**Source:** [Fox News](https://www.foxnews.com/world/christian-sentenced-death-over-workplace-conversation-pakistan-us-group-fights-save-him) (Right)
 
-**Headlines by outlet:**
+## 40. WATCH: Clemson and South Carolina Descend into Wild Brawl After Dirty Hit on QB
 
-- The Independent (Lean Left): [Ukraine-Russia war latest: Kyiv uses laser to shoot down Russian drone after Zelensky hits out at Trump](https://www.independent.co.uk/news/world/europe/russia-ukraine-war-live-putin-drones-nuclear-weapons-casualties-b3091880.html)
-- New York Post (Lean Right): [At least 9 reported killed across Ukraine, while Russia downs near-record number of drones](https://nypost.com/2026/11/28/world-news/at-least-9-reported-killed-across-ukraine-while-russia-downs-near-record-number-of-drones/)
+**World** · 1 source · Coverage: L 0% · C 0% · R 100%
 
-## 14. 'We couldn't give up that easily': Marching bands scramble to cover costs after Thanksgiving parade rearranged
+- Rivalry Week featured several big brawls, and South Carolina vs. Clemson was no different.
 
-**World** · 2 sources · Coverage: L 0% · C 50% · R 50%
+**Source:** [Breitbart](https://www.breitbart.com/sports/2026/11/29/watch-clemson-and-south-carolina-descend-into-wild-brawl-after-dirty-hit-on-qb/) (Right)
 
-- The 100th Macy’s Thanksgiving Day Parade kicks off in New York City at 8:30 a.m.
-- Stormy weather in New York City prompted organisers to push back the Macy's parade by two days - leaving some musicians stuck.
-- A nor’easter forced the retailer to postpone the parade for the first time in its history.
+## 41. India to increase Lok Sabha seats by 50 percent: What are the implications?
 
-**Headlines by outlet:**
+**Politics** · India · 1 source · Coverage: L 100% · C 0% · R 0%
 
-- BBC News (Center): ['We couldn't give up that easily': Marching bands scramble to cover costs after Thanksgiving parade rearranged](https://www.bbc.co.uk/news/articles/ckd71ypy9e8eo?at_medium=RSS&at_campaign=rss)
-- Washington Examiner (Lean Right): [WATCH LIVE: Macy’s 100th Thanksgiving Day Parade 2026 in NYC](https://www.washingtonexaminer.com/news/entertainment/4816841/watch-live-macy-100th-thanksgiving-day-parade-2026-nyc/)
+- The Parliament of India will hold a special session on November 30 to discuss the government's new proposal.
 
-## 15. 🔍 Two Italians Killed in Iranian Drone Attack on Kuwait, Officials Say
+**Source:** [Al Jazeera](https://www.aljazeera.com/news/2026/11/29/india-to-increase-lok-sabha-seats-by-50-percent-what-are-the-implications?traffic_source=rss) (Lean Left)
 
-**Conflict** · Iran, US, Italy · 2 sources · Coverage: L 100% · C 0% · R 0%
+## 42. Outrage Kicks off in California over Proposal to Change the Name of Airport Honoring Actor John Wayne
 
-**Blindspot for the Right:** covered mostly by left-leaning outlets.
+**World** · 1 source · Coverage: L 0% · C 0% · R 100%
 
-- Italy and Kuwait say an Iranian drone was involved, but Tehran says the US and Israel may be looking to escalate war.
-- The deaths follow a series of strikes on Gulf Arab states that host U.S. military facilities in recent weeks as talks to end the war continue to stall.
+- The Orange County Airport in California was renamed in honor of Hollywood screen legend John Wayne on June 20, 1979.
+- That tribute might not last much longer if a local government supervisor holds sway.
 
-**Headlines by outlet:**
+**Source:** [Breitbart](https://www.breitbart.com/entertainment/2026/11/29/outrage-kicks-off-in-california-over-proposal-to-change-the-name-of-airport-honoring-actor-john-wayne/) (Right)
 
-- New York Times (Lean Left): [Two Italians Killed in Iranian Drone Attack on Kuwait, Officials Say](https://www.nytimes.com/2026/11/26/world/middleeast/italians-killed-iran-drone-attack-kuwait.html)
-- Al Jazeera (Lean Left): [Iran points to Europe’s war role after Italians killed in Kuwait strike](https://www.aljazeera.com/news/2026/11/28/iran-points-to-europes-war-role-after-italians-killed-in-kuwait-strike?traffic_source=rss)
+## 43. France slips into recession: What next for ailing economy as elections loom
 
-## 16. Spain's Sanchez makes final appeal to voters before election
+**Business** · France · 1 source · Coverage: L 100% · C 0% · R 0%
 
-**Politics** · Spain · 2 sources · Coverage: L 50% · C 50% · R 0%
+- France's national statistics office, INSEE, found that the economy had contracted by 0.2 percent.
 
-- Socialist PM Sanchez seeks re-election but polls suggest conservative PP and far-right Vox could reach majority.
-- Spanish Prime Minister Pedro Sanchez told people to turn out in large numbers so the country does not go "backwards.
-- Polls suggest an end to his eight-year leftist leadership of Spain.
+**Source:** [Al Jazeera](https://www.aljazeera.com/news/2026/11/29/france-slips-into-recession-what-next-for-ailing-economy-as-elections-loom?traffic_source=rss) (Lean Left)
 
-**Headlines by outlet:**
+## 44. Kurds in the Middle East: Does 2026 mark the end of all political hopes?
 
-- Deutsche Welle (Center): [Spain's Sanchez makes final appeal to voters before election](https://www.dw.com/en/spain-s-sanchez-makes-final-appeal-to-voters-before-election/a-80082783?maca=en-rss-en-top-1022-rdf)
-- Al Jazeera (Lean Left): [Two visions of Spain collide as voters weigh PM Sanchez’s record](https://www.aljazeera.com/news/2026/11/28/two-visions-of-spain-collide-as-voters-weigh-sanchez-record?traffic_source=rss)
+**World** · Iraq · 1 source · Coverage: L 0% · C 100% · R 0%
 
-## 17. Kenyan doomsday cult leader convicted over further 123 deaths
+- 2026 has been a year of political setbacks for the Kurds in their traditional areas of residence.
+- Even in Iraq, they are now facing increasing pressure.
 
-**World** · Kenya · 2 sources · Coverage: L 50% · C 50% · R 0%
+**Source:** [Deutsche Welle](https://www.dw.com/en/kurds-in-the-middle-east-does-2026-mark-the-end-of-all-political-hopes/a-80073867?maca=en-rss-en-top-1022-rdf) (Center)
 
-- Paul Mackenzie was convicted of manslaughter over the deaths of 123 followers.
-- Paul Mackenzie is found guilty of killing his followers, weeks after being jailed for the mass murder of children.
+## 45. Schizophrenic man found guilty of 14 attempted murders in stabbing attack on high-speed train
 
-**Headlines by outlet:**
+**Conflict** · UK · 1 source · Coverage: L 0% · C 0% · R 100%
 
-- BBC News (Center): [Kenyan doomsday cult leader convicted over further 123 deaths](https://www.bbc.co.uk/news/articles/cmy49de4xx1zo?at_medium=RSS&at_campaign=rss)
-- Al Jazeera (Lean Left): [Kenyan starvation cult leader found guilty over deaths of 123 followers](https://www.aljazeera.com/video/newsfeed/2026/11/28/28-11-sv-kenya-cult-leader-paul-mackenzie?traffic_source=rss)
+- Anthony Williams was convicted of 14 counts of attempted murder after a 24-hour stabbing spree that left 10 injured on a London-bound train.
 
-## 18. 🔍 Iran accuses Zelenskyy of 'false flag' Kuwait drone strike op to get Trump's attention
+**Source:** [New York Post](https://nypost.com/2026/11/29/world-news/schizophrenic-man-found-guilty-of-14-attempted-murders-stabbed-10-on-train/) (Lean Right)
 
-**Conflict** · Iran, Ukraine, US · 3 sources · Coverage: L 0% · C 0% · R 100%
+## 46. Zelenskyy criticizes Trump for cozying up to Putin as EU kicks Ukraine funding down the road
 
-**Blindspot for the Left:** covered mostly by right-leaning outlets.
+**Politics** · Ukraine, Russia, US · 2 sources · Coverage: L 50% · C 0% · R 50%
 
-- A former Iran nuclear adviser claimed Thursday the Kuwait drone attack was a Ukrainian "false flag" staged to get President Donald Trump's attention.
-- University of Tehran professor Mohammad Marandi, a former adviser to Ukraine’s nuclear negotiations team, on Thursday floated a conspiracy theory that the Iranian drone attack on a Kuwaiti military installation that killed two Italian nationals could have been a “false flag” operation carried out by Ukraine.
-- Mohammad Marandi, dubbed Iran's "English-language mouthpiece," claimed Ukrainian forces were operating across the Middle East.
+- Ukrainian President Volodymyr Zelenskyy criticized Donald Trump for cozying up to Russian President Vladimir Putin, delaying delivery of promised Patriot missiles and not paying enough attention to the Ukraine war in an interview with the BBC that aired just as an EU budget deal that was to approve a $70 billion loan to the war-ravaged country fell apart.
+- Volodomyr Zelenskyy says Vladmir Putin is "an aggressor and a killer," comparing him to Adolf Hitler and arguing he cannot be President Trump's friend.
 
 **Headlines by outlet:**
 
-- Fox News (Right): [Iran accuses Zelenskyy of 'false flag' Kuwait drone strike op to get Trump's attention](https://www.foxnews.com/world/iran-accuses-zelenskyy-false-flag-kuwait-drone-strike-op-get-trumps-attention)
-- New York Post (Lean Right): [Iran accuses Zelensky of ‘false flag’ Kuwait drone strike op to get Trump’s attention](https://nypost.com/2026/11/27/world-news/iran-accuses-zelensky-of-false-flag-kuwait-drone-strike-op-to-get-trumps-attention/)
-- Breitbart (Right): [Iranian Analyst Accuses Ukraine of ‘False Flag’ Attack on Kuwait](https://www.breitbart.com/middle-east/2026/11/27/iranian-analyst-accuses-ukraine-of-false-flag-attack-on-kuwait/)
+- CBC News (Lean Left): [Zelenskyy criticizes Trump for cozying up to Putin as EU kicks Ukraine funding down the road](https://www.cbc.ca/news/world/zelensky-eu-ukraine-funding-9.7438377?cmp=rss)
+- Fox News (Right): [Zelenskyy compares Putin to Hitler as Trump pushes to end Ukraine war: 'He's an aggressor and a killer'](https://www.foxnews.com/world/zelenskyy-compares-putin-hitler-trump-pushes-end-ukraine-war-aggressor-killer)
 
-## 19. 'Poison seller' Kenneth Law apologises in court to the families of his victims
+## 47. Why are there so many systems for tracking inequality and deprivation?
 
-**Crime & Justice** · Canada · 2 sources · Coverage: L 0% · C 50% · R 50%
+**Politics** · US · 1 source · Coverage: L 0% · C 100% · R 0%
 
-- Kenneth Law, 61, apologized to victims’ families from the prisoner’s box.
-- The Canadian man, who pleaded guilty to 14 counts of aiding and abetting suicide earlier this year, said he was remorseful for his actions.
+- DW looks at how governments and global organizations track poverty.
+- President Donald Trump says US poverty is at a record low.
+- Senator Bernie Sanders says it's a global disgrace.
 
-**Headlines by outlet:**
+**Source:** [Deutsche Welle](https://www.dw.com/en/why-are-there-so-many-systems-for-tracking-inequality-and-deprivation/a-80027986?maca=en-rss-en-top-1022-rdf) (Center)
 
-- BBC News (Center): ['Poison seller' Kenneth Law apologises in court to the families of his victims](https://www.bbc.co.uk/news/articles/cmx2898wq2qjo?at_medium=RSS&at_campaign=rss)
-- New York Post (Lean Right): [Canadian chef Kenneth Law, whose suicide kits killed 93, faces 25 years in prison](https://nypost.com/2026/11/28/world-news/canadian-man-kenneth-law-who-sold-suicide-kits-that-killed-93-people-faces-25-year-prison-sentence/)
+## 48. Iran’s currency hits grim new milestone of 3 million rials to the dollar
 
-## 20. Canada's top court largely upholds Quebec ban on religious symbols for public servants
+**Business** · Iran · 1 source · Coverage: L 100% · C 0% · R 0%
 
-**Crime & Justice** · Canada · 3 sources · Coverage: L 33% · C 67% · R 0%
+- The Iranian government has printed money to plug budget holes, amid economic crisis.
 
-- Quebec's government passed Bill 21 to ban religious symbols for public servants, arguing it was necessary to protect its secularist society.
-- The law faced legal challenges from a range of groups, including female Muslim, Sikh and Catholic teachers, who argued it violated their fundamental rights.
-- In a landmark decision, the Supreme Court backed the province’s use of a constitutional override while leaving the door open to future legal scrutiny.
+**Source:** [Al Jazeera](https://www.aljazeera.com/economy/2026/11/29/irans-currency-hits-new-grim-milestone-of-3-million-rials-to-the-dollar?traffic_source=rss) (Lean Left)
 
-**Headlines by outlet:**
-
-- BBC News (Center): [Canada's top court largely upholds Quebec ban on religious symbols for public servants](https://www.bbc.co.uk/news/articles/cq3dgpy9lem3o?at_medium=RSS&at_campaign=rss)
-- Deutsche Welle (Center): [Canada: Supreme Court largely upholds Quebec secularism bill](https://www.dw.com/en/canada-supreme-court-largely-upholds-quebec-secularism-bill/a-80082571?maca=en-rss-en-top-1022-rdf)
-- New York Times (Lean Left): [Quebec Can Keep Its Ban on Religious Symbols, Canada’s Top Court Rules](https://www.nytimes.com/2026/11/27/world/canada/canada-supreme-court-quebec-religion-bill-21.html)
-
-## 21. 🔍 Taliban reportedly strips women of their names in Afghan province, now being called 'goat' or 'grandmother'
+## 49. 🔍 Taliban reportedly strips women of their names in Afghan province, now being called 'goat' or 'grandmother'
 
 **World** · Afghanistan · 2 sources · Coverage: L 0% · C 0% · R 100%
 
@@ -327,365 +625,97 @@ Ranked by how widely each story was covered. Bias ratings: AllSides (outlet leve
 - Fox News (Right): [Taliban reportedly strips women of their names in Afghan province, now being called 'goat' or 'grandmother'](https://www.foxnews.com/world/taliban-strips-women-names-afghan-province-called-goat-grandmother)
 - New York Post (Lean Right): [Taliban strips women of their names in Afghan province, now being called ‘goat’ or ‘grandmother’](https://nypost.com/2026/11/27/world-news/taliban-reportedly-strips-womens-names-for-offensive-animal-terms-in-afghanistan/)
 
-## 22. Joe Biden memoir sales lag behind Barack Obama and Bill Clinton books
-
-**World** · 2 sources · Coverage: L 50% · C 0% · R 50%
-
-- Biden’s memoir, Promise Me America , was released last week.
-- Former President Joe Biden's memoir Promise Me, America moved about 21,000 copies in its debut week, compared with more than 800,000 for Barack Obama's memoir in a single day, according to sales figures reported Friday.
-
-**Headlines by outlet:**
-
-- The Independent (Lean Left): [Joe Biden memoir sales lag behind Barack Obama and Bill Clinton books](https://www.independent.co.uk/news/world/americas/joe-biden-memoir-sales-obama-clinton-b3092987.html)
-- Breitbart (Right): [Report: Biden Memoir Flops, Sells Nearly 40x Less in Full Week than Obama did in One Day](https://www.breitbart.com/politics/2026/11/27/biden-memoir-sales-trail-obama-clinton-debut-week/)
-
-## 23. Police Link Release of Substance at Don Toliver Concert to Robbery Attempts
-
-**Crime & Justice** · UK · 2 sources · Coverage: L 50% · C 0% · R 50%
-
-- 12,000 people were evacuated at Don Toliver's Manchester show after an unknown substance was released.
-- The police in Manchester, England, said they believed “organized criminals targeted people in the crowd to commit a series of robberies” during the concert on Sunday night.
-
-**Headlines by outlet:**
-
-- New York Post (Lean Right): [Unknown substance released at rap concert linked to attempted robberies: police](https://nypost.com/2026/11/27/world-news/unknown-substance-released-at-rap-concert-linked-to-attempted-robberies-police/)
-- New York Times (Lean Left): [Police Link Release of Substance at Don Toliver Concert to Robbery Attempts](https://www.nytimes.com/2026/11/27/world/europe/don-toliver-manchester-substance-robberies.html)
-
-## 24. South Sudan should be rich. So, why are millions on the brink of starvation?
-
-**World** · Sudan · 1 source · Coverage: L 100% · C 0% · R 0%
-
-- South Sudan was born in 2011 with a flag, a constitution and the hopes of millions .
-- World affairs editor Sam Kiley travels to South Sudan to investigate how years of internal conflict between government and rebel factions have ruined a nation and left it entirely dependent on foreign aid.
-- South Sudan has been in turmoil since it gained independence 15 years ago, but the trouble goes back much further than that.
-
-**Headlines by outlet:**
-
-- The Independent (Lean Left): [South Sudan: Addicted to Aid - How conflict and foreign money left the world’s youngest nation unable to stand on its own](https://www.independent.co.uk/tv/news/south-sudan-conflict-foreign-aid-video-b3092872.html)
-- The Independent (Lean Left): [South Sudan should be rich. So, why are millions on the brink of starvation?](https://www.independent.co.uk/news/world/africa/south-sudan-oil-wealth-aid-corruption-war-flooding-b3053646.html)
-- The Independent (Lean Left): [South Sudan: a country of conflict](https://www.independent.co.uk/news/world/africa/south-sudan-conflict-history-b3069256.html)
-
-## 25. Ontario's Doug Ford calls for US-style self-defense laws after violent home invasions
-
-**World** · US, Canada · 2 sources · Coverage: L 50% · C 50% · R 0%
-
-- Ontario Premier Doug Ford said Friday that Canada should adopt laws that further protect the right to self-defense after a 39-year-old musician was fatally shot during a home invasion Wednesday in Toronto.
-- Recent home invasions have stirred unease in Toronto.
-- On Thursday, the premier of Ontario said he would fire a gun in self-defense ‘in a heartbeat.’
-
-**Headlines by outlet:**
-
-- New York Times (Lean Left): [Ontario Premier Says He’d Use a Gun to Protect His Family](https://www.nytimes.com/2026/11/26/world/canada/doug-ford-gun-home-invasion-toronto.html)
-- The Hill (Center): [Ontario's Doug Ford calls for US-style self-defense laws after violent home invasions](https://thehill.com/policy/international/6245638-ontario-doug-ford-self-defense-toronto-home-invasions/)
-
-## 26. Driver suspected of causing tanker crash in Egypt that killed 31 detained
-
-**Conflict** · Egypt · 2 sources · Coverage: L 50% · C 0% · R 50%
-
-- The driver of a car suspected to have caused a fuel tanker to overturn in Egypt, causing the deaths of 31 people, has been detained.
-- Egyptian officials arrested the driver blamed for a massive tanker explosion that set 27 vehicles ablaze and killed 31 people.
-
-**Headlines by outlet:**
-
-- Sky News (Lean Left): [Driver suspected of causing tanker crash in Egypt that killed 31 detained](https://news.sky.com/story/driver-of-car-suspected-of-causing-fuel-tanker-to-overturn-in-egypt-detained-13616933)
-- Breitbart (Right): [Egypt Detains Driver After Tanker Explosion Unleashes ‘Hellfire’ on Cairo, Killing 31](https://www.breitbart.com/middle-east/2026/11/27/egypt-detains-driver-after-tanker-explosion-unleashes-hellfire-cairo-killing-31/)
-
-## 27. Manchester United vs Brentford LIVE: Premier League
-
-**Sports** · 1 source · Coverage: L 100% · C 0% · R 0%
-
-- Follow updates with build-up and team news coverage from our live text commentary stream as Bruno Fernandes headlines.
-- Al Jazeera takes a closer look at the early season title showdown as EPL holders and leaders Arsenal host Man City.
-
-**Headlines by outlet:**
-
-- Al Jazeera (Lean Left): [Manchester United vs Brentford LIVE: Premier League](https://www.aljazeera.com/sports/liveblog/2026/11/28/manchester-united-vs-brentford-live-premier-league?traffic_source=rss)
-- Al Jazeera (Lean Left): [Arsenal vs Manchester City: Premier League – teams, prediction, lineups](https://www.aljazeera.com/sports/2026/11/28/arsenal-vs-manchester-city-premier-league-teams-prediction-lineups?traffic_source=rss)
-
-## 28. 🔍 War, fuel costs and aid cuts raise famine risk across 16 hotspots, UN agencies warn
-
-**Conflict** · Sudan, Yemen, Nigeria · 2 sources · Coverage: L 100% · C 0% · R 0%
-
-**Blindspot for the Right:** covered mostly by left-leaning outlets.
-
-- United Nations' food agencies are warning that hunger is set to deepen across 16 countries over the next six months, as conflict, soaring fuel costs linked to the war in the Middle East and steep aid cuts threaten to push more people into crisis.
-- The United Nations’ food agencies place Sudan, Yemen, South Sudan, Somalia and northern Nigeria at the highest level of concern.
-
-**Headlines by outlet:**
-
-- HuffPost (Left): [U.N. Warns Hunger Will Deepen In The Middle East As War, Fuel Costs And Aid Cuts Collide](https://www.huffpost.com/entry/ap-ml-un-hunger-report_n_6b09771ce4b084fa2e17d9ac)
-- CBC News (Lean Left): [War, fuel costs and aid cuts raise famine risk across 16 hotspots, UN agencies warn](https://www.cbc.ca/news/world/united-nations-food-report-hunger-warning-sudan-yemen-9.7438374?cmp=rss)
-
-## 29. Why Russia Is Erasing Stalin’s Crimes
-
-**World** · Russia, Ukraine, US · 1 source · Coverage: L 100% · C 0% · R 0%
-
-- Across Russia, memorials to victims of Joseph Stalin’s repressive regime are being quietly dismantled as more and more critics of the war in Ukraine are jailed.
-- Our Moscow correspondent Valerie Hopkins takes us to one example of this erasure.
-
-**Source:** [New York Times](https://www.nytimes.com/video/world/europe/100000010915175/why-russia-is-erasing-stalins-crimes.html) (Lean Left)
-
-## 30. Freed From a Notorious Syrian Prison, but Still Trapped by Its Terror
-
-**Crime & Justice** · Syria · 1 source · Coverage: L 100% · C 0% · R 0%
-
-- Ahmed al-Shalh expected to perish in Sednaya prison.
-- Abruptly released after a decade, he reveled in marriage and fatherhood but struggled to shake his ghosts.
-
-**Source:** [New York Times](https://www.nytimes.com/2026/11/28/world/middleeast/syria-sednaya-prison-survivor.html) (Lean Left)
-
-## 31. A clinic is offering to reassess ADHD and autism diagnoses - and hundreds of people are interested
-
-**World** · 1 source · Coverage: L 0% · C 100% · R 0%
-
-- While many people find a diagnosis for ADHD or autism affirming, a government-funded clinic in Sweden is re-assessing people who feel it does not reflect them.
-
-**Source:** [BBC News](https://www.bbc.co.uk/news/articles/cr9309nyg2vno?at_medium=RSS&at_campaign=rss) (Center)
-
-## 32. Huckabee: Ending US-Israel partnership would 'put a lot of Americans out of work'
-
-**World** · US, Israel · 1 source · Coverage: L 0% · C 100% · R 0%
-
-- U.S. Ambassador to Israel Mike Huckabee defended the U.S.-Israeli relationship Saturday amid growing calls to halt American assistance, saying eliminating support for Israel could cost domestic manufacturing jobs.
-- In an interview with NewsNation’s Anna Kooiman, Huckabee predicted U.S.'s relationship with Israel could “get a little more difficult” with Democrats set to reclaim control of Congress...
-
-**Source:** [The Hill](https://thehill.com/homenews/administration/6246047-huckabee-defends-us-israel-aid/) (Center)
-
-## 33. Video shows aftermath of deadly air strike at Myanmar wedding venue
-
-**Conflict** · Myanmar · 1 source · Coverage: L 100% · C 0% · R 0%
-
-- A rights group says that at least 21 people have been killed after Myanmar’s military struck a wedding venue.
-
-**Source:** [Al Jazeera](https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss) (Lean Left)
-
-## 34. Mo Salah’s red bus blunder leaves players amused
-
-**World** · 1 source · Coverage: L 100% · C 0% · R 0%
-
-- After beating CSKA Sofia in Bulgaria, Trabzonspor winger Mohamed Salah accidentally boarded the wrong team’s red bus.
-
-**Source:** [Al Jazeera](https://www.aljazeera.com/video/newsfeed/2026/11/28/aje-onl-nf_mo-salah-gets-on-wrong-team-bus-281126?traffic_source=rss) (Lean Left)
-
-## 35. Far-Right Vigilantes Have Inflamed France’s Unrest, Officials Say
-
-**World** · France · 1 source · Coverage: L 100% · C 0% · R 0%
-
-- Through weeks of antigovernment unrest, hard-right activists have fought with left-wing counterparts in at least 10 towns, according to national and regional leaders.
-
-**Source:** [New York Times](https://www.nytimes.com/2026/11/28/world/europe/france-right-gangs-unrest.html) (Lean Left)
-
-## 36. Germany news: Leftist BSW rules out limiting ties with far-right AfD
-
-**Politics** · Germany · 1 source · Coverage: L 0% · C 100% · R 0%
-
-- A motion had been filed by senior BSW leaders to reject any "de facto" support of a far-right government.
-- Party founder Sahra Wagenknecht has said limited cooperation could provide a "window of opportunity.
-
-**Source:** [Deutsche Welle](https://www.dw.com/en/germany-news-leftist-bsw-rules-out-limiting-ties-with-far-right-afd/live-80084280?maca=en-rss-en-top-1022-rdf) (Center)
-
-## 37. Cleanup begins for millions impacted by severe winter storms with flooding across US
-
-**World** · US · 1 source · Coverage: L 100% · C 0% · R 0%
-
-- Record tides along the California coast prompted evacuations from Humboldt County in the far north to Ventura County near Los Angeles.
-
-**Source:** [The Independent](https://www.independent.co.uk/news/world/americas/storm-east-coast-power-rain-snow-b3093232.html) (Lean Left)
-
-## 38. Trump team revamps USAID webpage to feature files of how it was ‘weaponized’ to push a ‘radical agenda’
+## 50. They were fired by Trump — but seem to not have gotten the memo
 
 **Politics** · US · 1 source · Coverage: L 100% · C 0% · R 0%
 
-- ‘Publishing those names, particularly out of context, puts people and their families at risk’ one advocacy group warned.
+- While some of Trump’s former officials have gone scorched Earth after their sackings, others have remained unwaveringly loyal.
+- Experts weigh in on their devotion to MAGA’s commander-in-chief, Rhian Lubin reports.
 
-**Source:** [The Independent](https://www.independent.co.uk/news/world/americas/us-politics/usaid-trump-website-radical-agenda-b3093224.html) (Lean Left)
+**Source:** [The Independent](https://www.independent.co.uk/news/world/americas/us-politics/trump-fired-maga-loyalists-b3088231.html) (Lean Left)
 
-## 39. Nvidia Halts AI Server Shipments to 4 Asian Countries Due to China Access
+## 51. WATCH: Antifa Attack Police and Civilians Outside Patriotic 'Banquet' in France
 
-**Tech** · China, Indonesia, Thailand · 1 source · Coverage: L 0% · C 0% · R 100%
+**Conflict** · France · 1 source · Coverage: L 0% · C 0% · R 100%
 
-- Nvidia has told its manufacturing partners to stop shipping AI servers to Malaysia, Singapore, Thailand and Indonesia due to the American government's crackdown on companies allowing China to use their advanced AI chips through remote access.
+- Leading figures on the political right in France have called for a ban on far-left Antifa groups after militants attacked police and others during a protest against a self-styled patriotic banquet held in Biarritz on Saturday.
 
-**Source:** [Breitbart](https://www.breitbart.com/tech/2026/11/28/nvidia-halts-ai-server-shipments-to-4-asian-countries-due-to-china-access/) (Right)
+**Source:** [Breitbart](https://www.breitbart.com/europe/2026/11/29/antifa-attack-police-and-civilians-outside-patriotic-banquet-in-france/) (Right)
 
-## 40. Supreme Court weighs Connecticut AR-15 ban born from Sandy Hook school shooting
+## 52. Who is Aaron Reitz, the US attorney going on offense against oversight Democrats?
 
-**Crime & Justice** · US · 1 source · Coverage: L 100% · C 0% · R 0%
+**World** · US · 1 source · Coverage: L 0% · C 0% · R 100%
 
-- Currently, 11 U.S. states and Washington, DC, prohibit the AR-15 and comparable weapons.
+- Aaron Reitz has spent much of his career fighting political battles in courtrooms, state attorneys general offices, and the halls of Congress.
+- Now, as the top federal prosecutor in south Texas, he is taking that fight directly to Democrats in Washington.
+- The 39-year-old U.S. attorney has emerged as one of the most confrontational figures in
 
-**Source:** [The Independent](https://www.independent.co.uk/news/world/americas/sandy-hook-supreme-court-assault-rifle-ban-b3093225.html) (Lean Left)
+**Source:** [Washington Examiner](https://www.washingtonexaminer.com/news/justice/4815769/aaron-reitz-us-attorney-offense-oversight-democrats/) (Lean Right)
 
-## 41. EU summit fails to reach budget agreement after 15 hours of negotiations
-
-**Politics** · EU · 1 source · Coverage: L 0% · C 100% · R 0%
-
-- The European Union (EU) again failed to reach a budget agreement during talks in Brussels this week as a group of countries walked out of the meeting in protest over the budget’s size and negotiation format, leaving the transnational government without a settlement.
-- European Council President António Costa was leading discussions on the EU budget,...
-
-**Source:** [The Hill](https://thehill.com/policy/international/6245999-eu-budget-talks-fail/) (Center)
-
-## 42. AI-generated lawsuits flood German courts
-
-**Tech** · Germany · 1 source · Coverage: L 0% · C 100% · R 0%
-
-- German courts are being overwhelmed by AI-generated lawsuits, many riddled with errors and running to huge lengths.
-- Some state justice ministers want to introduce a fee to stem the flow, but that brings its own problems.
-
-**Source:** [Deutsche Welle](https://www.dw.com/en/ai-generated-lawsuits-flood-german-courts/a-80076247?maca=en-rss-en-top-1022-rdf) (Center)
-
-## 43. 🔍 UK shields fighter jets, contacts reservists in Cold War-scale push amid Russia threat
-
-**Conflict** · Russia, UK · 2 sources · Coverage: L 0% · C 0% · R 100%
-
-**Blindspot for the Left:** covered mostly by right-leaning outlets.
-
-- The outreach comes amid warnings that suspected Russian-directed sabotage could trigger a "mass-casualty event" across Europe.
-- Wes Streeting says the United Kingdom is contacting former service members to update its strategic reserve as Russian sabotage rises across Europe.
-
-**Headlines by outlet:**
-
-- Fox News (Right): [UK shields fighter jets, contacts reservists in Cold War-scale push amid Russia threat](https://www.foxnews.com/world/uk-shields-fighter-jets-contacts-reservists-cold-war-scale-push-amid-russia-threat)
-- New York Post (Lean Right): [UK shields fighter jets, contacts reservists in Cold War-scale push amid Russia threat](https://nypost.com/2026/11/27/world-news/uk-shields-fighter-jets-contacts-reservists-in-cold-war-scale-push-amid-russia-threat/)
-
-## 44. France: 84 Per Cent of People in Public Housing Shelters Are Migrants
-
-**Migration** · France · 1 source · Coverage: L 0% · C 0% · R 100%
-
-- A study conducted by the French government has revealed that over eight in ten people in publicly-funded social housing shelters are foreign nationals.
-
-**Source:** [Breitbart](https://www.breitbart.com/europe/2026/11/28/france-84-per-cent-of-people-in-public-shelters-are-foreign-nationals/) (Right)
-
-## 45. December Supplemental Security direct payment worth up to $994 goes out in three days
+## 53. Belgian EuroMillions blunder as 360,000 are announced to have won £39million jackpot
 
 **World** · 1 source · Coverage: L 0% · C 0% · R 100%
 
-- The December 2026 Supplemental Security Income payments, worth up to $994 for an individual filer, will be sent to recipients in three days.
-- SSI payments are typically issued on the first day of each month, or on the last business day of the prior month if the first day falls on a federal holiday.
+- Nearly 360,000 people were led to believe they had won a staggering £39million, only to be told there had been a technical error in the latest EuroMillions blunder.
 
-**Source:** [Washington Examiner](https://www.washingtonexaminer.com/news/4806101/december-supplemental-security-direct-payment-goes-out-three-days/) (Lean Right)
+**Source:** [Daily Mail](https://www.dailymail.com/news/article-16323753/EuroMillions-blunder-360000-announced-won-39million-jackpot.html?ns_mchannel=rss&ns_campaign=1490&ito=1490) (Lean Right)
 
-## 46. Indian police disperse protest outside Meta offices amid concern the company is censoring political opposition
-
-**Politics** · India, US · 1 source · Coverage: L 100% · C 0% · R 0%
-
-- Police in the northern Indian state of Haryana used water cannon to disperse activists from the main opposition Congress party protesting outside Meta's offices over allegations that the company is censoring opposition voices.
-
-**Source:** [CBC News](https://www.cbc.ca/news/world/india-modi-meta-protest-9.7440253?cmp=rss) (Lean Left)
-
-## 47. Fashion Houses Shift Supply Chains Out of Bangladesh During Political Unrest
-
-**Politics** · Bangladesh, India · 1 source · Coverage: L 0% · C 0% · R 100%
-
-- Top global fashion houses such as Zara, Marks & Spencer, and H&M are shifting factory orders from Bangladesh to India, in part due to anxiety about growing political unrest as ousted Prime Minister Sheikh Hasina prepares to return to the country — and possibly face execution.
-
-**Source:** [Breitbart](https://www.breitbart.com/economy/2026/11/28/fashion-houses-shift-supply-chains-out-of-bangladesh-during-political-unrest/) (Right)
-
-## 48. Dave Chappelle Says Person Who Leaked His Charlie Kirk Murder Joke Is an 'Enemy of Free Speech'
-
-**Crime & Justice** · 1 source · Coverage: L 0% · C 0% · R 100%
-
-- Dave Chappelle claims the audience member who leaked his Charlie Kirk murder joke is an "enemy of free speech.".
-
-**Source:** [Breitbart](https://www.breitbart.com/entertainment/2026/11/28/dave-chappelle-says-person-who-leaked-his-charlie-kirk-murder-joke-is-an-enemy-of-free-speech/) (Right)
-
-## 49. Putin unveils new nuclear submarine
-
-**World** · Russia · 1 source · Coverage: L 100% · C 0% · R 0%
-
-- Russian President Vladimir Putin attended the commissioning of the nuclear-powered submarine in Russia.
-
-**Source:** [Al Jazeera](https://www.aljazeera.com/video/newsfeed/2026/11/28/putin-unveils-new-nuclear-submarine?traffic_source=rss) (Lean Left)
-
-## 50. Joe Rogan Tells GOP to Stop Acting Shocked by Voters Rejecting Their 'F*cking Chaos'
-
-**Politics** · 1 source · Coverage: L 0% · C 0% · R 100%
-
-- Podcaster Joe Rogan said that Republicans should not act surprised at the 2026 midterm election results, asserting that they engaged in "stupid bullshit" that pushed voters toward Democrats.
-
-**Source:** [Breitbart](https://www.breitbart.com/entertainment/2026/11/28/joe-rogan-says-voters-elected-democrats-in-midterms-after-republicans-did-stupid-bulls/) (Right)
-
-## 51. Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond
-
-**Conflict** · Russia, Ukraine, US · 1 source · Coverage: L 100% · C 0% · R 0%
-
-- A campaign aimed at depriving Moscow’s war machine of fuel, weapons and money has been criticized by the Trump administration.
-
-**Source:** [New York Times](https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html) (Lean Left)
-
-## 52. Bill Maher: Late-Night Comedy ‘Definitely Seems Dead' — Left-Wing Hosts Wrote Off Half the Country
-
-**World** · 1 source · Coverage: L 0% · C 0% · R 100%
-
-- HBO Real Time talk show host Bill Maher is conceding that left-wing comedians have killed late-night comedy.
-
-**Source:** [Breitbart](https://www.breitbart.com/entertainment/2026/11/28/bill-maher-late-night-comedy-definitely-seems-dead-left-wing-hosts-wrote-off-half-the-country/) (Right)
-
-## 53. Florida woman accused of shooting dead husband on Thanksgiving
-
-**Crime & Justice** · 1 source · Coverage: L 100% · C 0% · R 0%
-
-- The suspect has been charged with first-degree murder.
-
-**Source:** [The Independent](https://www.independent.co.uk/news/world/americas/crime/florida-shooting-husband-thanksgiving-arrest-b3093066.html) (Lean Left)
-
-## 54. Bootleg alcohol poisonings in Iran see dozens dead and badly injured
-
-**World** · Iran · 1 source · Coverage: L 100% · C 0% · R 0%
-
-- A spate of alcohol poisonings in Iran has led to deaths and serious injuries including blindness.
-
-**Source:** [Al Jazeera](https://www.aljazeera.com/news/2026/11/28/bootleg-alcohol-poisonings-in-iran-see-dozens-dead-and-badly-injured?traffic_source=rss) (Lean Left)
-
-## 55. Markwayne Mullin labeled an ‘idiot’ by Trump staffers as rumors swirl about his future: report
-
-**Politics** · US · 1 source · Coverage: L 100% · C 0% · R 0%
-
-- ‘I wish he had stayed at his plumbing company,’ one official said.
-
-**Source:** [The Independent](https://www.independent.co.uk/news/world/americas/us-politics/markwayne-mullin-trump-staff-dhs-future-b3093196.html) (Lean Left)
-
-## 56. Norse Atlantic ends flights: How Iran war continues to batter aviation
-
-**Conflict** · Iran · 1 source · Coverage: L 100% · C 0% · R 0%
-
-- The Norwegian budget carrier is the latest airline to fold under fuel costs driven by the Strait of Hormuz crisis.
-
-**Source:** [Al Jazeera](https://www.aljazeera.com/news/2026/11/28/norse-atlantic-ends-flights-how-iran-war-continues-to-batter-aviation?traffic_source=rss) (Lean Left)
-
-## 57. Azerbaijan's opposition leader Ali Karimli: A year behind bars
-
-**Politics** · 1 source · Coverage: L 0% · C 100% · R 0%
-
-- Azerbaijani opposition leader Ali Karimli has been in prison since November 2025.
-- Authorities accuse him of attempting to seize power by force, but human rights groups say his prosecution is politically motivated.
-
-**Source:** [Deutsche Welle](https://www.dw.com/en/azerbaijan-s-opposition-leader-ali-karimli-a-year-behind-bars/a-80036095?maca=en-rss-en-top-1022-rdf) (Center)
-
-## 58. Ukraine's expertise comes in handy for international drone alliances
-
-**Conflict** · Ukraine, Germany · 1 source · Coverage: L 0% · C 100% · R 0%
-
-- Ukrainian expertise merged with Europe's financial and industrial clout: Germany and other countries are expanding drone partnerships with Ukraine and reshaping Europe's defense industry in the process.
-
-**Source:** [Deutsche Welle](https://www.dw.com/en/ukraine-s-expertise-comes-in-handy-for-international-drone-alliances/a-80075472?maca=en-rss-en-top-1022-rdf) (Center)
-
-## 59. AI data centers in space: Millions of satellites and so many unknowns
-
-**Tech** · 1 source · Coverage: L 0% · C 100% · R 0%
-
-- SpaceX is seeking approval to launch a million satellites into orbit to build AI data centers in space.
-- Experts are skeptical, citing many unanswered questions.
-- At the top of the list: Who owns the sky?
-
-**Source:** [Deutsche Welle](https://www.dw.com/en/ai-data-centers-in-space-millions-of-satellites-and-so-many-unknowns/a-80080166?maca=en-rss-en-top-1022-rdf) (Center)
-
-## 60. Who’s investigating Trump in the next Congress — and who’s preparing to fight back?
+## 54. Rubio’s surge is a cry for normalcy
 
 **Politics** · US · 1 source · Coverage: L 0% · C 0% · R 100%
 
-- Democrats are preparing an expansive slate of investigations into President Donald Trump, his administration, and his business associates as they prepare to take control of Congress in 2027.
-- As Democrats celebrated their victories on Election Day, Garcia issued a blunt warning
-- Rep. Robert Garcia (D-CA) has emerged as a leading figure in the coming investigations.
+- Backed by an online ecosystem of populist podcasters, postliberal intellectuals, White House hard-liners, and organizations such as Turning Point USA, Vance seemed poised to inherit the MAGA coalition with minimal resistance.
+- For nearly two years, the conventional wisdom in Washington held that Vice President JD Vance was the undisputed heir apparent to President Donald Trump.
 
-**Source:** [Washington Examiner](https://www.washingtonexaminer.com/news/house/4815560/who-investigate-trump-next-congress-fight-back/) (Lean Right)
+**Source:** [Washington Examiner](https://www.washingtonexaminer.com/in_focus/4816553/marco-rubio-surge-cry-for-normalcy/) (Lean Right)
+
+## 55. Democrats get rare window to abolish debt ceiling with Trump in White House
+
+**Politics** · US · 1 source · Coverage: L 0% · C 0% · R 100%
+
+- Democrats who loathe the debt ceiling and believe it should be abolished have an unlikely ally in the White House: A Republican president who not only supports its elimination but will soon have less incentive to heed GOP calls for fiscal restraint.
+- Next year, Democrats will need to raise the debt ceiling as one of
+
+**Source:** [Washington Examiner](https://www.washingtonexaminer.com/news/senate/4814495/democrats-abolish-debt-ceiling-trump/) (Lean Right)
+
+## 56. Supreme Court returns from Thanksgiving with busy December oral argument schedule
+
+**Crime & Justice** · 1 source · Coverage: L 0% · C 0% · R 100%
+
+- The Supreme Court kicks off likely the busiest oral argument stretch of its term after returning from the Thanksgiving holiday this week, with oral arguments in nine major cases ranging from religious freedom to a key Second Amendment dispute on its schedule.
+- The high court has had a slow start to its term with few
+
+**Source:** [Washington Examiner](https://www.washingtonexaminer.com/news/supreme-court/4812195/supreme-court-thanksgiving-return-busy-schedule/) (Lean Right)
+
+## 57. UK model Stefan-Pierre Tomlin, known as Tinder’s ‘most right-swiped man’ is charged with rape
+
+**Crime & Justice** · UK · 1 source · Coverage: L 0% · C 0% · R 100%
+
+- A British model once named Tinder's "most swiped-right man" allegedly raped a woman inside a private club as he daylighted as a hunk online – attracting dozens of admirers daily to his glammed-up profile.
+
+**Source:** [New York Post](https://nypost.com/2026/11/29/world-news/uk-model-stefan-pierre-tomlin-tinders-most-right-swiped-man-is-charged-with-rape/) (Lean Right)
+
+## 58. Somali Uber driver allegedly attacked by passenger in Minneapolis dies
+
+**World** · Somalia, US · 1 source · Coverage: L 100% · C 0% · R 0%
+
+- Mohamed Yusuf, 51, came to the U.S. in 1993 and worked as a driver for years.
+
+**Source:** [The Independent](https://www.independent.co.uk/news/world/americas/crime/somali-uber-driver-minneapolis-mohamed-yusuf-b3093404.html) (Lean Left)
+
+## 59. The European city 'on the edge of the free world' seals its gates to Russia
+
+**World** · Russia · 1 source · Coverage: L 100% · C 0% · R 0%
+
+- The Estonian city of Narva, which sits across a narrow river from the Russian Federation, is poised to pay a heavy price for Vladimir Putin's confrontation with Europe as Estonia closes its land crossings with Russia.
+- Families that could walk 10 minutes to see each other will now be faced with a detour of hundreds of kilometres, but advocates say there is no way to confront Moscow without some hurt at home.
+
+**Source:** [CBC News](https://www.cbc.ca/news/world/estonia-russia-border-closing-9.7438481?cmp=rss) (Lean Left)
+
+## 60. Cosmetic clinics in Turkey luring patients with fake AI photos
+
+**Tech** · Turkey · 1 source · Coverage: L 100% · C 0% · R 0%
+
+- Numerous cosmetic clinics in Turkey are using AI-generated before-and-after images on their Instagram profiles to try and attract business, reports Hebe Campbell.
+
+**Source:** [The Independent](https://www.independent.co.uk/news/world/europe/turkey-cosmetic-clinics-fake-ai-photos-b3068074.html) (Lean Left)

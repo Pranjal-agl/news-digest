@@ -1,20 +1,20 @@
 {
- "start": "2026-11-22",
- "end": "2026-11-28",
- "days": 6,
+ "start": "2026-11-23",
+ "end": "2026-11-29",
+ "days": 7,
  "coverage": {
-  "left": 428,
-  "center": 196,
-  "right": 259,
+  "left": 494,
+  "center": 225,
+  "right": 303,
   "left_pct": 48,
   "center_pct": 22,
-  "right_pct": 29
+  "right_pct": 30
  },
  "stats": {
-  "stories": 317,
-  "blindspots": 61,
-  "blindspot_left": 17,
-  "blindspot_right": 44
+  "stories": 366,
+  "blindspots": 71,
+  "blindspot_left": 21,
+  "blindspot_right": 50
  },
  "stories": [
   {
@@ -102,6 +102,80 @@
     "Ukraine says it sank the Russian warship Merkury off the coast of Libya."
    ],
    "date": "2026-11-23"
+  },
+  {
+   "id": "d3a861df68",
+   "title": "Netanyahu, Eisenkot meet to discuss unity government",
+   "link": "https://thehill.com/policy/international/6246485-netanyahu-eisenkot-unity-gov-offer/",
+   "source": "The Hill",
+   "summary": "Israeli Prime Minister Benjamin Netanyahu and opposition leader Gadi Eisenkot met on Sunday morning to discuss a proposed unity government, a major concession from the current prime minister as his political rivals inch closer to forming a coalition that could oust him from office. Netantahu offered to serve as alternate prime minister under a power-sharing...",
+   "image_url": "https://thehill.com/wp-content/uploads/sites/2/2026/10/Top-Israel_102726_AP_David-Goldman-and-Ohad-Zwigenberg.png?w=900",
+   "published": "2026-11-28T18:11:00+00:00",
+   "updated": "2026-11-29T15:39:00+00:00",
+   "first_reported": {
+    "source": "Sky News",
+    "published": "2026-11-28T18:11:00+00:00"
+   },
+   "all_sources": [
+    "Sky News",
+    "Deutsche Welle",
+    "New York Post",
+    "HuffPost",
+    "The Independent",
+    "Fox News",
+    "NPR",
+    "The Hill",
+    "Al Jazeera",
+    "New York Times",
+    "CBC News",
+    "BBC News",
+    "Washington Examiner"
+   ],
+   "source_count": 13,
+   "article_count": 15,
+   "bias_breakdown": {
+    "Left": 1,
+    "Lean Left": 6,
+    "Center": 3,
+    "Lean Right": 2,
+    "Right": 1
+   },
+   "bias_bar": {
+    "left_pct": 54,
+    "center_pct": 23,
+    "right_pct": 23,
+    "left": 7,
+    "center": 3,
+    "right": 3,
+    "unrated": 0,
+    "total": 13
+   },
+   "blindspot": null,
+   "is_blindspot": false,
+   "ownership_breakdown": {
+    "Government": 4,
+    "Media Conglomerate": 3,
+    "Corporation": 2,
+    "Individual": 2,
+    "Telecom": 1,
+    "Independent": 1
+   },
+   "topic": "Politics",
+   "places": [
+    {
+     "name": "Israel",
+     "region": "Middle East"
+    }
+   ],
+   "region": "Middle East",
+   "score": 17.506,
+   "is_trending": true,
+   "bullet_points": [
+    "Israeli Prime Minister Benjamin Netanyahu has held talks with his rival Gadi Eisenkot after offering to temporarily relinquish power in a unity government.",
+    "Israeli Prime Minister Benjamin Netanyahu and Yashar party leader Gadi Eisenkot held government unity talks in hopes of breaking the deadlock born from the split results of October’s elections.",
+    "Benjamin Netanyahu offers to let rival Gadi Eisenkot lead first in a rotating unity government as the Likud leader fights for power amid coalition talks."
+   ],
+   "date": "2026-11-29"
   },
   {
    "id": "26e0edb3cf",
@@ -240,6 +314,72 @@
     "Climate talks collapsed on Sunday at COP31 in Turkey, ending the longest ever United Nations climate summit with no deal to show for it."
    ],
    "date": "2026-11-23"
+  },
+  {
+   "id": "b83ef62b04",
+   "title": "Why Spain's election is so important",
+   "link": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "summary": "Millions of Spaniards are heading to the polls in an election that could see the far-right return to power.",
+   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/502e/live/8af2aa00-ebd0-11f1-99b6-a35a62fa4264.jpg",
+   "published": "2026-11-29T03:40:55+00:00",
+   "updated": "2026-11-29T16:35:25+00:00",
+   "first_reported": {
+    "source": "HuffPost",
+    "published": "2026-11-29T03:40:55+00:00"
+   },
+   "all_sources": [
+    "HuffPost",
+    "Deutsche Welle",
+    "BBC News",
+    "NPR",
+    "Fox News",
+    "Al Jazeera",
+    "New York Times",
+    "CBC News"
+   ],
+   "source_count": 8,
+   "article_count": 9,
+   "bias_breakdown": {
+    "Left": 1,
+    "Lean Left": 4,
+    "Center": 2,
+    "Right": 1
+   },
+   "bias_bar": {
+    "left_pct": 63,
+    "center_pct": 25,
+    "right_pct": 12,
+    "left": 5,
+    "center": 2,
+    "right": 1,
+    "unrated": 0,
+    "total": 8
+   },
+   "blindspot": "right",
+   "is_blindspot": true,
+   "ownership_breakdown": {
+    "Government": 4,
+    "Corporation": 2,
+    "Independent": 1,
+    "Media Conglomerate": 1
+   },
+   "topic": "Politics",
+   "places": [
+    {
+     "name": "Spain",
+     "region": "Europe"
+    }
+   ],
+   "region": "Europe",
+   "score": 12.187,
+   "is_trending": true,
+   "bullet_points": [
+    "After eight years in power, Pedro Sánchez, Spain’s left-wing prime minister, faces a strong challenge from a conservative and far-right bloc.",
+    "Millions of Spaniards are heading to the polls in an election that could see the far-right return to power.",
+    "A possible defeat for Socialist Prime Minister Pedro Sanchez would reflect a broader rise of the far right across Europe amid concerns over immigration."
+   ],
+   "date": "2026-11-29"
   },
   {
    "id": "3bd0ec532c",
@@ -1058,6 +1198,75 @@
    "date": "2026-11-28"
   },
   {
+   "id": "140c623e5a",
+   "title": "Russian attacks kill at least 3 in Ukraine as Moscow says it downed over 1,000 drones again",
+   "link": "https://nypost.com/2026/11/29/world-news/russian-attacks-kill-at-least-3-in-ukraine-as-moscow-says-it-downed-over-1000-drones-again/",
+   "source": "New York Post",
+   "summary": "Russia said it had shot down more than 1,000 Ukrainian drones for the second night in a row.",
+   "image_url": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F11%2F2026-ukrainian-serviceman-holds-piece-150280871.jpg?w%3D1024",
+   "published": "2026-11-28T14:20:50+00:00",
+   "updated": "2026-11-29T16:19:22+00:00",
+   "first_reported": {
+    "source": "New York Post",
+    "published": "2026-11-28T14:20:50+00:00"
+   },
+   "all_sources": [
+    "New York Post",
+    "HuffPost",
+    "Al Jazeera",
+    "Breitbart",
+    "Washington Examiner",
+    "Fox News"
+   ],
+   "source_count": 6,
+   "article_count": 7,
+   "bias_breakdown": {
+    "Left": 1,
+    "Lean Left": 1,
+    "Lean Right": 2,
+    "Right": 2
+   },
+   "bias_bar": {
+    "left_pct": 33,
+    "center_pct": 0,
+    "right_pct": 67,
+    "left": 2,
+    "center": 0,
+    "right": 4,
+    "unrated": 0,
+    "total": 6
+   },
+   "blindspot": null,
+   "is_blindspot": false,
+   "ownership_breakdown": {
+    "Media Conglomerate": 2,
+    "Corporation": 1,
+    "Government": 1,
+    "Other": 1,
+    "Individual": 1
+   },
+   "topic": "Conflict",
+   "places": [
+    {
+     "name": "Ukraine",
+     "region": "Europe"
+    },
+    {
+     "name": "Russia",
+     "region": "Europe"
+    }
+   ],
+   "region": "Europe",
+   "score": 8.368,
+   "is_trending": true,
+   "bullet_points": [
+    "Attacks in Ukraine and Russia killed at least four people and wounded more than 20, authorities said Sunday, while Moscow said it had shot down more than 1,000 Ukrainian drones for the second night in a row.",
+    "Russia said it had shot down more than 1,000 Ukrainian drones for the second night in a row.",
+    "KYIV, Ukraine — At least nine civilians across Ukraine were reported killed on Saturday, while Russia said it had downed a near-record number of Ukrainian drones during the night."
+   ],
+   "date": "2026-11-29"
+  },
+  {
    "id": "13390048e2",
    "title": "More than 700,000 Russian soldiers have been killed in Ukraine: Analysis",
    "link": "https://thehill.com/policy/defense/6238400-russian-casualties-ukraine-war-putin-zelensky/",
@@ -1499,204 +1708,6 @@
     "Norse Atlantic suspended all flights as its board warned it may file for bankruptcy without urgent short-term financing, leaving PIA passengers stranded."
    ],
    "date": "2026-11-27"
-  },
-  {
-   "id": "1fdf144308",
-   "title": "Iran accuses Zelenskyy of 'false flag' Kuwait drone strike op to get Trump's attention",
-   "link": "https://www.foxnews.com/world/iran-accuses-zelenskyy-false-flag-kuwait-drone-strike-op-get-trumps-attention",
-   "source": "Fox News",
-   "summary": "A former Iran nuclear adviser claimed Thursday the Kuwait drone attack was a Ukrainian \"false flag\" staged to get President Donald Trump's attention.",
-   "image_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/03/931/523/kuwait-iran-us-air-force-jets.jpg?ve=1&tl=1",
-   "published": "2026-11-26T16:03:57+00:00",
-   "updated": "2026-11-27T11:51:26+00:00",
-   "first_reported": {
-    "source": "CBC News",
-    "published": "2026-11-26T16:03:57+00:00"
-   },
-   "all_sources": [
-    "CBC News",
-    "New York Times",
-    "Fox News",
-    "New York Post",
-    "Al Jazeera"
-   ],
-   "source_count": 5,
-   "article_count": 5,
-   "bias_breakdown": {
-    "Lean Left": 3,
-    "Lean Right": 1,
-    "Right": 1
-   },
-   "bias_bar": {
-    "left_pct": 60,
-    "center_pct": 0,
-    "right_pct": 40,
-    "left": 3,
-    "center": 0,
-    "right": 2,
-    "unrated": 0,
-    "total": 5
-   },
-   "blindspot": null,
-   "is_blindspot": false,
-   "ownership_breakdown": {
-    "Government": 2,
-    "Media Conglomerate": 2,
-    "Corporation": 1
-   },
-   "topic": "Conflict",
-   "places": [
-    {
-     "name": "Iran",
-     "region": "Middle East"
-    },
-    {
-     "name": "Ukraine",
-     "region": "Europe"
-    },
-    {
-     "name": "US",
-     "region": "Americas"
-    },
-    {
-     "name": "Italy",
-     "region": "Europe"
-    }
-   ],
-   "region": "Middle East",
-   "score": 5.557,
-   "is_trending": true,
-   "bullet_points": [
-    "A former Iran nuclear adviser claimed Thursday the Kuwait drone attack was a Ukrainian \"false flag\" staged to get President Donald Trump's attention.",
-    "Iran has openly claimed its strikes on Gulf states throughout the war.",
-    "Two Italians were killed in a drone attack in Kuwait on Thursday that Italy and Kuwait blamed on Iran, although Tehran has denied any involvement."
-   ],
-   "date": "2026-11-27"
-  },
-  {
-   "id": "027e6296bb",
-   "title": "Student-led protests in Albania turn violent as thousands call for prime minister to resign",
-   "link": "https://www.cbc.ca/news/world/albania-student-protest-violence-9.7440320?cmp=rss",
-   "source": "CBC News",
-   "summary": "Clashes broke out Saturday between police and protesters in the Albanian capital, Tirana, as thousands of people called for the resignation of Prime Minister Edi Rama, the latest in a long series of anti-government protests.",
-   "image_url": "https://i.cbc.ca/ais/72719e3e-3d8e-4950-b6f2-80383d6ecc50,1795876980683/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C287%2C5500%2C3093%29%3B",
-   "published": "2026-11-28T14:00:50+00:00",
-   "updated": "2026-11-28T16:34:00+00:00",
-   "first_reported": {
-    "source": "The Independent",
-    "published": "2026-11-28T14:00:50+00:00"
-   },
-   "all_sources": [
-    "The Independent",
-    "Al Jazeera",
-    "CBC News",
-    "New York Times",
-    "Deutsche Welle"
-   ],
-   "source_count": 5,
-   "article_count": 7,
-   "bias_breakdown": {
-    "Lean Left": 4,
-    "Center": 1
-   },
-   "bias_bar": {
-    "left_pct": 80,
-    "center_pct": 20,
-    "right_pct": 0,
-    "left": 4,
-    "center": 1,
-    "right": 0,
-    "unrated": 0,
-    "total": 5
-   },
-   "blindspot": "right",
-   "is_blindspot": true,
-   "ownership_breakdown": {
-    "Government": 3,
-    "Individual": 1,
-    "Corporation": 1
-   },
-   "topic": "Politics",
-   "places": [
-    {
-     "name": "US",
-     "region": "Americas"
-    }
-   ],
-   "region": "Americas",
-   "score": 7.98,
-   "is_trending": true,
-   "bullet_points": [
-    "Clashes broke out Saturday between police and protesters in the Albanian capital, Tirana, as thousands of people called for the resignation of Prime Minister Edi Rama, the latest in a long series of anti-government protests.",
-    "Police in Albania have clashed with protesters during a demonstration by thousands who are demanding Prime Minister Edi Rama's resignation",
-    "Thousands of people have protested in Albania's capital, Tirana, demanding Prime Minister Edi Rama's resignation."
-   ],
-   "date": "2026-11-28"
-  },
-  {
-   "id": "fd69677220",
-   "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
-   "link": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "summary": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
-   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9f48/live/c26c94a0-eb21-11f1-99a1-253766e7ad8b.jpg",
-   "published": "2026-11-28T00:33:00+00:00",
-   "updated": "2026-11-28T15:18:21+00:00",
-   "first_reported": {
-    "source": "Sky News",
-    "published": "2026-11-28T00:33:00+00:00"
-   },
-   "all_sources": [
-    "Sky News",
-    "BBC News",
-    "CBC News",
-    "The Independent",
-    "New York Times"
-   ],
-   "source_count": 5,
-   "article_count": 5,
-   "bias_breakdown": {
-    "Lean Left": 4,
-    "Center": 1
-   },
-   "bias_bar": {
-    "left_pct": 80,
-    "center_pct": 20,
-    "right_pct": 0,
-    "left": 4,
-    "center": 1,
-    "right": 0,
-    "unrated": 0,
-    "total": 5
-   },
-   "blindspot": "right",
-   "is_blindspot": true,
-   "ownership_breakdown": {
-    "Government": 2,
-    "Telecom": 1,
-    "Individual": 1,
-    "Corporation": 1
-   },
-   "topic": "Conflict",
-   "places": [
-    {
-     "name": "Israel",
-     "region": "Middle East"
-    },
-    {
-     "name": "Gaza",
-     "region": "Middle East"
-    }
-   ],
-   "region": "Middle East",
-   "score": 7.15,
-   "is_trending": true,
-   "bullet_points": [
-    "A humanitarian medical charity says it is \"devastated and outraged\" after two civil guards at one of its offices in Gaza were killed in an Israeli strike.",
-    "Medical charity Médecins Sans Frontières has voiced outrage after an Israeli strike killed two of its staff outside a medical clinic in Gaza ‌late on Friday.",
-    "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization."
-   ],
-   "date": "2026-11-28"
   }
  ]
 }
