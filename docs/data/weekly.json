@@ -1,108 +1,22 @@
 {
- "start": "2026-11-23",
- "end": "2026-11-29",
+ "start": "2026-11-24",
+ "end": "2026-11-30",
  "days": 7,
  "coverage": {
-  "left": 494,
+  "left": 507,
   "center": 225,
-  "right": 303,
-  "left_pct": 48,
+  "right": 308,
+  "left_pct": 49,
   "center_pct": 22,
   "right_pct": 30
  },
  "stats": {
-  "stories": 366,
-  "blindspots": 71,
-  "blindspot_left": 21,
-  "blindspot_right": 50
+  "stories": 373,
+  "blindspots": 76,
+  "blindspot_left": 23,
+  "blindspot_right": 53
  },
  "stories": [
-  {
-   "id": "dec82cd1de",
-   "title": "Ukraine was behind attack on Russian warship off Libya: Zelensky",
-   "link": "https://thehill.com/policy/defense/6237786-ukraine-drones-sink-russian-ship-zelensky/",
-   "source": "The Hill",
-   "summary": "Ukrainian drones sank a Russian naval ship in a Libyan port ​on Sunday, according to President Volodymyr ‌Zelensky. In videos released by the Ukrainian leader on Monday, the corvette known as the Merkury — one of Russia’s newest vessels — is shown being attacked at the Benghazi naval base. Ukraine's SBU security service captured the...",
-   "image_url": "https://thehill.com/wp-content/uploads/sites/2/2026/07/AP26194671347834-e1785179185820.jpg?w=900",
-   "published": "2026-11-22T17:20:17+00:00",
-   "updated": "2026-11-23T18:25:55+00:00",
-   "first_reported": {
-    "source": "Breitbart",
-    "published": "2026-11-22T17:20:17+00:00"
-   },
-   "all_sources": [
-    "Breitbart",
-    "New York Post",
-    "The Hill",
-    "Fox News",
-    "Deutsche Welle",
-    "CBC News",
-    "NPR",
-    "HuffPost",
-    "BBC News",
-    "The Independent",
-    "Daily Mail",
-    "New York Times",
-    "Al Jazeera"
-   ],
-   "source_count": 13,
-   "article_count": 18,
-   "bias_breakdown": {
-    "Left": 1,
-    "Lean Left": 5,
-    "Center": 3,
-    "Lean Right": 2,
-    "Right": 2
-   },
-   "bias_bar": {
-    "left_pct": 46,
-    "center_pct": 23,
-    "right_pct": 31,
-    "left": 6,
-    "center": 3,
-    "right": 4,
-    "unrated": 0,
-    "total": 13
-   },
-   "blindspot": null,
-   "is_blindspot": false,
-   "ownership_breakdown": {
-    "Media Conglomerate": 4,
-    "Government": 4,
-    "Corporation": 2,
-    "Other": 1,
-    "Independent": 1,
-    "Individual": 1
-   },
-   "topic": "Conflict",
-   "places": [
-    {
-     "name": "Ukraine",
-     "region": "Europe"
-    },
-    {
-     "name": "Russia",
-     "region": "Europe"
-    },
-    {
-     "name": "Libya",
-     "region": "Africa"
-    },
-    {
-     "name": "Poland",
-     "region": "Europe"
-    }
-   ],
-   "region": "Europe",
-   "score": 17.983,
-   "is_trending": true,
-   "bullet_points": [
-    "Ukrainian drones sank a Russian naval ship in a Libyan port ​on Sunday, according to President Volodymyr ‌Zelensky.",
-    "Ukraine carried out an attack on a Russian warship moored at a port in Libya, President Volodymyr Zelenskyy said, claiming that sea drones sank the navy vessel in a surprise assault.",
-    "Ukraine says it sank the Russian warship Merkury off the coast of Libya."
-   ],
-   "date": "2026-11-23"
-  },
   {
    "id": "d3a861df68",
    "title": "Netanyahu, Eisenkot meet to discuss unity government",
@@ -178,6 +92,80 @@
    "date": "2026-11-29"
   },
   {
+   "id": "915381bb5d",
+   "title": "Spain's far-right Vox sees path into government with the conservative People's Party",
+   "link": "https://www.dw.com/en/spain-s-far-right-vox-sees-path-into-government-with-the-conservative-people-s-party/a-80096730?maca=en-rss-en-top-1022-rdf",
+   "source": "Deutsche Welle",
+   "summary": "Spain's conservatives have won the election but fallen short of a majority, meaning far-right Vox could join the next government. Socialist Prime Minister Pedro Sanchez, who called the snap vote, has conceded defeat.",
+   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/502e/live/8af2aa00-ebd0-11f1-99b6-a35a62fa4264.jpg",
+   "published": "2026-11-29T03:40:55+00:00",
+   "updated": "2026-11-30T19:23:04+00:00",
+   "first_reported": {
+    "source": "HuffPost",
+    "published": "2026-11-29T03:40:55+00:00"
+   },
+   "all_sources": [
+    "HuffPost",
+    "BBC News",
+    "Fox News",
+    "CBC News",
+    "Breitbart",
+    "NPR",
+    "New York Times",
+    "Deutsche Welle",
+    "The Independent",
+    "The Hill",
+    "New York Post",
+    "Christian Science Monitor",
+    "Washington Examiner"
+   ],
+   "source_count": 13,
+   "article_count": 33,
+   "bias_breakdown": {
+    "Left": 1,
+    "Lean Left": 4,
+    "Center": 4,
+    "Lean Right": 2,
+    "Right": 2
+   },
+   "bias_bar": {
+    "left_pct": 38,
+    "center_pct": 31,
+    "right_pct": 31,
+    "left": 5,
+    "center": 4,
+    "right": 4,
+    "unrated": 0,
+    "total": 13
+   },
+   "blindspot": null,
+   "is_blindspot": false,
+   "ownership_breakdown": {
+    "Government": 3,
+    "Media Conglomerate": 3,
+    "Corporation": 2,
+    "Other": 2,
+    "Individual": 2,
+    "Independent": 1
+   },
+   "topic": "Politics",
+   "places": [
+    {
+     "name": "Spain",
+     "region": "Europe"
+    }
+   ],
+   "region": "Europe",
+   "score": 21.512,
+   "is_trending": true,
+   "bullet_points": [
+    "Vox, a far-right party, made large gains in the general election, helping to defeat Prime Minister Pedro Sánchez, who resigned as leader of the left-wing Socialist Party.",
+    "Donald Trump praised the victory of Spain's right-wing parties in their recent elections, which resulted in the resignation of Socialist Prime Minister Pedro Sánchez.",
+    "The Socialist government of Prime Minister Pedro Sanchez appears to be coming to a close, with initial results from Sunday's general election pointing to a victory for the right-wing bloc of the centre-right People's Party (PP) and the populist VOX party."
+   ],
+   "date": "2026-11-30"
+  },
+  {
    "id": "26e0edb3cf",
    "title": "Nvidia Brings Back Jensen Huang as CEO After Trump Backs His Return",
    "link": "https://www.breitbart.com/economy/2026/11/23/jensen-huang-back-as-nvidia-ceo/",
@@ -248,72 +236,82 @@
    "date": "2026-11-24"
   },
   {
-   "id": "e3bce82e41",
-   "title": "COP31 climate talks collapse after member states reject deal for not mentioning fossil fuels",
-   "link": "https://www.cbc.ca/news/world/cop31-talks-collapse-fossil-fuel-9.7431847?cmp=rss",
-   "source": "CBC News",
-   "summary": "Climate talks collapsed on Sunday at COP31 in Turkey, ending the longest ever United Nations climate summit with no deal to show for it.",
-   "image_url": "https://i.cbc.ca/ais/b8ccf557-7b6b-4ab6-bef7-d49a4c07c3e8,1795367412925/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C190%2C3639%2C2046%29%3B",
-   "published": "2026-11-22T16:33:22+00:00",
-   "updated": "2026-11-23T19:27:13+00:00",
+   "id": "b78339ee2c",
+   "title": "Ukraine was behind attack on Russian warship off Libya: Zelensky",
+   "link": "https://thehill.com/policy/defense/6237786-ukraine-drones-sink-russian-ship-zelensky/",
+   "source": "The Hill",
+   "summary": "Ukrainian drones sank a Russian naval ship in a Libyan port ​on Sunday, according to President Volodymyr ‌Zelensky. In videos released by the Ukrainian leader on Monday, the corvette known as the Merkury — one of Russia’s newest vessels — is shown being attacked at the Benghazi naval base. Ukraine's SBU security service captured the...",
+   "image_url": "https://thehill.com/wp-content/uploads/sites/2/2026/07/AP26194671347834-e1785179185820.jpg?w=900",
+   "published": "2026-11-22T22:03:52+00:00",
+   "updated": "2026-11-24T18:38:49+00:00",
    "first_reported": {
-    "source": "NPR",
-    "published": "2026-11-22T16:33:22+00:00"
+    "source": "The Hill",
+    "published": "2026-11-22T22:03:52+00:00"
    },
    "all_sources": [
+    "The Hill",
+    "Fox News",
+    "New York Post",
+    "CBC News",
     "NPR",
     "HuffPost",
-    "CBC News",
-    "The Hill",
     "BBC News",
-    "Breitbart",
-    "Deutsche Welle",
     "New York Times",
+    "Christian Science Monitor",
     "Al Jazeera"
    ],
-   "source_count": 9,
-   "article_count": 13,
+   "source_count": 10,
+   "article_count": 18,
    "bias_breakdown": {
     "Left": 1,
     "Lean Left": 4,
     "Center": 3,
+    "Lean Right": 1,
     "Right": 1
    },
    "bias_bar": {
-    "left_pct": 56,
-    "center_pct": 33,
-    "right_pct": 11,
+    "left_pct": 50,
+    "center_pct": 30,
+    "right_pct": 20,
     "left": 5,
     "center": 3,
-    "right": 1,
+    "right": 2,
     "unrated": 0,
-    "total": 9
+    "total": 10
    },
-   "blindspot": "right",
-   "is_blindspot": true,
+   "blindspot": null,
+   "is_blindspot": false,
    "ownership_breakdown": {
-    "Government": 4,
+    "Media Conglomerate": 3,
+    "Government": 3,
     "Corporation": 2,
     "Independent": 1,
-    "Media Conglomerate": 1,
     "Other": 1
    },
-   "topic": "Climate & Environment",
+   "topic": "Conflict",
    "places": [
     {
-     "name": "Turkey",
+     "name": "Ukraine",
      "region": "Europe"
+    },
+    {
+     "name": "Russia",
+     "region": "Europe"
+    },
+    {
+     "name": "Libya",
+     "region": "Africa"
     }
    ],
    "region": "Europe",
-   "score": 14.036,
+   "score": 15.578,
    "is_trending": true,
    "bullet_points": [
-    "The COP31 summit in Antalya was the longest-running climate talks in UN history.",
-    "United Nations climate talks in Turkey have failed to reach an overarching agreement due to disagreements over mentioning fossil fuels.",
-    "Climate talks collapsed on Sunday at COP31 in Turkey, ending the longest ever United Nations climate summit with no deal to show for it."
+    "Ukrainian drones sank a Russian naval ship in a Libyan port ​on Sunday, according to President Volodymyr ‌Zelensky.",
+    "Ukraine carried out an attack on a Russian warship moored at a port in Libya, President Volodymyr Zelenskyy said, claiming that sea drones sank the navy vessel in a surprise assault.",
+    "President Zelensky said a Russia warship was sunk, with a Russian cargo ship also hit."
    ],
-   "date": "2026-11-23"
+   "date": "2026-11-24"
   },
   {
    "id": "b83ef62b04",
@@ -382,69 +380,146 @@
    "date": "2026-11-29"
   },
   {
-   "id": "3bd0ec532c",
-   "title": "Fire at Indonesian candy factory leaves 3 dead, dozens of workers missing",
-   "link": "https://www.cbc.ca/news/world/indonesian-candy-factory-fire-9.7431686?cmp=rss",
-   "source": "CBC News",
-   "summary": "A fire swept through a candy factory in Indonesia's Banten province Saturday, leaving three people dead and rescue teams searching for 36 workers who remained unaccounted for, officials said.",
-   "image_url": "https://i.cbc.ca/ais/892d714f-f537-4f21-a547-06c24aa73167,1795334870929/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C112%2C1078%2C606%29%3B",
-   "published": "2026-11-22T09:45:17+00:00",
-   "updated": "2026-11-23T19:38:00+00:00",
+   "id": "92c5b1788f",
+   "title": "Ex-Philippines president pleads not guilty to crimes against humanity",
+   "link": "https://news.sky.com/story/former-philippines-president-pleads-not-guilty-to-crimes-against-humanity-13618300",
+   "source": "Sky News",
+   "summary": "Former Philippines President Rodrigo Duterte is facing a trial at the International Criminal Court (ICC) over his deadly anti-drug crackdowns during his time as leader.",
+   "image_url": "https://e3.365dm.com/26/09/1920x1080/skynews-rodrigo-duterte-hague_7353480.jpg?20260916100845",
+   "published": "2026-11-29T14:18:06+00:00",
+   "updated": "2026-11-30T17:42:57+00:00",
    "first_reported": {
-    "source": "New York Post",
-    "published": "2026-11-22T09:45:17+00:00"
+    "source": "CBC News",
+    "published": "2026-11-29T14:18:06+00:00"
    },
    "all_sources": [
-    "New York Post",
     "CBC News",
-    "Fox News",
     "BBC News",
+    "Deutsche Welle",
+    "NPR",
     "Sky News",
-    "Al Jazeera",
+    "HuffPost",
+    "New York Post",
     "New York Times"
    ],
-   "source_count": 7,
-   "article_count": 8,
+   "source_count": 8,
+   "article_count": 9,
    "bias_breakdown": {
+    "Left": 1,
     "Lean Left": 4,
-    "Center": 1,
-    "Lean Right": 1,
-    "Right": 1
+    "Center": 2,
+    "Lean Right": 1
    },
    "bias_bar": {
-    "left_pct": 57,
-    "center_pct": 14,
-    "right_pct": 29,
-    "left": 4,
-    "center": 1,
-    "right": 2,
+    "left_pct": 63,
+    "center_pct": 25,
+    "right_pct": 12,
+    "left": 5,
+    "center": 2,
+    "right": 1,
     "unrated": 0,
-    "total": 7
+    "total": 8
    },
-   "blindspot": null,
-   "is_blindspot": false,
+   "blindspot": "right",
+   "is_blindspot": true,
    "ownership_breakdown": {
     "Government": 3,
-    "Media Conglomerate": 2,
+    "Corporation": 2,
+    "Independent": 1,
     "Telecom": 1,
-    "Corporation": 1
+    "Media Conglomerate": 1
    },
-   "topic": "World",
+   "topic": "Crime & Justice",
    "places": [
     {
-     "name": "Indonesia",
+     "name": "Philippines",
      "region": "Asia-Pacific"
     }
    ],
    "region": "Asia-Pacific",
-   "score": 10.408,
+   "score": 10.919,
    "is_trending": true,
    "bullet_points": [
-    "Rescuers are searching for around 30 missing workers after a candy factory fire killed at least 24 people in Banten.",
-    "A massive fire tore through PT Fonusa Agung Mulia's candy factory in Indonesia's Banten, killing at least three with up to 50 workers missing.",
-    "About 300 workers were inside the factory when the fire erupted."
+    "Rodrigo Duterte, the former president of the Philippines, is on trial at an international court for his brutal crackdown on drugs.",
+    "Former Philippine president Rodrigo Duterte goes on trial Monday at the International Criminal Court on charges of overseeing a campaign of extrajudicial killings in his anti-drug crackdowns that prosecutors say amount to crimes against humanity.",
+    "The BBC's Jonathan Head explains why the former Philippine president is on trial for alleged crimes against humanity before the International Criminal Court."
    ],
-   "date": "2026-11-23"
+   "date": "2026-11-30"
+  },
+  {
+   "id": "8d33ec018c",
+   "title": "Israel Approves International Force to Disarm Hamas in Gaza — ‘Turning Point’ for Trump’s Peace Plan",
+   "link": "https://www.breitbart.com/politics/2026/11/29/israel-approves-international-force-disarm-hamas-gaza-trump-peace-plan/",
+   "source": "Breitbart",
+   "summary": "Israel’s security cabinet approved the initial deployment of an international force to Gaza on Sunday to disarm Hamas, a move hailed by a Board of Peace official as a “turning point” for President Donald Trump’s peace plan.",
+   "image_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/10/931/523/israeli-soldiers-enter-gaza.jpg?ve=1&tl=1",
+   "published": "2026-11-30T01:31:05+00:00",
+   "updated": "2026-11-30T18:13:33+00:00",
+   "first_reported": {
+    "source": "Breitbart",
+    "published": "2026-11-30T01:31:05+00:00"
+   },
+   "all_sources": [
+    "Breitbart",
+    "Fox News",
+    "New York Post",
+    "HuffPost",
+    "The Independent",
+    "Al Jazeera",
+    "CBC News",
+    "New York Times"
+   ],
+   "source_count": 8,
+   "article_count": 9,
+   "bias_breakdown": {
+    "Left": 1,
+    "Lean Left": 4,
+    "Lean Right": 1,
+    "Right": 2
+   },
+   "bias_bar": {
+    "left_pct": 62,
+    "center_pct": 0,
+    "right_pct": 38,
+    "left": 5,
+    "center": 0,
+    "right": 3,
+    "unrated": 0,
+    "total": 8
+   },
+   "blindspot": null,
+   "is_blindspot": false,
+   "ownership_breakdown": {
+    "Media Conglomerate": 2,
+    "Corporation": 2,
+    "Government": 2,
+    "Other": 1,
+    "Individual": 1
+   },
+   "topic": "Conflict",
+   "places": [
+    {
+     "name": "Gaza",
+     "region": "Middle East"
+    },
+    {
+     "name": "Israel",
+     "region": "Middle East"
+    },
+    {
+     "name": "US",
+     "region": "Americas"
+    }
+   ],
+   "region": "Middle East",
+   "score": 9.948,
+   "is_trending": true,
+   "bullet_points": [
+    "Israel’s security cabinet approved the initial deployment of an international force to Gaza on Sunday to disarm Hamas, a move hailed by a Board of Peace official as a “turning point” for President Donald Trump’s peace plan.",
+    "Board of Peace envoy Mladenov says Israel has approved an initial deployment of the International Stabilization Force.",
+    "Israel on Sunday approved an initial deployment of troops from the International Stabilization Force (ISF) to Gaza, marking a major step forward for President Donald Trump’s peace plan for the region after months of stalling."
+   ],
+   "date": "2026-11-30"
   },
   {
    "id": "2e5e06d89f",
@@ -1267,6 +1342,146 @@
    "date": "2026-11-29"
   },
   {
+   "id": "d0db4dfc17",
+   "title": "France: Appeals court upholds Sarkozy's 5-year conspiracy jail term",
+   "link": "https://www.dw.com/en/france-appeals-court-upholds-sarkozy-s-5-year-conspiracy-jail-term/a-80098612?maca=en-rss-en-top-1022-rdf",
+   "source": "Deutsche Welle",
+   "summary": "Former President Nicolas Sarkozy has lost an appeal against a 2025 conviction. The case relates to the funding for his 2007 election campaign, some of which was illegally sought from Libya under Moammar Gadhafi.",
+   "image_url": "https://e3.365dm.com/26/11/1920x1080/skynews-sarkozy-france_7420672.jpg?20261130160939",
+   "published": "2026-11-30T15:01:00+00:00",
+   "updated": "2026-11-30T18:09:59+00:00",
+   "first_reported": {
+    "source": "Sky News",
+    "published": "2026-11-30T15:01:00+00:00"
+   },
+   "all_sources": [
+    "Sky News",
+    "New York Post",
+    "Deutsche Welle",
+    "BBC News",
+    "CBC News",
+    "New York Times"
+   ],
+   "source_count": 6,
+   "article_count": 6,
+   "bias_breakdown": {
+    "Lean Left": 3,
+    "Center": 2,
+    "Lean Right": 1
+   },
+   "bias_bar": {
+    "left_pct": 50,
+    "center_pct": 33,
+    "right_pct": 17,
+    "left": 3,
+    "center": 2,
+    "right": 1,
+    "unrated": 0,
+    "total": 6
+   },
+   "blindspot": null,
+   "is_blindspot": false,
+   "ownership_breakdown": {
+    "Government": 3,
+    "Telecom": 1,
+    "Media Conglomerate": 1,
+    "Corporation": 1
+   },
+   "topic": "Politics",
+   "places": [
+    {
+     "name": "France",
+     "region": "Europe"
+    },
+    {
+     "name": "Libya",
+     "region": "Africa"
+    }
+   ],
+   "region": "Europe",
+   "score": 8.12,
+   "is_trending": true,
+   "bullet_points": [
+    "Former French president Nicolas Sarkozy has lost an appeal over his criminal conspiracy conviction.",
+    "The Paris Court of Appeals on Monday upheld former French president Nicolas Sarkozy’s criminal conspiracy conviction and five-year prison sentence for efforts to secure Libyan campaign funding, rejecting his bid for acquittal.",
+    "At Sarkozy’s first trial, judges found him guilty of criminal conspiracy over efforts to secure Libyan money, but did not establish that the funds reached his campaign."
+   ],
+   "date": "2026-11-30"
+  },
+  {
+   "id": "a3fb99b762",
+   "title": "SpaceX rejects report Starlink was used by Iran against US forces",
+   "link": "https://news.sky.com/story/spacex-rejects-report-starlink-was-used-by-iran-against-us-forces-13618113",
+   "source": "Sky News",
+   "summary": "SpaceX has strongly rejected a Washington Post report claiming Iran used the company's Starlink satellite internet services in attacks against US forces, describing the article as \"patently false\" and \"grossly inaccurate\".",
+   "image_url": "https://e3.365dm.com/26/11/1920x1080/skynews-spacex-elon-musk_7419954.jpg?20261129182204",
+   "published": "2026-11-28T23:28:12+00:00",
+   "updated": "2026-11-30T15:16:57+00:00",
+   "first_reported": {
+    "source": "HuffPost",
+    "published": "2026-11-28T23:28:12+00:00"
+   },
+   "all_sources": [
+    "HuffPost",
+    "Daily Mail",
+    "Breitbart",
+    "Sky News",
+    "The Hill",
+    "New York Post"
+   ],
+   "source_count": 6,
+   "article_count": 6,
+   "bias_breakdown": {
+    "Left": 1,
+    "Lean Left": 1,
+    "Center": 1,
+    "Lean Right": 2,
+    "Right": 1
+   },
+   "bias_bar": {
+    "left_pct": 33,
+    "center_pct": 17,
+    "right_pct": 50,
+    "left": 2,
+    "center": 1,
+    "right": 3,
+    "unrated": 0,
+    "total": 6
+   },
+   "blindspot": null,
+   "is_blindspot": false,
+   "ownership_breakdown": {
+    "Media Conglomerate": 3,
+    "Corporation": 1,
+    "Other": 1,
+    "Telecom": 1
+   },
+   "topic": "Tech",
+   "places": [
+    {
+     "name": "US",
+     "region": "Americas"
+    },
+    {
+     "name": "Iran",
+     "region": "Middle East"
+    },
+    {
+     "name": "Israel",
+     "region": "Middle East"
+    }
+   ],
+   "region": "Americas",
+   "score": 7.267,
+   "is_trending": true,
+   "bullet_points": [
+    "SpaceX has strongly rejected a Washington Post report claiming Iran used the company's Starlink satellite internet services in attacks against US forces, describing the article as \"patently false\" and \"grossly inaccurate\".",
+    "Elon Musk became enraged upon learning of two unauthorized uses of Starlink that his team concluded were related to Iran’s efforts against U.S. forces, the report said.",
+    "Rep. Jim Himes (D-Conn.) said Sunday that SpaceX CEO Elon Musk must answer for a report alleging Iran exploited Starlink."
+   ],
+   "date": "2026-11-30"
+  },
+  {
    "id": "13390048e2",
    "title": "More than 700,000 Russian soldiers have been killed in Ukraine: Analysis",
    "link": "https://thehill.com/policy/defense/6238400-russian-casualties-ukraine-war-putin-zelensky/",
@@ -1522,192 +1737,6 @@
     "Mr. Markle, 82, was indicted by a grand jury in Los Angeles and is expected to be arraigned in the coming weeks, prosecutors said."
    ],
    "date": "2026-11-25"
-  },
-  {
-   "id": "0d2f39b45b",
-   "title": "Gérard Depardieu to stand trial for alleged rape of actress in 2018, court rules",
-   "link": "https://www.bbc.co.uk/news/articles/cmlyd76kyx44o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "summary": "A Paris appeals court rules Depardieu will go on trial for the alleged rape of Charlotte Arnould.",
-   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c5c6/live/4c0cb100-e97d-11f1-99b6-a35a62fa4264.jpg",
-   "published": "2026-11-26T14:17:40+00:00",
-   "updated": "2026-11-26T17:18:24+00:00",
-   "first_reported": {
-    "source": "New York Times",
-    "published": "2026-11-26T14:17:40+00:00"
-   },
-   "all_sources": [
-    "New York Times",
-    "BBC News",
-    "New York Post",
-    "The Independent",
-    "Al Jazeera"
-   ],
-   "source_count": 5,
-   "article_count": 5,
-   "bias_breakdown": {
-    "Lean Left": 3,
-    "Center": 1,
-    "Lean Right": 1
-   },
-   "bias_bar": {
-    "left_pct": 60,
-    "center_pct": 20,
-    "right_pct": 20,
-    "left": 3,
-    "center": 1,
-    "right": 1,
-    "unrated": 0,
-    "total": 5
-   },
-   "blindspot": "right",
-   "is_blindspot": true,
-   "ownership_breakdown": {
-    "Government": 2,
-    "Corporation": 1,
-    "Media Conglomerate": 1,
-    "Individual": 1
-   },
-   "topic": "Crime & Justice",
-   "places": [
-    {
-     "name": "France",
-     "region": "Europe"
-    }
-   ],
-   "region": "Europe",
-   "score": 8.008,
-   "is_trending": true,
-   "bullet_points": [
-    "A Paris appeals court rules Depardieu will go on trial for the alleged rape of Charlotte Arnould.",
-    "Depardieu, 77, has denied the rape allegations.",
-    "Paris court of appeal dismisses allegations relating to a second incident involving actress Charlotte Arnould."
-   ],
-   "date": "2026-11-26"
-  },
-  {
-   "id": "2a4e7c89b7",
-   "title": "Netanyahu declares corruption trial has 'fallen apart' after judges question key charges",
-   "link": "https://www.foxnews.com/world/netanyahu-declares-corruption-trial-fallen-apart-judges-question-key-charges",
-   "source": "Fox News",
-   "summary": "Israeli Prime Minister Benjamin Netanyahu declared his corruption trial \"fell apart\" as judges urged prosecutors to rethink the bribery and fraud cases.",
-   "image_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/03/931/523/netanyahu-2.jpg?ve=1&tl=1",
-   "published": "2026-11-25T15:52:14+00:00",
-   "updated": "2026-11-26T17:38:02+00:00",
-   "first_reported": {
-    "source": "New York Post",
-    "published": "2026-11-25T15:52:14+00:00"
-   },
-   "all_sources": [
-    "New York Post",
-    "New York Times",
-    "Fox News",
-    "Breitbart",
-    "Al Jazeera"
-   ],
-   "source_count": 5,
-   "article_count": 5,
-   "bias_breakdown": {
-    "Lean Left": 2,
-    "Lean Right": 1,
-    "Right": 2
-   },
-   "bias_bar": {
-    "left_pct": 40,
-    "center_pct": 0,
-    "right_pct": 60,
-    "left": 2,
-    "center": 0,
-    "right": 3,
-    "unrated": 0,
-    "total": 5
-   },
-   "blindspot": null,
-   "is_blindspot": false,
-   "ownership_breakdown": {
-    "Media Conglomerate": 2,
-    "Corporation": 1,
-    "Other": 1,
-    "Government": 1
-   },
-   "topic": "Crime & Justice",
-   "places": [
-    {
-     "name": "Israel",
-     "region": "Middle East"
-    }
-   ],
-   "region": "Middle East",
-   "score": 6.867,
-   "is_trending": true,
-   "bullet_points": [
-    "Israeli Prime Minister Benjamin Netanyahu declared his corruption trial \"fell apart\" as judges urged prosecutors to rethink the bribery and fraud cases.",
-    "Israeli Prime Minister Benjamin Netanyahu declared Wednesday that his corruption trial had collapsed after judges urged prosecutors to drop the most serious case against him and questioned the criminal basis of another, dealing a devastating blow to a prosecution that has roiled Israeli politics for nearly a decade.",
-    "Prime Minister Benjamin Netanyahu is accused of bribery, fraud and breach of trust in a long-running trial that has divided the country."
-   ],
-   "date": "2026-11-26"
-  },
-  {
-   "id": "4d8882957c",
-   "title": "Norse Atlantic airline suspends all flights, on brink of bankruptcy amid rising fuel costs",
-   "link": "https://www.foxnews.com/world/norse-atlantic-airlines-suspends-all-flights-brink-bankruptcy-amid-rising-fuel-costs",
-   "source": "Fox News",
-   "summary": "Norse Atlantic suspended all flights as its board warned it may file for bankruptcy without urgent short-term financing, leaving PIA passengers stranded.",
-   "image_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/931/523/Norse.jpg?ve=1&tl=1",
-   "published": "2026-11-26T13:44:57+00:00",
-   "updated": "2026-11-27T16:31:20+00:00",
-   "first_reported": {
-    "source": "New York Post",
-    "published": "2026-11-26T13:44:57+00:00"
-   },
-   "all_sources": [
-    "New York Post",
-    "Fox News",
-    "Sky News",
-    "Deutsche Welle",
-    "Al Jazeera"
-   ],
-   "source_count": 5,
-   "article_count": 5,
-   "bias_breakdown": {
-    "Lean Left": 2,
-    "Center": 1,
-    "Lean Right": 1,
-    "Right": 1
-   },
-   "bias_bar": {
-    "left_pct": 40,
-    "center_pct": 20,
-    "right_pct": 40,
-    "left": 2,
-    "center": 1,
-    "right": 2,
-    "unrated": 0,
-    "total": 5
-   },
-   "blindspot": null,
-   "is_blindspot": false,
-   "ownership_breakdown": {
-    "Media Conglomerate": 2,
-    "Government": 2,
-    "Telecom": 1
-   },
-   "topic": "Conflict",
-   "places": [
-    {
-     "name": "Iran",
-     "region": "Middle East"
-    }
-   ],
-   "region": "Middle East",
-   "score": 7.364,
-   "is_trending": true,
-   "bullet_points": [
-    "Norse Atlantic Airways has suspended all flights, with the company saying it could file for bankruptcy unless an urgent solution to its finances is found.",
-    "Norse Atlantic suspended flights on Thursday and plans to file for bankruptcy unless it urgently secures financing following Iran war fuel spikes.",
-    "Norse Atlantic suspended all flights as its board warned it may file for bankruptcy without urgent short-term financing, leaving PIA passengers stranded."
-   ],
-   "date": "2026-11-27"
   }
  ]
 }
