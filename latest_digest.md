@@ -1,639 +1,735 @@
-# News Digest - 2026-11-30
+# News Digest - 2026-12-02
 
-**60 stories** · 28 covered by 2+ outlets · 11 blindspots (4 missed by the left, 7 missed by the right)
+**60 stories** · 39 covered by 2+ outlets · 14 blindspots (3 missed by the left, 11 missed by the right)
 
 Ranked by how widely each story was covered. Bias ratings: AllSides (outlet level).
 
 ---
 
-## 1. Spain's far-right Vox sees path into government with the conservative People's Party
+## 1. 🔍 Legendary investor Warren Buffett dead at 96
 
-**Politics** · Spain · 13 sources · Coverage: L 38% · C 31% · R 31%
+**World** · US · 6 sources · Coverage: L 66% · C 17% · R 17%
 
-- Vox, a far-right party, made large gains in the general election, helping to defeat Prime Minister Pedro Sánchez, who resigned as leader of the left-wing Socialist Party.
-- Donald Trump praised the victory of Spain's right-wing parties in their recent elections, which resulted in the resignation of Socialist Prime Minister Pedro Sánchez.
-- The Socialist government of Prime Minister Pedro Sanchez appears to be coming to a close, with initial results from Sunday's general election pointing to a victory for the right-wing bloc of the centre-right People's Party (PP) and the populist VOX party.
+**Blindspot for the Right:** covered mostly by left-leaning outlets.
+
+- Berkshire Hathaway said on Tuesday that legendary ‌investor and former CEO Warren Buffett ​had died at the ​age of 96.
+- Legendary US investor, billionaire and philanthropist Warren Buffett has died aged 96.
+- Warren Buffett, the legendary investor who transformed Berkshire Hathaway into a global business empire, has died.
 
 **Headlines by outlet:**
 
-- HuffPost (Left): [Spain Heads To Polls With Far Right In Sight Of Power](https://www.huffpost.com/entry/spain-election_n_6b0b9d5de4b094408824ef7d)
-- BBC News (Center): [Why Spain's election is so important](https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss)
-- Fox News (Right): [Spain's right eyes election victory to end Socialist PM Sánchez's eight-year rule](https://www.foxnews.com/world/spains-right-eyes-election-victory-end-socialist-pm-sanchezs-eight-year-rule)
-- CBC News (Lean Left): [Conservative, far-right parties defeat Socialist PM in Spain's election](https://www.cbc.ca/news/world/spain-election-conservatives-housing-9.7441027?cmp=rss)
-- Breitbart (Right): [Socialist Prime Minsiter Sanchez Falls as Right-Wing Bloc Soars to Victory in Spanish Election](https://www.breitbart.com/europe/2026/11/29/socialist-sanchez-falls-as-right-wing-bloc-soars-to-victory-in-spanish-election/)
-- NPR (Lean Left): [Spain's conservative party wins, but will need far-right to govern](https://www.npr.org/2026/11/29/nx-s1-6054932/spains-far-right-to-form-a-coalition-with-conservatives)
-- Fox News (Right): [Trump celebrates as Spanish voters boot longtime Socialist PM Sanchez: 'He deserves to lose'](https://www.foxnews.com/world/trump-celebrates-spanish-voters-boot-longtime-socialist-pm-sanchez-he-deserves-lose)
-- HuffPost (Left): [Conservative And Far-Right Parties Win Spain's National Election, Defeating Sánchez](https://www.huffpost.com/entry/spain-election-far-right-victory_n_6b0ca932e4b09440882521b0)
-- HuffPost (Left): [Europe Loses Its Loudest Left-wing Leader As Spain's Sanchez Defeated](https://www.huffpost.com/entry/pedro-sanchez-lose-left-wing-leader_n_6b0cbb63e4b084fa2e189bee)
-- New York Times (Lean Left): [Pedro Sánchez Loses Re-election in Spain to Conservatives](https://www.nytimes.com/2026/11/29/world/europe/spain-election-sanchez-vox-feijoo.html)
+- Sky News (Lean Left): [Legendary US investor and billionaire Warren Buffett dies](https://news.sky.com/story/legendary-us-investor-and-philanthropist-warren-buffett-dies-aged-96-13619005)
+- Al Jazeera (Lean Left): [Warren Buffett, US investor who built Berkshire Hathaway, dies at 96](https://www.aljazeera.com/news/2026/12/1/warren-buffett-legendary-us-businessman-passes-away-at-age-96?traffic_source=rss)
+- CBC News (Lean Left): [Legendary investor Warren Buffett dead at 96](https://www.cbc.ca/news/world/warren-buffet-dead-9.7444093?cmp=rss)
+- Deutsche Welle (Center): [Legendary investor Warren Buffett dead at 96](https://www.dw.com/en/legendary-investor-warren-buffett-dead-at-96/a-80112756?maca=en-rss-en-top-1022-rdf)
+- The Independent (Lean Left): [Warren Buffett's children already have decades of experience running their family's foundations](https://www.independent.co.uk/news/world/americas/warren-buffett-new-york-kingston-nebraska-illinois-b3095037.html)
+- The Independent (Lean Left): [Warren Buffett’s philanthropy set a new bar for the ultrawealthy in life and in death](https://www.independent.co.uk/news/world/americas/warren-buffett-bill-gates-gates-foundation-new-york-giving-pledge-b3095054.html)
+- Deutsche Welle (Center): [Warren Buffett: Oracle of Omaha dies](https://www.dw.com/en/warren-buffett-oracle-of-omaha-dies/a-80112770?maca=en-rss-en-top-1022-rdf)
+- The Independent (Lean Left): [World remembers Warren Buffett after his death at 96](https://www.independent.co.uk/news/world/americas/warren-buffett-nebraska-world-ceo-berkshire-hathaway-b3095063.html)
+- Al Jazeera (Lean Left): [Warren Buffett, legendary investor, dies at 96](https://www.aljazeera.com/video/newsfeed/2026/12/2/1-12-reported-warren-buffett-oracle-of-omaha-dies-96?traffic_source=rss)
+- Breitbart (Right): [Billionaire Investor, Berkshire Hathaway CEO Warren Buffett Dead at 96](https://www.breitbart.com/politics/2026/12/01/billionaire-investor-berkshire-hathaway-ceo-warren-buffett-dead-96/)
+- The Independent (Lean Left): [Billionaire business titan and philanthropist Warren Buffett dies at 96 after decades of investment prowess](https://www.independent.co.uk/news/world/americas/warren-buffett-dead-obituary-b2627256.html)
+- Al Jazeera (Lean Left): [US business leaders pay tribute to legendary investor Warren Buffett](https://www.aljazeera.com/economy/2026/12/2/business-leaders-pay-tribute-to-legendary-investor-warren-buffett?traffic_source=rss)
+- The Independent (Lean Left): [Warren Buffett, billionaire and legendary investor, dies at age 96](https://www.independent.co.uk/news/world/americas/warren-buffett-dies-berkshire-hathaway-b3095023.html)
+
+## 2. Nvidia CEO Jensen Huang grilled by US lawmakers over China links
+
+**Politics** · China, US, Canada · 6 sources · Coverage: L 50% · C 33% · R 17%
+
+- Nvidia CEO Jensen Huang has been grilled by US lawmakers in an 11-hour long closed-door session on Capitol Hill.
+- Nvidia CEO Jensen Huang is standing firm on selling chips to China
+- Reinstated Nvidia CEO Jensen Huang just testified behind closed doors on Capitol Hill following revelations of an affair with an alleged Chinese spy.
+
+**Headlines by outlet:**
+
+- CBC News (Lean Left): [Nvidia's Huang was evasive, denied he shared secrets, say U.S. lawmakers who grilled him](https://www.cbc.ca/news/world/jensen-huang-nvidia-congress-9.7442890?cmp=rss)
+- The Independent (Lean Left): [Jensen Huang admits cheating on wife but hedges to Congress on whether Nvidia sold AI chips to China](https://www.independent.co.uk/news/world/americas/us-politics/jensen-huang-nvidia-testimony-congress-b3094661.html)
+- Deutsche Welle (Center): [Nvidia's Huang: Did not believe affair was with Chinese spy](https://www.dw.com/en/nvidia-s-huang-did-not-believe-affair-was-with-chinese-spy/a-80108925?maca=en-rss-en-top-1022-rdf)
+- The Independent (Lean Left): [Nvidia chief Jensen Huang addresses affair with suspected Chinese spy during Congress hearing](https://www.independent.co.uk/news/world/americas/nvidia-jensen-huang-hearing-congress-b3094990.html)
+- The Independent (Lean Left): [Trump claims he ‘saved the stock market’ by getting Jensen Huang back at Nvidia](https://www.independent.co.uk/news/world/americas/us-politics/trump-nvidia-jensen-huang-stock-market-b3095013.html)
+- CBC News (Lean Left): [Jensen Huang to U.S. Congress: 'I am a proud American' | About That](https://www.cbc.ca/player/play/9.7444138?cmp=rss)
+- Washington Examiner (Lean Right): [Vance pressured Nvidia board to reinstate Jensen Huang, Khanna says after marathon testimony](https://www.washingtonexaminer.com/news/house/4819756/vance-nvidia-board-jensen-huang-testimony-ro-khanna/)
+- Deutsche Welle (Center): [Nvidia CEO Jensen Huang grilled by US lawmakers over China links](https://www.dw.com/en/nvidia-ceo-jensen-huang-grilled-by-us-lawmakers-over-china-links/a-80112862?maca=en-rss-en-top-1022-rdf)
+- Al Jazeera (Lean Left): [US lawmakers react to Jensen Huang closed-door testimony](https://www.aljazeera.com/video/newsfeed/2026/12/2/us-lawmakers-react-to-jensen-huang-closed-door-testimony?traffic_source=rss)
+- BBC News (Center): [Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy](https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss)
+- Washington Examiner (Lean Right): [Lawmakers blast Jensen Huang’s 12-hour testimony as CEO eludes questions](https://www.washingtonexaminer.com/news/4819745/jensen-huang-12-hour-testimony/)
+- The Independent (Lean Left): [Jensen Huang has argued chip sales to China will help the US. Not everyone agrees](https://www.independent.co.uk/news/world/americas/nvidia-china-chinese-donald-trump-congress-b3095105.html)
+
+## 3. Will Israel Get a New Prime Minister, or Will There Be New Strikes on Iran?
+
+**Politics** · Israel, Iran, US · 6 sources · Coverage: L 33% · C 17% · R 50%
+
+- Prime Minister Benjamin Netanyahu is trying to push for a new attack on Iran.
+- Israeli opposition leader Gadi Eisenkot said Tuesday that he has secured the backing he needs to form a new government without Israeli Prime Minister Benjamin Netanyahu.
+- Gadi Eisenkot said he had struck coalition agreements with parties opposed to Prime Minister Benjamin Netanyahu.
+
+**Headlines by outlet:**
+
+- The Hill (Center): [Trump says Israel should form government before new strikes on Iran: Axios](https://thehill.com/policy/international/6248353-trump-warns-netanyahu-iran-strikes/)
+- HuffPost (Left): [Netanyahu Backed Off From Striking Iran This Week After Failing To Get U.S. Support](https://www.huffpost.com/entry/netanyahu-backed-off-iran-strike-failed-us-support_n_6b0dd314e4b06187a5439315)
+- Fox News (Right): [Netanyahu a 'step away' from striking Iran before failing to get US support, report says](https://www.foxnews.com/world/netanyahu-step-away-striking-iran-failing-get-us-support-report-says)
+- Fox News (Right): [Battle for Israel’s leadership takes new turn as Netanyahu rival strikes deals, talks with Trump](https://www.foxnews.com/world/battle-israels-leadership-takes-new-turn-netanyahu-rival-strikes-deals-talks-trump)
+- New York Times (Lean Left): [Will Israel Get a New Prime Minister, or Will There Be New Strikes on Iran?](https://www.nytimes.com/2026/12/01/world/middleeast/netanyahu-eisenkot-iran.html)
+- Breitbart (Right): [Israel’s Gadi Eisenkot Secures Coalition Deals, Moves to Oust Benjamin Netanyahu — PM Calls for Mass Protest](https://www.breitbart.com/politics/2026/12/01/israels-gadi-eisenkot-secures-coalition-deals-moves-to-oust-benjamin-netanyahu-pm-calls-for-mass-protest/)
+- Breitbart (Right): [Trump Had 'Very Constructive Talk' With Israeli Opposition Leader Gadi Eisenkot](https://www.breitbart.com/politics/2026/12/01/trump-had-very-constructive-talk-with-israeli-opposition-leader-eisenkot/)
+- The Hill (Center): [Trump, after call, says he's on ‘same wavelength’ on Iran as Israel’s Gadi Eisenkot](https://thehill.com/policy/international/6252331-eisenkot-israel-government-formation-plans/)
+- The Hill (Center): [Netanyahu on the brink: 5 things to know](https://thehill.com/homenews/analysis/6252446-trump-calls-eisenkot-as-netanyahu-falls/)
+- New York Post (Lean Right): [Israeli opposition leader Gadi Eisenkot says he has votes to oust Netanyahu, form new government](https://nypost.com/2026/12/01/world-news/israel-opposition-ready-to-form-new-government-without-netanyahu/)
+- New York Times (Lean Left): [Israel’s Eisenkot Poised to Form New Government Without Netanyahu](https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html)
+
+## 4. Israeli Extremists Attack 2 Churches in West Bank
+
+**Conflict** · Gaza, Israel, US · 7 sources · Coverage: L 42% · C 29% · R 29%
+
+- A sweeping attack believed to have been organized by Israeli extremists targeted two Catholic Churches and a monastery in the West Bank overnight into Tuesday, resulting in reported significant damage to the institutions, the burning of a car belonging to a priest, and destruction of Christmas decorations.
+- Two churches and a monastery were attacked by Israeli settlers early on Tuesday in two villages and a remote desert site in the occupied West Bank, according to local residents and church authorities.
+- U.S. Ambassador Mike Huckabee calls the suspects terrorists after fires hit two West Bank churches and an ancient monastery as the Christmas season begins.
+
+**Headlines by outlet:**
+
+- BBC News (Center): [The retired Israeli generals protecting Palestinians from West Bank settler attacks](https://www.bbc.co.uk/news/articles/cv5y1pzre737o?at_medium=RSS&at_campaign=rss)
+- BBC News (Center): [Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'](https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss)
+- Fox News (Right): [West Bank church attacks before Christmas draw US envoy’s scathing rebuke as Israel vows arrests: ‘Terrorists’](https://www.foxnews.com/world/west-bank-church-attacks-before-christmas-draw-us-envoys-scathing-rebuke-israel-vows-arrests-terrorists)
+- CBC News (Lean Left): [Israeli settlers attack 2 churches, monastery in the West Bank: residents and church officials](https://www.cbc.ca/news/world/west-bank-israeli-settler-attacks-9.7443067?cmp=rss)
+- Breitbart (Right): [Alleged Israeli 'Terrorists' Burn and Vandalize Catholic Churches in West Bank](https://www.breitbart.com/faith/2026/12/01/alleged-israeli-terrorists-burn-and-vandalize-catholic-churches-in-west-bank/)
+- The Independent (Lean Left): [Vatican condemns ‘incomprehensible’ Israeli settler arson attacks on West Bank churches](https://www.independent.co.uk/news/world/middle-east/israeli-settlers-arson-west-bank-churches-vatican-b3094960.html)
+- Christian Science Monitor (Center): [West Bank Christians are the latest targets in a surge of Israeli settler violence](https://www.csmonitor.com/World/Middle-East/2026/1201/israel-palestinian-christian-taybeh-settlers-church?icid=rss)
+- New York Times (Lean Left): [Israeli Extremists Attack 2 Churches in West Bank](https://www.nytimes.com/2026/12/01/world/middleeast/west-bank-settlers-violence.html)
+
+## 5. Russia strikes key Ukrainian bridge in major daytime attack
+
+**Conflict** · Ukraine, Russia, UK · 7 sources · Coverage: L 29% · C 29% · R 42%
+
+- At least five people have been killed in Kyiv in a heavy Russian missile and drone attack.
+- A Russian drone and missile attack on Kyiv and other Ukrainian cities killed five people and wounded more than 20 others, according to Ukrainian authorities.
+- Russia's drone and missile attacks on Kyiv and other Ukrainian cities on Tuesday killed six people and wounded dozens of others, and damaged the residence of the UK ambassador, officials said.
+
+**Headlines by outlet:**
+
+- CBC News (Lean Left): [Surviving Russia's strikes 'absolutely random,' says Kyiv resident after missile barrage kills 5](https://www.cbc.ca/news/world/russia-ukraine-missile-attack-day-1742-9.7442876?cmp=rss)
+- New York Post (Lean Right): [Russian drone and missile attack on Kyiv, other parts of Ukraine kills 6, wounds over 20](https://nypost.com/2026/12/01/world-news/russian-attack-on-kyiv-other-parts-of-ukraine-kills-6-wounds-over-20/)
+- Deutsche Welle (Center): [Russia launches massive missile attack on Ukraine, killing five and hitting key bridge](https://www.dw.com/en/russia-launches-massive-missile-attack-on-ukraine-killing-five-and-hitting-key-bridge/a-80107531?maca=en-rss-en-top-1022-rdf)
+- BBC News (Center): [Russia strikes key Ukrainian bridge in major daytime attack](https://www.bbc.co.uk/news/articles/cxj0514zge6yo?at_medium=RSS&at_campaign=rss)
+- Breitbart (Right): [UK Ambassador Residence in Kyiv Damaged in Russia Strikes on Ukraine Capital](https://www.breitbart.com/europe/2026/12/01/uk-ambassador-residence-in-kyiv-damaged-in-russia-strikes/)
+- Fox News (Right): [Russia warns diplomats to flee Kyiv as deadly daylight strike damages UK ambassador's home](https://www.foxnews.com/world/russia-warns-diplomats-flee-kyiv-deadly-strikes-damage-british-ambassadors-home)
+- The Independent (Lean Left): [Ukraine-Russia war latest: UK summons diplomat after ambassador’s residence hit in major daylight attack on Kyiv](https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-kyiv-attack-putin-zelensky-uk-b3095086.html)
+
+## 6. 🔍 UN says it believes Israel may have committed crimes against humanity in Lebanon
+
+**Conflict** · Israel, Lebanon · 7 sources · Coverage: L 71% · C 29% · R 0%
+
+**Blindspot for the Right:** covered mostly by left-leaning outlets.
+
+- GENEVA (AP) — The U.N. human rights office says it has “reasonable grounds to believe” that Israel committed war crimes and crimes against humanity in its conduct of the war in Lebanon since March.
+- Israel rejects the report as biased, saying the message from the UN human rights office is that “terrorism pays”.
+- Israel denounced the claims against it.
+
+**Headlines by outlet:**
+
+- HuffPost (Left): [Israel Committed War Crimes Of Murder And Forcible Transfer In Lebanon, U.N. Investigation Says](https://www.huffpost.com/entry/un-investigation-israel-lebanon_n_6b0e8f72e4b0d91a1804105e)
+- Sky News (Lean Left): [Israel 'committed war crimes' in Lebanon, UN report suggests](https://news.sky.com/story/israel-committed-war-crimes-in-lebanon-un-report-suggests-13618662)
+- NPR (Lean Left): [The U.N. says it believes Israel may have committed crimes against humanity in Lebanon](https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon)
+- CBC News (Lean Left): [Israel's lethal attacks, mass displacement in south Lebanon amount to war crimes: UN report](https://www.cbc.ca/news/world/united-nations-investigation-lebanon-israel-war-crimes-9.7442964?cmp=rss)
+- The Hill (Center): [UN says it believes Israel may have committed crimes against humanity in Lebanon](https://thehill.com/policy/international/un-israel-lebanon-crimes-against-humanity-possible/)
+- BBC News (Center): [UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict](https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss)
+- New York Times (Lean Left): [Israel Likely Committed War Crimes in Lebanon During War With Hezbollah, U.N. Investigation Says](https://www.nytimes.com/2026/12/01/world/middleeast/israel-war-crimes-lebanon-un.html)
+
+## 7. British actor Michael Caine dead at 93
+
+**World** · UK, Italy · 4 sources · Coverage: L 50% · C 25% · R 25%
+
+- Michael Caine, the British actor who rose to fame in Alfie and The Italian Job, has died at 93.
+- Tributes have been flowing in for British actor Michael Caine who died at age 93.
+- Michael Caine, the urbane, Oscar-winning British actor known for movies from Alfie and The Italian Job to Hannah and Her Sisters and the Batman franchise, has died at the age of 93.
+
+**Headlines by outlet:**
+
+- Breitbart (Right): [Michael Caine, Oscar-Winning Star of ‘Hannah and Her Sisters’, 'Batman,' 'Alfie,’ Dies at 93](https://www.breitbart.com/entertainment/2026/12/01/michael-caine-oscar-winning-star-of-hannah-and-her-sisters-batman-alfie-dies-at-93/)
+- Deutsche Welle (Center): [Oscar winner Michael Caine dies aged 93](https://www.dw.com/en/oscar-winner-michael-caine-dies-aged-93/a-80110632?maca=en-rss-en-top-1022-rdf)
+- CBC News (Lean Left): [British actor Michael Caine dead at 93](https://www.cbc.ca/news/entertainment/michael-caine-obituary-9.7443402?cmp=rss)
+- CBC News (Lean Left): [IN PHOTOS | Michael Caine: Legendary actor's life and career](https://www.cbc.ca/news/entertainment/in-photos-michael-caine-legendary-actor-s-life-and-career-9.7443494?cmp=rss)
+- Al Jazeera (Lean Left): [Tributes flow for Michael Caine, dead at 93](https://www.aljazeera.com/video/newsfeed/2026/12/2/tributes-flow-for-michael-caine-dead-at-93?traffic_source=rss)
+
+## 8. LA landmarks shutter as ‘catastrophic’ storm pummels Southern California and brings tornado threat
+
+**Climate & Environment** · 4 sources · Coverage: L 50% · C 25% · R 25%
+
+- A monster storm swamped Southern California with torrential rains Tuesday, stranding drivers in submerged cars in the Los Angeles region as floodwaters and debris rushed onto roads and into a home, sweeping away one person who was missing and presumed dead.
+- Millions of residents of southern California were subject to flood warnings on Tuesday as rockslides and fast-moving water closed roads.
+- The weather predictions for Los Angeles proved accurate, as a monster storm swept into the city on Tuesday, bringing heavy rainfall.
+
+**Headlines by outlet:**
+
+- The Independent (Lean Left): [DoorDash halts service and theme parks shutter as dangerous storm pummels California](https://www.independent.co.uk/news/world/americas/doordash-los-angeles-storm-suspension-b3094780.html)
+- The Independent (Lean Left): [LA landmarks shutter as ‘catastrophic’ storm pummels Southern California and brings tornado threat](https://www.independent.co.uk/news/world/americas/southern-california-storms-flash-floods-closures-b3094811.html)
+- Breitbart (Right): [Monster Storm Rocks Los Angeles as Heavy Rain Brings Flash Floods](https://www.breitbart.com/weather/2026/12/01/monster-storm-rocks-los-angeles-as-heavy-rain-brings-flash-floods/)
+- CBC News (Lean Left): [Huge storm causes flooding, mudslides in Southern California, leaving 1 person presumed dead](https://www.cbc.ca/news/world/southern-california-storm-floods-9.7443616?cmp=rss)
+- Deutsche Welle (Center): [California storm: At least one person missing, feared dead](https://www.dw.com/en/california-storm-at-least-one-person-missing-feared-dead/a-80112786?maca=en-rss-en-top-1022-rdf)
+
+## 9. Spain's far right eyeing role in power for first time in 51 years
+
+**Politics** · Spain, EU · 5 sources · Coverage: L 20% · C 60% · R 20%
+
+- Spain's People's Party and the far-right Vox party are on track to hold a majority of seats if they agree to a coalition.
+- Spain's conservative People's Party (PP) leader Alberto Núñez Feijóo has won snap elections, opening the door to the far-right taking a share of power for the first time in more than half a century.
+- A strong showing by the far right in Spain this weekend could be the first in a wave of elections that ultimately remakes the E.U.
+
+**Headlines by outlet:**
+
 - BBC News (Center): [Spain's far right eyeing role in power for first time in 51 years](https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss)
-- Deutsche Welle (Center): [World leaders congratulate conservatives on Spain election victory](https://www.dw.com/en/world-leaders-congratulate-conservatives-on-spain-election-victory/live-80088854?maca=en-rss-en-top-1022-rdf)
-- New York Times (Lean Left): [Spain’s Far Right Makes an Electoral Breakthrough: What to Know](https://www.nytimes.com/2026/11/29/world/europe/spain-election-what-to-know.html)
-- The Independent (Lean Left): [Trump hails Spain’s swing to the right as he blasts ‘terrible’ Sanchez: ‘He deserved to lose’](https://www.independent.co.uk/news/world/americas/us-politics/trump-spain-election-pedro-sanchez-b3093747.html)
-- Breitbart (Right): [World Leaders Cheer Spanish Right-Wing Bloc Election Victory](https://www.breitbart.com/europe/2026/11/30/world-leaders-celebrate-spanish-right-wing-bloc-victory-in-snap-elections/)
-- Deutsche Welle (Center): [Spain's far-right Vox sees path into government with the conservative People's Party](https://www.dw.com/en/spain-s-far-right-vox-sees-path-into-government-with-the-conservative-people-s-party/a-80096730?maca=en-rss-en-top-1022-rdf)
-- The Independent (Lean Left): [Vox are Spain’s most right-wing party to win power since Franco. But what could they do in government?](https://www.independent.co.uk/news/world/europe/vox-spain-election-results-2026-pp-santiago-abascal-b3093705.html)
-- NPR (Lean Left): [Spain's conservative party wins election. And, Congress has 2 weeks to avoid shutdown](https://www.npr.org/2026/11/30/g-s1-156164/up-first-newsletter-congress-spain-elections-holiday-shopping)
-- Breitbart (Right): [Marine Le Pen Says 'Patriotic Wave' Sweeping Across Europe After Spanish Right-Wing Victory](https://www.breitbart.com/europe/2026/11/30/marine-le-pen-says-patriotic-wave-sweeping-across-europe-after-spanish-right-wing-victory/)
-- HuffPost (Left): [Spanish Prime Minister Sánchez Resigns As Leader Of The Socialist Party After Election Loss](https://www.huffpost.com/entry/spain-sanchez-end-of-an-era_n_6b0d6e6ce4b09440882571b6)
-- The Hill (Center): [Trump cheers Pedro Sánchez's loss in Spain national election](https://thehill.com/policy/international/6247975-donald-trump-pedro-sanchez-spanish-prime-minister-election-loss/)
-- Fox News (Right): [WHAT DO YOU THINK? Spain ousts socialist PM in key election](https://www.foxnews.com/world/what-do-you-think-spain-ousts-socialist-pm-key-election)
 - New York Times (Lean Left): [Vox Party Gains as Spain Swings Right, Sending Shocks Through Europe](https://www.nytimes.com/2026/11/30/world/europe/spain-europe-far-right.html)
-- New York Times (Lean Left): [Spain’s Far Right Weighs Joining Coalition, and Sánchez Quits as Socialist Chief](https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijoo.html)
-- New York Times (Lean Left): [Who Is Alberto Núñez Feijóo, Spain’s Presumed New Leader?](https://www.nytimes.com/2026/11/29/world/europe/alberto-nunez-feijoo-spain.html)
-- New York Post (Lean Right): [Trump gloats over defeat of socialist Pedro Sanchez in Spain: ‘He did a terrible job’](https://nypost.com/2026/11/30/us-news/trump-gloats-over-defeat-of-socialist-pedro-sanchez-in-spain-he-did-a-terrible-job/)
-- BBC News (Center): [Spain's right wing seeks coalition as PM resigns as party leader over election loss](https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss)
-- The Independent (Lean Left): [Pedro Sánchez quits as party leader after bruising loss in Spanish election with far-right eyeing power](https://www.independent.co.uk/news/world/europe/spain-election-pedro-sanchez-vox-b3093487.html)
-- CBC News (Lean Left): [Far right's success in Spanish election shows fascist taboo no longer exists](https://www.cbc.ca/news/world/spain-election-analysis-9.7441755?cmp=rss)
+- BBC News (Center): [Who are Spain's People's Party and what do they stand for?](https://www.bbc.co.uk/news/videos/c3ewv48g2lj4o?at_medium=RSS&at_campaign=rss)
 - Fox News (Right): [Spain's shift to the right sets the stage for Europe's 2027 election battles](https://www.foxnews.com/world/spains-shift-right-sets-stage-europes-2027-election-battles)
 - Christian Science Monitor (Center): [With Vox as kingmaker, Spain’s government set for pivot to far right](https://www.csmonitor.com/World/Europe/2026/1130/spain-election-vox-far-right-socialists-sanchez-popular-party?icid=rss)
-- Washington Examiner (Lean Right): [Spain just tore down Europe’s firewall against the populist Right](https://www.washingtonexaminer.com/in_focus/4817500/spain-tore-down-europe-firewall-populist-right/)
 - BBC News (Center): [What Spain's election means for Europe](https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss)
+- New York Times (Lean Left): [Another Step Toward a Changed Europe?](https://www.nytimes.com/2026/11/30/world/spain-election-europe-right.html)
+- New York Times (Lean Left): [The Far Right’s Rise Reflects a Changed Spain. How Much Power Will It Wield?](https://www.nytimes.com/2026/12/01/world/europe/spain-vox-far-right.html)
+- BBC News (Center): [Spain's vote-winner vows to govern but not cling to power at all costs](https://www.bbc.co.uk/news/articles/cm1ew48pzg1jo?at_medium=RSS&at_campaign=rss)
+- Deutsche Welle (Center): [Spain: How the far-right Vox party plans to roll back liberal policies](https://www.dw.com/en/spain-how-the-far-right-vox-party-plans-to-roll-back-liberal-policies/a-80109594?maca=en-rss-en-top-1022-rdf)
 
-## 2. Israel's Netanyahu and Eisenkot end unity government talks without agreement
+## 10. 🔍 Canada may take government websites offline after ‘malicious’ AI attacks
 
-**Politics** · Israel · 8 sources · Coverage: L 63% · C 12% · R 25%
-
-- Israel’s Prime Minister Benjamin Netanyahu faces a setback as unity government talks with opposition leader Gadi Eisenkot ended without progress.
-- Israeli Prime Minister Benjamin Netanyahu had said he was willing to share power with opposition leader Gadi Eisenkot.
-- Prime Minister Benjamin Netanyahu had said he would be open to sharing power with Gadi Eisenkot, his main rival.
-
-**Headlines by outlet:**
-
-- HuffPost (Left): [At Risk Of Losing Power, Netanyahu Makes Unity Appeal To Rival Eisenkot](https://www.huffpost.com/entry/netanyahu-unity-appeal-eisenkot_n_6b0b51afe4b084fa2e1858ae)
-- Fox News (Right): [Netanyahu offers to temporarily relinquish power in proposed unity government deal](https://www.foxnews.com/world/netanyahu-offers-power-sharing-unity-government-eisenkot)
-- NPR (Lean Left): [Israel's Netanyahu and Eisenkot end unity government talks without agreement](https://www.npr.org/2026/11/29/nx-s1-6057115/netanyahu-eisenkot-meet-to-discuss-forming-unity-government)
-- The Hill (Center): [Netanyahu, Eisenkot meet to discuss unity government](https://thehill.com/policy/international/6246485-netanyahu-eisenkot-unity-gov-offer/)
-- New York Times (Lean Left): [Netanyahu, Under Pressure, Offers Rival Lead in Unity Government](https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html)
-- CBC News (Lean Left): [Israel's Gadi Eisenkot downplays reports of possible unity government after meeting Benjamin Netanyahu](https://www.cbc.ca/news/world/israel-eisenkot-netanyahu-9.7440920?cmp=rss)
-- Fox News (Right): [Netanyahu's push for unity government collapses in Israel](https://www.foxnews.com/world/netanyahu-push-unity-government-collapses-israel)
-- New York Times (Lean Left): [No Sign of Unity Deal in Israel as Netanyahu-Eisenkot Talks End](https://www.nytimes.com/2026/11/29/world/middleeast/unity-government-talks-netanyahu-eisenkot.html)
-- HuffPost (Left): [Israel Unity Government Prospect Fizzles As Netanyahu-Eisenkot Talks End Without Agreement](https://www.huffpost.com/entry/ap-ml-israel-election_n_6b0c9b00e4b01f494a0462b1)
-- New York Post (Lean Right): [Israeli opposition leader breaks off talks with Netanyahu to form government — spelling likely end of his reign as PM](https://nypost.com/2026/11/30/world-news/israeli-opposition-leader-breaks-off-talks-with-netanyahu-to-form-government/)
-- Al Jazeera (Lean Left): [Israeli opposition leader Bennett ‘visited UAE’ amid government talks](https://www.aljazeera.com/news/2026/11/30/israeli-opposition-leader-bennett-visited-uae-amid-government-talks-report?traffic_source=rss)
-- Al Jazeera (Lean Left): [Can Eisenkot break Israel’s political deadlock?](https://www.aljazeera.com/video/inside-story/2026/11/30/can-eisenkot-break-israels-political-deadlock?traffic_source=rss)
-
-## 3. 🔍 Ex-Philippines president pleads not guilty to crimes against humanity
-
-**Crime & Justice** · Philippines · 8 sources · Coverage: L 63% · C 25% · R 12%
+**Politics** · Canada · 4 sources · Coverage: L 75% · C 0% · R 25%
 
 **Blindspot for the Right:** covered mostly by left-leaning outlets.
 
-- Rodrigo Duterte, the former president of the Philippines, is on trial at an international court for his brutal crackdown on drugs.
-- Former Philippine president Rodrigo Duterte goes on trial Monday at the International Criminal Court on charges of overseeing a campaign of extrajudicial killings in his anti-drug crackdowns that prosecutors say amount to crimes against humanity.
-- The BBC's Jonathan Head explains why the former Philippine president is on trial for alleged crimes against humanity before the International Criminal Court.
+- Canada’s government warned it may have to shut down official websites and online services following “malicious” AI attacks.
+- The Canadian government said it had detected unauthorized activity in its networks apparently involving artificial intelligence tools, warning that some public websites and services may go offline.
+- Hackers apparently using “A.I.-enabled tools” have been compromising online government services and sites for several weeks, the government said.
 
 **Headlines by outlet:**
 
-- CBC News (Lean Left): [Ex-Philippine president Rodrigo Duterte faces ICC trial over drug war killings](https://www.cbc.ca/news/world/philippines-duterte-icc-trial-9.7440918?cmp=rss)
-- BBC News (Center): [What you need to know about Rodrigo Duterte’s historic ICC trial](https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&at_campaign=rss)
-- Deutsche Welle (Center): [Former Philippine President Duterte pleads not guilty at his ICC trial over killings during his war on drugs](https://www.dw.com/en/former-philippine-president-duterte-pleads-not-guilty-at-his-icc-trial-over-killings-during-his-war-on-drugs/a-80094935?maca=en-rss-en-top-1022-rdf)
-- NPR (Lean Left): [Can Duterte's 'drug war' trial restore faith in international justice?](https://www.npr.org/2026/11/30/nx-s1-6051040/duterte-drug-war-trial-international-justice)
-- Sky News (Lean Left): [Ex-Philippines president pleads not guilty to crimes against humanity](https://news.sky.com/story/former-philippines-president-pleads-not-guilty-to-crimes-against-humanity-13618300)
-- HuffPost (Left): [Ex-Philippines President Duterte Pleads Not Guilty To Crimes Against Humanity At ICC](https://www.huffpost.com/entry/duterte-pleads-not-guilty-icc-trial_n_6b0d5191e4b0944088255e8b)
-- CBC News (Lean Left): [Former Philippines president Rodrigo Duterte pleads not guilty to crimes against humanity](https://www.cbc.ca/news/world/rodrigo-duterte-icc-international-criminal-court-not-guilty-9.7441423?cmp=rss)
-- New York Post (Lean Right): [Ex-Philippine President Duterte laughs at opening of ICC trial for crimes against humanity](https://nypost.com/2026/11/30/world-news/ex-philippine-president-rodrigo-duterte-on-trial-for-crimes-against-humanity-death-squads-paid-less-than-200-to-carry-out-killings/)
-- New York Times (Lean Left): [Former President Duterte of Philippines Pleads Not Guilty at ICC Trial: What to Know](https://www.nytimes.com/2026/11/29/world/asia/rodrigo-duterte-drug-war-icc-trial.html)
+- NPR (Lean Left): [Canadian government detects suspected AI-assisted cyberattack](https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack)
+- New York Post (Lean Right): [Canada may take government websites offline after ‘malicious’ AI attacks](https://nypost.com/2026/12/01/world-news/canada-may-take-government-websites-offline-after-ai-attacks/)
+- New York Times (Lean Left): [Canada Warns It Could Suspend Some Online Services After Possible A.I. Attack](https://www.nytimes.com/2026/12/01/world/canada/canada-government-ai-cyberattack.html)
+- Al Jazeera (Lean Left): [Canada reveals 125,000 global affairs files were breached in cyberattacks](https://www.aljazeera.com/news/2026/12/2/canada-reveals-125000-global-affairs-files-were-breached-in-cyberattacks?traffic_source=rss)
 
-## 4. Israel Approves International Force to Disarm Hamas in Gaza — ‘Turning Point’ for Trump’s Peace Plan
+## 11. More than 220 migrants die after boat capsizes off Mauritania, official says
 
-**Conflict** · Gaza, Israel, US · 8 sources · Coverage: L 62% · C 0% · R 38%
+**Migration** · Spain · 4 sources · Coverage: L 25% · C 50% · R 25%
 
-- Israel’s security cabinet approved the initial deployment of an international force to Gaza on Sunday to disarm Hamas, a move hailed by a Board of Peace official as a “turning point” for President Donald Trump’s peace plan.
-- Board of Peace envoy Mladenov says Israel has approved an initial deployment of the International Stabilization Force.
-- Israel on Sunday approved an initial deployment of troops from the International Stabilization Force (ISF) to Gaza, marking a major step forward for President Donald Trump’s peace plan for the region after months of stalling.
+- Dozens of people have died after a migrant boat bound for Spain capsized off Mauritania, with the latest reports putting the death toll at more than 100.
+- A boat carrying hundreds of migrants trying to reach Europe capsized off the coast of Mauritania, officials said.
+- Irregular migration from Senegal has surged in recent months as the country faces an economic crisis, high youth unemployment and dwindling fishing stocks.
 
 **Headlines by outlet:**
 
-- Breitbart (Right): [Israel Approves International Force to Disarm Hamas in Gaza — ‘Turning Point’ for Trump’s Peace Plan](https://www.breitbart.com/politics/2026/11/29/israel-approves-international-force-disarm-hamas-gaza-trump-peace-plan/)
-- Fox News (Right): [Israel greenlights troop deployment to disarm Hamas in major step for Trump Gaza plan](https://www.foxnews.com/world/israel-greenlights-troop-deployment-disarm-hamas-major-step-trump-gaza-plan)
-- New York Post (Lean Right): [Israel greenlights troop deployment to disarm Hamas in major step for Trump Gaza plan](https://nypost.com/2026/11/30/world-news/israel-greenlights-troop-deployment-to-disarm-hamas-in-major-step-for-trump-gaza-plan/)
-- HuffPost (Left): [Israel Approves Limited International Stabilization Force Mission To Enter Gaza](https://www.huffpost.com/entry/israel-international-stabilization-force_n_6b0d3996e4b0944088254e6c)
-- The Independent (Lean Left): [Hamas urges real ceasefire in Gaza and repeats commitment to disarm, and other Mideast news](https://www.independent.co.uk/news/world/europe/gaza-israel-hamas-tehran-saudi-arabia-b3093783.html)
-- Al Jazeera (Lean Left): [Jerusalem Daily: Israel approves foreign force in Gaza to ‘disarm Hamas’](https://www.aljazeera.com/video/newsfeed/2026/11/30/jerusalem-daily-israel-approves-foreign-force-in-gaza-to-disarm?traffic_source=rss)
-- CBC News (Lean Left): [Israel has only partly met its commitments in Gaza deal, Board of Peace official tells UN](https://www.cbc.ca/news/world/gaza-board-of-peace-trump-israel-9.7441873?cmp=rss)
-- New York Times (Lean Left): [Held Back on Gaza Deal, Trump Convenes Board of Peace](https://www.nytimes.com/2026/11/30/world/middleeast/gaza-board-of-peace-trump.html)
-- Al Jazeera (Lean Left): [Board of Peace officials due to brief Trump on Gaza stabilization force](https://www.aljazeera.com/news/2026/11/30/kosovo-albania-and-morocco-sign-onto-board-of-peace-gaza-force?traffic_source=rss)
+- New York Post (Lean Right): [At least 50 dead, dozens missing after migrant boat capsizes off Mauritania](https://nypost.com/2026/12/01/world-news/at-least-50-dead-after-migrant-boat-capsizes-off-mauritania/)
+- Deutsche Welle (Center): [Dozens dead after migrant boat bound for Spain capsizes off Mauritania](https://www.dw.com/en/dozens-dead-after-migrant-boat-bound-for-spain-capsizes-off-mauritania/a-80108922?maca=en-rss-en-top-1022-rdf)
+- BBC News (Center): [More than 220 migrants die after boat capsizes off Mauritania, official says](https://www.bbc.co.uk/news/articles/cqkg7d1z4yv1o?at_medium=RSS&at_campaign=rss)
+- New York Times (Lean Left): [Migrant Boat From Senegal Capsizes off Mauritania, Killing at Least 100](https://www.nytimes.com/2026/12/01/world/africa/migrants-capsized-mauritania-senegal.html)
 
-## 5. France: Appeals court upholds Sarkozy's 5-year conspiracy jail term
+## 12. Orange County officials vote to remove John Wayne’s name from California airport
 
-**Politics** · France, Libya · 6 sources · Coverage: L 50% · C 33% · R 17%
+**Politics** · 4 sources · Coverage: L 50% · C 0% · R 50%
 
-- Former French president Nicolas Sarkozy has lost an appeal over his criminal conspiracy conviction.
-- The Paris Court of Appeals on Monday upheld former French president Nicolas Sarkozy’s criminal conspiracy conviction and five-year prison sentence for efforts to secure Libyan campaign funding, rejecting his bid for acquittal.
-- At Sarkozy’s first trial, judges found him guilty of criminal conspiracy over efforts to secure Libyan money, but did not establish that the funds reached his campaign.
+- The Orange County board of supervisors voted to change the name of Southern California's John Wayne Airport on Tuesday.
+- The five-member Orange County Board of Supervisors voted along party lines on Tuesday to begin the process of removing actor John Wayne’s name from an airport in Santa Ana, California.
+- Monday on Fox News Channel’s “The Will Cain Show,” John Wayne’s son, Ethan Wayne, defended his father’s legacy ahead of an Orange County vote on removing his father’s name from the airport over a controversial 1971 Playboy interview.
 
 **Headlines by outlet:**
 
-- Sky News (Lean Left): [France's ex-president Sarkozy loses appeal over jail term for Libya conspiracy](https://news.sky.com/story/frances-ex-president-nicolas-sarkozy-loses-appeal-over-jail-term-for-libya-conspiracy-13618421)
-- New York Post (Lean Right): [French ex-President Sarkozy convicted on appeal in Libya funding retrial — but spared return to prison](https://nypost.com/2026/11/30/world-news/french-ex-president-sarkozy-convicted-on-appeal-in-libya-funding-retrial-but-spared-return-to-prison/)
-- Deutsche Welle (Center): [France: Appeals court upholds Sarkozy's 5-year conspiracy jail term](https://www.dw.com/en/france-appeals-court-upholds-sarkozy-s-5-year-conspiracy-jail-term/a-80098612?maca=en-rss-en-top-1022-rdf)
-- BBC News (Center): [Court rejects Sarkozy appeal in Libya campaign financing case](https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o?at_medium=RSS&at_campaign=rss)
-- CBC News (Lean Left): [Paris court upholds former president Nicolas Sarkozy's 5-year sentence for criminal conspiracy](https://www.cbc.ca/news/world/nicolas-sarkozy-jail-sentence-upheld-9.7441554?cmp=rss)
-- New York Times (Lean Left): [Former President of France Loses Appeal in Graft Case](https://www.nytimes.com/2026/11/30/world/europe/sarkozy-paris-conviction-libya.html)
+- Breitbart (Right): [Ethan Wayne Defends Father John Wayne’s Legacy Ahead of Orange County Airport Vote](https://www.breitbart.com/clips/2026/11/30/ethan-wayne-defends-father-john-waynes-legacy-ahead-of-orange-county-airport-vote/)
+- The Independent (Lean Left): [John Wayne’s name will be stripped from airport over Playboy magazine comments despite MAGA outrage](https://www.independent.co.uk/news/world/americas/john-wayne-airport-name-change-playboy-magazine-comments-b3094982.html)
+- CBC News (Lean Left): [Orange County drops John Wayne from airport name](https://www.cbc.ca/news/entertainment/john-wayne-airport-name-controversy-9.7443384?cmp=rss)
+- Washington Examiner (Lean Right): [Orange County officials vote to remove John Wayne’s name from California airport](https://www.washingtonexaminer.com/travel/4819530/orange-county-john-wayne-name-california-airport-interview-calling-native-americans-selfish/)
+- Breitbart (Right): [Orange County Board of Supervisors Vote to Rename John Wayne Airport](https://www.breitbart.com/entertainment/2026/12/01/orange-county-board-of-supervisors-vote-to-rename-john-wayne-airport/)
 
-## 6. SpaceX rejects report Starlink was used by Iran against US forces
+## 13. Democrats Re-Elect Chuck Schumer as Senate Majority Leader
 
-**Tech** · US, Iran, Israel · 6 sources · Coverage: L 33% · C 17% · R 50%
+**Politics** · US · 4 sources · Coverage: L 50% · C 25% · R 25%
 
-- SpaceX has strongly rejected a Washington Post report claiming Iran used the company's Starlink satellite internet services in attacks against US forces, describing the article as "patently false" and "grossly inaccurate".
-- Elon Musk became enraged upon learning of two unauthorized uses of Starlink that his team concluded were related to Iran’s efforts against U.S. forces, the report said.
-- Rep. Jim Himes (D-Conn.) said Sunday that SpaceX CEO Elon Musk must answer for a report alleging Iran exploited Starlink.
+- Democrats voted on Tuesday to re-elect Sen. Chuck Schumer (D-NY) to serve as the Senate Majority Leader when the next Congress begins in January.
+- Democrats have elected Chuck Schumer of New York as Senate majority leader for the next Congress, rejecting a challenge from Maryland's Chris Van Hollen that was fuelled by calls for change after the party's massive wins in November's midterm elections.
+- Chuck Schumer, a 76-year-old New York Democrat, has led his party in the Senate for the past 10 years and prevailed in a secret-ballot vote involving 13 newly elected senators.
 
 **Headlines by outlet:**
 
-- HuffPost (Left): [Iran Used Starlink In Attacks On U.S. Forces, Washington Post Reports](https://www.huffpost.com/entry/iran-starlink-attacks-elon-musk_n_6b0b62bfe4b084fa2e1858f3)
-- Daily Mail (Lean Right): [Musk furious as Iran and Russia exploit Starlink to attack US and Ukrainian forces, fires at least two executives](https://www.dailymail.com/news/article-16329753/Musk-furious-Iran-Russia-exploit-Starlink.html?ns_mchannel=rss&ns_campaign=1490&ito=1490)
-- Breitbart (Right): ['It Never Happened:' Elon Musk's SpaceX and Pentagon Deny WaPo Report that Iran Used Starlink to Target Americans](https://www.breitbart.com/tech/2026/11/29/it-never-happened-elon-musks-spacex-and-pentagon-deny-wapo-report-that-iran-used-starlink-to-target-americans/)
-- Sky News (Lean Left): [SpaceX rejects report Starlink was used by Iran against US forces](https://news.sky.com/story/spacex-rejects-report-starlink-was-used-by-iran-against-us-forces-13618113)
-- The Hill (Center): [House Democrat: Musk must answer for reported Iranian Starlink exploitation](https://thehill.com/homenews/house/6248410-himes-demands-spacex-answers-iran/)
-- New York Post (Lean Right): [SpaceX denies ‘grossly inaccurate’ report claiming Iran used Starlink in attacks against US](https://nypost.com/2026/11/30/us-news/spacex-denies-report-claiming-iran-used-starlink-in-attacks-against-us/)
+- Breitbart (Right): [Poll: Alexandria Ocasio-Cortez Leads Chuck Schumer by 26 Points in Hypothetical 2028 Senate Primary](https://www.breitbart.com/politics/2026/11/30/poll-alexandria-ocasio-cortez-leads-chuck-schumer-hypothetical-2028-senate-primary/)
+- Breitbart (Right): [Democrats Re-Elect Chuck Schumer as Senate Majority Leader](https://www.breitbart.com/politics/2026/12/01/democrats-re-elect-chuck-schumer-as-senate-majority-leader/)
+- Deutsche Welle (Center): [Schumer wins another term as Senate Democratic leader](https://www.dw.com/en/schumer-wins-another-term-as-senate-democratic-leader/a-80109870?maca=en-rss-en-top-1022-rdf)
+- CBC News (Lean Left): [Chuck Schumer will be Senate majority leader again, after fending off Democratic challenger](https://www.cbc.ca/news/world/senate-democrats-vote-schumer-van-hollen-9.7442920?cmp=rss)
+- The Independent (Lean Left): [Lame-duck Trump butters up new Senate Majority Leader-elect Chuck Schumer: ‘He deserves it’](https://www.independent.co.uk/news/world/americas/us-politics/donald-trump-chuck-schumer-senate-leader-election-b3094862.html)
 
-## 7. 🔍 Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks
+## 14. 🔍 North Korean Leader Kim Jong Un to Visit China
 
-**Conflict** · Syria, Lebanon, France · 4 sources · Coverage: L 75% · C 25% · R 0%
+**Politics** · China, North Korea, US · 4 sources · Coverage: L 75% · C 25% · R 0%
 
 **Blindspot for the Right:** covered mostly by left-leaning outlets.
 
-- Bassam al-Hassan, a former Syrian general wanted for crimes against humanity and involved in the kidnapping of missing American journalist Austin Tice, has been arrested in Lebanon.
-- Lebanon says it has arrested former Syrian military commander Bassam al-Hassan following a French judicial request.
-- The general, Bassam al-Hassan, fled Syria after the regime of Bashar al-Assad collapsed, and he has also been tied to the 2012 disappearance of an American journalist.
-
-**Headlines by outlet:**
-
-- Al Jazeera (Lean Left): [Lebanon detains Syrian general wanted over 2013 Ghouta chemical attacks](https://www.aljazeera.com/news/2026/11/30/lebanon-detains-syrian-general-wanted-over-2013-ghouta-chemical-attacks?traffic_source=rss)
-- Al Jazeera (Lean Left): [Lebanon detains Syrian general wanted over 2013 Ghouta chemical attacks](https://www.aljazeera.com/video/newsfeed/2026/11/30/lebanon-detains-syrian-general-wanted-over-2013-ghouta-chemical-attacks-2?traffic_source=rss)
-- New York Times (Lean Left): [Lebanon Arrests Former Syrian General Accused of Chemical Weapons Attacks](https://www.nytimes.com/2026/11/30/world/middleeast/bassam-al-hassan-arrested-syria-lebanon.html)
-- BBC News (Center): [Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks](https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss)
-- NPR (Lean Left): [Former Syrian general wanted for crimes against humanity arrested in Lebanon](https://www.npr.org/2026/11/30/nx-s1-6058220/syria-general-hassan-arrest-austin-tice)
-
-## 8. Trump says Israel should form government before new strikes on Iran: Axios
-
-**Politics** · Israel, Iran, US · 4 sources · Coverage: L 25% · C 25% · R 50%
-
-- Donald Trump has told Benjamin Netanyahu to stand down, warning that Israel should not launch new strikes on Iran until it has a stable government.
-- President Trump said he doesn’t think Israel should launch new strikes against Iran until it has a stable government with a clear mandate, in an interview with Axios on Sunday evening.
-- President Donald Trump urged Israel to hold off on military strikes against Iran until leaders form a government after inconclusive parliamentary elections.
-
-**Headlines by outlet:**
-
-- New York Post (Lean Right): [Trump warns Israel not to attack Iran until it decides who will be prime minister](https://nypost.com/2026/11/30/us-news/trump-warns-israel-not-to-attack-iran-until-it-decides-who-will-be-prime-minister/)
-- The Hill (Center): [Trump says Israel should form government before new strikes on Iran: Axios](https://thehill.com/policy/international/6248353-trump-warns-netanyahu-iran-strikes/)
-- The Independent (Lean Left): [Trump turns on struggling Netanyahu by urging Israel not to strike Iran until they have a government](https://www.independent.co.uk/news/world/middle-east/trump-netanyahu-iran-israel-government-b3093998.html)
-- Daily Mail (Lean Right): [Trump breaks with Netanyahu in explosive phone call over Iran strikes as lame-duck Israeli leader's demand for giving up power is revealed](https://www.dailymail.com/news/article-16332827/trump-netanyahu-israel-iran-strikes.html?ns_mchannel=rss&ns_campaign=1490&ito=1490)
-
-## 9. 🔍 Will Kim Jong Un's visit to China set up Trump meeting?
-
-**Politics** · China, North Korea, US · 4 sources · Coverage: L 50% · C 50% · R 0%
-
-**Blindspot for the Right:** covered mostly by left-leaning outlets.
-
-- North Korean leader Kim Jong Un will visit China at the invitation of President Xi Jinping, both countries announced Monday, a trip expected to focus on further expanding their cooperation.
-- It is the second time North Korea's Kim Jong Un will have visited China in recent months, but this would mark his first ever state visit.
+- North Korean leader Kim Jong Un has met President Xi Jinping in China on his first state visit to the country.
+- The North Korean leader’s strategic value for both China and Russia has increased as Mr. Kim’s goal has remained unchanged: to be accepted as a nuclear power.
 - The North Korean leader, who has rejected offers to meet with President Trump, has accepted the Chinese leader Xi Jinping’s invitation for a state visit “soon.”
 
 **Headlines by outlet:**
 
-- New York Times (Lean Left): [North Korean Leader Kim Jong Un to Visit China](https://www.nytimes.com/2026/11/29/world/asia/kim-jong-un-north-korea-china-visit.html)
-- NPR (Lean Left): [China's Xi Jinping to host North Korea's Kim Jong Un in state visit](https://www.npr.org/2026/11/30/g-s1-156162/china-north-korea-state-visit)
 - BBC News (Center): [Will Kim Jong Un's visit to China set up Trump meeting?](https://www.bbc.co.uk/news/videos/cqy0eywzln33o?at_medium=RSS&at_campaign=rss)
-- BBC News (Center): [Kim Jong Un to visit China, says state media](https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss)
-- Deutsche Welle (Center): [Kim Jong Un to make first state visit to China's Xi Jinping in bid to strengthen ties](https://www.dw.com/en/kim-jong-un-to-make-first-state-visit-to-china-s-xi-jinping-in-bid-to-strengthen-ties/a-80095243?maca=en-rss-en-top-1022-rdf)
-- New York Times (Lean Left): [Why Is Kim Jong-un Going to China, and What’s in It for Xi?](https://www.nytimes.com/2026/11/30/world/asia/north-korea-kim-jong-un-china-summit.html)
+- New York Times (Lean Left): [North Korean Leader Kim Jong Un to Visit China](https://www.nytimes.com/2026/11/29/world/asia/kim-jong-un-north-korea-china-visit.html)
+- Sky News (Lean Left): [Kim Jong Un meets Xi Jinping in Beijing on first state visit to China](https://news.sky.com/story/kim-jong-un-arrives-in-china-for-first-state-visit-13618596)
+- NPR (Lean Left): [Xi gives North Korea's Kim lavish welcome in Beijing, pledges closer ties](https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit)
+- New York Times (Lean Left): [North Korean Leaders Usually Travel Abroad by Train — and in Style](https://www.nytimes.com/2026/11/30/world/asia/kim-jong-un-train-north-korea-china.html)
+- BBC News (Center): [China's Xi vows 'firm support' to Kim on first day of North Korean leader's state visit](https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss)
+- New York Times (Lean Left): [What Did North Korea’s Kim Jong-un Get in Beijing?](https://www.nytimes.com/2026/12/01/world/asia/kim-jong-un-beijing-status-xi-nuclear.html)
+- New York Times (Lean Left): [Xi Signals Closer Ties With Kim Amid North Korea’s Tilt Toward Russia](https://www.nytimes.com/2026/11/30/world/asia/north-korea-kim-jong-un-china-summit.html)
 
-## 10. 🔍 India news: Parliament to debate introducing a quota for female members
+## 15. 🔍 Trump given a rug with his face on it by Azerbaijan's president
 
-**Politics** · India · 4 sources · Coverage: L 50% · C 50% · R 0%
+**Politics** · US · 3 sources · Coverage: L 67% · C 33% · R 0%
 
 **Blindspot for the Right:** covered mostly by left-leaning outlets.
 
-- The government has tabled a revised bill to increase the number of seats in parliament and redraw India's electoral map.
-- The opposition has accused the Modi government of using a proposed women's quota as a pretext to redraw the electoral map of India.
+- President Trump is praising a "magnificent" rug given to him by the president of Azerbaijan — but he said he has no plans to walk on the "masterpiece" that features his smiling face.
+- Donald Trump praised a portrait rug gifted by Azerbaijan, calling it a ‘magnificent masterpiece’.
+- ‘This is the cringiest collapse of a nation I’ve ever seen,’ one social media user joked after seeing the Trump rug.
+
+**Headlines by outlet:**
+
+- The Hill (Center): [Trump given a rug with his face on it by Azerbaijan's president](https://thehill.com/blogs/in-the-know/6251734-trump-rug-azerbaijan-president/)
+- The Independent (Lean Left): [Trump gets gifted a rug with his face on it. And the Internet walks all over him](https://www.independent.co.uk/news/world/americas/us-politics/trump-face-rug-gift-azerbaijan-b3094952.html)
+- Al Jazeera (Lean Left): [Trump praises Azerbaijani rug featuring his face](https://www.aljazeera.com/video/newsfeed/2026/12/2/2-12-clip-trump-praises-portrait-rug-from-azerbaijan?traffic_source=rss)
+
+## 16. Italian court fines Netflix over Michelangelo's David statue penis joke
+
+**Crime & Justice** · Italy · 4 sources · Coverage: L 25% · C 25% · R 50%
+
+- Netflix Italy, along with Eagle Pictures and Panorama Films, has been ordered to pay the equivalent of $650,000 Cdn in damages to Italy's Culture Ministry for being disrespectful to Michelangelo's David statue and the size of his manhood in the film 6 Underground.
+- Ryan Reynolds made a quip about the private part in the 2019 film 6 Underground, referring to the 'really small' manhood belonging to the statue of David as he drives past it in a high speed chase.
+- A Netflix spokesperson said in a statement that the company disagreed with the appeals court’s decision and would seek a further appeal.
+
+**Headlines by outlet:**
+
+- Daily Mail (Lean Right): [Italian court fines Netflix a huge amount for mocking Michelangelo's David's not huge, er, physique](https://www.dailymail.com/news/article-16334483/Italian-court-fines-Netflix-Michelangelos-Davids.html?ns_mchannel=rss&ns_campaign=1490&ito=1490)
+- CBC News (Lean Left): [Netflix ordered to pay Italy over penis joke about Michelangelo's statue of David](https://www.cbc.ca/news/entertainment/netflix-david-statue-joke-9.7443426?cmp=rss)
+- Deutsche Welle (Center): [Italian court fines Netflix over Michelangelo's David statue penis joke](https://www.dw.com/en/italian-court-fines-netflix-over-michelangelo-s-david-statue-penis-joke/a-80111825?maca=en-rss-en-top-1022-rdf)
+- New York Post (Lean Right): [Netflix fined over $450K by Italian court for movie’s joke about famed statue’s penis](https://nypost.com/2026/12/01/world-news/netflix-fined-456k-by-italian-court-for-michelangelos-david-joke/)
+
+## 17. 🔍 Why is ex-Philippines president Rodrigo Duterte on trial at the ICC?
+
+**Crime & Justice** · Philippines · 5 sources · Coverage: L 80% · C 20% · R 0%
+
+**Blindspot for the Right:** covered mostly by left-leaning outlets.
+
+- Rodrigo Duterte, the former president of the Philippines, is on trial at an international court for his brutal crackdown on drugs.
+- Former Philippines president Rodrigo Duterte pleaded not guilty at The Hague, in what is the most high-profile trial the International Criminal Court has seen.
+- Former Philippines President Rodrigo Duterte is facing a trial at the International Criminal Court (ICC) over his deadly anti-drug crackdowns during his time as leader.
+
+**Headlines by outlet:**
+
+- NPR (Lean Left): [Can Duterte's 'drug war' trial restore faith in international justice?](https://www.npr.org/2026/11/30/nx-s1-6051040/duterte-drug-war-trial-international-justice)
+- Sky News (Lean Left): [Ex-Philippines president pleads not guilty to crimes against humanity](https://news.sky.com/story/former-philippines-president-pleads-not-guilty-to-crimes-against-humanity-13618300)
+- HuffPost (Left): [Ex-Philippines President Duterte Pleads Not Guilty To Crimes Against Humanity At ICC](https://www.huffpost.com/entry/duterte-pleads-not-guilty-icc-trial_n_6b0d5191e4b0944088255e8b)
+- BBC News (Center): [Why is ex-Philippines president Rodrigo Duterte on trial at the ICC?](https://www.bbc.co.uk/news/videos/c6wy45jpp0gxo?at_medium=RSS&at_campaign=rss)
+- New York Times (Lean Left): [Former President Duterte of Philippines Pleads Not Guilty at ICC Trial: What to Know](https://www.nytimes.com/2026/11/29/world/asia/rodrigo-duterte-drug-war-icc-trial.html)
+
+## 18. Trump cheers Pedro Sánchez's loss in Spain national election
+
+**Politics** · Spain, US · 5 sources · Coverage: L 40% · C 20% · R 40%
+
+- Spain's Prime Minister Pedro Sánchez has resigned as leader of the Spanish Socialist Workers' Party (PSOE) after being trounced in Sunday's historic snap election.
+- Vox, a far-right party, made large gains in the general election, helping to defeat Prime Minister Pedro Sánchez, who resigned as leader of the left-wing Socialist Party.
+- Voters in Spain ousted socialist Prime Minister Pedro Sánchez as conservatives gained a parliamentary majority.
+
+**Headlines by outlet:**
+
+- HuffPost (Left): [Spanish Prime Minister Sánchez Resigns As Leader Of The Socialist Party After Election Loss](https://www.huffpost.com/entry/spain-sanchez-end-of-an-era_n_6b0d6e6ce4b09440882571b6)
+- The Hill (Center): [Trump cheers Pedro Sánchez's loss in Spain national election](https://thehill.com/policy/international/6247975-donald-trump-pedro-sanchez-spanish-prime-minister-election-loss/)
+- Fox News (Right): [WHAT DO YOU THINK? Spain ousts socialist PM in key election](https://www.foxnews.com/world/what-do-you-think-spain-ousts-socialist-pm-key-election)
+- New York Times (Lean Left): [Spain’s Far Right Weighs Joining Coalition, and Sánchez Quits as Socialist Chief](https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijoo.html)
+- Breitbart (Right): [Pedro Sanchez Resigns as Spanish Socialist Party Leader After Election Loss](https://www.breitbart.com/europe/2026/12/01/pedro-sanchez-resigns-as-spanish-socialist-party-leader-after-election-loss/)
+
+## 19. Ford to end car production in Germany after more than 100 years
+
+**Business** · Germany, China · 3 sources · Coverage: L 0% · C 67% · R 33%
+
+- Ford will cease car production in Germany in mid-2028 with the loss of around 2,300 jobs -- citing high costs, competition from Chinese rivals and European regulation.
+- The carmaker plans to stop making cars at its factory in Cologne, because it cannot see a way to make the site profitable.
+- About 2,300 jobs in the German city of Cologne would be impacted by the decision.
+
+**Headlines by outlet:**
+
+- BBC News (Center): [Ford to end car production in Germany after more than 100 years](https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&at_campaign=rss)
+- New York Post (Lean Right): [Ford to stop making cars in Germany after nearly 100 years: ‘Most expensive place in the world’](https://nypost.com/2026/12/01/business/ford-halts-car-production-in-germany-after-nearly-a-century/)
+- Deutsche Welle (Center): [Germany: Ford to end Cologne vehicle production](https://www.dw.com/en/germany-ford-to-end-cologne-vehicle-production/a-80104444?maca=en-rss-en-top-1022-rdf)
+
+## 20. Modi government's bills to expand parliament clear first hurdle
+
+**Politics** · India · 2 sources · Coverage: L 50% · C 50% · R 0%
+
 - India’s Parliament will consider expanding the lower house from 543 to 850 seats and guarantee one-third of them to women.
+- The bill, the biggest overhaul in half a century, would enlarge the lower house of the legislature and allocate one-third of seats to women.
+- The bills have been passed in the parliament's lower House and will go to the upper House for approval.
 
 **Headlines by outlet:**
 
 - New York Times (Lean Left): [Modi’s Plan to Supersize India’s Parliament Heads to a Vote](https://www.nytimes.com/2026/11/29/world/asia/india-parliament-session-seats-bill-modi.html)
-- Deutsche Welle (Center): [India news: Parliament to debate introducing a quota for female members](https://www.dw.com/en/india-news-parliament-to-debate-introducing-a-quota-for-female-members/live-80094419?maca=en-rss-en-top-1022-rdf)
-- BBC News (Center): [Modi revives bill to dramatically redraw India's political map](https://www.bbc.co.uk/news/articles/c3y0xk5488v9o?at_medium=RSS&at_campaign=rss)
-- Al Jazeera (Lean Left): [Modi gov’t advances bid to expand India’s parliament, set quota for women](https://www.aljazeera.com/news/2026/11/30/modi-government-advances-bid-to-expand-parliament-set-quota-for-women?traffic_source=rss)
+- BBC News (Center): [Modi government's bills to expand parliament clear first hurdle](https://www.bbc.co.uk/news/articles/cmd91k1k1x98o?at_medium=RSS&at_campaign=rss)
+- New York Times (Lean Left): [Plan to Transform India’s Parliament Passes Its First Test](https://www.nytimes.com/2026/12/01/world/asia/modi-india-parliament-womens-quota-delimitation.html)
 
-## 11. 🔍 Russian tourist killed in South Africa hippo attack
+## 21. Iran war live: Saudi Arabia, Qatar sign defence pact for joint coordination
 
-**Conflict** · Russia, South Africa · 3 sources · Coverage: L 0% · C 33% · R 67%
+**Conflict** · Saudi Arabia, Qatar, Iran · 2 sources · Coverage: L 50% · C 0% · R 50%
+
+- Saudi Arabia and Qatar sign a defence pact to strengthen "joint coordination" amid heightened regional tensions.
+- Pact will contribute to the Qatari-Saudi 'defence partnership and enhanced joint coordination', minister says.
+- Pakistan's troop deployment to Saudi Arabia tests the Makkah Joint Defense Agreement, raising questions over Turkey's role and intervention in Yemen.
+
+**Headlines by outlet:**
+
+- Fox News (Right): [Iran-backed attacks on Saudi Arabia take new turn as nuclear-armed nation sends troops](https://www.foxnews.com/world/iran-backed-attacks-saudi-arabia-nuclear-armed-nation-sends-troops)
+- Al Jazeera (Lean Left): [Iran war live: Saudi Arabia, Qatar sign defence pact for joint coordination](https://www.aljazeera.com/news/liveblog/2026/12/2/iran-war-live-saudi-arabia-qatar-sign-defence-pact-for-joint-coordination?traffic_source=rss)
+- Al Jazeera (Lean Left): [Saudi Arabia, Qatar sign defence cooperation agreement](https://www.aljazeera.com/news/2026/12/2/saudi-arabia-qatar-sign-defence-cooperation-agreement?traffic_source=rss)
+
+## 22. How India-Pakistan rivalry now extends to streaming services
+
+**World** · India, Pakistan · 2 sources · Coverage: L 50% · C 50% · R 0%
+
+- As India and Pakistan try and restrict access to each other's streaming content, audiences continue to seek out cross-border stories, exposing the limits of a cultural crackdown.
+- The Pakistani drama about love and intergenerational trauma is coming out on Dec. 4, but not in India.
+- Pakistan asked Netflix for a retaliatory ban on Indian content.
+
+**Headlines by outlet:**
+
+- Deutsche Welle (Center): [How India-Pakistan rivalry now extends to streaming services](https://www.dw.com/en/how-india-pakistan-rivalry-now-extends-to-streaming-services/a-80107562?maca=en-rss-en-top-1022-rdf)
+- New York Times (Lean Left): [A Netflix Romance Is Caught in the Rivalry Between India and Pakistan](https://www.nytimes.com/2026/12/01/world/asia/netflix-pakistan-india.html)
+
+## 23. 🔍 Rep. Ayanna Pressley hospitalized after suffering ‘debilitating head pain’ at Capitol
+
+**World** · US · 2 sources · Coverage: L 0% · C 0% · R 100%
 
 **Blindspot for the Left:** covered mostly by right-leaning outlets.
 
-- "Hippos are highly territorial and are responsible for more human fatalities in Africa than most other large wild animals," according to the wildlife park.
-- Ksenia Osintseva, 41, suffered horrific injuries and died at the scene in popular tourist resort St Lucia.
-- The woman's husband witnessed the attack but he was unharmed, an official tells the BBC.
+- Rep. Ayanna Pressley (D-MA) was hospitalized on Tuesday after suffering severe head pain while votes were underway at the U.S. Capitol.
+- Rep. Ayanna Pressley (D-MA) was rushed to the hospital on Tuesday evening after experiencing a medical emergency at the Capitol.
+- According to her office, Pressley began suffering from “debilitating head pain that required medical attention during the evening vote series.
 
 **Headlines by outlet:**
 
-- BBC News (Center): [Russian tourist killed in South Africa hippo attack](https://www.bbc.co.uk/news/articles/c6qj5wedydrzo?at_medium=RSS&at_campaign=rss)
-- New York Post (Lean Right): [Russian doctor mauled to death by hippo protecting its calf in South Africa](https://nypost.com/2026/11/30/world-news/russian-doctor-killed-in-hippo-attack-in-south-africa-after-provoking-mother/)
-- Daily Mail (Lean Right): [Female tourist, 41, is killed by mother hippo after trying to stroke its calf while walking to her safari lodge with surgeon husband in South Africa](https://www.dailymail.com/news/article-16332311/Female-tourist-42-killed-mother-hippo-South-Africa.html?ns_mchannel=rss&ns_campaign=1490&ito=1490)
+- Breitbart (Right): [Rep. Ayanna Pressley Hospitalized After Suffering Severe Head Pain](https://www.breitbart.com/politics/2026/12/01/ayanna-pressley-hospitalized-severe-head-pain/)
+- Washington Examiner (Lean Right): [Rep. Ayanna Pressley hospitalized after suffering ‘debilitating head pain’ at Capitol](https://www.washingtonexaminer.com/news/house/4819759/ayanna-pressley-hospitalized-head-pain-capitol/)
 
-## 12. Los Angeles residents receive evacuation warnings ahead of US winter storm
+## 24. Trump eyeing Red Cross headquarters right next to the White House for latest legacy project
 
-**Climate & Environment** · US · 3 sources · Coverage: L 67% · C 0% · R 33%
+**Politics** · US · 2 sources · Coverage: L 50% · C 0% · R 50%
 
-- The city of Los Angeles, California, has been placed under severe flood warnings due to the approaching storms, with burn areas facing possible evacuations.
-- California is set to receive another beating after being repeatedly battered by giant waves.
-- Authorities warn residents to take precautions as heavy rain brings potentially dangerous flash flooding to region.
-
-**Headlines by outlet:**
-
-- Breitbart (Right): [Los Angeles Under Severe Flood Warnings, Burn Areas Face Possible Evacuations from Storms](https://www.breitbart.com/weather/2026/11/29/los-angeles-severe-flood-warnings-burn-areas-face-possible-evacuations-storms/)
-- The Independent (Lean Left): [Los Angeles residents brace for evacuations and flooding after earthquake chaos](https://www.independent.co.uk/news/world/americas/los-angeles-flood-warning-storm-weather-earthquake-b3094064.html)
-- Al Jazeera (Lean Left): [Los Angeles residents receive evacuation warnings ahead of US winter storm](https://www.aljazeera.com/news/2026/11/30/los-angeles-residents-receive-evacuation-warnings-ahead-of-us-winter-storm?traffic_source=rss)
-
-## 13. Mexico rocked by 6.8-magnitude earthquake — days after California tremors
-
-**Climate & Environment** · Mexico, US · 3 sources · Coverage: L 33% · C 0% · R 67%
-
-- Southern Mexico was hit by a massive earthquake early Monday, the incident close behind two earthquakes in the United States.
-- The large earthquake struck just as Mexico’s president was about to start a news conference.
-- The quake rocked the country's southern Chiapas state -- and reached all the way to Guatemala and Mexico City.
+- The General Services Administration (GSA) confirmed it received an unsolicited offer from President Donald Trump's presidential library foundation to buy the federally owned American Red Cross complex near the White House, according to a report published Tuesday.
+- Plans for a skyscraper-sized presidential library in Florida are already underway.
+- Is the project moving to DC instead?
 
 **Headlines by outlet:**
 
-- New York Post (Lean Right): [Mexico rocked by 6.8-magnitude earthquake — days after California tremors](https://nypost.com/2026/11/30/world-news/mexico-rocked-by-6-8-magnitude-earthquake/)
-- Breitbart (Right): [VIDEO: 6.8 Magnitude Earthquake Hits Southern Mexico with Tremors Reaching Guatemala](https://www.breitbart.com/science/2026/11/30/video-6-8-magnitude-earthquake-hits-southern-mexico-with-tremors-reaching-guatemala/)
-- The Independent (Lean Left): [Powerful 6.8 earthquake strikes Mexico after big quakes in California and Alaska](https://www.independent.co.uk/news/world/americas/mexico-earthquake-magnitude-california-aftershocks-b3093948.html)
+- The Independent (Lean Left): [Trump eyeing Red Cross headquarters right next to the White House for latest legacy project](https://www.independent.co.uk/news/world/americas/us-politics/trump-library-red-cross-headquarters-b3095004.html)
+- Breitbart (Right): [GSA Confirms Trump Library Foundation Offer to Buy Red Cross Complex](https://www.breitbart.com/politics/2026/12/01/gsa-confirms-trump-library-foundation-offer-red-cross-complex/)
 
-## 14. 🔍 Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks
+## 25. Lebanon: Hezbollah protesters block roads over weapons case
 
-**Conflict** · Saudi Arabia, Yemen, Pakistan · 3 sources · Coverage: L 100% · C 0% · R 0%
+**Conflict** · Lebanon · 2 sources · Coverage: L 50% · C 50% · R 0%
+
+- A Lebanese soldier was killed amid protests against the government’s decision to prosecute 13 people.
+- Hezbollah supporters are angry at the government's decision to refer a weapons seizure case to a special court.
+- A Lebanese soldier died after he was struck by a car amid the protests in Beirut.
+
+**Headlines by outlet:**
+
+- Deutsche Welle (Center): [Lebanon: Hezbollah protesters block roads over weapons case](https://www.dw.com/en/lebanon-hezbollah-protesters-block-roads-over-weapons-case/a-80112514?maca=en-rss-en-top-1022-rdf)
+- Al Jazeera (Lean Left): [Lebanese soldier killed during Hezbollah protests](https://www.aljazeera.com/video/newsfeed/2026/12/2/lebanese-soldier-killed-during-hezbollah-protests?traffic_source=rss)
+
+## 26. Car bombings rock Mexican towns in latest violence during brutal cartel turf war
+
+**Conflict** · Mexico · 2 sources · Coverage: L 50% · C 0% · R 50%
+
+- Two car bombs exploded in Zacatecas, Mexico, injuring one person on Tuesday amid an escalating turf war between rival drug cartels.
+- Authorities have yet to establish whether the explosions are connected as experts report a rise in bomb attacks.
+
+**Headlines by outlet:**
+
+- New York Post (Lean Right): [Car bombings rock Mexican towns in latest violence during brutal cartel turf war](https://nypost.com/2026/12/01/world-news/car-bombings-rock-mexican-towns-in-latest-surge-of-cartel-violence/)
+- Al Jazeera (Lean Left): [Two explosions rock Mexico’s Zacatecas state amid cartel turf war](https://www.aljazeera.com/news/2026/12/2/two-explosions-rock-mexicos-zacatecas-state-amid-cartel-turf-war?traffic_source=rss)
+
+## 27. UN tells BBC it's ending support for third country migrants deported from US to Cameroon
+
+**Migration** · US · 2 sources · Coverage: L 50% · C 50% · R 0%
+
+- The International Organization for Migration says the move comes after Cameroon refused to improve the conditions of migrants deported there.
+- IOM says Cameroon's government has failed to meet 'basic rights and conditions' for people deported by the US.
+
+**Headlines by outlet:**
+
+- BBC News (Center): [UN tells BBC it's ending support for third country migrants deported from US to Cameroon](https://www.bbc.co.uk/news/articles/crgqxz05zz1jo?at_medium=RSS&at_campaign=rss)
+- Al Jazeera (Lean Left): [UN migration agency ends support for US deportees sent to Cameroon](https://www.aljazeera.com/news/2026/12/2/un-migration-agency-ends-support-for-us-deportees-sent-to-cameroon?traffic_source=rss)
+
+## 28. Mass trial of more than 560 alleged gang members begins in El Salvador
+
+**Crime & Justice** · 2 sources · Coverage: L 50% · C 50% · R 0%
+
+- El Salvador held a mass trial for 564 suspected members of one of Central America’s most powerful gangs.
+- Many of the defendants have been held for years in prison without charge and without evidence being presented against them.
+
+**Headlines by outlet:**
+
+- BBC News (Center): [Mass trial of more than 560 alleged gang members begins in El Salvador](https://www.bbc.co.uk/news/articles/cmn50lx161g2o?at_medium=RSS&at_campaign=rss)
+- Al Jazeera (Lean Left): [Mass trial of El Salvador ‘gang members’](https://www.aljazeera.com/video/newsfeed/2026/12/2/mass-trial-of-el-salvador-gang?traffic_source=rss)
+
+## 29. UK: No threat after suspicious package found at US-run air base
+
+**Conflict** · US, UK · 2 sources · Coverage: L 0% · C 50% · R 50%
+
+- A suspicious package at RAF Molesworth tested positive for a chemical substance, officials said, and the U.S. and NATO intelligence hub remains on alert.
+- British emergency services responded to reports of a suspicious package at RAF Molesworth.
+- The base houses US and NATO intelligence teams and was the site of a separate police investigation in October.
+
+**Headlines by outlet:**
+
+- Deutsche Welle (Center): [UK: No threat after suspicious package found at US-run air base](https://www.dw.com/en/uk-no-threat-after-suspicious-package-found-at-us-run-air-base/a-80112064?maca=en-rss-en-top-1022-rdf)
+- Fox News (Right): [US, NATO intel base in UK on alert as suspicious package tests positive for chemicals](https://www.foxnews.com/world/us-nato-intel-base-uk-alert-suspicious-package-tests-positive-chemicals)
+
+## 30. 🔍 Canadian who stole a Las Vegas flamingo while 'obliterated drunk' can go home, judge says
+
+**Crime & Justice** · Canada · 2 sources · Coverage: L 100% · C 0% · R 0%
 
 **Blindspot for the Right:** covered mostly by left-leaning outlets.
 
-- Pakistan's military announced Sunday that it will send troops to help strengthen Saudi Arabia's defenses amid relentless attacks by Yemen's Iran-backed Houthi rebels.
-- Pakistan says its troops will defend Saudi territory, but questions remain over their role and mandate.
-- The kingdom has sought support from several allies in its intensifying renewed fight with the Yemeni militia, which Iran backs.
+- A Las Vegas judge did not sentence Canadian Mitchell Fairbarn to any additional jail time for snatching Peachy the flamingo from its habitat at the iconic Flamingo Las Vegas hotel in March, and ordered him to return to Canada.
+- ‘I never dreamt it would ever turn into something like this,’ Fairbarn said.
+- In sentencing him, she cited her belief that he never intended to hurt the bird.
 
 **Headlines by outlet:**
 
-- NPR (Lean Left): [Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks](https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks)
-- New York Times (Lean Left): [Pakistan Sends Troops to Saudi Arabia for Defense Amid War With Houthis](https://www.nytimes.com/2026/11/29/world/middleeast/pakistan-defending-saudi-arabia-houthis.html)
-- Al Jazeera (Lean Left): [Will Pakistan’s troops be drawn into Saudi Arabia’s conflict in Yemen?](https://www.aljazeera.com/news-analysis/2026/11/30/will-pakistans-troops-be-drawn-into-saudi-arabias-conflict-in-yemen?traffic_source=rss)
+- CBC News (Lean Left): [Canadian who stole a Las Vegas flamingo while 'obliterated drunk' can go home, judge says](https://www.cbc.ca/news/canada/canadian-las-vegas-flamingo-cruelty-sentence-9.7443538?cmp=rss)
+- The Independent (Lean Left): [Canadian man sentenced for stealing Peachy the flamingo from Las Vegas hotel](https://www.independent.co.uk/news/world/americas/crime/las-vegas-peachy-flamingo-mitchell-fairbarn-b3094993.html)
 
-## 15. 🔍 MEP Rima Hassan convicted of glorifying ‘terrorism’ in social media post
+## 31. 🔍 Germany battles new 'Gen-Z Mafia' linked to migrant backgrounds amid shootings, arson attacks
 
-**Tech** · France, Israel, Gaza · 2 sources · Coverage: L 100% · C 0% · R 0%
+**Migration** · Germany, Turkey · 2 sources · Coverage: L 0% · C 0% · R 100%
+
+**Blindspot for the Left:** covered mostly by right-leaning outlets.
+
+- Young criminals from mostly migrant backgrounds are driving a new spree of violence and extortion across Germany, according to authorities.
+- Germany's BKA says the "Generation-Z Mafia," Turkish-origin networks, flaunt weapons on social media while extorting protection money from businesses.
+
+**Headlines by outlet:**
+
+- Fox News (Right): [Germany battles new 'Gen-Z Mafia' linked to migrant backgrounds amid shootings, arson attacks](https://www.foxnews.com/world/germany-battles-new-gen-z-mafia-linked-migrant-backgrounds-amid-shootings-arson-attacks)
+- New York Post (Lean Right): [Germany battling new ‘Gen-Z Mafia’ linked to migrant backgrounds behind spree of violence](https://nypost.com/2026/12/01/world-news/germany-battles-new-gen-z-mafia-linked-to-migrant-backgrounds-amid-violence/)
+
+## 32. 🔍 Under US pressure, Israel approves multinational forces for Gaza
+
+**Politics** · Israel, Gaza, US · 4 sources · Coverage: L 50% · C 50% · R 0%
 
 **Blindspot for the Right:** covered mostly by left-leaning outlets.
 
-- French-Palestinian MEP Rima Hassan has received a six-month suspended sentence
-- Paris court hands down six-month suspended prison sentence over social media post on 1972 airport attack in Israel.
-- Rima Hassan, a far-left member of the European Parliament and a staunch advocate of Palestinian rights, posted a message that quoted a perpetrator of a 1972 massacre in Israel.
+- After months of delay, Israel’s government has agreed to allow international security forces into the Gaza Strip.
+- Israel is going ahead with an “initial pilot” of foreign peacekeepers in Gaza, the Middle Eastern country said Sunday.
+- President Trump’s aides have voiced increasing frustration over delays in his peace plan for Gaza, and have pressed Prime Minister Benjamin Netanyahu of Israel to move ahead with the truce.
 
 **Headlines by outlet:**
 
-- New York Times (Lean Left): [French Politician Convicted of Glorifying Terrorism in Social Media Post](https://www.nytimes.com/2026/11/30/world/europe/france-rima-hassan.html)
-- Al Jazeera (Lean Left): [MEP Rima Hassan convicted of glorifying ‘terrorism’ in social media post](https://www.aljazeera.com/video/newsfeed/2026/11/30/mep-rima-hassan-convicted-of-glorifying-terrorism-in-social-media-post?traffic_source=rss)
-- Al Jazeera (Lean Left): [French court finds MEP Rima Hassan guilty of glorifying ‘terrorism’](https://www.aljazeera.com/news/2026/11/30/french-court-finds-mep-rima-hassan-guilty-of-glorifying-terrorism?traffic_source=rss)
+- HuffPost (Left): [Israel Approves Limited International Stabilization Force Mission To Enter Gaza](https://www.huffpost.com/entry/israel-international-stabilization-force_n_6b0d3996e4b0944088254e6c)
+- The Hill (Center): [Israel greenlights 'initial pilot' of foreign peacekeepers in Gaza](https://thehill.com/policy/defense/6249506-trump-peace-plan-gaza-security/)
+- Christian Science Monitor (Center): [Under US pressure, Israel approves multinational forces for Gaza](https://www.csmonitor.com/World/Middle-East/2026/1130/gaza-isf-israel-peace-security-hamas?icid=rss)
+- New York Times (Lean Left): [Held Back on Gaza Deal, Trump Convenes Board of Peace](https://www.nytimes.com/2026/11/30/world/middleeast/gaza-board-of-peace-trump.html)
 
-## 16. Zelensky rejects US-mediated peace deal with Russia that 'makes Ukraine pay'
-
-**Conflict** · Ukraine, Russia, US · 2 sources · Coverage: L 50% · C 50% · R 0%
-
-- Ukrainian President Volodymyr Zelensky said he would reject a U.S.-mediated peace deal with Russia if it made his country pay amid growing pressure from American leaders to end the conflict.
-- Ukraine's President Volodymyr Zelenskyy says he's ready for compromise, but Russia's Vladimir Putin is not.
-- “We are ready for such steps to stay and stop where we stay.
-
-**Headlines by outlet:**
-
-- The Hill (Center): [Zelensky rejects US-mediated peace deal with Russia that 'makes Ukraine pay'](https://thehill.com/policy/international/6246517-ukraine-russia-diplomacy-talks/)
-- Al Jazeera (Lean Left): [Ukraine says it is ready to compromise, but Russia’s Putin is not](https://www.aljazeera.com/video/talk-to-al-jazeera/2026/11/30/ukraine-says-it-is-ready-to-compromise-but-russias-putin-is-not?traffic_source=rss)
-
-## 17. US military aircraft destroys IRGC sea drone attempting to lay mines in Strait of Hormuz
+## 33. US military aircraft destroys Revolutionary Guard sea drone attempting to lay mines in Strait of Hormuz
 
 **Conflict** · US, Iran · 2 sources · Coverage: L 0% · C 50% · R 50%
 
-- A U.S. military aircraft destroyed an Islamic Revolutionary Guard Corps (IRGC) sea drone that attempted to lay sea mines in the Strait of Hormuz, the U.S. Central Command (Centcom), which oversees U.S. forces in the Middle East, announced late Sunday.
+- A U.S. military aircraft destroyed a Revolutionary Guard sea drone that attempted to lay sea mines in the Strait of Hormuz, the U.S. Central Command (Centcom), which oversees U.S. forces in the Middle East, announced late Sunday.
 - CENTCOM announced a U.S. precision strike destroyed an Iranian unmanned vessel in the Strait of Hormuz before any sea mines were laid, keeping routes clear.
-- U.S. forces spotted the surface vessel and the unidentified aircraft fired a precision munition before...
+- Iran claimed three oil tankers attempting to leave the Strait of Hormuz on Tuesday struck mines off the northern coast of Oman, Iranian state media reported.
 
 **Headlines by outlet:**
 
 - Fox News (Right): [US forces destroy Iranian sea drone attempting to lay mines in Strait of Hormuz, military says](https://www.foxnews.com/world/us-forces-destroy-iranian-sea-drone-attempting-lay-mines-strait-hormuz-military-says)
-- The Hill (Center): [US military aircraft destroys IRGC sea drone attempting to lay mines in Strait of Hormuz](https://thehill.com/policy/defense/6249082-us-military-drone-mines-strait-of-hormuz-iran-war/)
+- The Hill (Center): [US military aircraft destroys Revolutionary Guard sea drone attempting to lay mines in Strait of Hormuz](https://thehill.com/policy/defense/6249082-us-military-drone-mines-strait-of-hormuz-iran-war/)
+- The Hill (Center): [3 tankers hit mines near Strait of Hormuz, Iran says](https://thehill.com/policy/defense/6251729-strait-of-hormuz-mines-hit-3-tankers-iran-war/)
 
-## 18. Three questions facing Nvidia's Jensen Huang as he appears before Congress
+## 34. French mother sentenced to 16 years for role as IS propagandist
 
-**Politics** · US, China · 2 sources · Coverage: L 50% · C 50% · R 0%
+**Crime & Justice** · France, Syria · 2 sources · Coverage: L 50% · C 50% · R 0%
 
-- Lawmakers set to probe reinstated tech giant CEO's affair with alleged Chinese spy later this week.
-- The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.
-
-**Headlines by outlet:**
-
-- BBC News (Center): [Three questions facing Nvidia's Jensen Huang as he appears before Congress](https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss)
-- Al Jazeera (Lean Left): [Nvidia touts new export control as Huang readies for US Congress hearings](https://www.aljazeera.com/news/2026/11/30/nvidia-touts-new-export-control-as-huang-readies-for-us-congress-hearings?traffic_source=rss)
-
-## 19. Erdogan's jailed rival gets degree from Belgium to run for president
-
-**Politics** · Turkey · 2 sources · Coverage: L 50% · C 50% · R 0%
-
-- Istanbul mayor Ekrem Imamoglu has obtained a university degree from Belgium while in prison, a move that could help him challenge Recep Tayyip Erdogan in the presidential race.
-- The Turkish government annulled the diploma of a former Istanbul mayor, barring him from challenging President Recep Tayyip Erdogan.
+- Émilie König admitted joining the armed group in Syria and her role in radicalising others at a trial in Paris.
+- Émilie König, who left France to join the Islamic State more than a decade ago, was found guilty of conspiring to prepare acts of terrorism.
 
 **Headlines by outlet:**
 
-- Deutsche Welle (Center): [Erdogan's jailed rival gets degree from Belgium to run for president](https://www.dw.com/en/erdogan-s-jailed-rival-gets-degree-from-belgium-to-run-for-president/a-80097505?maca=en-rss-en-top-1022-rdf)
-- New York Times (Lean Left): [Stripped of His Degree, a Presidential Hopeful Earns Another — From Prison](https://www.nytimes.com/2026/11/30/world/europe/turkey-erdogan-ekrem-imamoglu.html)
+- BBC News (Center): [French mother sentenced to 16 years for role as IS propagandist](https://www.bbc.co.uk/news/articles/cj04wgw4z6zno?at_medium=RSS&at_campaign=rss)
+- New York Times (Lean Left): [French ISIS Propagandist Sentenced to 16 Years in Prison](https://www.nytimes.com/2026/12/01/world/europe/france-emilie-konig-isis.html)
 
-## 20. Illegal migrants admit burglary at Prince William and Kate Middleton’s home: ‘I’m very sorry’
+## 35. 🔍 Families torn apart as Estonia closes its border with Russia
 
-**Migration** · UK · 2 sources · Coverage: L 50% · C 0% · R 50%
-
-- Two illegal migrants pleaded guilty Monday to stealing cufflinks and a clock from Prince William and Kate Middleton’s home on the royals’ Sandringham Estate.
-- Two men pleaded guilty on Monday and apologized for breaking into the country residence of Prince William and Princess Catherine and stealing six pairs of cufflinks and a clock.
-- Albanian nationals Mirgen Doku, 34, and Arilen Ndoci, 32, copped to burglary over last Monday’s raid at Anmer Hall in eastern England, which triggered a huge security operation.
-
-**Headlines by outlet:**
-
-- New York Post (Lean Right): [Illegal migrants admit burglary at Prince William and Kate Middleton’s home: ‘I’m very sorry’](https://nypost.com/2026/11/30/world-news/illegal-migrants-plead-guilty-to-stealing-cufflinks-and-clock-in-raid-at-prince-william-and-kate-middletons-home/)
-- CBC News (Lean Left): [Men who broke into country home of Prince William, Princess Catherine plead guilty, apologize in court](https://www.cbc.ca/news/world/burglars-william-kate-guilty-plea-9.7441728?cmp=rss)
-
-## 21. 🔍 Congo Ebola death toll exceeds 6K as health workers endure attacks
-
-**Health** · DR Congo · 2 sources · Coverage: L 0% · C 0% · R 100%
-
-**Blindspot for the Left:** covered mostly by right-leaning outlets.
-
-- More than 6,000 people have now died in the runaway Ebola outbreak consuming the Democratic Republic of the Congo (DR Congo) as health workers endure attacks from warring rebel factions and hundreds of millions of dollars in U.N. aid is missing.
-- Over 6,000 people have died in Congo's latest Ebola outbreak as attacks on health workers disrupt efforts to treat the rare Bundibugyo virus.
-
-**Headlines by outlet:**
-
-- Breitbart (Right): [Ebola Deaths in Congo’s Runaway Outbreak Soar to 6,000+ as Health Workers Attacked](https://www.breitbart.com/europe/2026/11/30/ebola-deaths-in-congos-runaway-outbreak-soar-to-6000-as-health-workers-attacked/)
-- New York Post (Lean Right): [Congo Ebola death toll exceeds 6K as health workers endure attacks](https://nypost.com/2026/11/30/world-news/congo-ebola-death-toll-exceeds-6k-as-health-workers-endure-attacks/)
-
-## 22. Caribbean island turns to Bitcoin tycoon to help save its economy in divisive move
-
-**Business** · 2 sources · Coverage: L 50% · C 0% · R 50%
-
-- Leaders on the Caribbean island of Nevis are mulling the deal that would award a private developer nearly 12 per cent of the country’s territory.
-
-**Headlines by outlet:**
-
-- New York Post (Lean Right): [Caribbean island turns to Bitcoin tycoon to help save its economy in divisive move](https://nypost.com/2026/11/30/world-news/tiny-caribbean-island-turns-to-bitcoin-tycoon-to-help-save-its-economy/)
-- The Independent (Lean Left): [Tiny Caribbean island considers $1B deal with Belgian Bitcoin tycoon](https://www.independent.co.uk/news/world/americas/nevis-island-caribbean-bitcoin-destiny-b3094018.html)
-
-## 23. 🔍 Estonia’s prime minister gives grim update after announcing Russian border closure
-
-**Politics** · Russia · 2 sources · Coverage: L 100% · C 0% · R 0%
+**Migration** · Russia, Ukraine, EU · 2 sources · Coverage: L 100% · C 0% · R 0%
 
 **Blindspot for the Right:** covered mostly by left-leaning outlets.
 
-- Estonia will close its land border crossings with Russia on 1 December.
-- Estonia says move deemed crucial for national security after an alleged Moscow-led sabotage attempt.
+- Estonia has officially closed its three main land border crossings with Russia over Russian intelligence agencies exploiting border crossings as part of wide-ranging sabotage operations directed at Ukraine's allies.
+- Estonia has closed all road crossings with its eastern neighbour, sealing a key route between the EU and Russia.
+- As the pedestrian gates close at the border city Narva, Annabel Grossman reports on the families ripped apart, the latest casualties of war.
 
 **Headlines by outlet:**
 
-- The Independent (Lean Left): [Estonia’s prime minister gives grim update after announcing Russian border closure](https://www.independent.co.uk/news/world/europe/estonia-russia-border-closure-how-long-b3093927.html)
-- Al Jazeera (Lean Left): [Estonia prepares to close Russian border crossings, deepening rift](https://www.aljazeera.com/news/2026/11/30/estonia-prepares-to-close-russian-border-crossings-deepening-rift?traffic_source=rss)
+- The Independent (Lean Left): [Families torn apart as Estonia closes its border with Russia](https://www.independent.co.uk/news/world/europe/estonia-russia-border-closed-families-separated-b3094653.html)
+- CBC News (Lean Left): [IN PHOTOS | Estonia-Russia border crossing closures](https://www.cbc.ca/news/world/estonia-russia-border-crossings-photo-scroller-9.7443082?cmp=rss)
 
-## 24. Ukraine curbing of news reports on Russian strikes criticised by press freedom group
+## 36. 'Slopaganda' is named the Oxford Word of the Year, reflecting AI disinformation fears and awareness
 
-**Conflict** · Ukraine, Russia · 2 sources · Coverage: L 50% · C 50% · R 0%
+**Tech** · 2 sources · Coverage: L 50% · C 50% · R 0%
 
-- Kyiv will bar journalists from reporting details of Russian strikes against critical infrastructure.
-- Banning reports about the impact of attacks on critical infrastructure was unlikely to be effective, critics say.
-
-**Headlines by outlet:**
-
-- New York Times (Lean Left): [New Restrictions on War Coverage Stir Press Freedom Concerns in Ukraine](https://www.nytimes.com/2026/11/29/world/europe/ukraine-press-freedom.html)
-- BBC News (Center): [Ukraine curbing of news reports on Russian strikes criticised by press freedom group](https://www.bbc.co.uk/news/articles/cmdx1rn4yypro?at_medium=RSS&at_campaign=rss)
-
-## 25. Democratic Colorado governor praises Trump initiative: ‘He put his name on what is a very good idea’
-
-**Politics** · US · 2 sources · Coverage: L 50% · C 0% · R 50%
-
-- Jared Polis admitted that President Trump’s child savings account is actually a ‘very good idea’.
-- Colorado Democratic Gov. Jared Polis admitted he signed his kids up for President Donald Trump’s new savings program and urged his liberal supporters to overcome their hatred of America’s chief executive and sign their kids up as well.
+- Slopaganda, Oxford University Press's word of the year, is defined as "low-quality propaganda produced using generative artificial intelligence and widely distributed online, especially via social media.".
+- Oxford University Press said the award didn't just reflect concerns about slopaganda, but also growing public awareness of it.
+- "Slopaganda," in its modern usage, marries the ideas of AI "slop" content and propaganda.
 
 **Headlines by outlet:**
 
-- Breitbart (Right): [Democratic Governor Urges Parents to Overcome Hatred and Open Trump Accounts for Kids](https://www.breitbart.com/economy/2026/11/29/34259747democratic-governor-urges-parents-to-overcome-hatred-and-open-trump-accounts-for-kids/)
-- The Independent (Lean Left): [Democratic Colorado governor praises Trump initiative: ‘He put his name on what is a very good idea’](https://www.independent.co.uk/news/world/americas/us-politics/jared-polis-trump-accounts-b3093497.html)
+- CBC News (Lean Left): [Slopaganda is Oxford's 2026 word of the year](https://www.cbc.ca/news/entertainment/what-is-oxford-word-of-the-year-slopaganda-9.7443214?cmp=rss)
+- Deutsche Welle (Center): ['Slopaganda' is named the Oxford Word of the Year, reflecting AI disinformation fears and awareness](https://www.dw.com/en/slopaganda-is-named-the-oxford-word-of-the-year-reflecting-ai-disinformation-fears-and-awareness/a-80106529?maca=en-rss-en-top-1022-rdf)
 
-## 26. 🔍 Russia warns Italy could be used for ‘terrorist attack’ in NATO threat
+## 37. 🔍 Madman who murdered Amanda Knox’s roommate Meredith Kercher arrested for naked attack on cops
 
-**Conflict** · Russia, Italy, Ukraine · 2 sources · Coverage: L 0% · C 0% · R 100%
+**Crime & Justice** · Italy, UK · 2 sources · Coverage: L 0% · C 0% · R 100%
 
 **Blindspot for the Left:** covered mostly by right-leaning outlets.
 
-- The Russian Embassy in Italy warns Ukraine could use Italian territory for attacks after Zelenskyy confirmed Mediterranean strikes on Russian vessels.
-- Moscow warned Saturday that Ukraine could use Italian territory to launch attacks against Russia after Kyiv struck Russian ships in the Mediterranean, forcing a Russian military convoy to reverse course and prompting a makeshift blockade at the Libyan port of Benghazi.
+- The only person still convicted of murdering Amanda Knox’s roommate Meredith Kercher is in trouble yet again after allegedly stripping naked in an Italian street and then attacking three cops.
+- The man convicted in the 2007 murder of British student Meredith Kercher has been arrested in Rome after he allegedly stripped naked in the street and attacked three police officers.
 
 **Headlines by outlet:**
 
-- Fox News (Right): [Russia warns of Ukrainian strike from NATO soil as military convoy reverses, Libya blockades port](https://www.foxnews.com/world/russia-warns-ukrainian-strike-nato-soil-convoy-reverses-libya-blockades-port)
-- New York Post (Lean Right): [Russia warns Italy could be used for ‘terrorist attack’ in NATO threat](https://nypost.com/2026/11/30/world-news/russia-warns-italy-could-be-used-for-terrorist-attack-in-nato-threat/)
+- Daily Mail (Lean Right): [Meredith Kercher's killer Rudy Guede is arrested 'after stripping naked in the street and attacking three cops'](https://www.dailymail.com/news/article-16335707/Meredith-Kercher-killer-rudy-guede-arrested-strip-naked-attacking-cops.html?ns_mchannel=rss&ns_campaign=1490&ito=1490)
+- New York Post (Lean Right): [Madman who murdered Amanda Knox’s roommate Meredith Kercher arrested for naked attack on cops](https://nypost.com/2026/12/01/world-news/rudy-guede-who-murdered-amanda-knoxs-roommate-meredith-kercher-arrested-for-naked-attack-on-cops/)
 
-## 27. CNN data guru joins the chorus roasting Trump over his Fox News ‘SI’ meltdown
+## 38. The Indiana Trucker Documenting Life as a Wife Under the Taliban
+
+**World** · Afghanistan · 1 source · Coverage: L 100% · C 0% · R 0%
+
+- Alexandrah Sundouqah went to Afghanistan for love, and she uses her TikTok feed to show “good things” in a troubled country.
+
+**Source:** [New York Times](https://www.nytimes.com/2026/12/02/world/asia/alex-sunny-afghanistan-tiktok.html) (Lean Left)
+
+## 39. OpenAI models beat UK’s toughest-ever cybersecurity test
+
+**Tech** · UK · 1 source · Coverage: L 100% · C 0% · R 0%
+
+- AI Security Institute says GPT-6.2 Astra and GPT-6 Astra can defeat best-practice cybersecurity measures.
+
+**Source:** [Al Jazeera](https://www.aljazeera.com/economy/2026/12/2/openai-models-beat-uks-toughest-ever-cybersecurity-test?traffic_source=rss) (Lean Left)
+
+## 40. As German Far Right Nears Power, Spy Chiefs Move to Shield National Secrets
+
+**World** · Germany · 1 source · Coverage: L 100% · C 0% · R 0%
+
+- With the far right close to ruling a German state for the first time since 1945, officials are making it harder for its leaders to obstruct investigations into extremism.
+
+**Source:** [New York Times](https://www.nytimes.com/2026/12/02/world/europe/germany-afd-spy-secrets.html) (Lean Left)
+
+## 41. 🔍 Former President of France Loses Appeal in Graft Case
+
+**Politics** · France, Libya · 2 sources · Coverage: L 100% · C 0% · R 0%
+
+**Blindspot for the Right:** covered mostly by left-leaning outlets.
+
+- Former French president Nicolas Sarkozy has lost an appeal over his criminal conspiracy conviction.
+- Lawyers for Nicolas Sarkozy, who was found guilty of conspiring to seek campaign funding from the Libyan government of Col. Muammar el-Qaddafi, said he would lodge a further appeal.
+
+**Headlines by outlet:**
+
+- Sky News (Lean Left): [France's ex-president Sarkozy loses appeal over jail term for Libya conspiracy](https://news.sky.com/story/frances-ex-president-nicolas-sarkozy-loses-appeal-over-jail-term-for-libya-conspiracy-13618421)
+- New York Times (Lean Left): [Former President of France Loses Appeal in Graft Case](https://www.nytimes.com/2026/11/30/world/europe/sarkozy-paris-conviction-libya.html)
+
+## 42. Papua New Guinea rejects Bougainville’s bid for independence
+
+**Politics** · 1 source · Coverage: L 100% · C 0% · R 0%
+
+- Lawmakers vote against ratifying a referendum in which residents of Bougainville overwhelmingly chose independence.
+
+**Source:** [Al Jazeera](https://www.aljazeera.com/news/2026/12/2/papua-new-guinea-rejects-bougainvilles-bid-for-independence?traffic_source=rss) (Lean Left)
+
+## 43. 🔍 Former Syrian general wanted for crimes against humanity arrested in Lebanon
+
+**Crime & Justice** · Syria, Lebanon, US · 2 sources · Coverage: L 100% · C 0% · R 0%
+
+**Blindspot for the Right:** covered mostly by left-leaning outlets.
+
+- Bassam al-Hassan, a former Syrian general wanted for crimes against humanity and involved in the kidnapping of missing American journalist Austin Tice, has been arrested in Lebanon.
+- The general, Bassam al-Hassan, fled Syria after the regime of Bashar al-Assad collapsed, and he has also been tied to the 2012 disappearance of an American journalist.
+
+**Headlines by outlet:**
+
+- NPR (Lean Left): [Former Syrian general wanted for crimes against humanity arrested in Lebanon](https://www.npr.org/2026/11/30/nx-s1-6058220/syria-general-hassan-arrest-austin-tice)
+- New York Times (Lean Left): [Lebanon Arrests Former Syrian General Accused of Chemical Weapons Attacks](https://www.nytimes.com/2026/11/30/world/middleeast/bassam-al-hassan-arrested-syria-lebanon.html)
+
+## 44. Iran threatens Gulf oil exports as Trump says he’s not looking for a deal
+
+**Business** · Iran, US · 1 source · Coverage: L 100% · C 0% · R 0%
+
+- Iran's parliament speaker warns of retaliation unless the US lifts its blockade of Iranian ports.
+
+**Source:** [Al Jazeera](https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal?traffic_source=rss) (Lean Left)
+
+## 45. US House passes bill to force further Epstein file releases
+
+**World** · US · 1 source · Coverage: L 100% · C 0% · R 0%
+
+- The bill would allow state attorneys general and victims to sue the federal government for the release of more records.
+
+**Source:** [Al Jazeera](https://www.aljazeera.com/news/2026/12/2/us-house-passes-bill-to-force-further-epstein-file-releases?traffic_source=rss) (Lean Left)
+
+## 46. Pacific Islands communities struggle to cope as El Nino deepens drought
+
+**Climate & Environment** · 1 source · Coverage: L 100% · C 0% · R 0%
+
+- Rainwater tanks are running low and crops are failing in Fiji, Tonga, Vanuatu, and Papua New Guinea, and the worst may be yet to come.
+
+**Source:** [The Independent](https://www.independent.co.uk/news/world/australasia/pacific-islands-drought-el-nino-fiji-papua-new-guinea-b3095090.html) (Lean Left)
+
+## 47. Mitt Romney's Son on Democrat Senate Push: 'Josh Is Not Running'
+
+**Politics** · US · 1 source · Coverage: L 0% · C 0% · R 100%
+
+- Josh Romney's communications director said the son of former Sen. Mitt Romney is a registered Republican and is not running for the U.S. Senate, after Democrats floated him as a 2028 challenger to Sen. Mike Lee (R-UT).
+
+**Source:** [Breitbart](https://www.breitbart.com/politics/2026/12/01/mitt-romneys-son-on-democrat-senate-push-josh-is-not-running/) (Right)
+
+## 48. Review: Even With a Blazing Rosamund Pike, ‘Inter Alia’ Misfires
+
+**World** · UK · 1 source · Coverage: L 100% · C 0% · R 0%
+
+- In this loud but inert London transfer, the actress plays a judge who, outside her courtroom, must contend with accusations against her son.
+
+**Source:** [New York Times](https://www.nytimes.com/2026/12/01/theater/inter-alia-review-rosamund-pike.html) (Lean Left)
+
+## 49. Paraguay arrests former first lady in Ueno bank collapse inquiry
+
+**Business** · 1 source · Coverage: L 100% · C 0% · R 0%
+
+- Former Paraguayan first lady Leticia Ocampos has been arrested on suspicion of money laundering and illicit enrichment.
+
+**Source:** [Al Jazeera](https://www.aljazeera.com/video/newsfeed/2026/12/2/paraguay-arrests-former-first-lady-in-ueno-bank-collapse-inquiry?traffic_source=rss) (Lean Left)
+
+## 50. France strike puts wages and students’ futures in the spotlight
+
+**Conflict** · France · 1 source · Coverage: L 100% · C 0% · R 0%
+
+- Workers and students have taken to the streets of Paris to demand higher wages and better funding for schools.
+
+**Source:** [Al Jazeera](https://www.aljazeera.com/video/newsfeed/2026/12/2/aje-onl-nf_2-12-sv-workers-students-nationwide-strike-021226?traffic_source=rss) (Lean Left)
+
+## 51. Trump’s mystery backside bulge steals the show during Azerbaijani President Ilham Aliyev’s White House visit
 
 **Politics** · US · 1 source · Coverage: L 100% · C 0% · R 0%
 
-- Throughout 2026, Trump has repeatedly corrected journalists who say “AI” during interviews, an effort that CNN’s Harry Enten dismissed.
-- CNN’s Harry Enten ran through the list of household Democratic 2028 hopefuls and looked at how they were polling.
+- Trump had praised Azerbaijani President Ilham Aliyev during his visit Tuesday, calling him ‘one of the most respected leaders of the world’.
 
-**Headlines by outlet:**
+**Source:** [The Independent](https://www.independent.co.uk/news/world/americas/us-politics/trump-bulge-azerbaijan-ilham-aliyev-visit-b3095029.html) (Lean Left)
 
-- The Independent (Lean Left): [Trump’s favorite CNN data guru has just one word to describe the 2028 Democratic field](https://www.independent.co.uk/news/world/americas/us-politics/harry-enten-cnn-2028-democratic-nominee-b3094016.html)
-- The Independent (Lean Left): [CNN data guru joins the chorus roasting Trump over his Fox News ‘SI’ meltdown](https://www.independent.co.uk/news/world/americas/us-politics/trump-super-intelligence-harry-enten-b3094093.html)
+## 52. Lutnick will testify after Tim Scott’s subpoena threat, White House says
 
-## 28. 🔍 Russia and Ukraine trade massive drone barrages, killing 4 as US peace talks continue
+**Politics** · US · 1 source · Coverage: L 0% · C 0% · R 100%
 
-**Conflict** · Ukraine, Russia, US · 2 sources · Coverage: L 0% · C 0% · R 100%
+- Commerce Secretary Howard Lutnick has agreed to testify on the national security situation involving Nvidia before Congress at a later date, according to the White House.
+- Lutnick initially agreed to testify in front of the Senate Banking, Housing, and Urban Affairs Committee on Dec. 10 until a few Republican members on the committee said he
 
-**Blindspot for the Left:** covered mostly by right-leaning outlets.
+**Source:** [Washington Examiner](https://www.washingtonexaminer.com/news/senate/4819723/lutnick-testify-tim-scott-subpoena-threat-letter-compel-him-to-do-so/) (Lean Right)
 
-- Russian attacks killed at least three people and wounded more than a dozen across Ukraine, authorities said Sunday, while Russia said it had shot down more than 1,000 Ukrainian drones for the second night in a row.
-- Russia says its air defenses downed over 1,000 Ukrainian drones for a second straight night as deadly strikes hit Zaporizhzhia, Odesa and Kharkiv.
-
-**Headlines by outlet:**
-
-- Breitbart (Right): [Russian Attacks Kill at Least Three in Ukraine as Moscow Downs 2,000 Drones in Two Days](https://www.breitbart.com/europe/2026/11/29/russian-attacks-kill-at-least-three-in-ukraine-as-moscow-downs-2000-drones-in-two-days/)
-- Fox News (Right): [Russia and Ukraine trade massive drone barrages, killing 4 as US peace talks continue](https://www.foxnews.com/world/russia-ukraine-trade-massive-drone-barrages-killing-4-us-peace-talks-continue)
-
-## 29. VIDEO: 49ers' Kyle Juszczyk Reveals the Vile Comments About His Wife that Sparked Post-Game Brawl
-
-**World** · 1 source · Coverage: L 0% · C 0% · R 100%
-
-- A Bay Area reporter has posted video of the fight in which Kyle Juszczyk says a Seahawks player threatened to "f*ck" his wife.
-- The Seahawks and 49ers are archrivals who delivered yet another hard-fought performance on Sunday, but the fighting wasn't over when the game ended.
-
-**Headlines by outlet:**
-
-- Breitbart (Right): [VIDEO: 49ers' Kyle Juszczyk Reveals the Vile Comments About His Wife that Sparked Post-Game Brawl](https://www.breitbart.com/sports/2026/11/29/video-49ers-kyle-juszczyk-reveals-the-vile-comments-about-his-wife-that-sparked-post-game-brawl/)
-- Breitbart (Right): [Audio Captures Fight Exchange Between Kyle Juszczyk and Nick Emmanwori Amid Wife Controversy](https://www.breitbart.com/sports/2026/11/30/audio-captures-fight-exchange-between-kyle-juszczyk-and-nick-emmanwori-amid-wife-controversy/)
-
-## 30. The Latest: White House downplays Jensen Huang security risk as he heads to Capitol Hill
-
-**Politics** · US, China · 1 source · Coverage: L 100% · C 0% · R 0%
-
-- President Donald Trump’s top economic adviser is downplaying the risk that potential security lapses at the chipmaking giant Nvidia have led to the most advanced U.S. computing chips getting into the wrong hands
-
-**Headlines by outlet:**
-
-- The Independent (Lean Left): [White House admits ‘a few’ top AI chips may have reached ‘bad hands’ as Nvidia CEO prepares to testify](https://www.independent.co.uk/news/world/americas/us-politics/nvidia-jensen-huang-trump-china-b3093762.html)
-- The Independent (Lean Left): [The Latest: White House downplays Jensen Huang security risk as he heads to Capitol Hill](https://www.independent.co.uk/news/world/americas/donald-trump-nvidia-white-house-patty-murray-democrats-b3094054.html)
-
-## 31. CIA misled investigators about JFK assassin Lee Harvey Oswald, House oversight report says
-
-**World** · 1 source · Coverage: L 0% · C 0% · R 100%
-
-- The CIA misled investigators about its knowledge of former President John F. Kennedy’s assassin Lee Harvey Oswald, according to a new report released by the House oversight committee on Monday.
-- The Task Force on the Declassification of Federal Secrets, led by Rep. Anna Paulina Luna (R-FL), published the 73-page report after conducting a nearly 20-month
-
-**Source:** [Washington Examiner](https://www.washingtonexaminer.com/news/house/4817864/cia-misled-investigators-jfk-assassin-lee-harvey-oswald-house-oversight/) (Lean Right)
-
-## 32. Customer sues Longhorn Steakhouse and says she found larvae in her food
-
-**World** · 1 source · Coverage: L 100% · C 0% · R 0%
-
-- Darden Restaurants disputed the claim that the food contained maggots, stating a photo showed moth larvae that ‘can occasionally be present in fresh broccoli’.
-
-**Source:** [The Independent](https://www.independent.co.uk/news/world/americas/longhorn-steakhouse-customer-larvae-food-b3094149.html) (Lean Left)
-
-## 33. Another Step Toward a Changed Europe?
-
-**World** · Spain · 1 source · Coverage: L 100% · C 0% · R 0%
-
-- A strong showing by the far right in Spain this weekend could be the first in a wave of elections that ultimately remakes the E.U.
-
-**Source:** [New York Times](https://www.nytimes.com/2026/11/30/world/spain-election-europe-right.html) (Lean Left)
-
-## 34. Amid Israel-Hezbollah Conflict, How Life Goes On in Lebanon
-
-**Conflict** · Lebanon, Israel · 1 source · Coverage: L 100% · C 0% · R 0%
-
-- The country’s people are known for enduring through hardship and turmoil, but many are exhausted by the suffering and dread of daily life after another year of conflict.
-
-**Source:** [New York Times](https://www.nytimes.com/2026/11/30/world/middleeast/beyond-resilience-beirut-lebanon.html) (Lean Left)
-
-## 35. Video shows ICE drag man out of grocery store as crowd clings to his legs in California
-
-**World** · 1 source · Coverage: L 100% · C 0% · R 0%
-
-- A bystander captured the chaotic scene in a video that has circulated widely online.
-
-**Source:** [The Independent](https://www.independent.co.uk/news/world/americas/lamont-ice-arrest-california-grocery-store-b3094176.html) (Lean Left)
-
-## 36. Elon Musk proclaimed he wasn’t MAGA. So he spent Thanksgiving with Trump at Mar-a-Lago
-
-**Politics** · US · 1 source · Coverage: L 100% · C 0% · R 0%
-
-- The tech billionaire was photographed with President Trump and his daughter Tiffany at a lavish Palm Beach celebration.
-
-**Source:** [The Independent](https://www.independent.co.uk/news/world/americas/us-politics/elon-musk-maga-trump-thanksgiving-b3094168.html) (Lean Left)
-
-## 37. Salvadoran forces deploy armed robot dogs alongside troops to combat gangs in Haiti
-
-**Tech** · Haiti · 1 source · Coverage: L 0% · C 0% · R 100%
-
-- Nayib Bukele shared footage of a robot dog firing shots during a nighttime raid in Port-au-Prince, demanding gangs hand over the technicians.
-
-**Source:** [Fox News](https://www.foxnews.com/world/salvadoran-forces-deploy-armed-robot-dogs-alongside-troops-combat-gangs-haiti) (Right)
-
-## 38. Israel and Morocco’s armies sign plan to strengthen military forces
-
-**Conflict** · Israel · 1 source · Coverage: L 0% · C 0% · R 100%
-
-- The Israel Defense Forces and Royal Moroccan Army signed a joint action plan for 2027 to boost military cooperation and operational capabilities.
-
-**Source:** [New York Post](https://nypost.com/2026/11/30/world-news/israel-and-moroccos-armies-sign-joint-plan-to-strengthen-military-forces/) (Lean Right)
-
-## 39. Global conflicts could spill over into one big World War 3 under Trump’s watch, experts warn
-
-**Politics** · US · 1 source · Coverage: L 100% · C 0% · R 0%
-
-- Overlapping global conflicts could push the world closer to the brink despite Trump’s promises to end them.
-
-**Source:** [The Independent](https://www.independent.co.uk/news/world/americas/us-politics/trump-world-war-3-russia-iran-b3094156.html) (Lean Left)
-
-## 40. US forces reportedly repel suspected Iranian drone incursion at British air base
-
-**Conflict** · US, UK, Iran · 2 sources · Coverage: L 50% · C 0% · R 50%
-
-- The Financial Times, citing people familiar with the matter, said the U.S. deployed counter-drone technology to repel the unmanned aerial systems but that the drones were not retrieved by British or American personnel.
-- Six drones were spotted over RAF Lakenheath and repelled by U.S. counter-drone technology, with Iran suspected of involvement, per Financial Times report.
-
-**Headlines by outlet:**
-
-- Fox News (Right): [US forces reportedly repel suspected Iranian drone incursion at British air base](https://www.foxnews.com/world/us-forces-repel-suspected-iranian-drone-incursion-british-air-base)
-- HuffPost (Left): [U.S. Military Repelled Drones At U.K. Airbase This Month, FT Reports](https://www.huffpost.com/entry/us-military-repelled-drones-uk-airbase-report_n_6b0c7937e4b0944088251a25)
-
-## 41. Recent elections show China’s economic statecraft is not all-powerful
-
-**Politics** · China, Serbia · 1 source · Coverage: L 0% · C 0% · R 100%
-
-- Authoritarian populists have been tripping up at the ballot box — and with them, China’s subversive attempts to buy economic influence.
-- In October, Serbia’s strongman leader and two-term president Aleksandar Vucic lost his hold on power after a student-led opposition movement won the country’s parliamentary elections.
-- Six months earlier, his authoritarian ally Viktor Orban was
-
-**Source:** [Washington Examiner](https://www.washingtonexaminer.com/op-eds/4815404/china-economic-statecraft-limits-serbia-hungary/) (Lean Right)
-
-## 42. Daily on Energy, presented by PAGE: BAAJA in the House
-
-**World** · 1 source · Coverage: L 0% · C 0% · R 100%
-
-- WHAT’S HAPPENING TODAY: Good afternoon and happy Monday, Daily on Energy readers!
-- If you weren’t tuning into the National Dog Show last Thursday, a black-and-tan coonhound named Rocker won Best in Show, the first time the breed has ever won the competition. 🐕🏆 You can
-- We hope you had a restful Thanksgiving holiday last week.
-
-**Source:** [Washington Examiner](https://www.washingtonexaminer.com/daily-on-energy/4817936/daily-on-energy-presented-baaja-in-the-house/) (Lean Right)
-
-## 43. Germany, Italy caution Ukraine on widening war after Libya, Baltic strikes
-
-**Conflict** · Ukraine, Germany, Italy · 1 source · Coverage: L 100% · C 0% · R 0%
-
-- European states reiterate support for Kyiv but say they fear broader escalation of conflict with Russia.
-
-**Source:** [Al Jazeera](https://www.aljazeera.com/news/2026/11/30/germany-italy-caution-ukraine-on-widening-war-after-libya-baltic-strikes?traffic_source=rss) (Lean Left)
-
-## 44. Blinken returns to WestExec, consulting firm he co-founded
-
-**World** · 1 source · Coverage: L 0% · C 100% · R 0%
-
-- Former Secretary of State Antony Blinken is returning to WestExec Advisors, which he co-founded in 2017, the firm announced Monday.
-- Blinken is returning as a partner, and will advise CEOs, boards and senior leaders on a “wide range of strategic issues at the intersection of global business, geopolitics, public policy and government,” WestExec said in...
-
-**Source:** [The Hill](https://thehill.com/business/6249259-antony-blinken-westexec-return/) (Center)
-
-## 45. Three sisters who killed their sexually abusive father learn they will NOT face murder charges and are allowed to see each other for the first time in eight years
-
-**Conflict** · Russia · 1 source · Coverage: L 0% · C 0% · R 100%
-
-- In a landmark decision, investigators concluded that the three sisters, then teenagers, had acted in self-defence when they killed their father in Russia in 2018.
-
-**Source:** [Daily Mail](https://www.dailymail.com/news/article-16332845/Three-sisters-killed-sexually-abusive-father-learn-NOT-face-murder-charges-allowed-time-eight-years.html?ns_mchannel=rss&ns_campaign=1490&ito=1490) (Lean Right)
-
-## 46. Stephanie Bice to miss lame-duck votes this week due to surgeries over Thanksgiving recess
-
-**World** · 1 source · Coverage: L 0% · C 0% · R 100%
-
-- Rep. Stephanie Bice (R-OK) will miss at least one week of votes in the Republican lame-duck session for medical reasons as she recovers from two surgeries.
-- “On Thanksgiving evening after experiencing significant pain, I went to the emergency room,” Bice said in a statement.
-- “After a series of tests, they determined I would need two
-
-**Source:** [Washington Examiner](https://www.washingtonexaminer.com/news/house/4817745/stephanie-bice-to-miss-lame-duck-votes-this-week-due-to-surgeries-over-thanksgiving-recess/) (Lean Right)
-
-## 47. Nvidia scandal is a ‘choose your own adventure’ with corruption questions: Tiana Lowe Doescher
-
-**World** · China, US · 1 source · Coverage: L 0% · C 0% · R 100%
-
-- “This is a choose-your-own-adventure scandal, right?
-- The scandal surrounding Nvidia CEO Jensen Huang and an alleged Chinese spy is quickly becoming more than a corporate controversy, with Washington Examiner economics columnist Tiana Lowe Doescher warning that the fallout has turned into a bipartisan corruption question.
-- Democrats are very keen to make this a populist ‘AI
-
-**Source:** [Washington Examiner](https://www.washingtonexaminer.com/policy/technology/4817833/nvidia-scandal-raises-corruption-questions-tiana-lowe-doescher/) (Lean Right)
-
-## 48. In Another Blow to Europe’s Left, Sweden Forms a Center-Right Government
+## 53. In Another Blow to Europe’s Left, Sweden Forms a Center-Right Government
 
 **Politics** · 1 source · Coverage: L 100% · C 0% · R 0%
 
@@ -641,101 +737,66 @@ Ranked by how widely each story was covered. Bias ratings: AllSides (outlet leve
 
 **Source:** [New York Times](https://www.nytimes.com/2026/11/30/world/europe/sweden-election-ulf-kristersson.html) (Lean Left)
 
-## 49. Congress should pass the permitting package
+## 54. A Japanese Journalist Who Loved Russia Is Now Being Held on Spy Charges
 
-**Politics** · US · 1 source · Coverage: L 0% · C 0% · R 100%
+**World** · Russia, Japan · 1 source · Coverage: L 100% · C 0% · R 0%
 
-- The Senate is hurtling toward a vote on the long-awaited Bipartisan American Affordability and Jobs Act, which would speed up the federal permitting process and shorten environmental reviews for major infrastructure projects.
-- At a time when the country is in desperate need of expanding its power plants, pipelines, and transmission lines, Congress should pass the
+- Colleagues describe Yuki Imai as a dedicated reporter with a deep affection for Russian culture and history.
+- He was detained in October, separating him from his wife and daughter.
 
-**Source:** [Washington Examiner](https://www.washingtonexaminer.com/restoring-america/faith-freedom-self-reliance/4817813/congress-permitting-reform-package/) (Lean Right)
+**Source:** [New York Times](https://www.nytimes.com/2026/12/01/world/asia/japan-journalist-detained-russia-yuki-imai.html) (Lean Left)
 
-## 50. Quebec Can Keep Its Ban on Religious Symbols, Canada’s Top Court Rules
+## 55. Christmas markets and holiday crowds could be terror targets across Europe, UK officials warn
 
-**Crime & Justice** · Canada · 1 source · Coverage: L 100% · C 0% · R 0%
+**Business** · UK, France, Germany · 1 source · Coverage: L 0% · C 0% · R 100%
 
-- In a landmark decision, the Supreme Court backed the province’s use of a constitutional override while leaving the door open to future legal scrutiny.
+- The U.K. Foreign Office added a terrorism warning to travel advice for France, Germany, Spain and more, urging visitors to stay alert at Christmas markets.
 
-**Source:** [New York Times](https://www.nytimes.com/2026/11/27/world/canada/canada-supreme-court-quebec-religion-bill-21.html) (Lean Left)
+**Source:** [Fox News](https://www.foxnews.com/world/christmas-markets-holiday-crowds-terror-targets-europe-uk-officials-warn) (Right)
 
-## 51. The Strange Story of How Britain’s Greatest Living Explorer Disappeared
+## 56. House Republican leadership’s plans to advance stock trading ban derailed by GOP rebellion
 
-**World** · UK · 1 source · Coverage: L 100% · C 0% · R 0%
+**Politics** · 1 source · Coverage: L 0% · C 0% · R 100%
 
-- Unable to reach Ranulph Fiennes, 82, for almost two years, some of his oldest friends decided to speak out.
+- A group of Republicans derailed House GOP leadership’s plans for a party-line vote to advance a proposed congressional stock trading ban.
+- Disagreements over what version of a stock trading ban should be passed on the floor spilled out on Tuesday, as a group of GOP holdouts threatened to lend their support for a Democratic effort
 
-**Source:** [New York Times](https://www.nytimes.com/2026/11/30/world/europe/ranulph-fiennes-explorer-missing-found-uk.html) (Lean Left)
+**Source:** [Washington Examiner](https://www.washingtonexaminer.com/news/house/4819665/house-republican-leadership-stock-trading-ban-gop-rebellion/) (Lean Right)
 
-## 52. Report: Democrat Rep. Ro Khanna Beats All Other Members of Congress in Stock Trading
+## 57. Who voted against the second Epstein files bill?
 
-**Politics** · US · 1 source · Coverage: L 0% · C 0% · R 100%
+**World** · 1 source · Coverage: L 0% · C 0% · R 100%
 
-- Rep. Ro Khanna (D-CA) has reportedly beat out other members of Congress when it came to stock trading.
+- Four House Republicans voted against the Epstein Files Transparency Act II on Tuesday as almost all members of the lower chamber on both sides of the aisle supported the measure.
+- The four “no” votes were entered by Reps.
+- Clay Higgins (R-LA), Tom McClintock (R-CA), John Rutherford (R-FL), and Pete Sessions (R-TX).
 
-**Source:** [Breitbart](https://www.breitbart.com/economy/2026/11/30/report-democrat-rep-ro-khanna-beats-all-other-members-of-congress-in-stock-trading/) (Right)
+**Source:** [Washington Examiner](https://www.washingtonexaminer.com/news/house/4819680/who-voted-against-second-epstein-files-bill/) (Lean Right)
 
-## 53. Nolte: Washington Post Celebrates Rape of Little Boys in Afghanistan
+## 58. WATCH -- Veteran Who Had Seven Brain Surgeries Overwhelmed by Secret Santa's Gifts: 'This Is So Kind'
 
-**World** · Afghanistan, US · 1 source · Coverage: L 0% · C 0% · R 100%
+**World** · 1 source · Coverage: L 0% · C 0% · R 100%
 
-- These poor kids in Afghanistan are not only being exploited and raped, but the Washington Post and this Malikyar person the Post adores are aiding and abetting this horrific crime by actively participating in the cover-up.
+- A grandmother in Ashton, Idaho, received several gifts from a Secret Santa who has been spreading joy this Christmas to people in need.
+- A veteran in Idaho received some special surprises for Christmas as a Secret Santa carries out his mission to bless people in his community.
 
-**Source:** [Breitbart](https://www.breitbart.com/the-media/2026/11/30/nolte-washington-post-celebrates-rape-of-little-boys-in-afghanistan/) (Right)
+**Headlines by outlet:**
 
-## 54. New Israeli government is opportunity for reset, Unrwa chief tells BBC
+- Breitbart (Right): [WATCH -- Secret Santa's Gifts Shock Grandmother Caring for Teen Grandsons on Fixed Income: 'Beyond Appreciated'](https://www.breitbart.com/local/2026/12/01/watch-secret-santas-gifts-shock-grandmother-caring-for-teen-grandsons-fixed-income-beyond-appreciated/)
+- Breitbart (Right): [WATCH -- Veteran Who Had Seven Brain Surgeries Overwhelmed by Secret Santa's Gifts: 'This Is So Kind'](https://www.breitbart.com/local/2026/12/01/watch-veteran-who-had-seven-brain-surgeries-overwhelmed-secret-santas-gifts-this-is-so-kind/)
 
-**Politics** · Israel, Gaza · 1 source · Coverage: L 0% · C 100% · R 0%
+## 59. WATCH: NFL Hall of Famer Warren Sapp Arrested, Accused of Battery on Law Enforcement Officer
 
-- Christian Saunders also says that a pilot project to allow a so-called International Stabilisation Force into Gaza could work if done properly.
+**Crime & Justice** · 1 source · Coverage: L 0% · C 0% · R 100%
 
-**Source:** [BBC News](https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo?at_medium=RSS&at_campaign=rss) (Center)
+- Former NFL great Warren Sapp was arrested on Tuesday on charges of trespassing, resisting arrest, and battery of a law enforcement officer.
 
-## 55. American chocolate maker, friend executed on Panama farm in possible murders-for-hire
+**Source:** [Breitbart](https://www.breitbart.com/crime/2026/12/01/watch-nfl-hall-of-famer-warren-sapp-arrested-accused-of-battery-on-law-enforcement-officer/) (Right)
 
-**World** · US · 1 source · Coverage: L 0% · C 0% · R 100%
+## 60. US population to shrink for first time in history due to Trump’s deportation policies
 
-- Evelyn Mary Bishop and Desiree Gilliam Wells were fatally shot in Panama in what authorities suspect was a targeted execution.
+**Migration** · US · 1 source · Coverage: L 100% · C 0% · R 0%
 
-**Source:** [New York Post](https://nypost.com/2026/11/30/world-news/american-chocolate-maker-friend-executed-on-panama-farm-in-possible-murders-for-hire/) (Lean Right)
+- Births are no longer enough to offset falling immigration, setting the nation up for its first population decline since record-keeping began in 1790.
 
-## 56. Bolivia deploys army nationwide amid strike over diesel price hike
-
-**Conflict** · 1 source · Coverage: L 100% · C 0% · R 0%
-
-- Bolivia's ⁠transport unions announce that the strike will be indefinite and ⁠nationwide.
-
-**Source:** [Al Jazeera](https://www.aljazeera.com/news/2026/11/30/bolivia-deploys-army-nationwide-amid-strike-over-diesel-price-hike?traffic_source=rss) (Lean Left)
-
-## 57. Chess: World championship challenger Sindarov wins back-to-back games, takes pole position versus Gukesh
-
-**Sports** · 1 source · Coverage: L 0% · C 100% · R 0%
-
-- Back-to-back wins against defending champ Gukesh Dommaraju could prove an insurmountable advantage.
-- Uzbekistan's Javokhir Sindarov has struck a pair of hammer blows on consecutive days in his bid to win chess' top title.
-
-**Source:** [Deutsche Welle](https://www.dw.com/en/chess-world-championship-challenger-sindarov-wins-back-to-back-games-takes-pole-position-versus-gukesh/a-80100989?maca=en-rss-en-top-1022-rdf) (Center)
-
-## 58. Murder charges dropped against Russian sisters who stabbed, bludgeoned dad to end sex abuse
-
-**Crime & Justice** · Russia · 1 source · Coverage: L 0% · C 0% · R 100%
-
-- Krestina, Angelina and Maria Khachaturyan were cleared -- and finally reunited -- thanks to a landmark ruling ending an eight-year ordeal that could have seen them serving 20 years in prison, according to RIA, a state media outlet.
-
-**Source:** [New York Post](https://nypost.com/2026/11/30/world-news/murder-charges-dropped-against-russian-sisters-who-stabbed-bludgeoned-dad-to-end-sex-abuse/) (Lean Right)
-
-## 59. Fact check: Old far-right videos falsely linked to Spain vote
-
-**Politics** · Spain · 1 source · Coverage: L 0% · C 100% · R 0%
-
-- Social media posts shared videos allegedly showing far-right supporters celebrating Spain's election results with Nazi salutes.
-- But those videos were recorded before the vote and are now being circulated out of context.
-
-**Source:** [Deutsche Welle](https://www.dw.com/en/fact-check-old-far-right-videos-falsely-linked-to-spain-vote/a-80098821?maca=en-rss-en-top-1022-rdf) (Center)
-
-## 60. Anthropic delays AI model release to focus on safer technology
-
-**Tech** · US · 1 source · Coverage: L 100% · C 0% · R 0%
-
-- Anthropic advocates for regulations allowing the US government to halt development of overly powerful AI models.
-
-**Source:** [Al Jazeera](https://www.aljazeera.com/economy/2026/11/30/anthropic-delays-ai-model-release-to-focus-on-safer-technology?traffic_source=rss) (Lean Left)
+**Source:** [The Independent](https://www.independent.co.uk/news/world/americas/us-politics/us-population-shrinking-trump-immigration-b3095003.html) (Lean Left)

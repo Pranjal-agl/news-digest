@@ -1,20 +1,20 @@
 {
- "start": "2026-11-24",
- "end": "2026-11-30",
- "days": 7,
+ "start": "2026-11-26",
+ "end": "2026-12-02",
+ "days": 6,
  "coverage": {
-  "left": 507,
-  "center": 225,
-  "right": 308,
+  "left": 434,
+  "center": 194,
+  "right": 263,
   "left_pct": 49,
   "center_pct": 22,
   "right_pct": 30
  },
  "stats": {
-  "stories": 373,
-  "blindspots": 76,
-  "blindspot_left": 23,
-  "blindspot_right": 53
+  "stories": 321,
+  "blindspots": 63,
+  "blindspot_left": 21,
+  "blindspot_right": 42
  },
  "stories": [
   {
@@ -164,154 +164,6 @@
     "The Socialist government of Prime Minister Pedro Sanchez appears to be coming to a close, with initial results from Sunday's general election pointing to a victory for the right-wing bloc of the centre-right People's Party (PP) and the populist VOX party."
    ],
    "date": "2026-11-30"
-  },
-  {
-   "id": "26e0edb3cf",
-   "title": "Nvidia Brings Back Jensen Huang as CEO After Trump Backs His Return",
-   "link": "https://www.breitbart.com/economy/2026/11/23/jensen-huang-back-as-nvidia-ceo/",
-   "source": "Breitbart",
-   "summary": "Nvidia reinstated Jensen Huang as chief executive Monday, days after President Trump called for his return.",
-   "image_url": "https://thehill.com/wp-content/uploads/sites/2/2026/11/Leading-Huang_051426_AP_MarckSchiefelbein.jpg?w=900",
-   "published": "2026-11-23T14:21:49+00:00",
-   "updated": "2026-11-24T17:45:41+00:00",
-   "first_reported": {
-    "source": "Breitbart",
-    "published": "2026-11-23T14:21:49+00:00"
-   },
-   "all_sources": [
-    "Breitbart",
-    "The Hill",
-    "BBC News",
-    "CBC News",
-    "New York Times",
-    "The Independent",
-    "NPR",
-    "Deutsche Welle",
-    "Al Jazeera",
-    "Daily Mail"
-   ],
-   "source_count": 10,
-   "article_count": 23,
-   "bias_breakdown": {
-    "Lean Left": 5,
-    "Center": 3,
-    "Lean Right": 1,
-    "Right": 1
-   },
-   "bias_bar": {
-    "left_pct": 50,
-    "center_pct": 30,
-    "right_pct": 20,
-    "left": 5,
-    "center": 3,
-    "right": 2,
-    "unrated": 0,
-    "total": 10
-   },
-   "blindspot": null,
-   "is_blindspot": false,
-   "ownership_breakdown": {
-    "Government": 4,
-    "Media Conglomerate": 2,
-    "Other": 1,
-    "Corporation": 1,
-    "Individual": 1,
-    "Independent": 1
-   },
-   "topic": "Politics",
-   "places": [
-    {
-     "name": "US",
-     "region": "Americas"
-    }
-   ],
-   "region": "Americas",
-   "score": 16.232,
-   "is_trending": true,
-   "bullet_points": [
-    "Nvidia reinstated Jensen Huang as chief executive Monday, days after President Trump called for his return.",
-    "Shares of Nvidia surged on Monday morning after the company’s board of directors reinstated Jensen Huang as CEO.",
-    "President Trump took credit for negotiating Jensen Huang's return as CEO of Nvidia."
-   ],
-   "date": "2026-11-24"
-  },
-  {
-   "id": "b78339ee2c",
-   "title": "Ukraine was behind attack on Russian warship off Libya: Zelensky",
-   "link": "https://thehill.com/policy/defense/6237786-ukraine-drones-sink-russian-ship-zelensky/",
-   "source": "The Hill",
-   "summary": "Ukrainian drones sank a Russian naval ship in a Libyan port ​on Sunday, according to President Volodymyr ‌Zelensky. In videos released by the Ukrainian leader on Monday, the corvette known as the Merkury — one of Russia’s newest vessels — is shown being attacked at the Benghazi naval base. Ukraine's SBU security service captured the...",
-   "image_url": "https://thehill.com/wp-content/uploads/sites/2/2026/07/AP26194671347834-e1785179185820.jpg?w=900",
-   "published": "2026-11-22T22:03:52+00:00",
-   "updated": "2026-11-24T18:38:49+00:00",
-   "first_reported": {
-    "source": "The Hill",
-    "published": "2026-11-22T22:03:52+00:00"
-   },
-   "all_sources": [
-    "The Hill",
-    "Fox News",
-    "New York Post",
-    "CBC News",
-    "NPR",
-    "HuffPost",
-    "BBC News",
-    "New York Times",
-    "Christian Science Monitor",
-    "Al Jazeera"
-   ],
-   "source_count": 10,
-   "article_count": 18,
-   "bias_breakdown": {
-    "Left": 1,
-    "Lean Left": 4,
-    "Center": 3,
-    "Lean Right": 1,
-    "Right": 1
-   },
-   "bias_bar": {
-    "left_pct": 50,
-    "center_pct": 30,
-    "right_pct": 20,
-    "left": 5,
-    "center": 3,
-    "right": 2,
-    "unrated": 0,
-    "total": 10
-   },
-   "blindspot": null,
-   "is_blindspot": false,
-   "ownership_breakdown": {
-    "Media Conglomerate": 3,
-    "Government": 3,
-    "Corporation": 2,
-    "Independent": 1,
-    "Other": 1
-   },
-   "topic": "Conflict",
-   "places": [
-    {
-     "name": "Ukraine",
-     "region": "Europe"
-    },
-    {
-     "name": "Russia",
-     "region": "Europe"
-    },
-    {
-     "name": "Libya",
-     "region": "Africa"
-    }
-   ],
-   "region": "Europe",
-   "score": 15.578,
-   "is_trending": true,
-   "bullet_points": [
-    "Ukrainian drones sank a Russian naval ship in a Libyan port ​on Sunday, according to President Volodymyr ‌Zelensky.",
-    "Ukraine carried out an attack on a Russian warship moored at a port in Libya, President Volodymyr Zelenskyy said, claiming that sea drones sank the navy vessel in a surprise assault.",
-    "President Zelensky said a Russia warship was sunk, with a Russian cargo ship also hit."
-   ],
-   "date": "2026-11-24"
   },
   {
    "id": "b83ef62b04",
@@ -522,207 +374,6 @@
    "date": "2026-11-30"
   },
   {
-   "id": "2e5e06d89f",
-   "title": "Pope Francis' diary reveals claims he saw the devil three times",
-   "link": "https://www.bbc.co.uk/news/articles/cm78270l4z7no?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "summary": "Published extracts from the late pontiff's diary claim one of the visions happened \"in the choir loft\" during Mass.",
-   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6bfc/live/e3f9d920-e7f2-11f1-ab60-79086b6495b8.jpg",
-   "published": "2026-11-24T06:00:06+00:00",
-   "updated": "2026-11-24T15:21:00+00:00",
-   "first_reported": {
-    "source": "New York Times",
-    "published": "2026-11-24T06:00:06+00:00"
-   },
-   "all_sources": [
-    "New York Times",
-    "New York Post",
-    "CBC News",
-    "BBC News",
-    "Breitbart",
-    "The Independent",
-    "Deutsche Welle"
-   ],
-   "source_count": 7,
-   "article_count": 7,
-   "bias_breakdown": {
-    "Lean Left": 3,
-    "Center": 2,
-    "Lean Right": 1,
-    "Right": 1
-   },
-   "bias_bar": {
-    "left_pct": 42,
-    "center_pct": 29,
-    "right_pct": 29,
-    "left": 3,
-    "center": 2,
-    "right": 2,
-    "unrated": 0,
-    "total": 7
-   },
-   "blindspot": null,
-   "is_blindspot": false,
-   "ownership_breakdown": {
-    "Government": 3,
-    "Corporation": 1,
-    "Media Conglomerate": 1,
-    "Other": 1,
-    "Individual": 1
-   },
-   "topic": "Culture",
-   "places": [
-    {
-     "name": "Argentina",
-     "region": "Americas"
-    }
-   ],
-   "region": "Americas",
-   "score": 8.79,
-   "is_trending": true,
-   "bullet_points": [
-    "The Vatican published The Private Diary of Pope Francis in several languages on Tuesday.",
-    "The late Pope Francis claims to have seen the devil himself three times and also, on one occasion, the fiery \"gates of hell,\" excerpts from his personal diary published Tuesday reveal.",
-    "The late Pope Francis suffered a two-year spiritual crisis starting in 2021 when he felt tempted by the devil and struggled with how to wield power over the Catholic Church, a new collection of his private diaries published on Tuesday revealed."
-   ],
-   "date": "2026-11-24"
-  },
-  {
-   "id": "5fbade4149",
-   "title": "Iranian singer receives 74 lashes over online concert without hijab",
-   "link": "https://www.dailymail.com/news/article-16315343/Iranian-singer-receives-74-lashes-online-concert-without-hijab.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-   "source": "Daily Mail",
-   "summary": "Popular Iranian singer Parastoo Ahmadi received 74 lashes on Monday for performing without a hijab.",
-   "image_url": "https://i.dailymail.com/1s/2026/11/23/15/112677273-0-image-a-4_1795446235145.jpg",
-   "published": "2026-11-23T18:04:20+00:00",
-   "updated": "2026-11-24T14:55:27+00:00",
-   "first_reported": {
-    "source": "BBC News",
-    "published": "2026-11-23T18:04:20+00:00"
-   },
-   "all_sources": [
-    "BBC News",
-    "CBC News",
-    "New York Post",
-    "Breitbart",
-    "Daily Mail",
-    "New York Times",
-    "Fox News"
-   ],
-   "source_count": 7,
-   "article_count": 7,
-   "bias_breakdown": {
-    "Lean Left": 2,
-    "Center": 1,
-    "Lean Right": 2,
-    "Right": 2
-   },
-   "bias_bar": {
-    "left_pct": 29,
-    "center_pct": 14,
-    "right_pct": 57,
-    "left": 2,
-    "center": 1,
-    "right": 4,
-    "unrated": 0,
-    "total": 7
-   },
-   "blindspot": null,
-   "is_blindspot": false,
-   "ownership_breakdown": {
-    "Media Conglomerate": 3,
-    "Government": 2,
-    "Other": 1,
-    "Corporation": 1
-   },
-   "topic": "World",
-   "places": [
-    {
-     "name": "Iran",
-     "region": "Middle East"
-    }
-   ],
-   "region": "Middle East",
-   "score": 8.647,
-   "is_trending": true,
-   "bullet_points": [
-    "Popular Iranian singer Parastoo Ahmadi received 74 lashes on Monday after performing an online concert without a hijab.",
-    "An Iranian singer and four members of her production team have each received 74 lashes after being sentenced for \"offending public decency ‌by producing and publishing obscene and immoral content online,\" an Iranian news website said on Monday.",
-    "Parastoo Ahmadi sang without wearing the mandatory veil in a virtual concert in 2024 that spread quickly online and drew the ire of the Islamic republic authorities."
-   ],
-   "date": "2026-11-24"
-  },
-  {
-   "id": "0de2773b0b",
-   "title": "Kilmar Abrego Garcia arrives in Spain after self-deporting",
-   "link": "https://thehill.com/policy/international/6242020-kilmar-abrego-garcia-self-deport-spain-arrival/",
-   "source": "The Hill",
-   "summary": "Salvadoran migrant Kilmar Abrego Garcia arrived in Spain on Wednesday, ending a long legal and political battle over his status that became a proxy debate for the Trump administration’s immigration agenda. Abrego Garcia self-deported to Spain, Sen. Chris Van Hollen (D-Md.) confirmed Tuesday, after facing the threat of deportation to an African country. He arrived...",
-   "image_url": "https://thehill.com/wp-content/uploads/sites/2/2026/11/AP26329455587277-e1795614721892.jpg?w=900",
-   "published": "2026-11-24T23:19:14+00:00",
-   "updated": "2026-11-25T16:04:44+00:00",
-   "first_reported": {
-    "source": "The Independent",
-    "published": "2026-11-24T23:19:14+00:00"
-   },
-   "all_sources": [
-    "The Independent",
-    "The Hill",
-    "Breitbart",
-    "NPR",
-    "New York Post",
-    "CBC News",
-    "Al Jazeera"
-   ],
-   "source_count": 7,
-   "article_count": 10,
-   "bias_breakdown": {
-    "Lean Left": 4,
-    "Center": 1,
-    "Lean Right": 1,
-    "Right": 1
-   },
-   "bias_bar": {
-    "left_pct": 57,
-    "center_pct": 14,
-    "right_pct": 29,
-    "left": 4,
-    "center": 1,
-    "right": 2,
-    "unrated": 0,
-    "total": 7
-   },
-   "blindspot": null,
-   "is_blindspot": false,
-   "ownership_breakdown": {
-    "Media Conglomerate": 2,
-    "Government": 2,
-    "Individual": 1,
-    "Other": 1,
-    "Independent": 1
-   },
-   "topic": "Migration",
-   "places": [
-    {
-     "name": "US",
-     "region": "Americas"
-    },
-    {
-     "name": "Spain",
-     "region": "Europe"
-    }
-   ],
-   "region": "Americas",
-   "score": 10.047,
-   "is_trending": true,
-   "bullet_points": [
-    "Kilmar Ábrego García, a Salvadoran national who fought his mistaken deportation, arrived in Spain on Wednesday after voluntarily leaving the United States, potentially ending a defining saga of the Trump administration’s immigration crackdown.",
-    "Salvadoran migrant Kilmar Abrego Garcia, whose wrongful deportation became a flashpoint in the debate over President Trump's immigration crackdown, self-deported Tuesday, Sen. Chris Van Hollen (D-Md.) confirmed.",
-    "Salvadoran migrant Kilmar Abrego Garcia arrived in Spain on Wednesday, ending a long legal and political battle over his status that became a proxy debate for the Trump administration’s immigration agenda."
-   ],
-   "date": "2026-11-25"
-  },
-  {
    "id": "bc2a55e75f",
    "title": "Driver suspected of causing tanker crash that killed at least 31 in Egypt arrested: officials",
    "link": "https://nypost.com/2026/11/26/world-news/driver-suspected-of-causing-egypt-fuel-tanker-crash-gets-detained-authorities/",
@@ -865,136 +516,219 @@
    "date": "2026-11-28"
   },
   {
-   "id": "86884f7c0f",
-   "title": "US Army detonates toxic lead explosives in Iowa amid health concerns",
-   "link": "https://www.aljazeera.com/news/2026/11/25/us-army-detonates-toxic-lead-stockpile-in-iowa-amid-backlash?traffic_source=rss",
-   "source": "Al Jazeera",
-   "summary": "The US Army destroys nearly 4,500kg of lead azide amid fears of toxic fallout affecting residents, farms and livestock.",
-   "image_url": "https://i.cbc.ca/ais/e1c1ebc9-af43-4968-a043-4e3c75524b0b,1795561058529/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C2064%2C3644%2C2049%29%3B",
-   "published": "2026-11-24T23:05:19+00:00",
-   "updated": "2026-11-25T16:59:09+00:00",
+   "id": "373c5a48c4",
+   "title": "Israeli Extremists Attack 2 Churches in West Bank",
+   "link": "https://www.nytimes.com/2026/12/01/world/middleeast/west-bank-settlers-violence.html",
+   "source": "New York Times",
+   "summary": "The buildings were vandalized and set on fire, local officials said. The U.S. ambassador said “Israeli terrorists” were behind the attacks, and called on Israel to arrest the perpetrators.",
+   "image_url": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-westbank-violence-01-qhmf/01int-westbank-violence-01-qhmf-mediumSquareAt3X.jpg",
+   "published": "2026-12-01T06:12:20+00:00",
+   "updated": "2026-12-02T03:35:59+00:00",
+   "first_reported": {
+    "source": "BBC News",
+    "published": "2026-12-01T06:12:20+00:00"
+   },
+   "all_sources": [
+    "BBC News",
+    "Fox News",
+    "CBC News",
+    "Breitbart",
+    "The Independent",
+    "Christian Science Monitor",
+    "New York Times"
+   ],
+   "source_count": 7,
+   "article_count": 8,
+   "bias_breakdown": {
+    "Lean Left": 3,
+    "Center": 2,
+    "Right": 2
+   },
+   "bias_bar": {
+    "left_pct": 42,
+    "center_pct": 29,
+    "right_pct": 29,
+    "left": 3,
+    "center": 2,
+    "right": 2,
+    "unrated": 0,
+    "total": 7
+   },
+   "blindspot": null,
+   "is_blindspot": false,
+   "ownership_breakdown": {
+    "Government": 2,
+    "Other": 2,
+    "Media Conglomerate": 1,
+    "Individual": 1,
+    "Corporation": 1
+   },
+   "topic": "Conflict",
+   "places": [
+    {
+     "name": "Gaza",
+     "region": "Middle East"
+    },
+    {
+     "name": "Israel",
+     "region": "Middle East"
+    },
+    {
+     "name": "US",
+     "region": "Americas"
+    }
+   ],
+   "region": "Middle East",
+   "score": 9.793,
+   "is_trending": true,
+   "bullet_points": [
+    "A sweeping attack believed to have been organized by Israeli extremists targeted two Catholic Churches and a monastery in the West Bank overnight into Tuesday, resulting in reported significant damage to the institutions, the burning of a car belonging to a priest, and destruction of Christmas decorations.",
+    "Two churches and a monastery were attacked by Israeli settlers early on Tuesday in two villages and a remote desert site in the occupied West Bank, according to local residents and church authorities.",
+    "U.S. Ambassador Mike Huckabee calls the suspects terrorists after fires hit two West Bank churches and an ancient monastery as the Christmas season begins."
+   ],
+   "date": "2026-12-02"
+  },
+  {
+   "id": "e46dcc1ee6",
+   "title": "Russia strikes key Ukrainian bridge in major daytime attack",
+   "link": "https://www.bbc.co.uk/news/articles/cxj0514zge6yo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "summary": "Five people were killed in Kyiv and more than 50 injured as Moscow fired ballistic and cruise missiles at Ukraine.",
+   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e7d/live/c3fd81f0-ed9f-11f1-b42b-bf3e2a1d8570.jpg",
+   "published": "2026-12-01T11:33:53+00:00",
+   "updated": "2026-12-02T03:55:21+00:00",
    "first_reported": {
     "source": "CBC News",
-    "published": "2026-11-24T23:05:19+00:00"
+    "published": "2026-12-01T11:33:53+00:00"
    },
    "all_sources": [
     "CBC News",
-    "Breitbart",
-    "Al Jazeera",
-    "The Independent",
+    "New York Post",
     "Deutsche Welle",
-    "Washington Examiner"
+    "BBC News",
+    "Breitbart",
+    "Fox News",
+    "The Independent"
    ],
-   "source_count": 6,
-   "article_count": 10,
+   "source_count": 7,
+   "article_count": 7,
    "bias_breakdown": {
-    "Lean Left": 3,
-    "Center": 1,
+    "Lean Left": 2,
+    "Center": 2,
     "Lean Right": 1,
-    "Right": 1
+    "Right": 2
    },
    "bias_bar": {
-    "left_pct": 50,
-    "center_pct": 17,
-    "right_pct": 33,
-    "left": 3,
-    "center": 1,
-    "right": 2,
+    "left_pct": 29,
+    "center_pct": 29,
+    "right_pct": 42,
+    "left": 2,
+    "center": 2,
+    "right": 3,
     "unrated": 0,
-    "total": 6
+    "total": 7
    },
    "blindspot": null,
    "is_blindspot": false,
    "ownership_breakdown": {
     "Government": 3,
-    "Individual": 2,
-    "Other": 1
+    "Media Conglomerate": 2,
+    "Other": 1,
+    "Individual": 1
    },
    "topic": "Conflict",
    "places": [
     {
-     "name": "US",
-     "region": "Americas"
+     "name": "Ukraine",
+     "region": "Europe"
     },
     {
-     "name": "Canada",
-     "region": "Americas"
-    }
-   ],
-   "region": "Americas",
-   "score": 9.459,
-   "is_trending": true,
-   "bullet_points": [
-    "The U.S. army plans to detonate nearly 10,000 pounds of lead azide — an extremely volatile explosive used to trigger bombs — at a military base in Iowa.",
-    "A huge cloud of smoke rose into the air after the US Army detonated nearly 10,000 pounds (4,500 kg) of degraded lead azide in Iowa on Wednesday (November 25).",
-    "The US Army has carried out a controlled blast of nearly five tonnes of deteriorating lead azide at a military plant."
-   ],
-   "date": "2026-11-25"
-  },
-  {
-   "id": "c62dd78cc6",
-   "title": "2 men arrested over suspected burglary at Prince William and Kate’s country home in eastern England",
-   "link": "https://thehill.com/policy/international/prince-william-kate-country-home-break-in/",
-   "source": "The Hill",
-   "summary": "LONDON (AP) — Two men were arrested on the British royal family's Sandringham estate, police said Tuesday, after a reported break-in at the country home of Prince William and Princess Catherine. Norfolk Police said that officers were called Monday evening to reported “suspicious activity” at an address on the rural estate in eastern England. After...",
-   "image_url": "https://thehill.com/wp-content/uploads/sites/2/2026/11/6b0597d2401175.75725704.jpeg?w=900",
-   "published": "2026-11-24T11:28:30+00:00",
-   "updated": "2026-11-25T17:33:35+00:00",
-   "first_reported": {
-    "source": "New York Post",
-    "published": "2026-11-24T11:28:30+00:00"
-   },
-   "all_sources": [
-    "New York Post",
-    "HuffPost",
-    "The Hill",
-    "New York Times",
-    "Breitbart",
-    "CBC News"
-   ],
-   "source_count": 6,
-   "article_count": 8,
-   "bias_breakdown": {
-    "Left": 1,
-    "Lean Left": 2,
-    "Center": 1,
-    "Lean Right": 1,
-    "Right": 1
-   },
-   "bias_bar": {
-    "left_pct": 50,
-    "center_pct": 17,
-    "right_pct": 33,
-    "left": 3,
-    "center": 1,
-    "right": 2,
-    "unrated": 0,
-    "total": 6
-   },
-   "blindspot": null,
-   "is_blindspot": false,
-   "ownership_breakdown": {
-    "Media Conglomerate": 2,
-    "Corporation": 2,
-    "Other": 1,
-    "Government": 1
-   },
-   "topic": "Crime & Justice",
-   "places": [
+     "name": "Russia",
+     "region": "Europe"
+    },
     {
      "name": "UK",
      "region": "Europe"
     }
    ],
    "region": "Europe",
-   "score": 9.187,
+   "score": 9.68,
    "is_trending": true,
    "bullet_points": [
-    "LONDON (AP) — Two men were arrested on the British royal family's Sandringham estate, police said Tuesday, after a reported break-in at the country home of Prince William and Princess Catherine.",
-    "Prince William and Kate Middleton’s home on the royals’ Sandringham estate was the target of a break-in by intruders, it was reported Tuesday.",
-    "British police said Tuesday that two men have been arrested over a suspected burglary at the Royal Family's Sandringham Estate."
+    "At least five people have been killed in Kyiv in a heavy Russian missile and drone attack.",
+    "A Russian drone and missile attack on Kyiv and other Ukrainian cities killed five people and wounded more than 20 others, according to Ukrainian authorities.",
+    "Russia's drone and missile attacks on Kyiv and other Ukrainian cities on Tuesday killed six people and wounded dozens of others, and damaged the residence of the UK ambassador, officials said."
    ],
-   "date": "2026-11-25"
+   "date": "2026-12-02"
+  },
+  {
+   "id": "a39c9b37d7",
+   "title": "UN says it believes Israel may have committed crimes against humanity in Lebanon",
+   "link": "https://thehill.com/policy/international/un-israel-lebanon-crimes-against-humanity-possible/",
+   "source": "The Hill",
+   "summary": "GENEVA (AP) — The U.N. human rights office says it has “reasonable grounds to believe” that Israel committed war crimes and crimes against humanity in its conduct of the war in Lebanon since March. The findings in a new report also cite “indiscriminate and targeted attacks” by the militant group Hezbollah in northern Israel that...",
+   "image_url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/6b0ed5d6843dc1.18069425.jpeg?w=900",
+   "published": "2026-12-01T09:18:14+00:00",
+   "updated": "2026-12-02T03:34:40+00:00",
+   "first_reported": {
+    "source": "HuffPost",
+    "published": "2026-12-01T09:18:14+00:00"
+   },
+   "all_sources": [
+    "HuffPost",
+    "Sky News",
+    "NPR",
+    "CBC News",
+    "The Hill",
+    "BBC News",
+    "New York Times"
+   ],
+   "source_count": 7,
+   "article_count": 7,
+   "bias_breakdown": {
+    "Left": 1,
+    "Lean Left": 4,
+    "Center": 2
+   },
+   "bias_bar": {
+    "left_pct": 71,
+    "center_pct": 29,
+    "right_pct": 0,
+    "left": 5,
+    "center": 2,
+    "right": 0,
+    "unrated": 0,
+    "total": 7
+   },
+   "blindspot": "right",
+   "is_blindspot": true,
+   "ownership_breakdown": {
+    "Corporation": 2,
+    "Government": 2,
+    "Telecom": 1,
+    "Independent": 1,
+    "Media Conglomerate": 1
+   },
+   "topic": "Conflict",
+   "places": [
+    {
+     "name": "Israel",
+     "region": "Middle East"
+    },
+    {
+     "name": "Lebanon",
+     "region": "Middle East"
+    }
+   ],
+   "region": "Middle East",
+   "score": 9.353,
+   "is_trending": true,
+   "bullet_points": [
+    "GENEVA (AP) — The U.N. human rights office says it has “reasonable grounds to believe” that Israel committed war crimes and crimes against humanity in its conduct of the war in Lebanon since March.",
+    "Israel rejects the report as biased, saying the message from the UN human rights office is that “terrorism pays”.",
+    "Israel denounced the claims against it."
+   ],
+   "date": "2026-12-02"
   },
   {
    "id": "d0cb0fe8f0",
@@ -1482,231 +1216,235 @@
    "date": "2026-11-30"
   },
   {
-   "id": "13390048e2",
-   "title": "More than 700,000 Russian soldiers have been killed in Ukraine: Analysis",
-   "link": "https://thehill.com/policy/defense/6238400-russian-casualties-ukraine-war-putin-zelensky/",
-   "source": "The Hill",
-   "summary": "More than 700,000 Russian soldiers have been killed in Moscow’s war in Ukraine, according to an analysis released Monday. The staggering figure — more people than the U.S. has lost in every war it has fought over the past 150 years combined — was found using new data from the Russian state statistics service gained...",
-   "image_url": "https://thehill.com/wp-content/uploads/sites/2/2026/10/AP26284505371633-e1791745938520.jpg?w=900",
-   "published": "2026-11-23T19:19:23+00:00",
-   "updated": "2026-11-24T17:13:15+00:00",
+   "id": "1f0c00a35e",
+   "title": "Legendary investor Warren Buffett dead at 96",
+   "link": "https://www.cbc.ca/news/world/warren-buffet-dead-9.7444093?cmp=rss",
+   "source": "CBC News",
+   "summary": "Berkshire Hathaway said on Tuesday that legendary ‌investor and former CEO Warren Buffett ​had died at the ​age of 96.",
+   "image_url": "https://i.cbc.ca/ais/c90d7107-3182-4575-a6e4-bec7f70eb87e,1796166825546/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C222%2C3500%2C1968%29%3B",
+   "published": "2026-12-01T23:10:00+00:00",
+   "updated": "2026-12-02T04:16:46+00:00",
    "first_reported": {
-    "source": "New York Times",
-    "published": "2026-11-23T19:19:23+00:00"
+    "source": "Sky News",
+    "published": "2026-12-01T23:10:00+00:00"
    },
    "all_sources": [
-    "New York Times",
-    "The Hill",
-    "Daily Mail",
+    "Sky News",
+    "Al Jazeera",
+    "CBC News",
+    "Deutsche Welle",
     "The Independent",
-    "Washington Examiner"
+    "Breitbart"
    ],
-   "source_count": 5,
-   "article_count": 5,
+   "source_count": 6,
+   "article_count": 13,
    "bias_breakdown": {
-    "Lean Left": 2,
+    "Lean Left": 4,
     "Center": 1,
-    "Lean Right": 2
+    "Right": 1
    },
    "bias_bar": {
-    "left_pct": 40,
-    "center_pct": 20,
-    "right_pct": 40,
-    "left": 2,
+    "left_pct": 66,
+    "center_pct": 17,
+    "right_pct": 17,
+    "left": 4,
     "center": 1,
-    "right": 2,
+    "right": 1,
     "unrated": 0,
-    "total": 5
+    "total": 6
+   },
+   "blindspot": "right",
+   "is_blindspot": true,
+   "ownership_breakdown": {
+    "Government": 3,
+    "Telecom": 1,
+    "Individual": 1,
+    "Other": 1
+   },
+   "topic": "World",
+   "places": [
+    {
+     "name": "US",
+     "region": "Americas"
+    }
+   ],
+   "region": "Americas",
+   "score": 10.792,
+   "is_trending": true,
+   "bullet_points": [
+    "Berkshire Hathaway said on Tuesday that legendary ‌investor and former CEO Warren Buffett ​had died at the ​age of 96.",
+    "Legendary US investor, billionaire and philanthropist Warren Buffett has died aged 96.",
+    "Warren Buffett, the legendary investor who transformed Berkshire Hathaway into a global business empire, has died."
+   ],
+   "date": "2026-12-02"
+  },
+  {
+   "id": "cb025d9098",
+   "title": "Nvidia CEO Jensen Huang grilled by US lawmakers over China links",
+   "link": "https://www.dw.com/en/nvidia-ceo-jensen-huang-grilled-by-us-lawmakers-over-china-links/a-80112862?maca=en-rss-en-top-1022-rdf",
+   "source": "Deutsche Welle",
+   "summary": "Jensen Huang, the recently reinstated CEO of Nvidia, faced nearly 12 hours of questioning over allegations involving a suspected Chinese spy and the diversion of advanced AI chips to China.",
+   "image_url": "https://i.cbc.ca/ais/18dc8249-b2c2-43f9-87d8-5ddea4796c47,1796132255891/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C27%2C1438%2C808%29%3B",
+   "published": "2026-12-01T13:18:36+00:00",
+   "updated": "2026-12-02T05:00:36+00:00",
+   "first_reported": {
+    "source": "CBC News",
+    "published": "2026-12-01T13:18:36+00:00"
+   },
+   "all_sources": [
+    "CBC News",
+    "The Independent",
+    "Deutsche Welle",
+    "Washington Examiner",
+    "Al Jazeera",
+    "BBC News"
+   ],
+   "source_count": 6,
+   "article_count": 12,
+   "bias_breakdown": {
+    "Lean Left": 3,
+    "Center": 2,
+    "Lean Right": 1
+   },
+   "bias_bar": {
+    "left_pct": 50,
+    "center_pct": 33,
+    "right_pct": 17,
+    "left": 3,
+    "center": 2,
+    "right": 1,
+    "unrated": 0,
+    "total": 6
    },
    "blindspot": null,
    "is_blindspot": false,
    "ownership_breakdown": {
-    "Media Conglomerate": 2,
-    "Individual": 2,
-    "Corporation": 1
+    "Government": 4,
+    "Individual": 2
    },
-   "topic": "Conflict",
+   "topic": "Politics",
    "places": [
     {
-     "name": "Russia",
-     "region": "Europe"
-    },
-    {
-     "name": "Ukraine",
-     "region": "Europe"
+     "name": "China",
+     "region": "Asia-Pacific"
     },
     {
      "name": "US",
      "region": "Americas"
+    },
+    {
+     "name": "Canada",
+     "region": "Americas"
     }
    ],
-   "region": "Europe",
-   "score": 7.143,
+   "region": "Asia-Pacific",
+   "score": 10.34,
    "is_trending": true,
    "bullet_points": [
-    "More than 700,000 Russian soldiers have been killed in Moscow’s war in Ukraine, according to an analysis released Monday.",
-    "More than 700,000 Russian troops have been killed since the start of the full-scale war in Ukraine nearly five years ago, according to new estimates released this week.",
-    "The staggering figure — more people than the U.S. has lost in every war it has fought over the past 150 years combined — was found using new data from the Russian state statistics service gained..."
+    "Nvidia CEO Jensen Huang has been grilled by US lawmakers in an 11-hour long closed-door session on Capitol Hill.",
+    "Nvidia CEO Jensen Huang is standing firm on selling chips to China",
+    "Reinstated Nvidia CEO Jensen Huang just testified behind closed doors on Capitol Hill following revelations of an affair with an alleged Chinese spy."
    ],
-   "date": "2026-11-24"
+   "date": "2026-12-02"
   },
   {
-   "id": "b061e9fbfb",
-   "title": "Russia is preparing to launch a nuclear space weapon — as soon as next month, intelligence warns",
-   "link": "https://nypost.com/2026/11/23/world-news/russia-is-preparing-to-launch-a-nuclear-space-weapon-as-soon-as-next-month-intelligence-warns/",
-   "source": "New York Post",
-   "summary": "Western intelligence says Russia may soon launch a satellite capable of carrying a nuclear warhead, despite treaty bans and Kremlin denials.",
-   "image_url": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F11%2Frussia-space-nuclear-weapon-comp.jpg?quality%3D90%26strip%3Dall",
-   "published": "2026-11-23T13:34:02+00:00",
-   "updated": "2026-11-24T10:58:51+00:00",
+   "id": "0e587c646e",
+   "title": "Will Israel Get a New Prime Minister, or Will There Be New Strikes on Iran?",
+   "link": "https://www.nytimes.com/2026/12/01/world/middleeast/netanyahu-eisenkot-iran.html",
+   "source": "New York Times",
+   "summary": "Prime Minister Benjamin Netanyahu is trying to push for a new attack on Iran. Gadi Eisenkot is trying to oust Mr. Netanyahu before he can.",
+   "image_url": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-israel-race-01-pgmb/01int-israel-race-01-pgmb-mediumSquareAt3X.jpg",
+   "published": "2026-11-30T14:44:55+00:00",
+   "updated": "2026-12-02T05:11:23+00:00",
    "first_reported": {
-    "source": "New York Post",
-    "published": "2026-11-23T13:34:02+00:00"
+    "source": "The Hill",
+    "published": "2026-11-30T14:44:55+00:00"
    },
    "all_sources": [
-    "New York Post",
+    "The Hill",
+    "HuffPost",
     "Fox News",
-    "Daily Mail",
-    "Deutsche Welle",
-    "BBC News"
-   ],
-   "source_count": 5,
-   "article_count": 5,
-   "bias_breakdown": {
-    "Center": 2,
-    "Lean Right": 2,
-    "Right": 1
-   },
-   "bias_bar": {
-    "left_pct": 0,
-    "center_pct": 40,
-    "right_pct": 60,
-    "left": 0,
-    "center": 2,
-    "right": 3,
-    "unrated": 0,
-    "total": 5
-   },
-   "blindspot": "left",
-   "is_blindspot": true,
-   "ownership_breakdown": {
-    "Media Conglomerate": 3,
-    "Government": 2
-   },
-   "topic": "Science",
-   "places": [
-    {
-     "name": "Russia",
-     "region": "Europe"
-    },
-    {
-     "name": "Germany",
-     "region": "Europe"
-    },
-    {
-     "name": "US",
-     "region": "Americas"
-    }
-   ],
-   "region": "Europe",
-   "score": 5.573,
-   "is_trending": true,
-   "bullet_points": [
-    "German media said Russia planned to launch a satellite with a nuclear warhead into space in coming weeks.",
-    "Western intelligence says Russia may soon launch a satellite capable of carrying a nuclear warhead, despite treaty bans and Kremlin denials.",
-    "Western intelligence reportedly warns Russia's nuclear satellite could launch in 60 days, threatening thousands of United States and allied satellites."
-   ],
-   "date": "2026-11-24"
-  },
-  {
-   "id": "0673a56a8e",
-   "title": "Spain’s Canary Islands swamped by record 2,100 migrants in just 24 hours",
-   "link": "https://nypost.com/2026/11/25/world-news/spains-canary-islands-swamped-by-record-2100-migrants-in-just-24-hours/",
-   "source": "New York Post",
-   "summary": "Arrivals so far this year had climbed to 28,103 as of late November, more than last year's total but still well below an all-time high of 46,843 recorded in 2024.",
-   "image_url": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F11%2F2026-surge-migrant-boat-arrivals-149838611.jpg?w%3D1024",
-   "published": "2026-11-25T10:08:50+00:00",
-   "updated": "2026-11-25T18:00:00+00:00",
-   "first_reported": {
-    "source": "Breitbart",
-    "published": "2026-11-25T10:08:50+00:00"
-   },
-   "all_sources": [
+    "New York Times",
     "Breitbart",
-    "Daily Mail",
-    "New York Post",
-    "The Independent",
-    "Deutsche Welle"
+    "New York Post"
    ],
-   "source_count": 5,
-   "article_count": 5,
+   "source_count": 6,
+   "article_count": 11,
    "bias_breakdown": {
+    "Left": 1,
     "Lean Left": 1,
     "Center": 1,
-    "Lean Right": 2,
-    "Right": 1
+    "Lean Right": 1,
+    "Right": 2
    },
    "bias_bar": {
-    "left_pct": 20,
-    "center_pct": 20,
-    "right_pct": 60,
-    "left": 1,
+    "left_pct": 33,
+    "center_pct": 17,
+    "right_pct": 50,
+    "left": 2,
     "center": 1,
     "right": 3,
     "unrated": 0,
-    "total": 5
+    "total": 6
    },
-   "blindspot": "left",
-   "is_blindspot": true,
+   "blindspot": null,
+   "is_blindspot": false,
    "ownership_breakdown": {
-    "Media Conglomerate": 2,
-    "Other": 1,
-    "Individual": 1,
-    "Government": 1
+    "Media Conglomerate": 3,
+    "Corporation": 2,
+    "Other": 1
    },
-   "topic": "Migration",
+   "topic": "Politics",
    "places": [
     {
-     "name": "Spain",
-     "region": "Europe"
+     "name": "Israel",
+     "region": "Middle East"
+    },
+    {
+     "name": "Iran",
+     "region": "Middle East"
+    },
+    {
+     "name": "US",
+     "region": "Americas"
     }
    ],
-   "region": "Europe",
-   "score": 8.122,
+   "region": "Middle East",
+   "score": 10.164,
    "is_trending": true,
    "bullet_points": [
-    "The arrival of over 2,000 migrants to the islands comes as Spain holds elections this weekend.",
-    "Upwards of 2,100 migrants arrived at the Spanish Canary Islands' El Hierro over the past 24 hours in what Spanish outlets describe as the highest single-day figure at the popular Atlantic tourist hotspot.",
-    "The Canary Island leader has criticised African countries for a lack of cooperation on the migrant crisis following an enormous influx into Spanish territory."
+    "Prime Minister Benjamin Netanyahu is trying to push for a new attack on Iran.",
+    "Israeli opposition leader Gadi Eisenkot said Tuesday that he has secured the backing he needs to form a new government without Israeli Prime Minister Benjamin Netanyahu.",
+    "Gadi Eisenkot said he had struck coalition agreements with parties opposed to Prime Minister Benjamin Netanyahu."
    ],
-   "date": "2026-11-25"
+   "date": "2026-12-02"
   },
   {
-   "id": "a7bb82c599",
-   "title": "Thomas Markle formally charged over child sexual abuse material",
-   "link": "https://news.sky.com/story/thomas-markle-formally-charged-in-us-over-possessing-child-sexual-abuse-material-13616074",
-   "source": "Sky News",
-   "summary": "Thomas Markle has been formally charged on two counts of possessing child sexual abuse material in Los Angeles.",
-   "image_url": "https://e3.365dm.com/26/11/1920x1080/skynews-thomas-markle-us_7411020.jpg?20261119231423",
-   "published": "2026-11-24T17:43:00+00:00",
-   "updated": "2026-11-25T02:55:17+00:00",
+   "id": "0d2f39b45b",
+   "title": "Gérard Depardieu to stand trial for alleged rape of actress in 2018, court rules",
+   "link": "https://www.bbc.co.uk/news/articles/cmlyd76kyx44o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "summary": "A Paris appeals court rules Depardieu will go on trial for the alleged rape of Charlotte Arnould.",
+   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c5c6/live/4c0cb100-e97d-11f1-99b6-a35a62fa4264.jpg",
+   "published": "2026-11-26T14:17:40+00:00",
+   "updated": "2026-11-26T17:18:24+00:00",
    "first_reported": {
-    "source": "Sky News",
-    "published": "2026-11-24T17:43:00+00:00"
+    "source": "New York Times",
+    "published": "2026-11-26T14:17:40+00:00"
    },
    "all_sources": [
-    "Sky News",
-    "CBC News",
-    "Breitbart",
+    "New York Times",
     "BBC News",
-    "New York Times"
+    "New York Post",
+    "The Independent",
+    "Al Jazeera"
    ],
    "source_count": 5,
    "article_count": 5,
    "bias_breakdown": {
     "Lean Left": 3,
     "Center": 1,
-    "Right": 1
+    "Lean Right": 1
    },
    "bias_bar": {
     "left_pct": 60,
@@ -1722,21 +1460,283 @@
    "is_blindspot": true,
    "ownership_breakdown": {
     "Government": 2,
-    "Telecom": 1,
-    "Other": 1,
-    "Corporation": 1
+    "Corporation": 1,
+    "Media Conglomerate": 1,
+    "Individual": 1
    },
    "topic": "Crime & Justice",
-   "places": [],
-   "region": "Global",
-   "score": 4.765,
+   "places": [
+    {
+     "name": "France",
+     "region": "Europe"
+    }
+   ],
+   "region": "Europe",
+   "score": 8.008,
    "is_trending": true,
    "bullet_points": [
-    "Thomas Markle has been formally charged on two counts of possessing child sexual abuse material in Los Angeles.",
-    "The FBI arrested Markle on 6 November after a search of a storage unit he had allegedly rented in Los Angeles uncovered the abuse material.",
-    "Mr. Markle, 82, was indicted by a grand jury in Los Angeles and is expected to be arraigned in the coming weeks, prosecutors said."
+    "A Paris appeals court rules Depardieu will go on trial for the alleged rape of Charlotte Arnould.",
+    "Depardieu, 77, has denied the rape allegations.",
+    "Paris court of appeal dismisses allegations relating to a second incident involving actress Charlotte Arnould."
    ],
-   "date": "2026-11-25"
+   "date": "2026-11-26"
+  },
+  {
+   "id": "2a4e7c89b7",
+   "title": "Netanyahu declares corruption trial has 'fallen apart' after judges question key charges",
+   "link": "https://www.foxnews.com/world/netanyahu-declares-corruption-trial-fallen-apart-judges-question-key-charges",
+   "source": "Fox News",
+   "summary": "Israeli Prime Minister Benjamin Netanyahu declared his corruption trial \"fell apart\" as judges urged prosecutors to rethink the bribery and fraud cases.",
+   "image_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/03/931/523/netanyahu-2.jpg?ve=1&tl=1",
+   "published": "2026-11-25T15:52:14+00:00",
+   "updated": "2026-11-26T17:38:02+00:00",
+   "first_reported": {
+    "source": "New York Post",
+    "published": "2026-11-25T15:52:14+00:00"
+   },
+   "all_sources": [
+    "New York Post",
+    "New York Times",
+    "Fox News",
+    "Breitbart",
+    "Al Jazeera"
+   ],
+   "source_count": 5,
+   "article_count": 5,
+   "bias_breakdown": {
+    "Lean Left": 2,
+    "Lean Right": 1,
+    "Right": 2
+   },
+   "bias_bar": {
+    "left_pct": 40,
+    "center_pct": 0,
+    "right_pct": 60,
+    "left": 2,
+    "center": 0,
+    "right": 3,
+    "unrated": 0,
+    "total": 5
+   },
+   "blindspot": null,
+   "is_blindspot": false,
+   "ownership_breakdown": {
+    "Media Conglomerate": 2,
+    "Corporation": 1,
+    "Other": 1,
+    "Government": 1
+   },
+   "topic": "Crime & Justice",
+   "places": [
+    {
+     "name": "Israel",
+     "region": "Middle East"
+    }
+   ],
+   "region": "Middle East",
+   "score": 6.867,
+   "is_trending": true,
+   "bullet_points": [
+    "Israeli Prime Minister Benjamin Netanyahu declared his corruption trial \"fell apart\" as judges urged prosecutors to rethink the bribery and fraud cases.",
+    "Israeli Prime Minister Benjamin Netanyahu declared Wednesday that his corruption trial had collapsed after judges urged prosecutors to drop the most serious case against him and questioned the criminal basis of another, dealing a devastating blow to a prosecution that has roiled Israeli politics for nearly a decade.",
+    "Prime Minister Benjamin Netanyahu is accused of bribery, fraud and breach of trust in a long-running trial that has divided the country."
+   ],
+   "date": "2026-11-26"
+  },
+  {
+   "id": "4d8882957c",
+   "title": "Norse Atlantic airline suspends all flights, on brink of bankruptcy amid rising fuel costs",
+   "link": "https://www.foxnews.com/world/norse-atlantic-airlines-suspends-all-flights-brink-bankruptcy-amid-rising-fuel-costs",
+   "source": "Fox News",
+   "summary": "Norse Atlantic suspended all flights as its board warned it may file for bankruptcy without urgent short-term financing, leaving PIA passengers stranded.",
+   "image_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/931/523/Norse.jpg?ve=1&tl=1",
+   "published": "2026-11-26T13:44:57+00:00",
+   "updated": "2026-11-27T16:31:20+00:00",
+   "first_reported": {
+    "source": "New York Post",
+    "published": "2026-11-26T13:44:57+00:00"
+   },
+   "all_sources": [
+    "New York Post",
+    "Fox News",
+    "Sky News",
+    "Deutsche Welle",
+    "Al Jazeera"
+   ],
+   "source_count": 5,
+   "article_count": 5,
+   "bias_breakdown": {
+    "Lean Left": 2,
+    "Center": 1,
+    "Lean Right": 1,
+    "Right": 1
+   },
+   "bias_bar": {
+    "left_pct": 40,
+    "center_pct": 20,
+    "right_pct": 40,
+    "left": 2,
+    "center": 1,
+    "right": 2,
+    "unrated": 0,
+    "total": 5
+   },
+   "blindspot": null,
+   "is_blindspot": false,
+   "ownership_breakdown": {
+    "Media Conglomerate": 2,
+    "Government": 2,
+    "Telecom": 1
+   },
+   "topic": "Conflict",
+   "places": [
+    {
+     "name": "Iran",
+     "region": "Middle East"
+    }
+   ],
+   "region": "Middle East",
+   "score": 7.364,
+   "is_trending": true,
+   "bullet_points": [
+    "Norse Atlantic Airways has suspended all flights, with the company saying it could file for bankruptcy unless an urgent solution to its finances is found.",
+    "Norse Atlantic suspended flights on Thursday and plans to file for bankruptcy unless it urgently secures financing following Iran war fuel spikes.",
+    "Norse Atlantic suspended all flights as its board warned it may file for bankruptcy without urgent short-term financing, leaving PIA passengers stranded."
+   ],
+   "date": "2026-11-27"
+  },
+  {
+   "id": "1fdf144308",
+   "title": "Iran accuses Zelenskyy of 'false flag' Kuwait drone strike op to get Trump's attention",
+   "link": "https://www.foxnews.com/world/iran-accuses-zelenskyy-false-flag-kuwait-drone-strike-op-get-trumps-attention",
+   "source": "Fox News",
+   "summary": "A former Iran nuclear adviser claimed Thursday the Kuwait drone attack was a Ukrainian \"false flag\" staged to get President Donald Trump's attention.",
+   "image_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/03/931/523/kuwait-iran-us-air-force-jets.jpg?ve=1&tl=1",
+   "published": "2026-11-26T16:03:57+00:00",
+   "updated": "2026-11-27T11:51:26+00:00",
+   "first_reported": {
+    "source": "CBC News",
+    "published": "2026-11-26T16:03:57+00:00"
+   },
+   "all_sources": [
+    "CBC News",
+    "New York Times",
+    "Fox News",
+    "New York Post",
+    "Al Jazeera"
+   ],
+   "source_count": 5,
+   "article_count": 5,
+   "bias_breakdown": {
+    "Lean Left": 3,
+    "Lean Right": 1,
+    "Right": 1
+   },
+   "bias_bar": {
+    "left_pct": 60,
+    "center_pct": 0,
+    "right_pct": 40,
+    "left": 3,
+    "center": 0,
+    "right": 2,
+    "unrated": 0,
+    "total": 5
+   },
+   "blindspot": null,
+   "is_blindspot": false,
+   "ownership_breakdown": {
+    "Government": 2,
+    "Media Conglomerate": 2,
+    "Corporation": 1
+   },
+   "topic": "Conflict",
+   "places": [
+    {
+     "name": "Iran",
+     "region": "Middle East"
+    },
+    {
+     "name": "Ukraine",
+     "region": "Europe"
+    },
+    {
+     "name": "US",
+     "region": "Americas"
+    },
+    {
+     "name": "Italy",
+     "region": "Europe"
+    }
+   ],
+   "region": "Middle East",
+   "score": 5.557,
+   "is_trending": true,
+   "bullet_points": [
+    "A former Iran nuclear adviser claimed Thursday the Kuwait drone attack was a Ukrainian \"false flag\" staged to get President Donald Trump's attention.",
+    "Iran has openly claimed its strikes on Gulf states throughout the war.",
+    "Two Italians were killed in a drone attack in Kuwait on Thursday that Italy and Kuwait blamed on Iran, although Tehran has denied any involvement."
+   ],
+   "date": "2026-11-27"
+  },
+  {
+   "id": "027e6296bb",
+   "title": "Student-led protests in Albania turn violent as thousands call for prime minister to resign",
+   "link": "https://www.cbc.ca/news/world/albania-student-protest-violence-9.7440320?cmp=rss",
+   "source": "CBC News",
+   "summary": "Clashes broke out Saturday between police and protesters in the Albanian capital, Tirana, as thousands of people called for the resignation of Prime Minister Edi Rama, the latest in a long series of anti-government protests.",
+   "image_url": "https://i.cbc.ca/ais/72719e3e-3d8e-4950-b6f2-80383d6ecc50,1795876980683/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C287%2C5500%2C3093%29%3B",
+   "published": "2026-11-28T14:00:50+00:00",
+   "updated": "2026-11-28T16:34:00+00:00",
+   "first_reported": {
+    "source": "The Independent",
+    "published": "2026-11-28T14:00:50+00:00"
+   },
+   "all_sources": [
+    "The Independent",
+    "Al Jazeera",
+    "CBC News",
+    "New York Times",
+    "Deutsche Welle"
+   ],
+   "source_count": 5,
+   "article_count": 7,
+   "bias_breakdown": {
+    "Lean Left": 4,
+    "Center": 1
+   },
+   "bias_bar": {
+    "left_pct": 80,
+    "center_pct": 20,
+    "right_pct": 0,
+    "left": 4,
+    "center": 1,
+    "right": 0,
+    "unrated": 0,
+    "total": 5
+   },
+   "blindspot": "right",
+   "is_blindspot": true,
+   "ownership_breakdown": {
+    "Government": 3,
+    "Individual": 1,
+    "Corporation": 1
+   },
+   "topic": "Politics",
+   "places": [
+    {
+     "name": "US",
+     "region": "Americas"
+    }
+   ],
+   "region": "Americas",
+   "score": 7.98,
+   "is_trending": true,
+   "bullet_points": [
+    "Clashes broke out Saturday between police and protesters in the Albanian capital, Tirana, as thousands of people called for the resignation of Prime Minister Edi Rama, the latest in a long series of anti-government protests.",
+    "Police in Albania have clashed with protesters during a demonstration by thousands who are demanding Prime Minister Edi Rama's resignation",
+    "Thousands of people have protested in Albania's capital, Tirana, demanding Prime Minister Edi Rama's resignation."
+   ],
+   "date": "2026-11-28"
   }
  ]
 }
