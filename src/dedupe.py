@@ -290,7 +290,8 @@ def build_story(members: List[Dict[str, Any]], now: Optional[datetime] = None) -
 
 
 def group_articles(articles: List[Dict[str, Any]], similarity_threshold: Optional[float] = None,
-                   join_threshold: float = 0.27, merge_threshold: float = 0.40) -> List[Dict[str, Any]]:
+                   join_threshold: float = 0.27, merge_threshold: float = 0.40,
+                   *, now: Optional[datetime] = None) -> List[Dict[str, Any]]:
     """Cluster articles into stories (see module docstring)."""
     if not articles:
         return []
@@ -298,7 +299,7 @@ def group_articles(articles: List[Dict[str, Any]], similarity_threshold: Optiona
         join_threshold = similarity_threshold * 0.5
     logger.info(f"Grouping {len(articles)} articles into stories...")
     clusters = cluster_articles(articles, join_threshold, merge_threshold)
-    now = datetime.now(timezone.utc)
+    now = now if now is not None else datetime.now(timezone.utc)
     stories = [build_story([articles[i] for i in c], now) for c in clusters]
 
     # "Trending" = the most widely covered stories today

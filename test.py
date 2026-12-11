@@ -121,7 +121,7 @@ class TestFetch(unittest.TestCase):
 
 class TestGrouping(unittest.TestCase):
     def setUp(self):
-        self.stories = group_articles([dict(a) for a in FIXTURE])
+        self.stories = group_articles([dict(a) for a in FIXTURE], now=NOW)
 
     def find(self, word):
         return next(s for s in self.stories if word.lower() in s["title"].lower())
