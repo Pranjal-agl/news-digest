@@ -1,548 +1,123 @@
 {
- "start": "2026-11-26",
- "end": "2026-12-02",
- "days": 6,
+ "start": "2026-12-05",
+ "end": "2026-12-11",
+ "days": 1,
  "coverage": {
-  "left": 434,
-  "center": 194,
-  "right": 263,
-  "left_pct": 49,
-  "center_pct": 22,
-  "right_pct": 30
+  "left": 66,
+  "center": 42,
+  "right": 30,
+  "left_pct": 48,
+  "center_pct": 30,
+  "right_pct": 22
  },
  "stats": {
-  "stories": 321,
-  "blindspots": 63,
-  "blindspot_left": 21,
-  "blindspot_right": 42
+  "stories": 59,
+  "blindspots": 6,
+  "blindspot_left": 1,
+  "blindspot_right": 5
  },
  "stories": [
   {
-   "id": "d3a861df68",
-   "title": "Netanyahu, Eisenkot meet to discuss unity government",
-   "link": "https://thehill.com/policy/international/6246485-netanyahu-eisenkot-unity-gov-offer/",
-   "source": "The Hill",
-   "summary": "Israeli Prime Minister Benjamin Netanyahu and opposition leader Gadi Eisenkot met on Sunday morning to discuss a proposed unity government, a major concession from the current prime minister as his political rivals inch closer to forming a coalition that could oust him from office. Netantahu offered to serve as alternate prime minister under a power-sharing...",
-   "image_url": "https://thehill.com/wp-content/uploads/sites/2/2026/10/Top-Israel_102726_AP_David-Goldman-and-Ohad-Zwigenberg.png?w=900",
-   "published": "2026-11-28T18:11:00+00:00",
-   "updated": "2026-11-29T15:39:00+00:00",
-   "first_reported": {
-    "source": "Sky News",
-    "published": "2026-11-28T18:11:00+00:00"
-   },
-   "all_sources": [
-    "Sky News",
-    "Deutsche Welle",
-    "New York Post",
-    "HuffPost",
-    "The Independent",
-    "Fox News",
-    "NPR",
-    "The Hill",
-    "Al Jazeera",
-    "New York Times",
-    "CBC News",
-    "BBC News",
-    "Washington Examiner"
-   ],
-   "source_count": 13,
-   "article_count": 15,
-   "bias_breakdown": {
-    "Left": 1,
-    "Lean Left": 6,
-    "Center": 3,
-    "Lean Right": 2,
-    "Right": 1
-   },
-   "bias_bar": {
-    "left_pct": 54,
-    "center_pct": 23,
-    "right_pct": 23,
-    "left": 7,
-    "center": 3,
-    "right": 3,
-    "unrated": 0,
-    "total": 13
-   },
-   "blindspot": null,
-   "is_blindspot": false,
-   "ownership_breakdown": {
-    "Government": 4,
-    "Media Conglomerate": 3,
-    "Corporation": 2,
-    "Individual": 2,
-    "Telecom": 1,
-    "Independent": 1
-   },
-   "topic": "Politics",
-   "places": [
-    {
-     "name": "Israel",
-     "region": "Middle East"
-    }
-   ],
-   "region": "Middle East",
-   "score": 17.506,
-   "is_trending": true,
-   "bullet_points": [
-    "Israeli Prime Minister Benjamin Netanyahu has held talks with his rival Gadi Eisenkot after offering to temporarily relinquish power in a unity government.",
-    "Israeli Prime Minister Benjamin Netanyahu and Yashar party leader Gadi Eisenkot held government unity talks in hopes of breaking the deadlock born from the split results of October’s elections.",
-    "Benjamin Netanyahu offers to let rival Gadi Eisenkot lead first in a rotating unity government as the Likud leader fights for power amid coalition talks."
-   ],
-   "date": "2026-11-29"
-  },
-  {
-   "id": "915381bb5d",
-   "title": "Spain's far-right Vox sees path into government with the conservative People's Party",
-   "link": "https://www.dw.com/en/spain-s-far-right-vox-sees-path-into-government-with-the-conservative-people-s-party/a-80096730?maca=en-rss-en-top-1022-rdf",
+   "id": "ea92241660",
+   "title": "Gadi Eisenkot becomes Israel's new prime minister, ousting Netanyahu",
+   "link": "https://www.dw.com/en/gadi-eisenkot-becomes-israel-s-new-prime-minister-ousting-netanyahu/a-80193422?maca=en-rss-en-top-1022-rdf",
    "source": "Deutsche Welle",
-   "summary": "Spain's conservatives have won the election but fallen short of a majority, meaning far-right Vox could join the next government. Socialist Prime Minister Pedro Sanchez, who called the snap vote, has conceded defeat.",
-   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/502e/live/8af2aa00-ebd0-11f1-99b6-a35a62fa4264.jpg",
-   "published": "2026-11-29T03:40:55+00:00",
-   "updated": "2026-11-30T19:23:04+00:00",
+   "summary": "Gadi Eisenkot has replaced Benjamin Netanyahu as prime minister of Israel after lawmakers voted in favor of his minority coalition government.",
+   "image_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/Gadi_Eisenkot.jpg?ve=1&tl=1",
+   "published": "2026-12-10T20:15:51+00:00",
+   "updated": "2026-12-11T13:34:44+00:00",
    "first_reported": {
-    "source": "HuffPost",
-    "published": "2026-11-29T03:40:55+00:00"
+    "source": "Fox News",
+    "published": "2026-12-10T20:15:51+00:00"
    },
    "all_sources": [
-    "HuffPost",
-    "BBC News",
     "Fox News",
-    "CBC News",
-    "Breitbart",
-    "NPR",
-    "New York Times",
-    "Deutsche Welle",
-    "The Independent",
-    "The Hill",
     "New York Post",
+    "CBC News",
+    "HuffPost",
+    "The Hill",
+    "Breitbart",
+    "Deutsche Welle",
+    "New York Times",
+    "BBC News",
     "Christian Science Monitor",
-    "Washington Examiner"
+    "The Independent",
+    "Al Jazeera"
    ],
-   "source_count": 13,
-   "article_count": 33,
+   "source_count": 12,
+   "article_count": 27,
    "bias_breakdown": {
     "Left": 1,
     "Lean Left": 4,
     "Center": 4,
-    "Lean Right": 2,
-    "Right": 2
-   },
-   "bias_bar": {
-    "left_pct": 38,
-    "center_pct": 31,
-    "right_pct": 31,
-    "left": 5,
-    "center": 4,
-    "right": 4,
-    "unrated": 0,
-    "total": 13
-   },
-   "blindspot": null,
-   "is_blindspot": false,
-   "ownership_breakdown": {
-    "Government": 3,
-    "Media Conglomerate": 3,
-    "Corporation": 2,
-    "Other": 2,
-    "Individual": 2,
-    "Independent": 1
-   },
-   "topic": "Politics",
-   "places": [
-    {
-     "name": "Spain",
-     "region": "Europe"
-    }
-   ],
-   "region": "Europe",
-   "score": 21.512,
-   "is_trending": true,
-   "bullet_points": [
-    "Vox, a far-right party, made large gains in the general election, helping to defeat Prime Minister Pedro Sánchez, who resigned as leader of the left-wing Socialist Party.",
-    "Donald Trump praised the victory of Spain's right-wing parties in their recent elections, which resulted in the resignation of Socialist Prime Minister Pedro Sánchez.",
-    "The Socialist government of Prime Minister Pedro Sanchez appears to be coming to a close, with initial results from Sunday's general election pointing to a victory for the right-wing bloc of the centre-right People's Party (PP) and the populist VOX party."
-   ],
-   "date": "2026-11-30"
-  },
-  {
-   "id": "b83ef62b04",
-   "title": "Why Spain's election is so important",
-   "link": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "summary": "Millions of Spaniards are heading to the polls in an election that could see the far-right return to power.",
-   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/502e/live/8af2aa00-ebd0-11f1-99b6-a35a62fa4264.jpg",
-   "published": "2026-11-29T03:40:55+00:00",
-   "updated": "2026-11-29T16:35:25+00:00",
-   "first_reported": {
-    "source": "HuffPost",
-    "published": "2026-11-29T03:40:55+00:00"
-   },
-   "all_sources": [
-    "HuffPost",
-    "Deutsche Welle",
-    "BBC News",
-    "NPR",
-    "Fox News",
-    "Al Jazeera",
-    "New York Times",
-    "CBC News"
-   ],
-   "source_count": 8,
-   "article_count": 9,
-   "bias_breakdown": {
-    "Left": 1,
-    "Lean Left": 4,
-    "Center": 2,
-    "Right": 1
-   },
-   "bias_bar": {
-    "left_pct": 63,
-    "center_pct": 25,
-    "right_pct": 12,
-    "left": 5,
-    "center": 2,
-    "right": 1,
-    "unrated": 0,
-    "total": 8
-   },
-   "blindspot": "right",
-   "is_blindspot": true,
-   "ownership_breakdown": {
-    "Government": 4,
-    "Corporation": 2,
-    "Independent": 1,
-    "Media Conglomerate": 1
-   },
-   "topic": "Politics",
-   "places": [
-    {
-     "name": "Spain",
-     "region": "Europe"
-    }
-   ],
-   "region": "Europe",
-   "score": 12.187,
-   "is_trending": true,
-   "bullet_points": [
-    "After eight years in power, Pedro Sánchez, Spain’s left-wing prime minister, faces a strong challenge from a conservative and far-right bloc.",
-    "Millions of Spaniards are heading to the polls in an election that could see the far-right return to power.",
-    "A possible defeat for Socialist Prime Minister Pedro Sanchez would reflect a broader rise of the far right across Europe amid concerns over immigration."
-   ],
-   "date": "2026-11-29"
-  },
-  {
-   "id": "92c5b1788f",
-   "title": "Ex-Philippines president pleads not guilty to crimes against humanity",
-   "link": "https://news.sky.com/story/former-philippines-president-pleads-not-guilty-to-crimes-against-humanity-13618300",
-   "source": "Sky News",
-   "summary": "Former Philippines President Rodrigo Duterte is facing a trial at the International Criminal Court (ICC) over his deadly anti-drug crackdowns during his time as leader.",
-   "image_url": "https://e3.365dm.com/26/09/1920x1080/skynews-rodrigo-duterte-hague_7353480.jpg?20260916100845",
-   "published": "2026-11-29T14:18:06+00:00",
-   "updated": "2026-11-30T17:42:57+00:00",
-   "first_reported": {
-    "source": "CBC News",
-    "published": "2026-11-29T14:18:06+00:00"
-   },
-   "all_sources": [
-    "CBC News",
-    "BBC News",
-    "Deutsche Welle",
-    "NPR",
-    "Sky News",
-    "HuffPost",
-    "New York Post",
-    "New York Times"
-   ],
-   "source_count": 8,
-   "article_count": 9,
-   "bias_breakdown": {
-    "Left": 1,
-    "Lean Left": 4,
-    "Center": 2,
-    "Lean Right": 1
-   },
-   "bias_bar": {
-    "left_pct": 63,
-    "center_pct": 25,
-    "right_pct": 12,
-    "left": 5,
-    "center": 2,
-    "right": 1,
-    "unrated": 0,
-    "total": 8
-   },
-   "blindspot": "right",
-   "is_blindspot": true,
-   "ownership_breakdown": {
-    "Government": 3,
-    "Corporation": 2,
-    "Independent": 1,
-    "Telecom": 1,
-    "Media Conglomerate": 1
-   },
-   "topic": "Crime & Justice",
-   "places": [
-    {
-     "name": "Philippines",
-     "region": "Asia-Pacific"
-    }
-   ],
-   "region": "Asia-Pacific",
-   "score": 10.919,
-   "is_trending": true,
-   "bullet_points": [
-    "Rodrigo Duterte, the former president of the Philippines, is on trial at an international court for his brutal crackdown on drugs.",
-    "Former Philippine president Rodrigo Duterte goes on trial Monday at the International Criminal Court on charges of overseeing a campaign of extrajudicial killings in his anti-drug crackdowns that prosecutors say amount to crimes against humanity.",
-    "The BBC's Jonathan Head explains why the former Philippine president is on trial for alleged crimes against humanity before the International Criminal Court."
-   ],
-   "date": "2026-11-30"
-  },
-  {
-   "id": "8d33ec018c",
-   "title": "Israel Approves International Force to Disarm Hamas in Gaza — ‘Turning Point’ for Trump’s Peace Plan",
-   "link": "https://www.breitbart.com/politics/2026/11/29/israel-approves-international-force-disarm-hamas-gaza-trump-peace-plan/",
-   "source": "Breitbart",
-   "summary": "Israel’s security cabinet approved the initial deployment of an international force to Gaza on Sunday to disarm Hamas, a move hailed by a Board of Peace official as a “turning point” for President Donald Trump’s peace plan.",
-   "image_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/10/931/523/israeli-soldiers-enter-gaza.jpg?ve=1&tl=1",
-   "published": "2026-11-30T01:31:05+00:00",
-   "updated": "2026-11-30T18:13:33+00:00",
-   "first_reported": {
-    "source": "Breitbart",
-    "published": "2026-11-30T01:31:05+00:00"
-   },
-   "all_sources": [
-    "Breitbart",
-    "Fox News",
-    "New York Post",
-    "HuffPost",
-    "The Independent",
-    "Al Jazeera",
-    "CBC News",
-    "New York Times"
-   ],
-   "source_count": 8,
-   "article_count": 9,
-   "bias_breakdown": {
-    "Left": 1,
-    "Lean Left": 4,
     "Lean Right": 1,
     "Right": 2
    },
    "bias_bar": {
-    "left_pct": 62,
-    "center_pct": 0,
-    "right_pct": 38,
+    "left_pct": 42,
+    "center_pct": 33,
+    "right_pct": 25,
     "left": 5,
-    "center": 0,
+    "center": 4,
     "right": 3,
     "unrated": 0,
-    "total": 8
+    "total": 12
    },
    "blindspot": null,
    "is_blindspot": false,
    "ownership_breakdown": {
-    "Media Conglomerate": 2,
+    "Government": 4,
+    "Media Conglomerate": 3,
     "Corporation": 2,
-    "Government": 2,
-    "Other": 1,
+    "Other": 2,
     "Individual": 1
    },
-   "topic": "Conflict",
+   "topic": "Politics",
    "places": [
-    {
-     "name": "Gaza",
-     "region": "Middle East"
-    },
     {
      "name": "Israel",
      "region": "Middle East"
-    },
-    {
-     "name": "US",
-     "region": "Americas"
     }
    ],
    "region": "Middle East",
-   "score": 9.948,
+   "score": 19.593,
    "is_trending": true,
    "bullet_points": [
-    "Israel’s security cabinet approved the initial deployment of an international force to Gaza on Sunday to disarm Hamas, a move hailed by a Board of Peace official as a “turning point” for President Donald Trump’s peace plan.",
-    "Board of Peace envoy Mladenov says Israel has approved an initial deployment of the International Stabilization Force.",
-    "Israel on Sunday approved an initial deployment of troops from the International Stabilization Force (ISF) to Gaza, marking a major step forward for President Donald Trump’s peace plan for the region after months of stalling."
+    "Gadi Eisenkot has been sworn in as Israel's new prime minister.",
+    "Israel's former military chief Gadi Eisenkot has replaced Benjamin Netanyahu as prime minister and vowed to \"change the course\" of the country.",
+    "Gadi Eisenkot has replaced Benjamin Netanyahu as prime minister of Israel after lawmakers voted in favor of his minority coalition government."
    ],
-   "date": "2026-11-30"
+   "date": "2026-12-11"
   },
   {
-   "id": "bc2a55e75f",
-   "title": "Driver suspected of causing tanker crash that killed at least 31 in Egypt arrested: officials",
-   "link": "https://nypost.com/2026/11/26/world-news/driver-suspected-of-causing-egypt-fuel-tanker-crash-gets-detained-authorities/",
-   "source": "New York Post",
-   "summary": "Egyptian authorities detained a driver suspected of causing a Ring Road fuel tanker crash in Cairo that killed at least 31 people.",
-   "image_url": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F11%2F2026-screengrab-obtained-social-media-150045750.jpg?w%3D1024",
-   "published": "2026-11-25T21:37:07+00:00",
-   "updated": "2026-11-27T15:07:22+00:00",
+   "id": "70547a8f85",
+   "title": "Hacker dumps passport info of millions of people after exploiting six nations' immigration systems",
+   "link": "https://www.foxnews.com/world/hacker-dumps-passport-info-millions-people-after-exploiting-six-nations-immigration-systems",
+   "source": "Fox News",
+   "summary": "Security researcher Eaton Zveare revealed he breached the immigration systems of six countries—Nigeria, Zambia, Fiji, Ethiopia, Sri Lanka, and Ghana—exposing the passport and visa records of millions of travelers. High-profile individuals caught in the API vulnerabilities included Angelina Jolie, Sam Altman, Bill Gates, Prince Harry, Meghan Markle, Boris Johnson, and Tony Blair. Zveare stated that all security flaws have since been patched and sensitive personal details redacted.",
+   "image_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/02/931/523/angelina-jolie-sheer-dress.jpg?ve=1&tl=1",
+   "published": "2026-12-11T04:06:00+00:00",
+   "updated": "2026-12-11T14:15:58+00:00",
    "first_reported": {
-    "source": "New York Times",
-    "published": "2026-11-25T21:37:07+00:00"
+    "source": "Sky News",
+    "published": "2026-12-11T04:06:00+00:00"
    },
    "all_sources": [
-    "New York Times",
-    "CBC News",
-    "HuffPost",
-    "New York Post",
-    "Fox News",
     "Sky News",
-    "Al Jazeera"
+    "New York Post",
+    "BBC News",
+    "Deutsche Welle",
+    "CBC News",
+    "Fox News",
+    "The Independent"
    ],
    "source_count": 7,
    "article_count": 7,
    "bias_breakdown": {
-    "Left": 1,
-    "Lean Left": 4,
-    "Lean Right": 1,
-    "Right": 1
-   },
-   "bias_bar": {
-    "left_pct": 71,
-    "center_pct": 0,
-    "right_pct": 29,
-    "left": 5,
-    "center": 0,
-    "right": 2,
-    "unrated": 0,
-    "total": 7
-   },
-   "blindspot": "right",
-   "is_blindspot": true,
-   "ownership_breakdown": {
-    "Corporation": 2,
-    "Government": 2,
-    "Media Conglomerate": 2,
-    "Telecom": 1
-   },
-   "topic": "Conflict",
-   "places": [
-    {
-     "name": "Egypt",
-     "region": "Middle East"
-    }
-   ],
-   "region": "Middle East",
-   "score": 9.053,
-   "is_trending": true,
-   "bullet_points": [
-    "Egyptian authorities detained a driver suspected of causing a Ring Road fuel tanker crash in Cairo that killed at least 31 people.",
-    "The driver of a car suspected to have caused a fuel tanker to overturn in Egypt, causing the deaths of 31 people, has been detained.",
-    "The driver accused of sparking Cairo's deadly fuel tanker fire on the Ring Road is in custody as prosecutors detail the crash that led to the blaze."
-   ],
-   "date": "2026-11-27"
-  },
-  {
-   "id": "fc921caa0a",
-   "title": "Zelensky on Trump calling Putin 'friend': Same as somebody saying that 'about Hitler' in WWII",
-   "link": "https://thehill.com/policy/international/6245089-zelensky-calls-for-us-peace-progress/",
-   "source": "The Hill",
-   "summary": "Ukrainian President Volodymyr Zelensky said President Trump calling Russian President Vladimir Putin a “friend” was the “same as somebody saying about Hitler” in World War II. When asked during a BBC interview how he felt about Trump’s comment about Putin, Zelensky stated “it's up to the president of the United States, but it's strange.” Putin...",
-   "image_url": "https://thehill.com/wp-content/uploads/sites/2/2025/03/Peace-talks_032325_GNAP.png?w=900",
-   "published": "2026-11-26T22:06:20+00:00",
-   "updated": "2026-11-28T13:19:17+00:00",
-   "first_reported": {
-    "source": "BBC News",
-    "published": "2026-11-26T22:06:20+00:00"
-   },
-   "all_sources": [
-    "BBC News",
-    "The Hill",
-    "New York Post",
-    "CBC News",
-    "The Independent",
-    "Breitbart",
-    "Fox News"
-   ],
-   "source_count": 7,
-   "article_count": 8,
-   "bias_breakdown": {
-    "Lean Left": 2,
-    "Center": 2,
-    "Lean Right": 1,
-    "Right": 2
-   },
-   "bias_bar": {
-    "left_pct": 29,
-    "center_pct": 29,
-    "right_pct": 42,
-    "left": 2,
-    "center": 2,
-    "right": 3,
-    "unrated": 0,
-    "total": 7
-   },
-   "blindspot": null,
-   "is_blindspot": false,
-   "ownership_breakdown": {
-    "Media Conglomerate": 3,
-    "Government": 2,
-    "Individual": 1,
-    "Other": 1
-   },
-   "topic": "Politics",
-   "places": [
-    {
-     "name": "Russia",
-     "region": "Europe"
-    },
-    {
-     "name": "Ukraine",
-     "region": "Europe"
-    },
-    {
-     "name": "US",
-     "region": "Americas"
-    },
-    {
-     "name": "EU",
-     "region": "Europe"
-    }
-   ],
-   "region": "Europe",
-   "score": 9.242,
-   "is_trending": true,
-   "bullet_points": [
-    "Ukrainian President Volodymyr Zelensky said President Trump calling Russian President Vladimir Putin a “friend” was the “same as somebody saying about Hitler” in World War II.",
-    "Being friends with Putin is like cosying up to Adolf Hitler , Zelensky said in a calculated snub of President Trump.",
-    "Volodymyr Zelensky called President Donald Trump’s close relationship with Vladimir Putin “strange” — and even likened it to being friends with Adolf Hiter."
-   ],
-   "date": "2026-11-28"
-  },
-  {
-   "id": "373c5a48c4",
-   "title": "Israeli Extremists Attack 2 Churches in West Bank",
-   "link": "https://www.nytimes.com/2026/12/01/world/middleeast/west-bank-settlers-violence.html",
-   "source": "New York Times",
-   "summary": "The buildings were vandalized and set on fire, local officials said. The U.S. ambassador said “Israeli terrorists” were behind the attacks, and called on Israel to arrest the perpetrators.",
-   "image_url": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-westbank-violence-01-qhmf/01int-westbank-violence-01-qhmf-mediumSquareAt3X.jpg",
-   "published": "2026-12-01T06:12:20+00:00",
-   "updated": "2026-12-02T03:35:59+00:00",
-   "first_reported": {
-    "source": "BBC News",
-    "published": "2026-12-01T06:12:20+00:00"
-   },
-   "all_sources": [
-    "BBC News",
-    "Fox News",
-    "CBC News",
-    "Breitbart",
-    "The Independent",
-    "Christian Science Monitor",
-    "New York Times"
-   ],
-   "source_count": 7,
-   "article_count": 8,
-   "bias_breakdown": {
     "Lean Left": 3,
     "Center": 2,
-    "Right": 2
+    "Lean Right": 1,
+    "Right": 1
    },
    "bias_bar": {
     "left_pct": 42,
@@ -557,13 +132,913 @@
    "blindspot": null,
    "is_blindspot": false,
    "ownership_breakdown": {
+    "Government": 3,
+    "Media Conglomerate": 2,
+    "Telecom": 1,
+    "Individual": 1
+   },
+   "topic": "Migration",
+   "places": [
+    {
+     "name": "UK",
+     "region": "Europe"
+    },
+    {
+     "name": "Nigeria",
+     "region": "Africa"
+    },
+    {
+     "name": "Sri Lanka",
+     "region": "South Asia"
+    },
+    {
+     "name": "Ethiopia",
+     "region": "Africa"
+    }
+   ],
+   "region": "Europe",
+   "score": 10.184,
+   "is_trending": true,
+   "bullet_points": [
+    "A cybersecurity researcher says he accessed millions of personal records on immigration systems in six countries.",
+    "Britain said ‌on Friday it was urgently investigating a potential breach of British nationals' data after security flaws in immigration systems across six countries exposed records linked to Prince Harry, Meghan and millions of other travellers.",
+    "A security researcher claims to have breached immigration systems in Nigeria and five other countries, gaining access to the travel records of millions of people, including world leaders and royals."
+   ],
+   "date": "2026-12-11"
+  },
+  {
+   "id": "ee315215ff",
+   "title": "Punch the monkey, dies at Japan's Ichikawa zoo",
+   "link": "https://www.dw.com/en/punch-the-monkey-dies-at-japan-s-ichikawa-zoo/a-80197679?maca=en-rss-en-top-1022-rdf",
+   "source": "Deutsche Welle",
+   "summary": "Zoo authorities reported a deterioration in Punch's condition this week and confirmed his death on Friday. The abandoned macaque became an internet sensation after posts showing him with a stuffed orangutan went viral.",
+   "image_url": "https://static01.nyt.com/images/2026/12/11/multimedia/11japan-punch-monkey-flqb/11japan-punch-monkey-flqb-mediumSquareAt3X.jpg",
+   "published": "2026-12-11T09:23:00+00:00",
+   "updated": "2026-12-11T12:32:25+00:00",
+   "first_reported": {
+    "source": "Deutsche Welle",
+    "published": "2026-12-11T09:23:00+00:00"
+   },
+   "all_sources": [
+    "Deutsche Welle",
+    "New York Times",
+    "New York Post",
+    "The Hill",
+    "BBC News"
+   ],
+   "source_count": 5,
+   "article_count": 5,
+   "bias_breakdown": {
+    "Lean Left": 1,
+    "Center": 3,
+    "Lean Right": 1
+   },
+   "bias_bar": {
+    "left_pct": 20,
+    "center_pct": 60,
+    "right_pct": 20,
+    "left": 1,
+    "center": 3,
+    "right": 1,
+    "unrated": 0,
+    "total": 5
+   },
+   "blindspot": null,
+   "is_blindspot": false,
+   "ownership_breakdown": {
     "Government": 2,
-    "Other": 2,
+    "Media Conglomerate": 2,
+    "Corporation": 1
+   },
+   "topic": "World",
+   "places": [
+    {
+     "name": "Japan",
+     "region": "Asia-Pacific"
+    }
+   ],
+   "region": "Asia-Pacific",
+   "score": 7.205,
+   "is_trending": true,
+   "bullet_points": [
+    "TOKYO (AP) — Punch, the orphaned monkey at a Japanese zoo that clung to a stuffed orangutan toy and stole the hearts of many people worldwide, has died at 16 months, zoo officials said Friday.",
+    "Punch the baby snow monkey, whose devotion to a stuffed orangutan captured hearts around the world, died on Friday, a zoo near Tokyo where he lived announced, triggering an outpouring of grief online.",
+    "The macaque went viral online after being spotted hugging a stuffed toy given to him as a substitute for his mother."
+   ],
+   "date": "2026-12-11"
+  },
+  {
+   "id": "2eec8a2a82",
+   "title": "Ukraine: Kyiv car explosion kills several",
+   "link": "https://www.dw.com/en/ukraine-kyiv-car-explosion-kills-several/a-80200258?maca=en-rss-en-top-1022-rdf",
+   "source": "Deutsche Welle",
+   "summary": "Local authorities said at least four people were killed in a car explosion in Kyiv. More deaths were reported in Russian strikes elsewhere in the country.",
+   "image_url": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fcar-burns-explosion-street-amid-151781330.jpg?w%3D1024",
+   "published": "2026-12-11T12:10:53+00:00",
+   "updated": "2026-12-11T14:22:47+00:00",
+   "first_reported": {
+    "source": "New York Post",
+    "published": "2026-12-11T12:10:53+00:00"
+   },
+   "all_sources": [
+    "New York Post",
+    "BBC News",
+    "Deutsche Welle",
+    "New York Times"
+   ],
+   "source_count": 4,
+   "article_count": 5,
+   "bias_breakdown": {
+    "Lean Left": 1,
+    "Center": 2,
+    "Lean Right": 1
+   },
+   "bias_bar": {
+    "left_pct": 25,
+    "center_pct": 50,
+    "right_pct": 25,
+    "left": 1,
+    "center": 2,
+    "right": 1,
+    "unrated": 0,
+    "total": 4
+   },
+   "blindspot": null,
+   "is_blindspot": false,
+   "ownership_breakdown": {
+    "Government": 2,
     "Media Conglomerate": 1,
-    "Individual": 1,
     "Corporation": 1
    },
    "topic": "Conflict",
+   "places": [
+    {
+     "name": "Ukraine",
+     "region": "Europe"
+    },
+    {
+     "name": "Russia",
+     "region": "Europe"
+    }
+   ],
+   "region": "Europe",
+   "score": 6.736,
+   "is_trending": true,
+   "bullet_points": [
+    "Local authorities said at least four people were killed in a car explosion in Kyiv.",
+    "BBC correspondent Dan Johnson was reporting on a car explosion in Kyiv when Ukrainian officials ordered everyone to take shelter.",
+    "Brig Gen Serhiy Sirchenko is the highest-ranking Ukrainian soldier figure killed for 12 years, in a series of deadly attacks on Ukraine."
+   ],
+   "date": "2026-12-11"
+  },
+  {
+   "id": "8b477c8404",
+   "title": "Rubio distances himself from Lutnick on Megaspeed, Nvidia chips",
+   "link": "https://thehill.com/homenews/administration/6269867-rubio-distances-himself-from-lutnick-on-megaspeed-nvidia-chips/",
+   "source": "The Hill",
+   "summary": "Secretary of State Marco Rubio on Wednesday distanced himself from the Commerce Department’s decisions related to the export of Nvidia's computer chips, as lawmakers prepare to grill Commerce Secretary Howard Lutnick later this month. Many of Nvidia’s advanced chips have ended up in China despite export controls, and Lutnick reportedly resisted advice from other Trump...",
+   "image_url": "https://thehill.com/wp-content/uploads/sites/2/2025/09/AP25261458719826-e1796850115899.jpg?w=900",
+   "published": "2026-12-09T21:17:42+00:00",
+   "updated": "2026-12-11T11:15:53+00:00",
+   "first_reported": {
+    "source": "The Hill",
+    "published": "2026-12-09T21:17:42+00:00"
+   },
+   "all_sources": [
+    "The Hill",
+    "New York Times",
+    "Deutsche Welle",
+    "BBC News"
+   ],
+   "source_count": 4,
+   "article_count": 4,
+   "bias_breakdown": {
+    "Lean Left": 1,
+    "Center": 3
+   },
+   "bias_bar": {
+    "left_pct": 25,
+    "center_pct": 75,
+    "right_pct": 0,
+    "left": 1,
+    "center": 3,
+    "right": 0,
+    "unrated": 0,
+    "total": 4
+   },
+   "blindspot": null,
+   "is_blindspot": false,
+   "ownership_breakdown": {
+    "Government": 2,
+    "Media Conglomerate": 1,
+    "Corporation": 1
+   },
+   "topic": "Tech",
+   "places": [
+    {
+     "name": "China",
+     "region": "Asia-Pacific"
+    },
+    {
+     "name": "US",
+     "region": "Americas"
+    }
+   ],
+   "region": "Asia-Pacific",
+   "score": 5.089,
+   "is_trending": true,
+   "bullet_points": [
+    "Secretary of State Marco Rubio on Wednesday distanced himself from the Commerce Department’s decisions related to the export of Nvidia's computer chips, as lawmakers prepare to grill Commerce Secretary Howard Lutnick later this month.",
+    "Many of Nvidia’s advanced chips have ended up in China despite export controls, and Lutnick reportedly resisted advice from other Trump...",
+    "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security."
+   ],
+   "date": "2026-12-11"
+  },
+  {
+   "id": "18c301109b",
+   "title": "Carney says Canada to create foreign spy agency for the first time",
+   "link": "https://thehill.com/policy/international/6272139-carney-canada-foreign-spy-agency/",
+   "source": "The Hill",
+   "summary": "Canadian Prime Minister Mark Carney on Thursday announced Canada will create its first foreign spy agency similar to the CIA or the United Kingdom's MI6. \"In a more dangerous and divided world, the ability to anticipate emerging threats is crucial to Canada’s strategic autonomy,\" Carney said in a statement. \"Canada’s Intelligence Strategy empowers our intelligence...",
+   "image_url": "https://thehill.com/wp-content/uploads/sites/2/2026/10/carney_mark_09172026_AP26260403343343-2.jpg?w=900",
+   "published": "2026-12-10T17:58:02+00:00",
+   "updated": "2026-12-10T22:34:36+00:00",
+   "first_reported": {
+    "source": "The Hill",
+    "published": "2026-12-10T17:58:02+00:00"
+   },
+   "all_sources": [
+    "The Hill",
+    "BBC News",
+    "New York Times",
+    "Breitbart"
+   ],
+   "source_count": 4,
+   "article_count": 4,
+   "bias_breakdown": {
+    "Lean Left": 1,
+    "Center": 2,
+    "Right": 1
+   },
+   "bias_bar": {
+    "left_pct": 25,
+    "center_pct": 50,
+    "right_pct": 25,
+    "left": 1,
+    "center": 2,
+    "right": 1,
+    "unrated": 0,
+    "total": 4
+   },
+   "blindspot": null,
+   "is_blindspot": false,
+   "ownership_breakdown": {
+    "Media Conglomerate": 1,
+    "Government": 1,
+    "Corporation": 1,
+    "Other": 1
+   },
+   "topic": "Politics",
+   "places": [
+    {
+     "name": "Canada",
+     "region": "Americas"
+    },
+    {
+     "name": "UK",
+     "region": "Europe"
+    },
+    {
+     "name": "US",
+     "region": "Americas"
+    }
+   ],
+   "region": "Americas",
+   "score": 3.529,
+   "is_trending": true,
+   "bullet_points": [
+    "Canadian Prime Minister Mark Carney on Thursday announced Canada will create its first foreign spy agency similar to the CIA or the United Kingdom's MI6.",
+    "Canada is the only G7 nation without its own dedicate foreign spy service like the CIA or MI6, and has relied on intelligence collected from allies.",
+    "\"In a more dangerous and divided world, the ability to anticipate emerging threats is crucial to Canada’s strategic autonomy,\" Carney said in a statement."
+   ],
+   "date": "2026-12-11"
+  },
+  {
+   "id": "d8b084d558",
+   "title": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference",
+   "link": "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference",
+   "source": "NPR",
+   "summary": "Putin boasted that Russia has far more battlefield nuclear weapons than NATO and claimed his forces are making gains in Ukraine, even as the conflict takes an increasing toll on the Russian economy.",
+   "image_url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5863x3909+0+0/resize/5863x3909!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F8b%2Fd4%2Fa62e54a94db9b24adb3ccd2dc2a1%2Fap26344383101291.jpg",
+   "published": "2026-12-10T11:55:39+00:00",
+   "updated": "2026-12-10T20:40:48+00:00",
+   "first_reported": {
+    "source": "HuffPost",
+    "published": "2026-12-10T11:55:39+00:00"
+   },
+   "all_sources": [
+    "HuffPost",
+    "NPR",
+    "CBC News",
+    "New York Times"
+   ],
+   "source_count": 4,
+   "article_count": 4,
+   "bias_breakdown": {
+    "Left": 1,
+    "Lean Left": 3
+   },
+   "bias_bar": {
+    "left_pct": 100,
+    "center_pct": 0,
+    "right_pct": 0,
+    "left": 4,
+    "center": 0,
+    "right": 0,
+    "unrated": 0,
+    "total": 4
+   },
+   "blindspot": "right",
+   "is_blindspot": true,
+   "ownership_breakdown": {
+    "Corporation": 2,
+    "Independent": 1,
+    "Government": 1
+   },
+   "topic": "Politics",
+   "places": [
+    {
+     "name": "Russia",
+     "region": "Europe"
+    },
+    {
+     "name": "Ukraine",
+     "region": "Europe"
+    }
+   ],
+   "region": "Europe",
+   "score": 3.024,
+   "is_trending": true,
+   "bullet_points": [
+    "President Vladimir Putin boasted at a nationally televised news conference Thursday that Russia has far more battlefield nuclear weapons than NATO and claimed his forces are making gains in Ukraine, even as the nearly five-year conflict takes an increasing toll on the Russian economy.",
+    "The Russian president used the televised event to project strength as the nearly five-year conflict with Ukraine takes an increasing toll on the Russian economy.",
+    "President Vladimir V. Putin of Russia used his annual news conference to issue a broadside against Ukraine’s European allies."
+   ],
+   "date": "2026-12-11"
+  },
+  {
+   "id": "3962dc0154",
+   "title": "Napoleon's Sword Sells For $3.4 Million in Paris Auction",
+   "link": "https://www.breitbart.com/europe/2026/12/10/napoleons-sword-sells-for-3-4-million-in-paris-auction/",
+   "source": "Breitbart",
+   "summary": "A sword Napoleon Bonaparte carried into battle on his path to becoming emperor sold for $3.4 million at auction on Thursday.",
+   "image_url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7479x4986+0+0/resize/7479x4986!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6b%2F0c%2F158ed9674dfd81a7db59b06a40e4%2Fap26342392897246.jpg",
+   "published": "2026-12-10T07:13:14+00:00",
+   "updated": "2026-12-10T18:56:10+00:00",
+   "first_reported": {
+    "source": "NPR",
+    "published": "2026-12-10T07:13:14+00:00"
+   },
+   "all_sources": [
+    "NPR",
+    "New York Post",
+    "HuffPost",
+    "Breitbart"
+   ],
+   "source_count": 4,
+   "article_count": 4,
+   "bias_breakdown": {
+    "Left": 1,
+    "Lean Left": 1,
+    "Lean Right": 1,
+    "Right": 1
+   },
+   "bias_bar": {
+    "left_pct": 50,
+    "center_pct": 0,
+    "right_pct": 50,
+    "left": 2,
+    "center": 0,
+    "right": 2,
+    "unrated": 0,
+    "total": 4
+   },
+   "blindspot": null,
+   "is_blindspot": false,
+   "ownership_breakdown": {
+    "Independent": 1,
+    "Media Conglomerate": 1,
+    "Corporation": 1,
+    "Other": 1
+   },
+   "topic": "World",
+   "places": [
+    {
+     "name": "France",
+     "region": "Europe"
+    }
+   ],
+   "region": "Europe",
+   "score": 2.714,
+   "is_trending": true,
+   "bullet_points": [
+    "A sword Napoleon Bonaparte carried into battle on his path to becoming emperor sold for $3.4 million at auction on Thursday.",
+    "The buyer will get a piece of the legend, with one condition: it cannot permanently leave the country.",
+    "The sword passed down through the family before its only previous auction appearance, in 2007."
+   ],
+   "date": "2026-12-11"
+  },
+  {
+   "id": "7307a537c0",
+   "title": "'American Pie' singer-songwriter Don McLean dies at 81",
+   "link": "https://www.dw.com/en/american-pie-singer-songwriter-don-mclean-dies-at-81/a-80195650?maca=en-rss-en-top-1022-rdf",
+   "source": "Deutsche Welle",
+   "summary": "A plane crash that killed three rock 'n' roll stars inspired a song that generations would sing together. Don McLean, who turned that loss into the nearly nine-minute hit \"American Pie,\" has died at the age of 81.",
+   "image_url": "https://static.independent.co.uk/2026/08/26/10/01M0YQSNPG6HW8AHMWX3F9RS51.jpg?width=1200&auto=webp&trim=0%2C447%2C388%2C141",
+   "published": "2026-12-10T22:12:52+00:00",
+   "updated": "2026-12-11T10:00:51+00:00",
+   "first_reported": {
+    "source": "Breitbart",
+    "published": "2026-12-10T22:12:52+00:00"
+   },
+   "all_sources": [
+    "Breitbart",
+    "Deutsche Welle",
+    "The Independent"
+   ],
+   "source_count": 3,
+   "article_count": 3,
+   "bias_breakdown": {
+    "Lean Left": 1,
+    "Center": 1,
+    "Right": 1
+   },
+   "bias_bar": {
+    "left_pct": 34,
+    "center_pct": 33,
+    "right_pct": 33,
+    "left": 1,
+    "center": 1,
+    "right": 1,
+    "unrated": 0,
+    "total": 3
+   },
+   "blindspot": null,
+   "is_blindspot": false,
+   "ownership_breakdown": {
+    "Other": 1,
+    "Government": 1,
+    "Individual": 1
+   },
+   "topic": "Culture",
+   "places": [
+    {
+     "name": "US",
+     "region": "Americas"
+    }
+   ],
+   "region": "Americas",
+   "score": 4.428,
+   "is_trending": false,
+   "bullet_points": [
+    "NEW YORK (AP) — Don McLean, the singer-songwriter whose eulogy for the American dream set on the “day the music died” in the song “American Pie” became a nostalgic anthem for generations, died Thursday.",
+    "Don McLean, who turned that loss into the nearly nine-minute hit \"American Pie,\" has died at the age of 81.",
+    "From music and film to politics and sport, the notable people who died in 2026."
+   ],
+   "date": "2026-12-11"
+  },
+  {
+   "id": "26d8bf296d",
+   "title": "India searches for escaped tiger with drones, elephants and commandos",
+   "link": "https://www.dw.com/en/india-searches-for-escaped-tiger-with-drones-elephants-and-commandos/a-80196544?maca=en-rss-en-top-1022-rdf",
+   "source": "Deutsche Welle",
+   "summary": "A tiger that escaped from an Indian rescue center has continued to evade some 300 people searching for it. Special forces are using sniffer dogs, two elephants, live bait and the urine of female tigers in the search.",
+   "image_url": "https://static01.nyt.com/images/2026/12/10/multimedia/10xp-tiger-bhcp/10xp-tiger-bhcp-mediumSquareAt3X.jpg",
+   "published": "2026-12-10T16:59:26+00:00",
+   "updated": "2026-12-11T07:54:00+00:00",
+   "first_reported": {
+    "source": "New York Times",
+    "published": "2026-12-10T16:59:26+00:00"
+   },
+   "all_sources": [
+    "New York Times",
+    "New York Post",
+    "Deutsche Welle"
+   ],
+   "source_count": 3,
+   "article_count": 3,
+   "bias_breakdown": {
+    "Lean Left": 1,
+    "Center": 1,
+    "Lean Right": 1
+   },
+   "bias_bar": {
+    "left_pct": 34,
+    "center_pct": 33,
+    "right_pct": 33,
+    "left": 1,
+    "center": 1,
+    "right": 1,
+    "unrated": 0,
+    "total": 3
+   },
+   "blindspot": null,
+   "is_blindspot": false,
+   "ownership_breakdown": {
+    "Corporation": 1,
+    "Media Conglomerate": 1,
+    "Government": 1
+   },
+   "topic": "World",
+   "places": [
+    {
+     "name": "India",
+     "region": "South Asia"
+    }
+   ],
+   "region": "South Asia",
+   "score": 4.082,
+   "is_trending": false,
+   "bullet_points": [
+    "Indian rescuers are using trained elephants to track T37, an injured 12-year-old tiger that escaped from a Chennai zoo six days ago.",
+    "A tiger that escaped from an Indian rescue center has continued to evade some 300 people searching for it.",
+    "Special forces are using sniffer dogs, two elephants, live bait and the urine of female tigers in the search."
+   ],
+   "date": "2026-12-11"
+  },
+  {
+   "id": "466dfd7fb5",
+   "title": "What can Germany's far-right AfD do with its new power in east?",
+   "link": "https://www.bbc.co.uk/news/articles/cm2d92w5ze3do?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "summary": "The AfD has spelt out its plans in a lengthy manifesto as well as a 100-day action plan for government.",
+   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/278e/live/3f9cd330-f3f7-11f1-a443-271e54337b63.jpg",
+   "published": "2026-12-10T16:12:12+00:00",
+   "updated": "2026-12-11T10:34:23+00:00",
+   "first_reported": {
+    "source": "BBC News",
+    "published": "2026-12-10T16:12:12+00:00"
+   },
+   "all_sources": [
+    "BBC News",
+    "Deutsche Welle",
+    "New York Times"
+   ],
+   "source_count": 3,
+   "article_count": 3,
+   "bias_breakdown": {
+    "Lean Left": 1,
+    "Center": 2
+   },
+   "bias_bar": {
+    "left_pct": 33,
+    "center_pct": 67,
+    "right_pct": 0,
+    "left": 1,
+    "center": 2,
+    "right": 0,
+    "unrated": 0,
+    "total": 3
+   },
+   "blindspot": null,
+   "is_blindspot": false,
+   "ownership_breakdown": {
+    "Government": 2,
+    "Corporation": 1
+   },
+   "topic": "Politics",
+   "places": [
+    {
+     "name": "Germany",
+     "region": "Europe"
+    }
+   ],
+   "region": "Europe",
+   "score": 3.878,
+   "is_trending": false,
+   "bullet_points": [
+    "Mike Mohring, a former state leader from Friedrich Merz's CDU party, has taken a job in Saxony-Anhalt's new AfD government.",
+    "The AfD has spelt out its plans in a lengthy manifesto as well as a 100-day action plan for government.",
+    "The Alternative for Germany took power in an eastern state on Tuesday."
+   ],
+   "date": "2026-12-11"
+  },
+  {
+   "id": "c1314a79b6",
+   "title": "Watch: BBC inside court as Thomas Markle pleads not guilty",
+   "link": "https://www.bbc.co.uk/news/videos/ck7v2yj681qdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "summary": "The BBC's Shaimaa Khalil was in the room as the estranged father of Meghan, Duchess of Sussex, appeared before a judge on charges of possessing child sex abuse images",
+   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b4f5/live/e2048900-f4fc-11f1-8195-9b194497d3ab.jpg",
+   "published": "2026-12-10T22:35:08+00:00",
+   "updated": "2026-12-11T00:57:03+00:00",
+   "first_reported": {
+    "source": "Breitbart",
+    "published": "2026-12-10T22:35:08+00:00"
+   },
+   "all_sources": [
+    "Breitbart",
+    "New York Times",
+    "BBC News"
+   ],
+   "source_count": 3,
+   "article_count": 3,
+   "bias_breakdown": {
+    "Lean Left": 1,
+    "Center": 1,
+    "Right": 1
+   },
+   "bias_bar": {
+    "left_pct": 34,
+    "center_pct": 33,
+    "right_pct": 33,
+    "left": 1,
+    "center": 1,
+    "right": 1,
+    "unrated": 0,
+    "total": 3
+   },
+   "blindspot": null,
+   "is_blindspot": false,
+   "ownership_breakdown": {
+    "Other": 1,
+    "Corporation": 1,
+    "Government": 1
+   },
+   "topic": "Crime & Justice",
+   "places": [],
+   "region": "Global",
+   "score": 3.124,
+   "is_trending": false,
+   "bullet_points": [
+    "Thomas Markle Sr., the estranged father of Duchess of Sussex Meghan Markle, is scheduled to appear in federal court in Los Angeles for the first time on Thursday, to face charges of possession of child pornography.",
+    "The BBC's Shaimaa Khalil was in the room as the estranged father of Meghan, Duchess of Sussex, appeared before a judge on charges of possessing child sex abuse images",
+    "He was indicted last month on charges of possessing 35-millimeter film negatives of minors and other materials, prosecutors said."
+   ],
+   "date": "2026-12-11"
+  },
+  {
+   "id": "4da680635b",
+   "title": "Salman Rushdie attacker sentenced to additional 10 years in federal prison",
+   "link": "https://www.cbc.ca/news/world/salman-rushdie-hadi-matar-sentence-federal-prison-9.7456279?cmp=rss",
+   "source": "CBC News",
+   "summary": "The man who stabbed author Salman Rushdie on a lecture stage was sentenced on Thursday to an additional 10 years in federal prison for the attack, which jurors deemed an act of terrorism.",
+   "image_url": "https://i.cbc.ca/ais/991d63e5-f35b-4bc9-b8c3-3c4594bd5b25,1796931052761/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C277%2C3687%2C2073%29%3B",
+   "published": "2026-12-10T20:19:56+00:00",
+   "updated": "2026-12-11T02:21:25+00:00",
+   "first_reported": {
+    "source": "CBC News",
+    "published": "2026-12-10T20:19:56+00:00"
+   },
+   "all_sources": [
+    "CBC News",
+    "The Independent",
+    "Breitbart"
+   ],
+   "source_count": 3,
+   "article_count": 3,
+   "bias_breakdown": {
+    "Lean Left": 2,
+    "Right": 1
+   },
+   "bias_bar": {
+    "left_pct": 67,
+    "center_pct": 0,
+    "right_pct": 33,
+    "left": 2,
+    "center": 0,
+    "right": 1,
+    "unrated": 0,
+    "total": 3
+   },
+   "blindspot": null,
+   "is_blindspot": false,
+   "ownership_breakdown": {
+    "Government": 1,
+    "Individual": 1,
+    "Other": 1
+   },
+   "topic": "Crime & Justice",
+   "places": [],
+   "region": "Global",
+   "score": 2.826,
+   "is_trending": false,
+   "bullet_points": [
+    "The man who stabbed author Salman Rushdie on a lecture stage was sentenced on Thursday to an additional 10 years in federal prison for the attack, which jurors deemed an act of terrorism.",
+    "Rushdie was slashed 15 times before he was set to talk about writers’ safety at a New York conference."
+   ],
+   "date": "2026-12-11"
+  },
+  {
+   "id": "9e3d99e876",
+   "title": "Colombia President Says He Was Target In Attack Which Killed One Person",
+   "link": "https://www.huffpost.com/entry/colombia-president-says-he-was-target-in-attackwhich-killed-one-person_n_6b19f325e4b0d3b4e9382016",
+   "source": "HuffPost",
+   "summary": "Some 500 drone attacks have taken place in Colombia since the beginning of 2024.",
+   "image_url": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fcolombian-president-abelardo-de-la-151623764.jpg?w%3D1024",
+   "published": "2026-12-10T00:38:17+00:00",
+   "updated": "2026-12-10T23:40:01+00:00",
+   "first_reported": {
+    "source": "HuffPost",
+    "published": "2026-12-10T00:38:17+00:00"
+   },
+   "all_sources": [
+    "HuffPost",
+    "New York Post",
+    "New York Times"
+   ],
+   "source_count": 3,
+   "article_count": 3,
+   "bias_breakdown": {
+    "Left": 1,
+    "Lean Left": 1,
+    "Lean Right": 1
+   },
+   "bias_bar": {
+    "left_pct": 67,
+    "center_pct": 0,
+    "right_pct": 33,
+    "left": 2,
+    "center": 0,
+    "right": 1,
+    "unrated": 0,
+    "total": 3
+   },
+   "blindspot": null,
+   "is_blindspot": false,
+   "ownership_breakdown": {
+    "Corporation": 2,
+    "Media Conglomerate": 1
+   },
+   "topic": "Conflict",
+   "places": [
+    {
+     "name": "Colombia",
+     "region": "Americas"
+    }
+   ],
+   "region": "Americas",
+   "score": 2.548,
+   "is_trending": false,
+   "bullet_points": [
+    "Colombian President Abelardo De La Espriella said on Wednesday that a drone attack in Nariño province which killed one person was directed at him.",
+    "Some 500 drone attacks have taken place in Colombia since the beginning of 2024.",
+    "Cheap explosive drones, once concentrated on rural battlefields, are increasingly threatening civilians in cities and towns."
+   ],
+   "date": "2026-12-11"
+  },
+  {
+   "id": "c3e1043d6e",
+   "title": "Cubans' mental health at breaking point as US blockade bites",
+   "link": "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "summary": "The Trump administration's policy of \"maximum pressure\" on Cuba has worsened an already dire energy crisis.",
+   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f026/live/280ecc60-f3d8-11f1-a177-cdd300155b36.jpg",
+   "published": "2026-12-11T06:03:06+00:00",
+   "updated": "2026-12-11T14:03:40+00:00",
+   "first_reported": {
+    "source": "BBC News",
+    "published": "2026-12-11T06:03:06+00:00"
+   },
+   "all_sources": [
+    "BBC News",
+    "New York Times"
+   ],
+   "source_count": 2,
+   "article_count": 2,
+   "bias_breakdown": {
+    "Lean Left": 1,
+    "Center": 1
+   },
+   "bias_bar": {
+    "left_pct": 50,
+    "center_pct": 50,
+    "right_pct": 0,
+    "left": 1,
+    "center": 1,
+    "right": 0,
+    "unrated": 0,
+    "total": 2
+   },
+   "blindspot": null,
+   "is_blindspot": false,
+   "ownership_breakdown": {
+    "Government": 1,
+    "Corporation": 1
+   },
+   "topic": "Politics",
+   "places": [
+    {
+     "name": "US",
+     "region": "Americas"
+    },
+    {
+     "name": "Cuba",
+     "region": "Americas"
+    }
+   ],
+   "region": "Americas",
+   "score": 3.204,
+   "is_trending": false,
+   "bullet_points": [
+    "The Trump administration's policy of \"maximum pressure\" on Cuba has worsened an already dire energy crisis.",
+    "The Trump administration has cut off oil imports for nearly a year, worsening a humanitarian crisis."
+   ],
+   "date": "2026-12-11"
+  },
+  {
+   "id": "0e04c671e0",
+   "title": "Cyberattacks Hit Australia Every Six Minutes, Authorities Say",
+   "link": "https://www.nytimes.com/2026/12/11/world/asia/australia-ai-cyberattacks.html",
+   "source": "New York Times",
+   "summary": "Prime Minister Anthony Albanese said he would raise concerns with artificial intelligence leaders next week at the Group of 20 after a wave of attacks.",
+   "image_url": "https://static01.nyt.com/images/2026/12/11/multimedia/11int-oz-hack-pwmq/11int-oz-hack-pwmq-mediumSquareAt3X.jpg",
+   "published": "2026-12-11T10:02:17+00:00",
+   "updated": "2026-12-11T13:57:34+00:00",
+   "first_reported": {
+    "source": "The Independent",
+    "published": "2026-12-11T10:02:17+00:00"
+   },
+   "all_sources": [
+    "The Independent",
+    "New York Times"
+   ],
+   "source_count": 2,
+   "article_count": 2,
+   "bias_breakdown": {
+    "Lean Left": 2
+   },
+   "bias_bar": {
+    "left_pct": 100,
+    "center_pct": 0,
+    "right_pct": 0,
+    "left": 2,
+    "center": 0,
+    "right": 0,
+    "unrated": 0,
+    "total": 2
+   },
+   "blindspot": "right",
+   "is_blindspot": true,
+   "ownership_breakdown": {
+    "Individual": 1,
+    "Corporation": 1
+   },
+   "topic": "Politics",
+   "places": [
+    {
+     "name": "Australia",
+     "region": "Asia-Pacific"
+    }
+   ],
+   "region": "Asia-Pacific",
+   "score": 2.955,
+   "is_trending": false,
+   "bullet_points": [
+    "Prime Minister Anthony Albanese said he would raise concerns with artificial intelligence leaders next week at the Group of 20 after a wave of attacks.",
+    "Anthony Albanese meeting AI industry leaders at G20 summit to discuss cyberattack crisis."
+   ],
+   "date": "2026-12-11"
+  },
+  {
+   "id": "42f81f969b",
+   "title": "Ireland warns Israel’s new government it will be judged on actions in Gaza",
+   "link": "https://www.independent.co.uk/news/world/europe/ireland-judge-israel-new-government-b3101033.html",
+   "source": "The Independent",
+   "summary": "Simon Harris said Gadi Eisenkot must demonstrate a change of direction, calling for more humanitarian aid to reach Gaza and action to tackle settler violence in the West Bank.",
+   "image_url": "https://static.independent.co.uk/2026/12/11/10/2308307295..?width=1200&auto=webp&crop=3%3A2",
+   "published": "2026-12-11T10:58:43+00:00",
+   "updated": "2026-12-11T13:24:53+00:00",
+   "first_reported": {
+    "source": "The Independent",
+    "published": "2026-12-11T10:58:43+00:00"
+   },
+   "all_sources": [
+    "The Independent",
+    "Al Jazeera"
+   ],
+   "source_count": 2,
+   "article_count": 2,
+   "bias_breakdown": {
+    "Lean Left": 2
+   },
+   "bias_bar": {
+    "left_pct": 100,
+    "center_pct": 0,
+    "right_pct": 0,
+    "left": 2,
+    "center": 0,
+    "right": 0,
+    "unrated": 0,
+    "total": 2
+   },
+   "blindspot": "right",
+   "is_blindspot": true,
+   "ownership_breakdown": {
+    "Individual": 1,
+    "Government": 1
+   },
+   "topic": "Politics",
    "places": [
     {
      "name": "Gaza",
@@ -574,753 +1049,114 @@
      "region": "Middle East"
     },
     {
-     "name": "US",
-     "region": "Americas"
+     "name": "Ireland",
+     "region": "Europe"
     }
    ],
    "region": "Middle East",
-   "score": 9.793,
-   "is_trending": true,
+   "score": 2.904,
+   "is_trending": false,
    "bullet_points": [
-    "A sweeping attack believed to have been organized by Israeli extremists targeted two Catholic Churches and a monastery in the West Bank overnight into Tuesday, resulting in reported significant damage to the institutions, the burning of a car belonging to a priest, and destruction of Christmas decorations.",
-    "Two churches and a monastery were attacked by Israeli settlers early on Tuesday in two villages and a remote desert site in the occupied West Bank, according to local residents and church authorities.",
-    "U.S. Ambassador Mike Huckabee calls the suspects terrorists after fires hit two West Bank churches and an ancient monastery as the Christmas season begins."
+    "Simon Harris said Gadi Eisenkot must demonstrate a change of direction, calling for more humanitarian aid to reach Gaza and action to tackle settler violence in the West Bank.",
+    "The continued violence increases concern that change of Israeli leadership unlikely to improve situation on the ground."
    ],
-   "date": "2026-12-02"
+   "date": "2026-12-11"
   },
   {
-   "id": "e46dcc1ee6",
-   "title": "Russia strikes key Ukrainian bridge in major daytime attack",
-   "link": "https://www.bbc.co.uk/news/articles/cxj0514zge6yo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "summary": "Five people were killed in Kyiv and more than 50 injured as Moscow fired ballistic and cruise missiles at Ukraine.",
-   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e7d/live/c3fd81f0-ed9f-11f1-b42b-bf3e2a1d8570.jpg",
-   "published": "2026-12-01T11:33:53+00:00",
-   "updated": "2026-12-02T03:55:21+00:00",
+   "id": "324bfdd005",
+   "title": "Pentagon sounds alarm after China flaunts humanoid robot soldiers and AI-powered weapons",
+   "link": "https://www.independent.co.uk/news/world/americas/us-politics/china-zhuhai-airshow-us-military-b3100947.html",
+   "source": "The Independent",
+   "summary": "China's development of advanced weapons systems \"presents an evolving challenge\" ‌to U.S. national security and regional stability, U.S. Pacific Command said on Friday.",
+   "image_url": "https://static.independent.co.uk/2026/12/11/09/2308552034..?width=1200&auto=webp&trim=1%2C0%2C1%2C0",
+   "published": "2026-12-11T09:07:19+00:00",
+   "updated": "2026-12-11T13:00:14+00:00",
    "first_reported": {
-    "source": "CBC News",
-    "published": "2026-12-01T11:33:53+00:00"
+    "source": "The Independent",
+    "published": "2026-12-11T09:07:19+00:00"
    },
    "all_sources": [
-    "CBC News",
-    "New York Post",
-    "Deutsche Welle",
-    "BBC News",
-    "Breitbart",
-    "Fox News",
-    "The Independent"
-   ],
-   "source_count": 7,
-   "article_count": 7,
-   "bias_breakdown": {
-    "Lean Left": 2,
-    "Center": 2,
-    "Lean Right": 1,
-    "Right": 2
-   },
-   "bias_bar": {
-    "left_pct": 29,
-    "center_pct": 29,
-    "right_pct": 42,
-    "left": 2,
-    "center": 2,
-    "right": 3,
-    "unrated": 0,
-    "total": 7
-   },
-   "blindspot": null,
-   "is_blindspot": false,
-   "ownership_breakdown": {
-    "Government": 3,
-    "Media Conglomerate": 2,
-    "Other": 1,
-    "Individual": 1
-   },
-   "topic": "Conflict",
-   "places": [
-    {
-     "name": "Ukraine",
-     "region": "Europe"
-    },
-    {
-     "name": "Russia",
-     "region": "Europe"
-    },
-    {
-     "name": "UK",
-     "region": "Europe"
-    }
-   ],
-   "region": "Europe",
-   "score": 9.68,
-   "is_trending": true,
-   "bullet_points": [
-    "At least five people have been killed in Kyiv in a heavy Russian missile and drone attack.",
-    "A Russian drone and missile attack on Kyiv and other Ukrainian cities killed five people and wounded more than 20 others, according to Ukrainian authorities.",
-    "Russia's drone and missile attacks on Kyiv and other Ukrainian cities on Tuesday killed six people and wounded dozens of others, and damaged the residence of the UK ambassador, officials said."
-   ],
-   "date": "2026-12-02"
-  },
-  {
-   "id": "a39c9b37d7",
-   "title": "UN says it believes Israel may have committed crimes against humanity in Lebanon",
-   "link": "https://thehill.com/policy/international/un-israel-lebanon-crimes-against-humanity-possible/",
-   "source": "The Hill",
-   "summary": "GENEVA (AP) — The U.N. human rights office says it has “reasonable grounds to believe” that Israel committed war crimes and crimes against humanity in its conduct of the war in Lebanon since March. The findings in a new report also cite “indiscriminate and targeted attacks” by the militant group Hezbollah in northern Israel that...",
-   "image_url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/6b0ed5d6843dc1.18069425.jpeg?w=900",
-   "published": "2026-12-01T09:18:14+00:00",
-   "updated": "2026-12-02T03:34:40+00:00",
-   "first_reported": {
-    "source": "HuffPost",
-    "published": "2026-12-01T09:18:14+00:00"
-   },
-   "all_sources": [
-    "HuffPost",
-    "Sky News",
-    "NPR",
-    "CBC News",
-    "The Hill",
-    "BBC News",
-    "New York Times"
-   ],
-   "source_count": 7,
-   "article_count": 7,
-   "bias_breakdown": {
-    "Left": 1,
-    "Lean Left": 4,
-    "Center": 2
-   },
-   "bias_bar": {
-    "left_pct": 71,
-    "center_pct": 29,
-    "right_pct": 0,
-    "left": 5,
-    "center": 2,
-    "right": 0,
-    "unrated": 0,
-    "total": 7
-   },
-   "blindspot": "right",
-   "is_blindspot": true,
-   "ownership_breakdown": {
-    "Corporation": 2,
-    "Government": 2,
-    "Telecom": 1,
-    "Independent": 1,
-    "Media Conglomerate": 1
-   },
-   "topic": "Conflict",
-   "places": [
-    {
-     "name": "Israel",
-     "region": "Middle East"
-    },
-    {
-     "name": "Lebanon",
-     "region": "Middle East"
-    }
-   ],
-   "region": "Middle East",
-   "score": 9.353,
-   "is_trending": true,
-   "bullet_points": [
-    "GENEVA (AP) — The U.N. human rights office says it has “reasonable grounds to believe” that Israel committed war crimes and crimes against humanity in its conduct of the war in Lebanon since March.",
-    "Israel rejects the report as biased, saying the message from the UN human rights office is that “terrorism pays”.",
-    "Israel denounced the claims against it."
-   ],
-   "date": "2026-12-02"
-  },
-  {
-   "id": "d0cb0fe8f0",
-   "title": "At least 31 dead after fuel tanker fire in Egypt",
-   "link": "https://www.cbc.ca/news/world/egypt-fire-petroleum-vehicle-overturns-9.7436271?cmp=rss",
-   "source": "CBC News",
-   "summary": "Thirty-one people were killed and 21 wounded in a fire after a vehicle carrying petroleum products overturned on a major ring road in Egypt, authorities said on Wednesday.",
-   "image_url": "https://i.cbc.ca/ais/c5431289-648a-4c87-819b-5ec958f67888,1795643556639/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C1%2C3018%2C1697%29%3B",
-   "published": "2026-11-25T21:37:07+00:00",
-   "updated": "2026-11-26T15:41:46+00:00",
-   "first_reported": {
-    "source": "New York Times",
-    "published": "2026-11-25T21:37:07+00:00"
-   },
-   "all_sources": [
-    "New York Times",
-    "CBC News",
-    "New York Post",
     "The Independent",
-    "BBC News",
-    "Fox News"
+    "Al Jazeera"
    ],
-   "source_count": 6,
-   "article_count": 7,
+   "source_count": 2,
+   "article_count": 2,
    "bias_breakdown": {
-    "Lean Left": 3,
-    "Center": 1,
-    "Lean Right": 1,
-    "Right": 1
+    "Lean Left": 2
    },
    "bias_bar": {
-    "left_pct": 50,
-    "center_pct": 17,
-    "right_pct": 33,
-    "left": 3,
-    "center": 1,
-    "right": 2,
-    "unrated": 0,
-    "total": 6
-   },
-   "blindspot": null,
-   "is_blindspot": false,
-   "ownership_breakdown": {
-    "Government": 2,
-    "Media Conglomerate": 2,
-    "Corporation": 1,
-    "Individual": 1
-   },
-   "topic": "Conflict",
-   "places": [
-    {
-     "name": "Egypt",
-     "region": "Middle East"
-    }
-   ],
-   "region": "Middle East",
-   "score": 8.422,
-   "is_trending": true,
-   "bullet_points": [
-    "A fuel tanker crash on Cairo's Ring Road ignited a massive fire, killing at least 30 people, Egyptian officials said.",
-    "Egyptian authorities detained a driver suspected of causing a Ring Road fuel tanker crash in Cairo that killed at least 31 people.",
-    "At least 31 people have died in a large fire on a busy highway in Cairo, after a fuel tanker overturned, says Egypt's health ministry."
-   ],
-   "date": "2026-11-26"
-  },
-  {
-   "id": "fc921caa0a",
-   "title": "Zelensky questions 'strange' Trump-Putin friendship in BBC interview",
-   "link": "https://www.bbc.co.uk/news/videos/cm9309nwk7x9o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "summary": "The Ukrainian president tells the BBC that Russia's Vladimir Putin should not be treated as a friend.",
-   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e73/live/90642570-ea33-11f1-99b6-a35a62fa4264.jpg",
-   "published": "2026-11-26T22:06:20+00:00",
-   "updated": "2026-11-27T17:41:21+00:00",
-   "first_reported": {
-    "source": "BBC News",
-    "published": "2026-11-26T22:06:20+00:00"
-   },
-   "all_sources": [
-    "BBC News",
-    "The Hill",
-    "The Independent",
-    "New York Post",
-    "Washington Examiner",
-    "CBC News"
-   ],
-   "source_count": 6,
-   "article_count": 8,
-   "bias_breakdown": {
-    "Lean Left": 2,
-    "Center": 2,
-    "Lean Right": 2
-   },
-   "bias_bar": {
-    "left_pct": 34,
-    "center_pct": 33,
-    "right_pct": 33,
-    "left": 2,
-    "center": 2,
-    "right": 2,
-    "unrated": 0,
-    "total": 6
-   },
-   "blindspot": null,
-   "is_blindspot": false,
-   "ownership_breakdown": {
-    "Government": 2,
-    "Media Conglomerate": 2,
-    "Individual": 2
-   },
-   "topic": "Politics",
-   "places": [
-    {
-     "name": "Russia",
-     "region": "Europe"
-    },
-    {
-     "name": "US",
-     "region": "Americas"
-    },
-    {
-     "name": "Ukraine",
-     "region": "Europe"
-    },
-    {
-     "name": "China",
-     "region": "Asia-Pacific"
-    }
-   ],
-   "region": "Europe",
-   "score": 9.441,
-   "is_trending": true,
-   "bullet_points": [
-    "Ukrainian President Volodymyr Zelensky called President Donald Trump’s friendship with Russian President Vladimir Putin “strange” in a BBC interview that was published Friday.",
-    "The Ukrainian president tells the BBC that Russia's Vladimir Putin should not be treated as a friend.",
-    "Volodymyr Zelensky called President Donald Trump’s close relationship with Vladimir Putin “strange” — and even likened it to being friends with Adolf Hiter."
-   ],
-   "date": "2026-11-27"
-  },
-  {
-   "id": "abcd6ee2ad",
-   "title": "Argentina's bid to stop Falklands oil drilling rejected",
-   "link": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
-   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1615/live/b6e6bd30-eb1d-11f1-8743-3f686b14075c.jpg",
-   "published": "2026-11-28T00:01:00+00:00",
-   "updated": "2026-11-28T16:03:13+00:00",
-   "first_reported": {
-    "source": "Sky News",
-    "published": "2026-11-28T00:01:00+00:00"
-   },
-   "all_sources": [
-    "Sky News",
-    "Al Jazeera",
-    "BBC News",
-    "Breitbart",
-    "New York Times",
-    "The Independent"
-   ],
-   "source_count": 6,
-   "article_count": 6,
-   "bias_breakdown": {
-    "Lean Left": 4,
-    "Center": 1,
-    "Right": 1
-   },
-   "bias_bar": {
-    "left_pct": 66,
-    "center_pct": 17,
-    "right_pct": 17,
-    "left": 4,
-    "center": 1,
-    "right": 1,
-    "unrated": 0,
-    "total": 6
-   },
-   "blindspot": "right",
-   "is_blindspot": true,
-   "ownership_breakdown": {
-    "Government": 2,
-    "Telecom": 1,
-    "Other": 1,
-    "Corporation": 1,
-    "Individual": 1
-   },
-   "topic": "Politics",
-   "places": [
-    {
-     "name": "Argentina",
-     "region": "Americas"
-    },
-    {
-     "name": "UK",
-     "region": "Europe"
-    },
-    {
-     "name": "US",
-     "region": "Americas"
-    },
-    {
-     "name": "Israel",
-     "region": "Middle East"
-    }
-   ],
-   "region": "Americas",
-   "score": 9.3,
-   "is_trending": true,
-   "bullet_points": [
-    "Argentina's president has claimed the Falklands \"are Argentine\" after an international court rejected his bid to block oil drilling off the disputed islands.",
-    "Argentina's bid to temporarily block oil drilling off the nearby U.K.-held Falkland Islands was rejected Saturday by an international tribunal that rules on maritime disputes.",
-    "President Javier Milei of Argentina has taken aim at an oil project planned near the British territory."
-   ],
-   "date": "2026-11-28"
-  },
-  {
-   "id": "ffbf778222",
-   "title": "Explosion at a middle school in Afghanistan kills at least 10, injures 110",
-   "link": "https://www.cbc.ca/news/world/afghanistan-school-explosion-9.7440205?cmp=rss",
-   "source": "CBC News",
-   "summary": "An explosion at a primary and middle school in the eastern Afghan province of Kunar Saturday killed 10 people and wounded another 110, most of them children, officials said, adding that the blast appeared to have originated in a neighbouring depot for explosives.",
-   "image_url": "https://i.cbc.ca/ais/c0f489a6-662d-4017-9e18-f888d1d2e051,1795880696494/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C312%2C6000%2C3375%29%3B",
-   "published": "2026-11-28T10:05:26+00:00",
-   "updated": "2026-11-28T15:25:06+00:00",
-   "first_reported": {
-    "source": "Al Jazeera",
-    "published": "2026-11-28T10:05:26+00:00"
-   },
-   "all_sources": [
-    "Al Jazeera",
-    "Deutsche Welle",
-    "CBC News",
-    "NPR",
-    "BBC News",
-    "Fox News"
-   ],
-   "source_count": 6,
-   "article_count": 6,
-   "bias_breakdown": {
-    "Lean Left": 3,
-    "Center": 2,
-    "Right": 1
-   },
-   "bias_bar": {
-    "left_pct": 50,
-    "center_pct": 33,
-    "right_pct": 17,
-    "left": 3,
-    "center": 2,
-    "right": 1,
-    "unrated": 0,
-    "total": 6
-   },
-   "blindspot": null,
-   "is_blindspot": false,
-   "ownership_breakdown": {
-    "Government": 4,
-    "Independent": 1,
-    "Media Conglomerate": 1
-   },
-   "topic": "Conflict",
-   "places": [
-    {
-     "name": "Afghanistan",
-     "region": "South Asia"
-    }
-   ],
-   "region": "South Asia",
-   "score": 8.588,
-   "is_trending": true,
-   "bullet_points": [
-    "An explosion at a primary and middle school in the eastern Afghan province of Kunar Saturday killed 10 people and wounded another 110, most of them children, officials said, adding that the blast appeared to have originated in a neighbouring depot for explosives.",
-    "At least six students have been killed and 97 injured in an explosion beside a middle school in Asadabad, Afghanistan.",
-    "The Taliban Interior Ministry says a school explosion in Kunar province killed 10 and injured 110, with video showing children rushed to hospital."
-   ],
-   "date": "2026-11-28"
-  },
-  {
-   "id": "140c623e5a",
-   "title": "Russian attacks kill at least 3 in Ukraine as Moscow says it downed over 1,000 drones again",
-   "link": "https://nypost.com/2026/11/29/world-news/russian-attacks-kill-at-least-3-in-ukraine-as-moscow-says-it-downed-over-1000-drones-again/",
-   "source": "New York Post",
-   "summary": "Russia said it had shot down more than 1,000 Ukrainian drones for the second night in a row.",
-   "image_url": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F11%2F2026-ukrainian-serviceman-holds-piece-150280871.jpg?w%3D1024",
-   "published": "2026-11-28T14:20:50+00:00",
-   "updated": "2026-11-29T16:19:22+00:00",
-   "first_reported": {
-    "source": "New York Post",
-    "published": "2026-11-28T14:20:50+00:00"
-   },
-   "all_sources": [
-    "New York Post",
-    "HuffPost",
-    "Al Jazeera",
-    "Breitbart",
-    "Washington Examiner",
-    "Fox News"
-   ],
-   "source_count": 6,
-   "article_count": 7,
-   "bias_breakdown": {
-    "Left": 1,
-    "Lean Left": 1,
-    "Lean Right": 2,
-    "Right": 2
-   },
-   "bias_bar": {
-    "left_pct": 33,
+    "left_pct": 100,
     "center_pct": 0,
-    "right_pct": 67,
+    "right_pct": 0,
     "left": 2,
     "center": 0,
-    "right": 4,
+    "right": 0,
     "unrated": 0,
-    "total": 6
+    "total": 2
    },
-   "blindspot": null,
-   "is_blindspot": false,
+   "blindspot": "right",
+   "is_blindspot": true,
    "ownership_breakdown": {
-    "Media Conglomerate": 2,
-    "Corporation": 1,
-    "Government": 1,
-    "Other": 1,
-    "Individual": 1
-   },
-   "topic": "Conflict",
-   "places": [
-    {
-     "name": "Ukraine",
-     "region": "Europe"
-    },
-    {
-     "name": "Russia",
-     "region": "Europe"
-    }
-   ],
-   "region": "Europe",
-   "score": 8.368,
-   "is_trending": true,
-   "bullet_points": [
-    "Attacks in Ukraine and Russia killed at least four people and wounded more than 20, authorities said Sunday, while Moscow said it had shot down more than 1,000 Ukrainian drones for the second night in a row.",
-    "Russia said it had shot down more than 1,000 Ukrainian drones for the second night in a row.",
-    "KYIV, Ukraine — At least nine civilians across Ukraine were reported killed on Saturday, while Russia said it had downed a near-record number of Ukrainian drones during the night."
-   ],
-   "date": "2026-11-29"
-  },
-  {
-   "id": "d0db4dfc17",
-   "title": "France: Appeals court upholds Sarkozy's 5-year conspiracy jail term",
-   "link": "https://www.dw.com/en/france-appeals-court-upholds-sarkozy-s-5-year-conspiracy-jail-term/a-80098612?maca=en-rss-en-top-1022-rdf",
-   "source": "Deutsche Welle",
-   "summary": "Former President Nicolas Sarkozy has lost an appeal against a 2025 conviction. The case relates to the funding for his 2007 election campaign, some of which was illegally sought from Libya under Moammar Gadhafi.",
-   "image_url": "https://e3.365dm.com/26/11/1920x1080/skynews-sarkozy-france_7420672.jpg?20261130160939",
-   "published": "2026-11-30T15:01:00+00:00",
-   "updated": "2026-11-30T18:09:59+00:00",
-   "first_reported": {
-    "source": "Sky News",
-    "published": "2026-11-30T15:01:00+00:00"
-   },
-   "all_sources": [
-    "Sky News",
-    "New York Post",
-    "Deutsche Welle",
-    "BBC News",
-    "CBC News",
-    "New York Times"
-   ],
-   "source_count": 6,
-   "article_count": 6,
-   "bias_breakdown": {
-    "Lean Left": 3,
-    "Center": 2,
-    "Lean Right": 1
-   },
-   "bias_bar": {
-    "left_pct": 50,
-    "center_pct": 33,
-    "right_pct": 17,
-    "left": 3,
-    "center": 2,
-    "right": 1,
-    "unrated": 0,
-    "total": 6
-   },
-   "blindspot": null,
-   "is_blindspot": false,
-   "ownership_breakdown": {
-    "Government": 3,
-    "Telecom": 1,
-    "Media Conglomerate": 1,
-    "Corporation": 1
-   },
-   "topic": "Politics",
-   "places": [
-    {
-     "name": "France",
-     "region": "Europe"
-    },
-    {
-     "name": "Libya",
-     "region": "Africa"
-    }
-   ],
-   "region": "Europe",
-   "score": 8.12,
-   "is_trending": true,
-   "bullet_points": [
-    "Former French president Nicolas Sarkozy has lost an appeal over his criminal conspiracy conviction.",
-    "The Paris Court of Appeals on Monday upheld former French president Nicolas Sarkozy’s criminal conspiracy conviction and five-year prison sentence for efforts to secure Libyan campaign funding, rejecting his bid for acquittal.",
-    "At Sarkozy’s first trial, judges found him guilty of criminal conspiracy over efforts to secure Libyan money, but did not establish that the funds reached his campaign."
-   ],
-   "date": "2026-11-30"
-  },
-  {
-   "id": "a3fb99b762",
-   "title": "SpaceX rejects report Starlink was used by Iran against US forces",
-   "link": "https://news.sky.com/story/spacex-rejects-report-starlink-was-used-by-iran-against-us-forces-13618113",
-   "source": "Sky News",
-   "summary": "SpaceX has strongly rejected a Washington Post report claiming Iran used the company's Starlink satellite internet services in attacks against US forces, describing the article as \"patently false\" and \"grossly inaccurate\".",
-   "image_url": "https://e3.365dm.com/26/11/1920x1080/skynews-spacex-elon-musk_7419954.jpg?20261129182204",
-   "published": "2026-11-28T23:28:12+00:00",
-   "updated": "2026-11-30T15:16:57+00:00",
-   "first_reported": {
-    "source": "HuffPost",
-    "published": "2026-11-28T23:28:12+00:00"
-   },
-   "all_sources": [
-    "HuffPost",
-    "Daily Mail",
-    "Breitbart",
-    "Sky News",
-    "The Hill",
-    "New York Post"
-   ],
-   "source_count": 6,
-   "article_count": 6,
-   "bias_breakdown": {
-    "Left": 1,
-    "Lean Left": 1,
-    "Center": 1,
-    "Lean Right": 2,
-    "Right": 1
-   },
-   "bias_bar": {
-    "left_pct": 33,
-    "center_pct": 17,
-    "right_pct": 50,
-    "left": 2,
-    "center": 1,
-    "right": 3,
-    "unrated": 0,
-    "total": 6
-   },
-   "blindspot": null,
-   "is_blindspot": false,
-   "ownership_breakdown": {
-    "Media Conglomerate": 3,
-    "Corporation": 1,
-    "Other": 1,
-    "Telecom": 1
+    "Individual": 1,
+    "Government": 1
    },
    "topic": "Tech",
    "places": [
     {
-     "name": "US",
-     "region": "Americas"
+     "name": "China",
+     "region": "Asia-Pacific"
     },
-    {
-     "name": "Iran",
-     "region": "Middle East"
-    },
-    {
-     "name": "Israel",
-     "region": "Middle East"
-    }
-   ],
-   "region": "Americas",
-   "score": 7.267,
-   "is_trending": true,
-   "bullet_points": [
-    "SpaceX has strongly rejected a Washington Post report claiming Iran used the company's Starlink satellite internet services in attacks against US forces, describing the article as \"patently false\" and \"grossly inaccurate\".",
-    "Elon Musk became enraged upon learning of two unauthorized uses of Starlink that his team concluded were related to Iran’s efforts against U.S. forces, the report said.",
-    "Rep. Jim Himes (D-Conn.) said Sunday that SpaceX CEO Elon Musk must answer for a report alleging Iran exploited Starlink."
-   ],
-   "date": "2026-11-30"
-  },
-  {
-   "id": "1f0c00a35e",
-   "title": "Legendary investor Warren Buffett dead at 96",
-   "link": "https://www.cbc.ca/news/world/warren-buffet-dead-9.7444093?cmp=rss",
-   "source": "CBC News",
-   "summary": "Berkshire Hathaway said on Tuesday that legendary ‌investor and former CEO Warren Buffett ​had died at the ​age of 96.",
-   "image_url": "https://i.cbc.ca/ais/c90d7107-3182-4575-a6e4-bec7f70eb87e,1796166825546/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C222%2C3500%2C1968%29%3B",
-   "published": "2026-12-01T23:10:00+00:00",
-   "updated": "2026-12-02T04:16:46+00:00",
-   "first_reported": {
-    "source": "Sky News",
-    "published": "2026-12-01T23:10:00+00:00"
-   },
-   "all_sources": [
-    "Sky News",
-    "Al Jazeera",
-    "CBC News",
-    "Deutsche Welle",
-    "The Independent",
-    "Breitbart"
-   ],
-   "source_count": 6,
-   "article_count": 13,
-   "bias_breakdown": {
-    "Lean Left": 4,
-    "Center": 1,
-    "Right": 1
-   },
-   "bias_bar": {
-    "left_pct": 66,
-    "center_pct": 17,
-    "right_pct": 17,
-    "left": 4,
-    "center": 1,
-    "right": 1,
-    "unrated": 0,
-    "total": 6
-   },
-   "blindspot": "right",
-   "is_blindspot": true,
-   "ownership_breakdown": {
-    "Government": 3,
-    "Telecom": 1,
-    "Individual": 1,
-    "Other": 1
-   },
-   "topic": "World",
-   "places": [
     {
      "name": "US",
      "region": "Americas"
     }
    ],
-   "region": "Americas",
-   "score": 10.792,
-   "is_trending": true,
+   "region": "Asia-Pacific",
+   "score": 2.866,
+   "is_trending": false,
    "bullet_points": [
-    "Berkshire Hathaway said on Tuesday that legendary ‌investor and former CEO Warren Buffett ​had died at the ​age of 96.",
-    "Legendary US investor, billionaire and philanthropist Warren Buffett has died aged 96.",
-    "Warren Buffett, the legendary investor who transformed Berkshire Hathaway into a global business empire, has died."
+    "China also displayed upgraded anti-submarine aircraft, new drone weapons and capabilities at this week's airshow.",
+    "China's development of advanced weapons systems \"presents an evolving challenge\" ‌to U.S. national security and regional stability, U.S. Pacific Command said on Friday."
    ],
-   "date": "2026-12-02"
+   "date": "2026-12-11"
   },
   {
-   "id": "cb025d9098",
-   "title": "Nvidia CEO Jensen Huang grilled by US lawmakers over China links",
-   "link": "https://www.dw.com/en/nvidia-ceo-jensen-huang-grilled-by-us-lawmakers-over-china-links/a-80112862?maca=en-rss-en-top-1022-rdf",
-   "source": "Deutsche Welle",
-   "summary": "Jensen Huang, the recently reinstated CEO of Nvidia, faced nearly 12 hours of questioning over allegations involving a suspected Chinese spy and the diversion of advanced AI chips to China.",
-   "image_url": "https://i.cbc.ca/ais/18dc8249-b2c2-43f9-87d8-5ddea4796c47,1796132255891/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C27%2C1438%2C808%29%3B",
-   "published": "2026-12-01T13:18:36+00:00",
-   "updated": "2026-12-02T05:00:36+00:00",
+   "id": "86c5069a27",
+   "title": "China’s Xi to attend G20 in Miami",
+   "link": "https://thehill.com/policy/international/6273970-xi-jinping-to-attend-g20-summit-florida-trump/",
+   "source": "The Hill",
+   "summary": "Chinese President Xi Jinping will attend the Group of 20 (G20) summit in Miami next week at the invitation of President Trump and will deliver an address on the global economy, according to the nation's foreign ministry. “President Xi Jinping will attend and address the summit and elaborate on China’s positions and propositions on promoting...",
+   "image_url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26323327946792-e1796993429874.jpg?w=900",
+   "published": "2026-12-11T12:50:43+00:00",
+   "updated": "2026-12-11T13:29:00+00:00",
    "first_reported": {
-    "source": "CBC News",
-    "published": "2026-12-01T13:18:36+00:00"
+    "source": "The Hill",
+    "published": "2026-12-11T12:50:43+00:00"
    },
    "all_sources": [
-    "CBC News",
-    "The Independent",
-    "Deutsche Welle",
-    "Washington Examiner",
-    "Al Jazeera",
-    "BBC News"
+    "The Hill",
+    "Deutsche Welle"
    ],
-   "source_count": 6,
-   "article_count": 12,
+   "source_count": 2,
+   "article_count": 2,
    "bias_breakdown": {
-    "Lean Left": 3,
-    "Center": 2,
-    "Lean Right": 1
+    "Center": 2
    },
    "bias_bar": {
-    "left_pct": 50,
-    "center_pct": 33,
-    "right_pct": 17,
-    "left": 3,
+    "left_pct": 0,
+    "center_pct": 100,
+    "right_pct": 0,
+    "left": 0,
     "center": 2,
-    "right": 1,
+    "right": 0,
     "unrated": 0,
-    "total": 6
+    "total": 2
    },
    "blindspot": null,
    "is_blindspot": false,
    "ownership_breakdown": {
-    "Government": 4,
-    "Individual": 2
+    "Media Conglomerate": 1,
+    "Government": 1
    },
    "topic": "Politics",
    "places": [
@@ -1331,397 +1167,163 @@
     {
      "name": "US",
      "region": "Americas"
-    },
-    {
-     "name": "Canada",
-     "region": "Americas"
     }
    ],
    "region": "Asia-Pacific",
-   "score": 10.34,
-   "is_trending": true,
+   "score": 2.41,
+   "is_trending": false,
    "bullet_points": [
-    "Nvidia CEO Jensen Huang has been grilled by US lawmakers in an 11-hour long closed-door session on Capitol Hill.",
-    "Nvidia CEO Jensen Huang is standing firm on selling chips to China",
-    "Reinstated Nvidia CEO Jensen Huang just testified behind closed doors on Capitol Hill following revelations of an affair with an alleged Chinese spy."
+    "Chinese President Xi Jinping will attend the Group of 20 (G20) summit in Miami next week at the invitation of President Trump and will deliver an address on the global economy, according to the nation's foreign ministry.",
+    "At the G20 summit in Miami next week, China will have a prominent stage to highlight its vision of the future of the global economic order.",
+    "“President Xi Jinping will attend and address the summit and elaborate on China’s positions and propositions on promoting..."
    ],
-   "date": "2026-12-02"
+   "date": "2026-12-11"
   },
   {
-   "id": "0e587c646e",
-   "title": "Will Israel Get a New Prime Minister, or Will There Be New Strikes on Iran?",
-   "link": "https://www.nytimes.com/2026/12/01/world/middleeast/netanyahu-eisenkot-iran.html",
-   "source": "New York Times",
-   "summary": "Prime Minister Benjamin Netanyahu is trying to push for a new attack on Iran. Gadi Eisenkot is trying to oust Mr. Netanyahu before he can.",
-   "image_url": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-israel-race-01-pgmb/01int-israel-race-01-pgmb-mediumSquareAt3X.jpg",
-   "published": "2026-11-30T14:44:55+00:00",
-   "updated": "2026-12-02T05:11:23+00:00",
+   "id": "0f11b4c9cd",
+   "title": "Ursula von der Leyen rules out third term as EU chief",
+   "link": "https://www.dw.com/en/ursula-von-der-leyen-rules-out-third-term-as-eu-chief/a-80196001?maca=en-rss-en-top-1022-rdf",
+   "source": "Deutsche Welle",
+   "summary": "Von der Leyen did not say what she plans to do when her current term ends in 2029, but stressed that she wanted to spend more time with family.",
+   "image_url": "https://static01.nyt.com/images/2026/12/10/multimedia/10int-vonderleyen-1-zcqb/10int-vonderleyen-1-zcqb-mediumSquareAt3X.jpg",
+   "published": "2026-12-10T22:42:00+00:00",
+   "updated": "2026-12-11T04:01:00+00:00",
    "first_reported": {
-    "source": "The Hill",
-    "published": "2026-11-30T14:44:55+00:00"
+    "source": "New York Times",
+    "published": "2026-12-10T22:42:00+00:00"
    },
    "all_sources": [
-    "The Hill",
-    "HuffPost",
-    "Fox News",
     "New York Times",
-    "Breitbart",
-    "New York Post"
+    "Deutsche Welle"
    ],
-   "source_count": 6,
-   "article_count": 11,
+   "source_count": 2,
+   "article_count": 2,
    "bias_breakdown": {
-    "Left": 1,
     "Lean Left": 1,
-    "Center": 1,
-    "Lean Right": 1,
-    "Right": 2
+    "Center": 1
    },
    "bias_bar": {
-    "left_pct": 33,
-    "center_pct": 17,
-    "right_pct": 50,
-    "left": 2,
+    "left_pct": 50,
+    "center_pct": 50,
+    "right_pct": 0,
+    "left": 1,
     "center": 1,
-    "right": 3,
+    "right": 0,
     "unrated": 0,
-    "total": 6
+    "total": 2
    },
    "blindspot": null,
    "is_blindspot": false,
    "ownership_breakdown": {
-    "Media Conglomerate": 3,
-    "Corporation": 2,
-    "Other": 1
-   },
-   "topic": "Politics",
-   "places": [
-    {
-     "name": "Israel",
-     "region": "Middle East"
-    },
-    {
-     "name": "Iran",
-     "region": "Middle East"
-    },
-    {
-     "name": "US",
-     "region": "Americas"
-    }
-   ],
-   "region": "Middle East",
-   "score": 10.164,
-   "is_trending": true,
-   "bullet_points": [
-    "Prime Minister Benjamin Netanyahu is trying to push for a new attack on Iran.",
-    "Israeli opposition leader Gadi Eisenkot said Tuesday that he has secured the backing he needs to form a new government without Israeli Prime Minister Benjamin Netanyahu.",
-    "Gadi Eisenkot said he had struck coalition agreements with parties opposed to Prime Minister Benjamin Netanyahu."
-   ],
-   "date": "2026-12-02"
-  },
-  {
-   "id": "0d2f39b45b",
-   "title": "Gérard Depardieu to stand trial for alleged rape of actress in 2018, court rules",
-   "link": "https://www.bbc.co.uk/news/articles/cmlyd76kyx44o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "summary": "A Paris appeals court rules Depardieu will go on trial for the alleged rape of Charlotte Arnould.",
-   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c5c6/live/4c0cb100-e97d-11f1-99b6-a35a62fa4264.jpg",
-   "published": "2026-11-26T14:17:40+00:00",
-   "updated": "2026-11-26T17:18:24+00:00",
-   "first_reported": {
-    "source": "New York Times",
-    "published": "2026-11-26T14:17:40+00:00"
-   },
-   "all_sources": [
-    "New York Times",
-    "BBC News",
-    "New York Post",
-    "The Independent",
-    "Al Jazeera"
-   ],
-   "source_count": 5,
-   "article_count": 5,
-   "bias_breakdown": {
-    "Lean Left": 3,
-    "Center": 1,
-    "Lean Right": 1
-   },
-   "bias_bar": {
-    "left_pct": 60,
-    "center_pct": 20,
-    "right_pct": 20,
-    "left": 3,
-    "center": 1,
-    "right": 1,
-    "unrated": 0,
-    "total": 5
-   },
-   "blindspot": "right",
-   "is_blindspot": true,
-   "ownership_breakdown": {
-    "Government": 2,
     "Corporation": 1,
-    "Media Conglomerate": 1,
-    "Individual": 1
+    "Government": 1
    },
-   "topic": "Crime & Justice",
+   "topic": "World",
    "places": [
     {
-     "name": "France",
+     "name": "EU",
      "region": "Europe"
     }
    ],
    "region": "Europe",
-   "score": 8.008,
-   "is_trending": true,
+   "score": 2.176,
+   "is_trending": false,
    "bullet_points": [
-    "A Paris appeals court rules Depardieu will go on trial for the alleged rape of Charlotte Arnould.",
-    "Depardieu, 77, has denied the rape allegations.",
-    "Paris court of appeal dismisses allegations relating to a second incident involving actress Charlotte Arnould."
+    "Von der Leyen did not say what she plans to do when her current term ends in 2029, but stressed that she wanted to spend more time with family.",
+    "A famed workaholic who has centralized power within the European Union’s executive arm, Ms. von der Leyen is planning an exit."
    ],
-   "date": "2026-11-26"
+   "date": "2026-12-11"
   },
   {
-   "id": "2a4e7c89b7",
-   "title": "Netanyahu declares corruption trial has 'fallen apart' after judges question key charges",
-   "link": "https://www.foxnews.com/world/netanyahu-declares-corruption-trial-fallen-apart-judges-question-key-charges",
-   "source": "Fox News",
-   "summary": "Israeli Prime Minister Benjamin Netanyahu declared his corruption trial \"fell apart\" as judges urged prosecutors to rethink the bribery and fraud cases.",
-   "image_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/03/931/523/netanyahu-2.jpg?ve=1&tl=1",
-   "published": "2026-11-25T15:52:14+00:00",
-   "updated": "2026-11-26T17:38:02+00:00",
-   "first_reported": {
-    "source": "New York Post",
-    "published": "2026-11-25T15:52:14+00:00"
-   },
-   "all_sources": [
-    "New York Post",
-    "New York Times",
-    "Fox News",
-    "Breitbart",
-    "Al Jazeera"
-   ],
-   "source_count": 5,
-   "article_count": 5,
-   "bias_breakdown": {
-    "Lean Left": 2,
-    "Lean Right": 1,
-    "Right": 2
-   },
-   "bias_bar": {
-    "left_pct": 40,
-    "center_pct": 0,
-    "right_pct": 60,
-    "left": 2,
-    "center": 0,
-    "right": 3,
-    "unrated": 0,
-    "total": 5
-   },
-   "blindspot": null,
-   "is_blindspot": false,
-   "ownership_breakdown": {
-    "Media Conglomerate": 2,
-    "Corporation": 1,
-    "Other": 1,
-    "Government": 1
-   },
-   "topic": "Crime & Justice",
-   "places": [
-    {
-     "name": "Israel",
-     "region": "Middle East"
-    }
-   ],
-   "region": "Middle East",
-   "score": 6.867,
-   "is_trending": true,
-   "bullet_points": [
-    "Israeli Prime Minister Benjamin Netanyahu declared his corruption trial \"fell apart\" as judges urged prosecutors to rethink the bribery and fraud cases.",
-    "Israeli Prime Minister Benjamin Netanyahu declared Wednesday that his corruption trial had collapsed after judges urged prosecutors to drop the most serious case against him and questioned the criminal basis of another, dealing a devastating blow to a prosecution that has roiled Israeli politics for nearly a decade.",
-    "Prime Minister Benjamin Netanyahu is accused of bribery, fraud and breach of trust in a long-running trial that has divided the country."
-   ],
-   "date": "2026-11-26"
-  },
-  {
-   "id": "4d8882957c",
-   "title": "Norse Atlantic airline suspends all flights, on brink of bankruptcy amid rising fuel costs",
-   "link": "https://www.foxnews.com/world/norse-atlantic-airlines-suspends-all-flights-brink-bankruptcy-amid-rising-fuel-costs",
-   "source": "Fox News",
-   "summary": "Norse Atlantic suspended all flights as its board warned it may file for bankruptcy without urgent short-term financing, leaving PIA passengers stranded.",
-   "image_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/931/523/Norse.jpg?ve=1&tl=1",
-   "published": "2026-11-26T13:44:57+00:00",
-   "updated": "2026-11-27T16:31:20+00:00",
-   "first_reported": {
-    "source": "New York Post",
-    "published": "2026-11-26T13:44:57+00:00"
-   },
-   "all_sources": [
-    "New York Post",
-    "Fox News",
-    "Sky News",
-    "Deutsche Welle",
-    "Al Jazeera"
-   ],
-   "source_count": 5,
-   "article_count": 5,
-   "bias_breakdown": {
-    "Lean Left": 2,
-    "Center": 1,
-    "Lean Right": 1,
-    "Right": 1
-   },
-   "bias_bar": {
-    "left_pct": 40,
-    "center_pct": 20,
-    "right_pct": 40,
-    "left": 2,
-    "center": 1,
-    "right": 2,
-    "unrated": 0,
-    "total": 5
-   },
-   "blindspot": null,
-   "is_blindspot": false,
-   "ownership_breakdown": {
-    "Media Conglomerate": 2,
-    "Government": 2,
-    "Telecom": 1
-   },
-   "topic": "Conflict",
-   "places": [
-    {
-     "name": "Iran",
-     "region": "Middle East"
-    }
-   ],
-   "region": "Middle East",
-   "score": 7.364,
-   "is_trending": true,
-   "bullet_points": [
-    "Norse Atlantic Airways has suspended all flights, with the company saying it could file for bankruptcy unless an urgent solution to its finances is found.",
-    "Norse Atlantic suspended flights on Thursday and plans to file for bankruptcy unless it urgently secures financing following Iran war fuel spikes.",
-    "Norse Atlantic suspended all flights as its board warned it may file for bankruptcy without urgent short-term financing, leaving PIA passengers stranded."
-   ],
-   "date": "2026-11-27"
-  },
-  {
-   "id": "1fdf144308",
-   "title": "Iran accuses Zelenskyy of 'false flag' Kuwait drone strike op to get Trump's attention",
-   "link": "https://www.foxnews.com/world/iran-accuses-zelenskyy-false-flag-kuwait-drone-strike-op-get-trumps-attention",
-   "source": "Fox News",
-   "summary": "A former Iran nuclear adviser claimed Thursday the Kuwait drone attack was a Ukrainian \"false flag\" staged to get President Donald Trump's attention.",
-   "image_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/03/931/523/kuwait-iran-us-air-force-jets.jpg?ve=1&tl=1",
-   "published": "2026-11-26T16:03:57+00:00",
-   "updated": "2026-11-27T11:51:26+00:00",
+   "id": "e5b8de9f60",
+   "title": "Judge rejects Luigi Mangione's double jeopardy claims, allowing state murder case to proceed",
+   "link": "https://www.cbc.ca/news/world/luigi-mangione-murder-trial-double-jeopardy-claim-9.7455631?cmp=rss",
+   "source": "CBC News",
+   "summary": "Luigi Mangione can be still be prosecuted on state murder charges in the killing of UnitedHealthcare CEO Brian Thompson after his guilty plea in a parallel federal case, a judge ruled Thursday.",
+   "image_url": "https://i.cbc.ca/ais/30a0194a-5fd5-44ba-b86e-d1bd5f7b44bb,1796927332448/full/max/0/default.jpg?im=Crop%2Crect%3D%2828%2C109%2C5163%2C2904%29%3B",
+   "published": "2026-12-10T15:16:01+00:00",
+   "updated": "2026-12-10T21:56:02+00:00",
    "first_reported": {
     "source": "CBC News",
-    "published": "2026-11-26T16:03:57+00:00"
+    "published": "2026-12-10T15:16:01+00:00"
    },
    "all_sources": [
     "CBC News",
-    "New York Times",
-    "Fox News",
-    "New York Post",
-    "Al Jazeera"
+    "Breitbart"
    ],
-   "source_count": 5,
-   "article_count": 5,
+   "source_count": 2,
+   "article_count": 2,
    "bias_breakdown": {
-    "Lean Left": 3,
-    "Lean Right": 1,
+    "Lean Left": 1,
     "Right": 1
    },
    "bias_bar": {
-    "left_pct": 60,
+    "left_pct": 50,
     "center_pct": 0,
-    "right_pct": 40,
-    "left": 3,
+    "right_pct": 50,
+    "left": 1,
     "center": 0,
-    "right": 2,
+    "right": 1,
     "unrated": 0,
-    "total": 5
+    "total": 2
    },
    "blindspot": null,
    "is_blindspot": false,
    "ownership_breakdown": {
-    "Government": 2,
-    "Media Conglomerate": 2,
-    "Corporation": 1
+    "Government": 1,
+    "Other": 1
    },
-   "topic": "Conflict",
-   "places": [
-    {
-     "name": "Iran",
-     "region": "Middle East"
-    },
-    {
-     "name": "Ukraine",
-     "region": "Europe"
-    },
-    {
-     "name": "US",
-     "region": "Americas"
-    },
-    {
-     "name": "Italy",
-     "region": "Europe"
-    }
-   ],
-   "region": "Middle East",
-   "score": 5.557,
-   "is_trending": true,
+   "topic": "Crime & Justice",
+   "places": [],
+   "region": "Global",
+   "score": 1.722,
+   "is_trending": false,
    "bullet_points": [
-    "A former Iran nuclear adviser claimed Thursday the Kuwait drone attack was a Ukrainian \"false flag\" staged to get President Donald Trump's attention.",
-    "Iran has openly claimed its strikes on Gulf states throughout the war.",
-    "Two Italians were killed in a drone attack in Kuwait on Thursday that Italy and Kuwait blamed on Iran, although Tehran has denied any involvement."
+    "Luigi Mangione can be still be prosecuted on state murder charges in the killing of UnitedHealthcare CEO Brian Thompson after his guilty plea in a parallel federal case, a judge ruled Thursday.",
+    "Luigi Mangione is set to face a state trial for the sidewalk slaying of UnitedHealthcare CEO Brian Thompson after already confessing to killing him in federal court, a judge ruled on Thursday."
    ],
-   "date": "2026-11-27"
+   "date": "2026-12-11"
   },
   {
-   "id": "027e6296bb",
-   "title": "Student-led protests in Albania turn violent as thousands call for prime minister to resign",
-   "link": "https://www.cbc.ca/news/world/albania-student-protest-violence-9.7440320?cmp=rss",
-   "source": "CBC News",
-   "summary": "Clashes broke out Saturday between police and protesters in the Albanian capital, Tirana, as thousands of people called for the resignation of Prime Minister Edi Rama, the latest in a long series of anti-government protests.",
-   "image_url": "https://i.cbc.ca/ais/72719e3e-3d8e-4950-b6f2-80383d6ecc50,1795876980683/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C287%2C5500%2C3093%29%3B",
-   "published": "2026-11-28T14:00:50+00:00",
-   "updated": "2026-11-28T16:34:00+00:00",
+   "id": "b3b90fde7c",
+   "title": "Americans in 17 states at risk of paycheck and unemployment benefit delays due to cyberattacks",
+   "link": "https://www.independent.co.uk/us/money/state-unemployment-systems-ai-attacks-paychecks-b3100730.html",
+   "source": "The Independent",
+   "summary": "State unemployment insurance agencies have been hit hard by attacks since Friday.",
+   "image_url": "https://static.independent.co.uk/2026/12/10/13/Unemployment_Benefits_5456_.jpg?width=1200&auto=webp&crop=3%3A2",
+   "published": "2026-12-10T18:35:30+00:00",
+   "updated": "2026-12-10T21:16:17+00:00",
    "first_reported": {
-    "source": "The Independent",
-    "published": "2026-11-28T14:00:50+00:00"
+    "source": "Breitbart",
+    "published": "2026-12-10T18:35:30+00:00"
    },
    "all_sources": [
-    "The Independent",
-    "Al Jazeera",
-    "CBC News",
-    "New York Times",
-    "Deutsche Welle"
+    "Breitbart",
+    "The Independent"
    ],
-   "source_count": 5,
-   "article_count": 7,
+   "source_count": 2,
+   "article_count": 2,
    "bias_breakdown": {
-    "Lean Left": 4,
-    "Center": 1
+    "Lean Left": 1,
+    "Right": 1
    },
    "bias_bar": {
-    "left_pct": 80,
-    "center_pct": 20,
-    "right_pct": 0,
-    "left": 4,
-    "center": 1,
-    "right": 0,
+    "left_pct": 50,
+    "center_pct": 0,
+    "right_pct": 50,
+    "left": 1,
+    "center": 0,
+    "right": 1,
     "unrated": 0,
-    "total": 5
+    "total": 2
    },
-   "blindspot": "right",
-   "is_blindspot": true,
+   "blindspot": null,
+   "is_blindspot": false,
    "ownership_breakdown": {
-    "Government": 3,
-    "Individual": 1,
-    "Corporation": 1
+    "Other": 1,
+    "Individual": 1
    },
-   "topic": "Politics",
+   "topic": "Business",
    "places": [
     {
      "name": "US",
@@ -1729,14 +1331,180 @@
     }
    ],
    "region": "Americas",
-   "score": 7.98,
-   "is_trending": true,
+   "score": 1.678,
+   "is_trending": false,
    "bullet_points": [
-    "Clashes broke out Saturday between police and protesters in the Albanian capital, Tirana, as thousands of people called for the resignation of Prime Minister Edi Rama, the latest in a long series of anti-government protests.",
-    "Police in Albania have clashed with protesters during a demonstration by thousands who are demanding Prime Minister Edi Rama's resignation",
-    "Thousands of people have protested in Albania's capital, Tirana, demanding Prime Minister Edi Rama's resignation."
+    "AI-powered cyberattacks have struck unemployment systems in at least 17 states over the past six days, forcing at least seven states to take their portals offline, according to state government sources.",
+    "State unemployment insurance agencies have been hit hard by attacks since Friday."
    ],
-   "date": "2026-11-28"
+   "date": "2026-12-11"
+  },
+  {
+   "id": "fc8440d51b",
+   "title": "Ginette Kolinka, Prominent French Holocaust Survivor, Dies at 101",
+   "link": "https://www.nytimes.com/2026/12/10/world/europe/ginette-kolinka-dead.html",
+   "source": "New York Times",
+   "summary": "For decades, she would not speak about her ordeal in Nazi death camps. Later in life, she decided to share her story.",
+   "image_url": "https://static01.nyt.com/images/2026/12/10/multimedia/10int-france-kolinka-obit-02-zfwh/10int-france-kolinka-obit-02-zfwh-mediumSquareAt3X.jpg",
+   "published": "2026-12-09T23:55:08+00:00",
+   "updated": "2026-12-10T17:19:15+00:00",
+   "first_reported": {
+    "source": "HuffPost",
+    "published": "2026-12-09T23:55:08+00:00"
+   },
+   "all_sources": [
+    "HuffPost",
+    "New York Times"
+   ],
+   "source_count": 2,
+   "article_count": 2,
+   "bias_breakdown": {
+    "Left": 1,
+    "Lean Left": 1
+   },
+   "bias_bar": {
+    "left_pct": 100,
+    "center_pct": 0,
+    "right_pct": 0,
+    "left": 2,
+    "center": 0,
+    "right": 0,
+    "unrated": 0,
+    "total": 2
+   },
+   "blindspot": "right",
+   "is_blindspot": true,
+   "ownership_breakdown": {
+    "Corporation": 2
+   },
+   "topic": "World",
+   "places": [
+    {
+     "name": "France",
+     "region": "Europe"
+    }
+   ],
+   "region": "Europe",
+   "score": 1.609,
+   "is_trending": false,
+   "bullet_points": [
+    "Ginette Kolinka found the courage late in life to share her firsthand experience at the Nazi death camp, campaigning in schools, books and media interviews against discrimination.",
+    "For decades, she would not speak about her ordeal in Nazi death camps.",
+    "Later in life, she decided to share her story."
+   ],
+   "date": "2026-12-11"
+  },
+  {
+   "id": "122f7846b2",
+   "title": "Colombian president survives suspected assassination attempt as drone strike kills one",
+   "link": "https://www.foxnews.com/world/colombian-president-survives-suspected-assassination-attempt-drone-strike-kills-one",
+   "source": "Fox News",
+   "summary": "Colombian President Abelardo de la Espriella says a Pasto drone blast killed one woman and critically injured a man in a suspected assassination attempt.",
+   "image_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/Colombian-President-Abelardo-De-LaEspriella_001.jpg?ve=1&tl=1",
+   "published": "2026-12-09T23:21:04+00:00",
+   "updated": "2026-12-10T16:04:42+00:00",
+   "first_reported": {
+    "source": "Fox News",
+    "published": "2026-12-09T23:21:04+00:00"
+   },
+   "all_sources": [
+    "Fox News",
+    "Breitbart"
+   ],
+   "source_count": 2,
+   "article_count": 2,
+   "bias_breakdown": {
+    "Right": 2
+   },
+   "bias_bar": {
+    "left_pct": 0,
+    "center_pct": 0,
+    "right_pct": 100,
+    "left": 0,
+    "center": 0,
+    "right": 2,
+    "unrated": 0,
+    "total": 2
+   },
+   "blindspot": "left",
+   "is_blindspot": true,
+   "ownership_breakdown": {
+    "Media Conglomerate": 1,
+    "Other": 1
+   },
+   "topic": "Conflict",
+   "places": [
+    {
+     "name": "Colombia",
+     "region": "Americas"
+    }
+   ],
+   "region": "Americas",
+   "score": 1.557,
+   "is_trending": false,
+   "bullet_points": [
+    "Colombian President Abelardo de la Espriella says a Pasto drone blast killed one woman and critically injured a man in a suspected assassination attempt.",
+    "Conservative President of Colombia Abelardo de la Espriella on Wednesday denounced that he had been the target of a failed drone attack in the city of Pasto that ultimately killed a woman and left an elderly man critically injured."
+   ],
+   "date": "2026-12-11"
+  },
+  {
+   "id": "5326eb9b9b",
+   "title": "India-Bangladesh water treaty set to expire with no deal in sight",
+   "link": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "summary": "Bangladesh accuses India of stalling negotiations to renew the water-sharing treaty that expires this week.",
+   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c841/live/ac944c20-f51e-11f1-9171-8bc9b93f0ad4.jpg",
+   "published": "2026-12-10T19:13:00+00:00",
+   "updated": "2026-12-11T00:42:04+00:00",
+   "first_reported": {
+    "source": "Deutsche Welle",
+    "published": "2026-12-10T19:13:00+00:00"
+   },
+   "all_sources": [
+    "Deutsche Welle",
+    "BBC News"
+   ],
+   "source_count": 2,
+   "article_count": 2,
+   "bias_breakdown": {
+    "Center": 2
+   },
+   "bias_bar": {
+    "left_pct": 0,
+    "center_pct": 100,
+    "right_pct": 0,
+    "left": 0,
+    "center": 2,
+    "right": 0,
+    "unrated": 0,
+    "total": 2
+   },
+   "blindspot": null,
+   "is_blindspot": false,
+   "ownership_breakdown": {
+    "Government": 2
+   },
+   "topic": "Business",
+   "places": [
+    {
+     "name": "India",
+     "region": "South Asia"
+    },
+    {
+     "name": "Bangladesh",
+     "region": "South Asia"
+    }
+   ],
+   "region": "South Asia",
+   "score": 1.473,
+   "is_trending": false,
+   "bullet_points": [
+    "India and Bangladesh's landmark water-sharing treaty is set to expire on December 12 with little chance of an extension and no renewal in sight.",
+    "Bangladesh accuses India of stalling negotiations to renew the water-sharing treaty that expires this week.",
+    "DW analyzes what went wrong and what comes next."
+   ],
+   "date": "2026-12-11"
   }
  ]
 }
