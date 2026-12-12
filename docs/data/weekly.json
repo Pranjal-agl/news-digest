@@ -1,20 +1,20 @@
 {
- "start": "2026-12-05",
- "end": "2026-12-11",
- "days": 1,
+ "start": "2026-12-06",
+ "end": "2026-12-12",
+ "days": 2,
  "coverage": {
-  "left": 66,
-  "center": 42,
-  "right": 30,
-  "left_pct": 48,
-  "center_pct": 30,
-  "right_pct": 22
+  "left": 136,
+  "center": 78,
+  "right": 87,
+  "left_pct": 45,
+  "center_pct": 26,
+  "right_pct": 29
  },
  "stats": {
-  "stories": 59,
-  "blindspots": 6,
-  "blindspot_left": 1,
-  "blindspot_right": 5
+  "stories": 102,
+  "blindspots": 11,
+  "blindspot_left": 2,
+  "blindspot_right": 9
  },
  "stories": [
   {
@@ -88,6 +88,142 @@
     "Gadi Eisenkot has replaced Benjamin Netanyahu as prime minister of Israel after lawmakers voted in favor of his minority coalition government."
    ],
    "date": "2026-12-11"
+  },
+  {
+   "id": "2eec8a2a82",
+   "title": "Ukrainian general among those killed in car blast in Kyiv",
+   "link": "https://www.dw.com/en/ukrainian-general-among-those-killed-in-car-blast-in-kyiv/a-80200258?maca=en-rss-en-top-1022-rdf",
+   "source": "Deutsche Welle",
+   "summary": "At least three Ukrainian senior military officers were killed in a car explosion that Ukraine blamed on Russia. More deaths were reported in Russian strikes on buses in Zaporizhzhia.",
+   "image_url": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fukrainian-brigadier-general-serhiy-sirchenko-151789661.jpg?w%3D1024",
+   "published": "2026-12-11T12:10:53+00:00",
+   "updated": "2026-12-11T22:21:56+00:00",
+   "first_reported": {
+    "source": "New York Post",
+    "published": "2026-12-11T12:10:53+00:00"
+   },
+   "all_sources": [
+    "New York Post",
+    "Deutsche Welle",
+    "CBC News",
+    "BBC News",
+    "The Independent",
+    "New York Times",
+    "Fox News",
+    "Al Jazeera"
+   ],
+   "source_count": 8,
+   "article_count": 9,
+   "bias_breakdown": {
+    "Lean Left": 4,
+    "Center": 2,
+    "Lean Right": 1,
+    "Right": 1
+   },
+   "bias_bar": {
+    "left_pct": 50,
+    "center_pct": 25,
+    "right_pct": 25,
+    "left": 4,
+    "center": 2,
+    "right": 2,
+    "unrated": 0,
+    "total": 8
+   },
+   "blindspot": null,
+   "is_blindspot": false,
+   "ownership_breakdown": {
+    "Government": 4,
+    "Media Conglomerate": 2,
+    "Individual": 1,
+    "Corporation": 1
+   },
+   "topic": "Conflict",
+   "places": [
+    {
+     "name": "Ukraine",
+     "region": "Europe"
+    },
+    {
+     "name": "Russia",
+     "region": "Europe"
+    }
+   ],
+   "region": "Europe",
+   "score": 10.546,
+   "is_trending": true,
+   "bullet_points": [
+    "At least three Ukrainian senior military officers were killed in a car explosion that Ukraine blamed on Russia.",
+    "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
+    "A car bomb killed a decorated Ukrainian commander and three other people in central Kyiv on Friday, in an attack lauded in Russia as an overdue response to the assassinations of senior figures in that country since the start of the war."
+   ],
+   "date": "2026-12-12"
+  },
+  {
+   "id": "ee315215ff",
+   "title": "Punch the monkey dies in Japanese zoo",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/punch-the-monkey-dies-in-japanese-zoo?traffic_source=rss",
+   "source": "Al Jazeera",
+   "summary": "Punch, the Japanese macaque who captured hearts worldwide by clinging to a stuffed orangutan toy, has died.",
+   "image_url": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F02%2F2026-shows-7-month-old-121809429_b55703.jpg?w%3D1024",
+   "published": "2026-12-11T11:03:39+00:00",
+   "updated": "2026-12-11T22:06:48+00:00",
+   "first_reported": {
+    "source": "New York Post",
+    "published": "2026-12-11T11:03:39+00:00"
+   },
+   "all_sources": [
+    "New York Post",
+    "BBC News",
+    "The Hill",
+    "Daily Mail",
+    "Fox News",
+    "Al Jazeera",
+    "New York Times",
+    "Breitbart"
+   ],
+   "source_count": 8,
+   "article_count": 8,
+   "bias_breakdown": {
+    "Lean Left": 2,
+    "Center": 2,
+    "Lean Right": 2,
+    "Right": 2
+   },
+   "bias_bar": {
+    "left_pct": 25,
+    "center_pct": 25,
+    "right_pct": 50,
+    "left": 2,
+    "center": 2,
+    "right": 4,
+    "unrated": 0,
+    "total": 8
+   },
+   "blindspot": null,
+   "is_blindspot": false,
+   "ownership_breakdown": {
+    "Media Conglomerate": 4,
+    "Government": 2,
+    "Corporation": 1,
+    "Other": 1
+   },
+   "topic": "World",
+   "places": [
+    {
+     "name": "Japan",
+     "region": "Asia-Pacific"
+    }
+   ],
+   "region": "Asia-Pacific",
+   "score": 10.222,
+   "is_trending": true,
+   "bullet_points": [
+    "Punch, the Japanese macaque who captured hearts worldwide by clinging to a stuffed orangutan toy, has died.",
+    "Viral Japanese zoo monkey Punch, beloved for hugging a stuffed orangutan toy, died after losing his appetite, with the Ichikawa zoo announcing a memorial.",
+    "TOKYO (AP) — Punch, the orphaned monkey at a Japanese zoo that clung to a stuffed orangutan toy and stole the hearts of many people worldwide, has died at 16 months, zoo officials said Friday."
+   ],
+   "date": "2026-12-12"
   },
   {
    "id": "70547a8f85",
@@ -167,38 +303,109 @@
    "date": "2026-12-11"
   },
   {
-   "id": "ee315215ff",
-   "title": "Punch the monkey, dies at Japan's Ichikawa zoo",
-   "link": "https://www.dw.com/en/punch-the-monkey-dies-at-japan-s-ichikawa-zoo/a-80197679?maca=en-rss-en-top-1022-rdf",
+   "id": "a567b74146",
+   "title": "Ukraine: Zelenskyy backs holiday ceasefires announced by Trump",
+   "link": "https://www.dw.com/en/ukraine-zelenskyy-backs-holiday-ceasefires-announced-by-trump/live-80204878?maca=en-rss-en-top-1022-rdf",
    "source": "Deutsche Welle",
-   "summary": "Zoo authorities reported a deterioration in Punch's condition this week and confirmed his death on Friday. The abandoned macaque became an internet sensation after posts showing him with a stuffed orangutan went viral.",
-   "image_url": "https://static01.nyt.com/images/2026/12/11/multimedia/11japan-punch-monkey-flqb/11japan-punch-monkey-flqb-mediumSquareAt3X.jpg",
-   "published": "2026-12-11T09:23:00+00:00",
-   "updated": "2026-12-11T12:32:25+00:00",
+   "summary": "Donald Trump had earlier said that Vladimir Putin had agreed to two end-of-year ceasefires. It comes after Ukraine blamed Russia for a car bomb in Kyiv that killed a commander and other military personnel. DW has more.",
+   "image_url": "https://static.independent.co.uk/2026/12/11/18/download..?width=1200&auto=webp&trim=0%2C14%2C0%2C14",
+   "published": "2026-12-11T18:18:22+00:00",
+   "updated": "2026-12-12T00:23:59+00:00",
    "first_reported": {
-    "source": "Deutsche Welle",
-    "published": "2026-12-11T09:23:00+00:00"
+    "source": "The Independent",
+    "published": "2026-12-11T18:18:22+00:00"
    },
    "all_sources": [
-    "Deutsche Welle",
+    "The Independent",
     "New York Times",
-    "New York Post",
-    "The Hill",
-    "BBC News"
+    "Deutsche Welle",
+    "Al Jazeera",
+    "BBC News",
+    "Fox News"
    ],
-   "source_count": 5,
-   "article_count": 5,
+   "source_count": 6,
+   "article_count": 7,
    "bias_breakdown": {
-    "Lean Left": 1,
-    "Center": 3,
-    "Lean Right": 1
+    "Lean Left": 3,
+    "Center": 2,
+    "Right": 1
    },
    "bias_bar": {
-    "left_pct": 20,
-    "center_pct": 60,
+    "left_pct": 50,
+    "center_pct": 33,
+    "right_pct": 17,
+    "left": 3,
+    "center": 2,
+    "right": 1,
+    "unrated": 0,
+    "total": 6
+   },
+   "blindspot": null,
+   "is_blindspot": false,
+   "ownership_breakdown": {
+    "Government": 3,
+    "Individual": 1,
+    "Corporation": 1,
+    "Media Conglomerate": 1
+   },
+   "topic": "Politics",
+   "places": [
+    {
+     "name": "Ukraine",
+     "region": "Europe"
+    },
+    {
+     "name": "US",
+     "region": "Americas"
+    },
+    {
+     "name": "Russia",
+     "region": "Europe"
+    }
+   ],
+   "region": "Europe",
+   "score": 8.979,
+   "is_trending": true,
+   "bullet_points": [
+    "The Kremlin and President Trump also announced a temporary holiday cease-fire in Ukraine and details of a large prisoner swap.",
+    "Volodymyr Zelenskyy invited President Donald Trump to visit Ukraine after a 50-minute call, hoping he would hear firsthand that Ukrainians seek peace.",
+    "US President Trump says temporary ceasefires to be held over the New Year and Orthodox Christmas holidays."
+   ],
+   "date": "2026-12-12"
+  },
+  {
+   "id": "82a40b9d9f",
+   "title": "Deadly shooting at Milwaukee mosque a 'targeted attack' on Muslim community, police say",
+   "link": "https://www.cbc.ca/news/world/milwaukee-islamic-dawah-center-shooting-9.7458142?cmp=rss",
+   "source": "CBC News",
+   "summary": "A 19-year-old armed with multiple weapons and wearing ballistic armour with a swastika on it shot and killed one person and injured a second outside of a Milwaukee mosque in a \"targeted attack\" on the Muslim community Friday, police said.",
+   "image_url": "https://i.cbc.ca/ais/e090bead-1502-4608-9fd7-dc501f08f8f7,1797029849306/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C69%2C4032%2C2268%29%3B",
+   "published": "2026-12-11T20:32:00+00:00",
+   "updated": "2026-12-12T00:14:00+00:00",
+   "first_reported": {
+    "source": "Al Jazeera",
+    "published": "2026-12-11T20:32:00+00:00"
+   },
+   "all_sources": [
+    "Al Jazeera",
+    "CBC News",
+    "Breitbart",
+    "BBC News",
+    "Deutsche Welle"
+   ],
+   "source_count": 5,
+   "article_count": 10,
+   "bias_breakdown": {
+    "Lean Left": 2,
+    "Center": 2,
+    "Right": 1
+   },
+   "bias_bar": {
+    "left_pct": 40,
+    "center_pct": 40,
     "right_pct": 20,
-    "left": 1,
-    "center": 3,
+    "left": 2,
+    "center": 2,
     "right": 1,
     "unrated": 0,
     "total": 5
@@ -206,26 +413,25 @@
    "blindspot": null,
    "is_blindspot": false,
    "ownership_breakdown": {
-    "Government": 2,
-    "Media Conglomerate": 2,
-    "Corporation": 1
+    "Government": 4,
+    "Other": 1
    },
-   "topic": "World",
+   "topic": "Conflict",
    "places": [
     {
-     "name": "Japan",
-     "region": "Asia-Pacific"
+     "name": "US",
+     "region": "Americas"
     }
    ],
-   "region": "Asia-Pacific",
-   "score": 7.205,
+   "region": "Americas",
+   "score": 8.68,
    "is_trending": true,
    "bullet_points": [
-    "TOKYO (AP) — Punch, the orphaned monkey at a Japanese zoo that clung to a stuffed orangutan toy and stole the hearts of many people worldwide, has died at 16 months, zoo officials said Friday.",
-    "Punch the baby snow monkey, whose devotion to a stuffed orangutan captured hearts around the world, died on Friday, a zoo near Tokyo where he lived announced, triggering an outpouring of grief online.",
-    "The macaque went viral online after being spotted hugging a stuffed toy given to him as a substitute for his mother."
+    "Police are responding to a shooting at a mosque in Milwaukee, in the US state of Wisconsin.",
+    "A 19-year-old armed with multiple weapons and wearing ballistic armour with a swastika on it shot and killed one person and injured a second outside of a Milwaukee mosque in a \"targeted attack\" on the Muslim community Friday, police said.",
+    "Police are treating the shooting as a \"targeted attack on the Muslim community."
    ],
-   "date": "2026-12-11"
+   "date": "2026-12-12"
   },
   {
    "id": "2eec8a2a82",
@@ -888,6 +1094,319 @@
    "date": "2026-12-11"
   },
   {
+   "id": "39b3257fa3",
+   "title": "What to know about the new US ban on popular hemp products",
+   "link": "https://www.bbc.co.uk/news/articles/cm0qjyljzvx3o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "summary": "Gummies, drinks and vapes will be taken off shelves across the country as a new hemp ban comes into effect.",
+   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/094a/live/582919a0-f4e6-11f1-b049-71404b6b1b11.jpg",
+   "published": "2026-12-11T16:54:17+00:00",
+   "updated": "2026-12-12T00:52:09+00:00",
+   "first_reported": {
+    "source": "BBC News",
+    "published": "2026-12-11T16:54:17+00:00"
+   },
+   "all_sources": [
+    "BBC News",
+    "The Independent",
+    "Washington Examiner"
+   ],
+   "source_count": 3,
+   "article_count": 3,
+   "bias_breakdown": {
+    "Lean Left": 1,
+    "Center": 1,
+    "Lean Right": 1
+   },
+   "bias_bar": {
+    "left_pct": 34,
+    "center_pct": 33,
+    "right_pct": 33,
+    "left": 1,
+    "center": 1,
+    "right": 1,
+    "unrated": 0,
+    "total": 3
+   },
+   "blindspot": null,
+   "is_blindspot": false,
+   "ownership_breakdown": {
+    "Individual": 2,
+    "Government": 1
+   },
+   "topic": "Crime & Justice",
+   "places": [
+    {
+     "name": "US",
+     "region": "Americas"
+    }
+   ],
+   "region": "Americas",
+   "score": 5.189,
+   "is_trending": true,
+   "bullet_points": [
+    "Gummies, drinks and vapes will be taken off shelves across the country as a new hemp ban comes into effect.",
+    "Total Wine has taken all THC beverage products off its shelves as the hemp ban takes effect across the country on Friday.",
+    "Therefore, an estimated 90% to 95% of hemp products"
+   ],
+   "date": "2026-12-12"
+  },
+  {
+   "id": "b74d3117ca",
+   "title": "What is a US government shutdown?",
+   "link": "https://www.dw.com/en/what-is-a-us-government-shutdown/a-71119963?maca=en-rss-en-top-1022-rdf",
+   "source": "Deutsche Welle",
+   "summary": "The US government is close to another shutdown as lawmakers in Congress struggle to agree on a stopgap federal funding deal. Who is impacted when the government can't pay its bills?",
+   "image_url": null,
+   "published": "2026-12-11T10:09:00+00:00",
+   "updated": "2026-12-11T22:23:45+00:00",
+   "first_reported": {
+    "source": "Deutsche Welle",
+    "published": "2026-12-11T10:09:00+00:00"
+   },
+   "all_sources": [
+    "Deutsche Welle",
+    "Al Jazeera",
+    "Breitbart"
+   ],
+   "source_count": 3,
+   "article_count": 3,
+   "bias_breakdown": {
+    "Lean Left": 1,
+    "Center": 1,
+    "Right": 1
+   },
+   "bias_bar": {
+    "left_pct": 34,
+    "center_pct": 33,
+    "right_pct": 33,
+    "left": 1,
+    "center": 1,
+    "right": 1,
+    "unrated": 0,
+    "total": 3
+   },
+   "blindspot": null,
+   "is_blindspot": false,
+   "ownership_breakdown": {
+    "Government": 2,
+    "Other": 1
+   },
+   "topic": "Politics",
+   "places": [
+    {
+     "name": "US",
+     "region": "Americas"
+    },
+    {
+     "name": "Iran",
+     "region": "Middle East"
+    }
+   ],
+   "region": "Americas",
+   "score": 4.718,
+   "is_trending": true,
+   "bullet_points": [
+    "The US government is close to another shutdown as lawmakers in Congress struggle to agree on a stopgap federal funding deal.",
+    "With government shutdown looming, Congress appears poised to pass stopgap funding bill without Iran war constraints.",
+    "The Iranian regime announced another nationwide shutdown will be imposed on Saturday, three days after a special “holiday” was announced on Wednesday to reduce fuel consumption and slow the spread of influenza."
+   ],
+   "date": "2026-12-12"
+  },
+  {
+   "id": "a29c1c657e",
+   "title": "FIFA Women's World Cup draw: USA face Sweden rematch",
+   "link": "https://www.dw.com/en/fifa-women-s-world-cup-draw-usa-face-sweden-rematch/a-80205098?maca=en-rss-en-top-1022-rdf",
+   "source": "Deutsche Welle",
+   "summary": "The United States have a chance for revenge against Sweden while holders Spain will play debutants Malawi. Hosts Brazil face an intriguing tie against North Korea and Germany face a challenge against Norway.",
+   "image_url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7892x5261+0+0/resize/7892x5261!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F43%2Ff3%2F545cf03b433cba69004895810640%2Fgettyimages-2308807486.jpg",
+   "published": "2026-12-11T18:36:00+00:00",
+   "updated": "2026-12-11T22:05:31+00:00",
+   "first_reported": {
+    "source": "Deutsche Welle",
+    "published": "2026-12-11T18:36:00+00:00"
+   },
+   "all_sources": [
+    "Deutsche Welle",
+    "Al Jazeera",
+    "NPR"
+   ],
+   "source_count": 3,
+   "article_count": 3,
+   "bias_breakdown": {
+    "Lean Left": 2,
+    "Center": 1
+   },
+   "bias_bar": {
+    "left_pct": 67,
+    "center_pct": 33,
+    "right_pct": 0,
+    "left": 2,
+    "center": 1,
+    "right": 0,
+    "unrated": 0,
+    "total": 3
+   },
+   "blindspot": "right",
+   "is_blindspot": true,
+   "ownership_breakdown": {
+    "Government": 2,
+    "Independent": 1
+   },
+   "topic": "Sports",
+   "places": [
+    {
+     "name": "Brazil",
+     "region": "Americas"
+    },
+    {
+     "name": "US",
+     "region": "Americas"
+    },
+    {
+     "name": "Germany",
+     "region": "Europe"
+    },
+    {
+     "name": "Spain",
+     "region": "Europe"
+    }
+   ],
+   "region": "Americas",
+   "score": 4.497,
+   "is_trending": true,
+   "bullet_points": [
+    "The U.S. will face familiar rival Sweden and two other opponents in Group H when the 2027 FIFA Women's World Cup kicks off in Brazil next June.",
+    "The 32-team tournament will be held in Brazil in June and July 2027, marking South America’s first Women’s World Cup.",
+    "The United States have a chance for revenge against Sweden while holders Spain will play debutants Malawi."
+   ],
+   "date": "2026-12-12"
+  },
+  {
+   "id": "86c5069a27",
+   "title": "China’s Xi to attend G20 in Miami",
+   "link": "https://thehill.com/policy/international/6273970-xi-jinping-to-attend-g20-summit-florida-trump/",
+   "source": "The Hill",
+   "summary": "Chinese President Xi Jinping will attend the Group of 20 (G20) summit in Miami next week at the invitation of President Trump and will deliver an address on the global economy, according to the nation's Foreign Ministry. “President Xi Jinping will attend and address the summit and elaborate on China’s positions and propositions on promoting...",
+   "image_url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26323327946792-e1796993429874.jpg?w=900",
+   "published": "2026-12-11T12:50:43+00:00",
+   "updated": "2026-12-11T22:22:14+00:00",
+   "first_reported": {
+    "source": "The Hill",
+    "published": "2026-12-11T12:50:43+00:00"
+   },
+   "all_sources": [
+    "The Hill",
+    "Deutsche Welle",
+    "Breitbart"
+   ],
+   "source_count": 3,
+   "article_count": 3,
+   "bias_breakdown": {
+    "Center": 2,
+    "Right": 1
+   },
+   "bias_bar": {
+    "left_pct": 0,
+    "center_pct": 67,
+    "right_pct": 33,
+    "left": 0,
+    "center": 2,
+    "right": 1,
+    "unrated": 0,
+    "total": 3
+   },
+   "blindspot": null,
+   "is_blindspot": false,
+   "ownership_breakdown": {
+    "Media Conglomerate": 1,
+    "Government": 1,
+    "Other": 1
+   },
+   "topic": "Politics",
+   "places": [
+    {
+     "name": "China",
+     "region": "Asia-Pacific"
+    },
+    {
+     "name": "US",
+     "region": "Americas"
+    }
+   ],
+   "region": "Asia-Pacific",
+   "score": 4.04,
+   "is_trending": true,
+   "bullet_points": [
+    "Chinese President Xi Jinping will attend the Group of 20 (G20) summit in Miami next week at the invitation of President Trump and will deliver an address on the global economy, according to the nation's Foreign Ministry.",
+    "At the G20 summit in Miami next week, China will have a prominent stage to highlight its vision of the future of the global economic order.",
+    "“President Xi Jinping will attend and address the summit and elaborate on China’s positions and propositions on promoting..."
+   ],
+   "date": "2026-12-12"
+  },
+  {
+   "id": "2a0cb012eb",
+   "title": "Nvidia cuts Jensen Huang's salary by 99.9999%",
+   "link": "https://news.sky.com/story/nvidia-cuts-jensen-huangs-salary-to-1-and-admits-it-could-face-large-penalties-13622153",
+   "source": "Sky News",
+   "summary": "Nvidia has cut the annual base salary of its reinstated CEO Jensen Huang to $1 (77p) - with the company warning it could face large penalties for potential breaches of US export laws.",
+   "image_url": "https://e3.365dm.com/26/12/1920x1080/skynews-nvidia-ceo-jensen-huang_7429364.jpg?20261210071610",
+   "published": "2026-12-10T02:04:00+00:00",
+   "updated": "2026-12-11T18:04:35+00:00",
+   "first_reported": {
+    "source": "Sky News",
+    "published": "2026-12-10T02:04:00+00:00"
+   },
+   "all_sources": [
+    "Sky News",
+    "The Independent",
+    "Breitbart"
+   ],
+   "source_count": 3,
+   "article_count": 5,
+   "bias_breakdown": {
+    "Lean Left": 2,
+    "Right": 1
+   },
+   "bias_bar": {
+    "left_pct": 67,
+    "center_pct": 0,
+    "right_pct": 33,
+    "left": 2,
+    "center": 0,
+    "right": 1,
+    "unrated": 0,
+    "total": 3
+   },
+   "blindspot": null,
+   "is_blindspot": false,
+   "ownership_breakdown": {
+    "Telecom": 1,
+    "Individual": 1,
+    "Other": 1
+   },
+   "topic": "Politics",
+   "places": [
+    {
+     "name": "US",
+     "region": "Americas"
+    },
+    {
+     "name": "China",
+     "region": "Asia-Pacific"
+    }
+   ],
+   "region": "Americas",
+   "score": 3.805,
+   "is_trending": true,
+   "bullet_points": [
+    "Nvidia CEO Jensen Huang sat for a closed-door hearing before the House Intelligence Committee on Thursday, his third appearance before Congress in recent weeks, as lawmakers pressed him again over chip export compliance and his relationship with an alleged Chinese spy.",
+    "Jensen Huang testified behind closed doors before the House Intelligence Committee on Thursday, his third appearance before Congress in two weeks, as Nvidia moved to tighten control over who ends up with its most advanced chips.",
+    "Nvidia has cut the annual base salary of its reinstated CEO Jensen Huang to $1 (77p) - with the company warning it could face large penalties for potential breaches of US export laws."
+   ],
+   "date": "2026-12-12"
+  },
+  {
    "id": "c3e1043d6e",
    "title": "Cubans' mental health at breaking point as US blockade bites",
    "link": "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o?at_medium=RSS&at_campaign=rss",
@@ -1059,450 +1578,6 @@
    "bullet_points": [
     "Simon Harris said Gadi Eisenkot must demonstrate a change of direction, calling for more humanitarian aid to reach Gaza and action to tackle settler violence in the West Bank.",
     "The continued violence increases concern that change of Israeli leadership unlikely to improve situation on the ground."
-   ],
-   "date": "2026-12-11"
-  },
-  {
-   "id": "324bfdd005",
-   "title": "Pentagon sounds alarm after China flaunts humanoid robot soldiers and AI-powered weapons",
-   "link": "https://www.independent.co.uk/news/world/americas/us-politics/china-zhuhai-airshow-us-military-b3100947.html",
-   "source": "The Independent",
-   "summary": "China's development of advanced weapons systems \"presents an evolving challenge\" ‌to U.S. national security and regional stability, U.S. Pacific Command said on Friday.",
-   "image_url": "https://static.independent.co.uk/2026/12/11/09/2308552034..?width=1200&auto=webp&trim=1%2C0%2C1%2C0",
-   "published": "2026-12-11T09:07:19+00:00",
-   "updated": "2026-12-11T13:00:14+00:00",
-   "first_reported": {
-    "source": "The Independent",
-    "published": "2026-12-11T09:07:19+00:00"
-   },
-   "all_sources": [
-    "The Independent",
-    "Al Jazeera"
-   ],
-   "source_count": 2,
-   "article_count": 2,
-   "bias_breakdown": {
-    "Lean Left": 2
-   },
-   "bias_bar": {
-    "left_pct": 100,
-    "center_pct": 0,
-    "right_pct": 0,
-    "left": 2,
-    "center": 0,
-    "right": 0,
-    "unrated": 0,
-    "total": 2
-   },
-   "blindspot": "right",
-   "is_blindspot": true,
-   "ownership_breakdown": {
-    "Individual": 1,
-    "Government": 1
-   },
-   "topic": "Tech",
-   "places": [
-    {
-     "name": "China",
-     "region": "Asia-Pacific"
-    },
-    {
-     "name": "US",
-     "region": "Americas"
-    }
-   ],
-   "region": "Asia-Pacific",
-   "score": 2.866,
-   "is_trending": false,
-   "bullet_points": [
-    "China also displayed upgraded anti-submarine aircraft, new drone weapons and capabilities at this week's airshow.",
-    "China's development of advanced weapons systems \"presents an evolving challenge\" ‌to U.S. national security and regional stability, U.S. Pacific Command said on Friday."
-   ],
-   "date": "2026-12-11"
-  },
-  {
-   "id": "86c5069a27",
-   "title": "China’s Xi to attend G20 in Miami",
-   "link": "https://thehill.com/policy/international/6273970-xi-jinping-to-attend-g20-summit-florida-trump/",
-   "source": "The Hill",
-   "summary": "Chinese President Xi Jinping will attend the Group of 20 (G20) summit in Miami next week at the invitation of President Trump and will deliver an address on the global economy, according to the nation's foreign ministry. “President Xi Jinping will attend and address the summit and elaborate on China’s positions and propositions on promoting...",
-   "image_url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26323327946792-e1796993429874.jpg?w=900",
-   "published": "2026-12-11T12:50:43+00:00",
-   "updated": "2026-12-11T13:29:00+00:00",
-   "first_reported": {
-    "source": "The Hill",
-    "published": "2026-12-11T12:50:43+00:00"
-   },
-   "all_sources": [
-    "The Hill",
-    "Deutsche Welle"
-   ],
-   "source_count": 2,
-   "article_count": 2,
-   "bias_breakdown": {
-    "Center": 2
-   },
-   "bias_bar": {
-    "left_pct": 0,
-    "center_pct": 100,
-    "right_pct": 0,
-    "left": 0,
-    "center": 2,
-    "right": 0,
-    "unrated": 0,
-    "total": 2
-   },
-   "blindspot": null,
-   "is_blindspot": false,
-   "ownership_breakdown": {
-    "Media Conglomerate": 1,
-    "Government": 1
-   },
-   "topic": "Politics",
-   "places": [
-    {
-     "name": "China",
-     "region": "Asia-Pacific"
-    },
-    {
-     "name": "US",
-     "region": "Americas"
-    }
-   ],
-   "region": "Asia-Pacific",
-   "score": 2.41,
-   "is_trending": false,
-   "bullet_points": [
-    "Chinese President Xi Jinping will attend the Group of 20 (G20) summit in Miami next week at the invitation of President Trump and will deliver an address on the global economy, according to the nation's foreign ministry.",
-    "At the G20 summit in Miami next week, China will have a prominent stage to highlight its vision of the future of the global economic order.",
-    "“President Xi Jinping will attend and address the summit and elaborate on China’s positions and propositions on promoting..."
-   ],
-   "date": "2026-12-11"
-  },
-  {
-   "id": "0f11b4c9cd",
-   "title": "Ursula von der Leyen rules out third term as EU chief",
-   "link": "https://www.dw.com/en/ursula-von-der-leyen-rules-out-third-term-as-eu-chief/a-80196001?maca=en-rss-en-top-1022-rdf",
-   "source": "Deutsche Welle",
-   "summary": "Von der Leyen did not say what she plans to do when her current term ends in 2029, but stressed that she wanted to spend more time with family.",
-   "image_url": "https://static01.nyt.com/images/2026/12/10/multimedia/10int-vonderleyen-1-zcqb/10int-vonderleyen-1-zcqb-mediumSquareAt3X.jpg",
-   "published": "2026-12-10T22:42:00+00:00",
-   "updated": "2026-12-11T04:01:00+00:00",
-   "first_reported": {
-    "source": "New York Times",
-    "published": "2026-12-10T22:42:00+00:00"
-   },
-   "all_sources": [
-    "New York Times",
-    "Deutsche Welle"
-   ],
-   "source_count": 2,
-   "article_count": 2,
-   "bias_breakdown": {
-    "Lean Left": 1,
-    "Center": 1
-   },
-   "bias_bar": {
-    "left_pct": 50,
-    "center_pct": 50,
-    "right_pct": 0,
-    "left": 1,
-    "center": 1,
-    "right": 0,
-    "unrated": 0,
-    "total": 2
-   },
-   "blindspot": null,
-   "is_blindspot": false,
-   "ownership_breakdown": {
-    "Corporation": 1,
-    "Government": 1
-   },
-   "topic": "World",
-   "places": [
-    {
-     "name": "EU",
-     "region": "Europe"
-    }
-   ],
-   "region": "Europe",
-   "score": 2.176,
-   "is_trending": false,
-   "bullet_points": [
-    "Von der Leyen did not say what she plans to do when her current term ends in 2029, but stressed that she wanted to spend more time with family.",
-    "A famed workaholic who has centralized power within the European Union’s executive arm, Ms. von der Leyen is planning an exit."
-   ],
-   "date": "2026-12-11"
-  },
-  {
-   "id": "e5b8de9f60",
-   "title": "Judge rejects Luigi Mangione's double jeopardy claims, allowing state murder case to proceed",
-   "link": "https://www.cbc.ca/news/world/luigi-mangione-murder-trial-double-jeopardy-claim-9.7455631?cmp=rss",
-   "source": "CBC News",
-   "summary": "Luigi Mangione can be still be prosecuted on state murder charges in the killing of UnitedHealthcare CEO Brian Thompson after his guilty plea in a parallel federal case, a judge ruled Thursday.",
-   "image_url": "https://i.cbc.ca/ais/30a0194a-5fd5-44ba-b86e-d1bd5f7b44bb,1796927332448/full/max/0/default.jpg?im=Crop%2Crect%3D%2828%2C109%2C5163%2C2904%29%3B",
-   "published": "2026-12-10T15:16:01+00:00",
-   "updated": "2026-12-10T21:56:02+00:00",
-   "first_reported": {
-    "source": "CBC News",
-    "published": "2026-12-10T15:16:01+00:00"
-   },
-   "all_sources": [
-    "CBC News",
-    "Breitbart"
-   ],
-   "source_count": 2,
-   "article_count": 2,
-   "bias_breakdown": {
-    "Lean Left": 1,
-    "Right": 1
-   },
-   "bias_bar": {
-    "left_pct": 50,
-    "center_pct": 0,
-    "right_pct": 50,
-    "left": 1,
-    "center": 0,
-    "right": 1,
-    "unrated": 0,
-    "total": 2
-   },
-   "blindspot": null,
-   "is_blindspot": false,
-   "ownership_breakdown": {
-    "Government": 1,
-    "Other": 1
-   },
-   "topic": "Crime & Justice",
-   "places": [],
-   "region": "Global",
-   "score": 1.722,
-   "is_trending": false,
-   "bullet_points": [
-    "Luigi Mangione can be still be prosecuted on state murder charges in the killing of UnitedHealthcare CEO Brian Thompson after his guilty plea in a parallel federal case, a judge ruled Thursday.",
-    "Luigi Mangione is set to face a state trial for the sidewalk slaying of UnitedHealthcare CEO Brian Thompson after already confessing to killing him in federal court, a judge ruled on Thursday."
-   ],
-   "date": "2026-12-11"
-  },
-  {
-   "id": "b3b90fde7c",
-   "title": "Americans in 17 states at risk of paycheck and unemployment benefit delays due to cyberattacks",
-   "link": "https://www.independent.co.uk/us/money/state-unemployment-systems-ai-attacks-paychecks-b3100730.html",
-   "source": "The Independent",
-   "summary": "State unemployment insurance agencies have been hit hard by attacks since Friday.",
-   "image_url": "https://static.independent.co.uk/2026/12/10/13/Unemployment_Benefits_5456_.jpg?width=1200&auto=webp&crop=3%3A2",
-   "published": "2026-12-10T18:35:30+00:00",
-   "updated": "2026-12-10T21:16:17+00:00",
-   "first_reported": {
-    "source": "Breitbart",
-    "published": "2026-12-10T18:35:30+00:00"
-   },
-   "all_sources": [
-    "Breitbart",
-    "The Independent"
-   ],
-   "source_count": 2,
-   "article_count": 2,
-   "bias_breakdown": {
-    "Lean Left": 1,
-    "Right": 1
-   },
-   "bias_bar": {
-    "left_pct": 50,
-    "center_pct": 0,
-    "right_pct": 50,
-    "left": 1,
-    "center": 0,
-    "right": 1,
-    "unrated": 0,
-    "total": 2
-   },
-   "blindspot": null,
-   "is_blindspot": false,
-   "ownership_breakdown": {
-    "Other": 1,
-    "Individual": 1
-   },
-   "topic": "Business",
-   "places": [
-    {
-     "name": "US",
-     "region": "Americas"
-    }
-   ],
-   "region": "Americas",
-   "score": 1.678,
-   "is_trending": false,
-   "bullet_points": [
-    "AI-powered cyberattacks have struck unemployment systems in at least 17 states over the past six days, forcing at least seven states to take their portals offline, according to state government sources.",
-    "State unemployment insurance agencies have been hit hard by attacks since Friday."
-   ],
-   "date": "2026-12-11"
-  },
-  {
-   "id": "fc8440d51b",
-   "title": "Ginette Kolinka, Prominent French Holocaust Survivor, Dies at 101",
-   "link": "https://www.nytimes.com/2026/12/10/world/europe/ginette-kolinka-dead.html",
-   "source": "New York Times",
-   "summary": "For decades, she would not speak about her ordeal in Nazi death camps. Later in life, she decided to share her story.",
-   "image_url": "https://static01.nyt.com/images/2026/12/10/multimedia/10int-france-kolinka-obit-02-zfwh/10int-france-kolinka-obit-02-zfwh-mediumSquareAt3X.jpg",
-   "published": "2026-12-09T23:55:08+00:00",
-   "updated": "2026-12-10T17:19:15+00:00",
-   "first_reported": {
-    "source": "HuffPost",
-    "published": "2026-12-09T23:55:08+00:00"
-   },
-   "all_sources": [
-    "HuffPost",
-    "New York Times"
-   ],
-   "source_count": 2,
-   "article_count": 2,
-   "bias_breakdown": {
-    "Left": 1,
-    "Lean Left": 1
-   },
-   "bias_bar": {
-    "left_pct": 100,
-    "center_pct": 0,
-    "right_pct": 0,
-    "left": 2,
-    "center": 0,
-    "right": 0,
-    "unrated": 0,
-    "total": 2
-   },
-   "blindspot": "right",
-   "is_blindspot": true,
-   "ownership_breakdown": {
-    "Corporation": 2
-   },
-   "topic": "World",
-   "places": [
-    {
-     "name": "France",
-     "region": "Europe"
-    }
-   ],
-   "region": "Europe",
-   "score": 1.609,
-   "is_trending": false,
-   "bullet_points": [
-    "Ginette Kolinka found the courage late in life to share her firsthand experience at the Nazi death camp, campaigning in schools, books and media interviews against discrimination.",
-    "For decades, she would not speak about her ordeal in Nazi death camps.",
-    "Later in life, she decided to share her story."
-   ],
-   "date": "2026-12-11"
-  },
-  {
-   "id": "122f7846b2",
-   "title": "Colombian president survives suspected assassination attempt as drone strike kills one",
-   "link": "https://www.foxnews.com/world/colombian-president-survives-suspected-assassination-attempt-drone-strike-kills-one",
-   "source": "Fox News",
-   "summary": "Colombian President Abelardo de la Espriella says a Pasto drone blast killed one woman and critically injured a man in a suspected assassination attempt.",
-   "image_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/Colombian-President-Abelardo-De-LaEspriella_001.jpg?ve=1&tl=1",
-   "published": "2026-12-09T23:21:04+00:00",
-   "updated": "2026-12-10T16:04:42+00:00",
-   "first_reported": {
-    "source": "Fox News",
-    "published": "2026-12-09T23:21:04+00:00"
-   },
-   "all_sources": [
-    "Fox News",
-    "Breitbart"
-   ],
-   "source_count": 2,
-   "article_count": 2,
-   "bias_breakdown": {
-    "Right": 2
-   },
-   "bias_bar": {
-    "left_pct": 0,
-    "center_pct": 0,
-    "right_pct": 100,
-    "left": 0,
-    "center": 0,
-    "right": 2,
-    "unrated": 0,
-    "total": 2
-   },
-   "blindspot": "left",
-   "is_blindspot": true,
-   "ownership_breakdown": {
-    "Media Conglomerate": 1,
-    "Other": 1
-   },
-   "topic": "Conflict",
-   "places": [
-    {
-     "name": "Colombia",
-     "region": "Americas"
-    }
-   ],
-   "region": "Americas",
-   "score": 1.557,
-   "is_trending": false,
-   "bullet_points": [
-    "Colombian President Abelardo de la Espriella says a Pasto drone blast killed one woman and critically injured a man in a suspected assassination attempt.",
-    "Conservative President of Colombia Abelardo de la Espriella on Wednesday denounced that he had been the target of a failed drone attack in the city of Pasto that ultimately killed a woman and left an elderly man critically injured."
-   ],
-   "date": "2026-12-11"
-  },
-  {
-   "id": "5326eb9b9b",
-   "title": "India-Bangladesh water treaty set to expire with no deal in sight",
-   "link": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "summary": "Bangladesh accuses India of stalling negotiations to renew the water-sharing treaty that expires this week.",
-   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c841/live/ac944c20-f51e-11f1-9171-8bc9b93f0ad4.jpg",
-   "published": "2026-12-10T19:13:00+00:00",
-   "updated": "2026-12-11T00:42:04+00:00",
-   "first_reported": {
-    "source": "Deutsche Welle",
-    "published": "2026-12-10T19:13:00+00:00"
-   },
-   "all_sources": [
-    "Deutsche Welle",
-    "BBC News"
-   ],
-   "source_count": 2,
-   "article_count": 2,
-   "bias_breakdown": {
-    "Center": 2
-   },
-   "bias_bar": {
-    "left_pct": 0,
-    "center_pct": 100,
-    "right_pct": 0,
-    "left": 0,
-    "center": 2,
-    "right": 0,
-    "unrated": 0,
-    "total": 2
-   },
-   "blindspot": null,
-   "is_blindspot": false,
-   "ownership_breakdown": {
-    "Government": 2
-   },
-   "topic": "Business",
-   "places": [
-    {
-     "name": "India",
-     "region": "South Asia"
-    },
-    {
-     "name": "Bangladesh",
-     "region": "South Asia"
-    }
-   ],
-   "region": "South Asia",
-   "score": 1.473,
-   "is_trending": false,
-   "bullet_points": [
-    "India and Bangladesh's landmark water-sharing treaty is set to expire on December 12 with little chance of an extension and no renewal in sight.",
-    "Bangladesh accuses India of stalling negotiations to renew the water-sharing treaty that expires this week.",
-    "DW analyzes what went wrong and what comes next."
    ],
    "date": "2026-12-11"
   }
