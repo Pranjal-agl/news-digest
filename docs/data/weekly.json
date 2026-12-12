@@ -3,15 +3,15 @@
  "end": "2026-12-12",
  "days": 2,
  "coverage": {
-  "left": 136,
-  "center": 78,
-  "right": 87,
+  "left": 130,
+  "center": 86,
+  "right": 73,
   "left_pct": 45,
-  "center_pct": 26,
-  "right_pct": 29
+  "center_pct": 30,
+  "right_pct": 25
  },
  "stats": {
-  "stories": 102,
+  "stories": 116,
   "blindspots": 11,
   "blindspot_left": 2,
   "blindspot_right": 9
@@ -90,122 +90,125 @@
    "date": "2026-12-11"
   },
   {
-   "id": "2eec8a2a82",
-   "title": "Ukrainian general among those killed in car blast in Kyiv",
-   "link": "https://www.dw.com/en/ukrainian-general-among-those-killed-in-car-blast-in-kyiv/a-80200258?maca=en-rss-en-top-1022-rdf",
-   "source": "Deutsche Welle",
-   "summary": "At least three Ukrainian senior military officers were killed in a car explosion that Ukraine blamed on Russia. More deaths were reported in Russian strikes on buses in Zaporizhzhia.",
-   "image_url": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fukrainian-brigadier-general-serhiy-sirchenko-151789661.jpg?w%3D1024",
-   "published": "2026-12-11T12:10:53+00:00",
-   "updated": "2026-12-11T22:21:56+00:00",
+   "id": "a71a5a065f",
+   "title": "Huge blast at Serbian explosives factory kills at least 11 and injures over 1,700",
+   "link": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
+   "source": "NPR",
+   "summary": "A massive explosion at an explosives factory near Serbia's capital has caused fatalities, injured more than 1,700, damaged houses and forced evacuations.",
+   "image_url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7000x4667+0+0/resize/7000x4667!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fc8%2F5b%2F17d519194361b6e25c072bb72b54%2Fap26346283460442.jpg",
+   "published": "2026-12-12T06:56:29+00:00",
+   "updated": "2026-12-12T21:37:28+00:00",
    "first_reported": {
     "source": "New York Post",
-    "published": "2026-12-11T12:10:53+00:00"
+    "published": "2026-12-12T06:56:29+00:00"
    },
    "all_sources": [
     "New York Post",
-    "Deutsche Welle",
+    "NPR",
     "CBC News",
     "BBC News",
-    "The Independent",
-    "New York Times",
+    "Breitbart",
+    "Deutsche Welle",
+    "HuffPost",
     "Fox News",
-    "Al Jazeera"
+    "New York Times",
+    "The Independent"
    ],
-   "source_count": 8,
-   "article_count": 9,
+   "source_count": 10,
+   "article_count": 12,
    "bias_breakdown": {
+    "Left": 1,
     "Lean Left": 4,
     "Center": 2,
     "Lean Right": 1,
-    "Right": 1
+    "Right": 2
    },
    "bias_bar": {
     "left_pct": 50,
-    "center_pct": 25,
-    "right_pct": 25,
-    "left": 4,
+    "center_pct": 20,
+    "right_pct": 30,
+    "left": 5,
     "center": 2,
-    "right": 2,
+    "right": 3,
     "unrated": 0,
-    "total": 8
+    "total": 10
    },
    "blindspot": null,
    "is_blindspot": false,
    "ownership_breakdown": {
-    "Government": 4,
+    "Government": 3,
     "Media Conglomerate": 2,
-    "Individual": 1,
-    "Corporation": 1
+    "Corporation": 2,
+    "Independent": 1,
+    "Other": 1,
+    "Individual": 1
    },
-   "topic": "Conflict",
+   "topic": "World",
    "places": [
     {
-     "name": "Ukraine",
-     "region": "Europe"
-    },
-    {
-     "name": "Russia",
+     "name": "Serbia",
      "region": "Europe"
     }
    ],
    "region": "Europe",
-   "score": 10.546,
+   "score": 13.384,
    "is_trending": true,
    "bullet_points": [
-    "At least three Ukrainian senior military officers were killed in a car explosion that Ukraine blamed on Russia.",
-    "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
-    "A car bomb killed a decorated Ukrainian commander and three other people in central Kyiv on Friday, in an attack lauded in Russia as an overdue response to the assassinations of senior figures in that country since the start of the war."
+    "An explosion at a Serbian explosives factory has killed at least 11 people and injured more than 1,700, authorities have said.",
+    "A huge blast early Saturday at an explosives factory near the Serbian capital caused fatalities and injured more than 1,000 people, damaging houses and forcing evacuations, officials said.",
+    "A massive blast at a Serbian explosives factory has killed 11 people and injured nearly 1,800 others, Serbia's PM says."
    ],
    "date": "2026-12-12"
   },
   {
-   "id": "ee315215ff",
-   "title": "Punch the monkey dies in Japanese zoo",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/punch-the-monkey-dies-in-japanese-zoo?traffic_source=rss",
-   "source": "Al Jazeera",
-   "summary": "Punch, the Japanese macaque who captured hearts worldwide by clinging to a stuffed orangutan toy, has died.",
-   "image_url": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F02%2F2026-shows-7-month-old-121809429_b55703.jpg?w%3D1024",
-   "published": "2026-12-11T11:03:39+00:00",
-   "updated": "2026-12-11T22:06:48+00:00",
+   "id": "bfc835608a",
+   "title": "Punch, the orphaned monkey in Japan that moved many worldwide, has died",
+   "link": "https://thehill.com/policy/international/punch-orphaned-monkey-japan-zoo-dies/",
+   "source": "The Hill",
+   "summary": "TOKYO (AP) — Punch, the orphaned monkey at a Japanese zoo that clung to a stuffed orangutan toy and stole the hearts of many people worldwide, has died at 16 months, zoo officials said Friday. The macaque developed a loss of appetite two days ago and died Friday, the Ichikawa City Zoological and Botanical Gardens...",
+   "image_url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/6b1c0860332f21.09615463.jpeg?w=900",
+   "published": "2026-12-11T10:43:38+00:00",
+   "updated": "2026-12-12T15:49:00+00:00",
    "first_reported": {
-    "source": "New York Post",
-    "published": "2026-12-11T11:03:39+00:00"
+    "source": "HuffPost",
+    "published": "2026-12-11T10:43:38+00:00"
    },
    "all_sources": [
-    "New York Post",
+    "HuffPost",
     "BBC News",
     "The Hill",
-    "Daily Mail",
     "Fox News",
-    "Al Jazeera",
     "New York Times",
-    "Breitbart"
+    "Breitbart",
+    "Daily Mail",
+    "New York Post",
+    "Deutsche Welle"
    ],
-   "source_count": 8,
-   "article_count": 8,
+   "source_count": 9,
+   "article_count": 9,
    "bias_breakdown": {
-    "Lean Left": 2,
-    "Center": 2,
+    "Left": 1,
+    "Lean Left": 1,
+    "Center": 3,
     "Lean Right": 2,
     "Right": 2
    },
    "bias_bar": {
-    "left_pct": 25,
-    "center_pct": 25,
-    "right_pct": 50,
+    "left_pct": 22,
+    "center_pct": 33,
+    "right_pct": 45,
     "left": 2,
-    "center": 2,
+    "center": 3,
     "right": 4,
     "unrated": 0,
-    "total": 8
+    "total": 9
    },
    "blindspot": null,
    "is_blindspot": false,
    "ownership_breakdown": {
     "Media Conglomerate": 4,
+    "Corporation": 2,
     "Government": 2,
-    "Corporation": 1,
     "Other": 1
    },
    "topic": "World",
@@ -213,15 +216,19 @@
     {
      "name": "Japan",
      "region": "Asia-Pacific"
+    },
+    {
+     "name": "US",
+     "region": "Americas"
     }
    ],
    "region": "Asia-Pacific",
-   "score": 10.222,
+   "score": 9.41,
    "is_trending": true,
    "bullet_points": [
-    "Punch, the Japanese macaque who captured hearts worldwide by clinging to a stuffed orangutan toy, has died.",
+    "TOKYO (AP) — Punch, the orphaned monkey at a Japanese zoo that clung to a stuffed orangutan toy and stole the hearts of many people worldwide, has died at 16 months, zoo officials said Friday.",
     "Viral Japanese zoo monkey Punch, beloved for hugging a stuffed orangutan toy, died after losing his appetite, with the Ichikawa zoo announcing a memorial.",
-    "TOKYO (AP) — Punch, the orphaned monkey at a Japanese zoo that clung to a stuffed orangutan toy and stole the hearts of many people worldwide, has died at 16 months, zoo officials said Friday."
+    "Punch the monkey lay beside his beloved toy orangutan during his final moments at Ichikawa Zoo, the city's mayor has revealed, as the little macaque died aged 16 months."
    ],
    "date": "2026-12-12"
   },
@@ -303,50 +310,52 @@
    "date": "2026-12-11"
   },
   {
-   "id": "a567b74146",
-   "title": "Ukraine: Zelenskyy backs holiday ceasefires announced by Trump",
-   "link": "https://www.dw.com/en/ukraine-zelenskyy-backs-holiday-ceasefires-announced-by-trump/live-80204878?maca=en-rss-en-top-1022-rdf",
-   "source": "Deutsche Welle",
-   "summary": "Donald Trump had earlier said that Vladimir Putin had agreed to two end-of-year ceasefires. It comes after Ukraine blamed Russia for a car bomb in Kyiv that killed a commander and other military personnel. DW has more.",
-   "image_url": "https://static.independent.co.uk/2026/12/11/18/download..?width=1200&auto=webp&trim=0%2C14%2C0%2C14",
-   "published": "2026-12-11T18:18:22+00:00",
-   "updated": "2026-12-12T00:23:59+00:00",
+   "id": "b310737131",
+   "title": "Ukraine-Russia war latest: Zelensky invites Trump to make first visit to Kyiv as Putin ‘agrees to holiday ceasefire’",
+   "link": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-zelensky-putin-trump-news-b3101606.html",
+   "source": "The Independent",
+   "summary": "Zelensky calls Christmas and New Year truce an ‘example of how much can happen when America wants it’.",
+   "image_url": "https://static.independent.co.uk/2026/12/12/13/2296063951..?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
+   "published": "2026-12-11T21:05:26+00:00",
+   "updated": "2026-12-12T21:35:21+00:00",
    "first_reported": {
-    "source": "The Independent",
-    "published": "2026-12-11T18:18:22+00:00"
+    "source": "New York Times",
+    "published": "2026-12-11T21:05:26+00:00"
    },
    "all_sources": [
-    "The Independent",
     "New York Times",
     "Deutsche Welle",
-    "Al Jazeera",
+    "Fox News",
     "BBC News",
-    "Fox News"
+    "The Independent",
+    "New York Post",
+    "Al Jazeera"
    ],
-   "source_count": 6,
-   "article_count": 7,
+   "source_count": 7,
+   "article_count": 8,
    "bias_breakdown": {
     "Lean Left": 3,
     "Center": 2,
+    "Lean Right": 1,
     "Right": 1
    },
    "bias_bar": {
-    "left_pct": 50,
-    "center_pct": 33,
-    "right_pct": 17,
+    "left_pct": 42,
+    "center_pct": 29,
+    "right_pct": 29,
     "left": 3,
     "center": 2,
-    "right": 1,
+    "right": 2,
     "unrated": 0,
-    "total": 6
+    "total": 7
    },
    "blindspot": null,
    "is_blindspot": false,
    "ownership_breakdown": {
     "Government": 3,
-    "Individual": 1,
+    "Media Conglomerate": 2,
     "Corporation": 1,
-    "Media Conglomerate": 1
+    "Individual": 1
    },
    "topic": "Politics",
    "places": [
@@ -364,37 +373,229 @@
     }
    ],
    "region": "Europe",
-   "score": 8.979,
+   "score": 9.678,
    "is_trending": true,
    "bullet_points": [
-    "The Kremlin and President Trump also announced a temporary holiday cease-fire in Ukraine and details of a large prisoner swap.",
     "Volodymyr Zelenskyy invited President Donald Trump to visit Ukraine after a 50-minute call, hoping he would hear firsthand that Ukrainians seek peace.",
-    "US President Trump says temporary ceasefires to be held over the New Year and Orthodox Christmas holidays."
+    "Ukrainian President Volodymyr Zelensky renewed his invitation Saturday for President Trump to visit Ukraine -- insisting his war-weary country wants peace and firing back at accusations from the White House that he's \"ungrateful\" for US support.",
+    "US President Donald Trump urged Ukrainian President Volodymyr Zelenskyy to reach a peace deal with Russia."
    ],
    "date": "2026-12-12"
   },
   {
-   "id": "82a40b9d9f",
-   "title": "Deadly shooting at Milwaukee mosque a 'targeted attack' on Muslim community, police say",
-   "link": "https://www.cbc.ca/news/world/milwaukee-islamic-dawah-center-shooting-9.7458142?cmp=rss",
-   "source": "CBC News",
-   "summary": "A 19-year-old armed with multiple weapons and wearing ballistic armour with a swastika on it shot and killed one person and injured a second outside of a Milwaukee mosque in a \"targeted attack\" on the Muslim community Friday, police said.",
-   "image_url": "https://i.cbc.ca/ais/e090bead-1502-4608-9fd7-dc501f08f8f7,1797029849306/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C69%2C4032%2C2268%29%3B",
-   "published": "2026-12-11T20:32:00+00:00",
-   "updated": "2026-12-12T00:14:00+00:00",
+   "id": "a3b6fbcf9f",
+   "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
+   "link": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "summary": "Four people were killed in the apparent targeted attack in Kyiv, Ukraine correspondent Dan Johnson reports.",
+   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d4c5/live/8d65c780-f581-11f1-a11e-7d1d67700488.jpg",
+   "published": "2026-12-11T15:06:23+00:00",
+   "updated": "2026-12-12T22:35:46+00:00",
    "first_reported": {
-    "source": "Al Jazeera",
-    "published": "2026-12-11T20:32:00+00:00"
+    "source": "CBC News",
+    "published": "2026-12-11T15:06:23+00:00"
    },
    "all_sources": [
-    "Al Jazeera",
     "CBC News",
+    "BBC News",
+    "HuffPost",
+    "New York Times",
+    "Fox News",
+    "NPR"
+   ],
+   "source_count": 6,
+   "article_count": 6,
+   "bias_breakdown": {
+    "Left": 1,
+    "Lean Left": 3,
+    "Center": 1,
+    "Right": 1
+   },
+   "bias_bar": {
+    "left_pct": 66,
+    "center_pct": 17,
+    "right_pct": 17,
+    "left": 4,
+    "center": 1,
+    "right": 1,
+    "unrated": 0,
+    "total": 6
+   },
+   "blindspot": "right",
+   "is_blindspot": true,
+   "ownership_breakdown": {
+    "Government": 2,
+    "Corporation": 2,
+    "Media Conglomerate": 1,
+    "Independent": 1
+   },
+   "topic": "Conflict",
+   "places": [
+    {
+     "name": "Ukraine",
+     "region": "Europe"
+    },
+    {
+     "name": "Russia",
+     "region": "Europe"
+    }
+   ],
+   "region": "Europe",
+   "score": 9.124,
+   "is_trending": true,
+   "bullet_points": [
+    "A car bomb in Kyiv also killed a Ukrainian general and three other people Friday.",
+    "A car bomb killed a decorated Ukrainian commander and three other people in central Kyiv on Friday, in an attack lauded in Russia as an overdue response to the assassinations of senior figures in that country since the start of the war.",
+    "Four people were killed in the apparent targeted attack in Kyiv, Ukraine correspondent Dan Johnson reports."
+   ],
+   "date": "2026-12-12"
+  },
+  {
+   "id": "ce499a7877",
+   "title": "Senate passes funding bill to avert US government shutdown",
+   "link": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "summary": "President Trump confirms on Saturday the government would remain funded and that \"there'll be no shutdown\".",
+   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a13f/live/45ee57e0-f59b-11f1-85d6-313907e4218c.jpg",
+   "published": "2026-12-12T02:04:57+00:00",
+   "updated": "2026-12-12T19:21:06+00:00",
+   "first_reported": {
+    "source": "The Hill",
+    "published": "2026-12-12T02:04:57+00:00"
+   },
+   "all_sources": [
+    "The Hill",
+    "The Independent",
     "Breitbart",
     "BBC News",
-    "Deutsche Welle"
+    "Washington Examiner",
+    "Al Jazeera"
+   ],
+   "source_count": 6,
+   "article_count": 7,
+   "bias_breakdown": {
+    "Lean Left": 2,
+    "Center": 2,
+    "Lean Right": 1,
+    "Right": 1
+   },
+   "bias_bar": {
+    "left_pct": 34,
+    "center_pct": 33,
+    "right_pct": 33,
+    "left": 2,
+    "center": 2,
+    "right": 2,
+    "unrated": 0,
+    "total": 6
+   },
+   "blindspot": null,
+   "is_blindspot": false,
+   "ownership_breakdown": {
+    "Individual": 2,
+    "Government": 2,
+    "Media Conglomerate": 1,
+    "Other": 1
+   },
+   "topic": "Politics",
+   "places": [
+    {
+     "name": "US",
+     "region": "Americas"
+    }
+   ],
+   "region": "Americas",
+   "score": 7.822,
+   "is_trending": true,
+   "bullet_points": [
+    "President Donald Trump signed the congressionally approved funding patch to avert a government shutdown, he told White House press reporters on Saturday morning.",
+    "The bill extends government funding until",
+    "Following a series of obstacles, the Senate voted Friday night in favor of a House-approved stopgap funding bill, which passed a procedural hurdle in the upper chamber earlier in the day, to avoid a government shutdown just hours before the funding deadline."
+   ],
+   "date": "2026-12-12"
+  },
+  {
+   "id": "44db5c4160",
+   "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+   "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "summary": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
+   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/74f1/live/53fd1ac0-f5b8-11f1-a0b3-dd947cb09e37.jpg",
+   "published": "2026-12-11T20:51:50+00:00",
+   "updated": "2026-12-12T21:41:21+00:00",
+   "first_reported": {
+    "source": "CBC News",
+    "published": "2026-12-11T20:51:50+00:00"
+   },
+   "all_sources": [
+    "CBC News",
+    "Deutsche Welle",
+    "BBC News",
+    "Washington Examiner",
+    "Al Jazeera"
    ],
    "source_count": 5,
-   "article_count": 10,
+   "article_count": 6,
+   "bias_breakdown": {
+    "Lean Left": 2,
+    "Center": 2,
+    "Lean Right": 1
+   },
+   "bias_bar": {
+    "left_pct": 40,
+    "center_pct": 40,
+    "right_pct": 20,
+    "left": 2,
+    "center": 2,
+    "right": 1,
+    "unrated": 0,
+    "total": 5
+   },
+   "blindspot": null,
+   "is_blindspot": false,
+   "ownership_breakdown": {
+    "Government": 4,
+    "Individual": 1
+   },
+   "topic": "Conflict",
+   "places": [
+    {
+     "name": "US",
+     "region": "Americas"
+    }
+   ],
+   "region": "Americas",
+   "score": 7.403,
+   "is_trending": true,
+   "bullet_points": [
+    "A heavily armed gunman with a swastika on his ballistic armour opened fire outside a Milwaukee Islamic centre on Friday, killing ‌one person and wounding another before he was shot dead by an armed bystander, police said, calling it a targeted attack on Muslims.",
+    "Police are treating the shooting as a \"targeted attack on the Muslim community.",
+    "Two people died, and one person was injured on Friday when a 19-year-old armed perpetrator targeted the Milwaukee Islamic Dawah Center in the city’s Old North Milwaukee neighborhood."
+   ],
+   "date": "2026-12-12"
+  },
+  {
+   "id": "5e4bdd10de",
+   "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
+   "link": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "summary": "Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum in 2017.",
+   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b316/live/1c2f5120-f622-11f1-a177-cdd300155b36.jpg",
+   "published": "2026-12-12T09:13:00+00:00",
+   "updated": "2026-12-12T21:24:37+00:00",
+   "first_reported": {
+    "source": "Deutsche Welle",
+    "published": "2026-12-12T09:13:00+00:00"
+   },
+   "all_sources": [
+    "Deutsche Welle",
+    "Breitbart",
+    "BBC News",
+    "NPR",
+    "Al Jazeera"
+   ],
+   "source_count": 5,
+   "article_count": 5,
    "bias_breakdown": {
     "Lean Left": 2,
     "Center": 2,
@@ -413,23 +614,81 @@
    "blindspot": null,
    "is_blindspot": false,
    "ownership_breakdown": {
-    "Government": 4,
-    "Other": 1
+    "Government": 3,
+    "Other": 1,
+    "Independent": 1
    },
-   "topic": "Conflict",
+   "topic": "Politics",
    "places": [
     {
-     "name": "US",
-     "region": "Americas"
+     "name": "Spain",
+     "region": "Europe"
     }
    ],
-   "region": "Americas",
-   "score": 8.68,
+   "region": "Europe",
+   "score": 7.095,
    "is_trending": true,
    "bullet_points": [
-    "Police are responding to a shooting at a mosque in Milwaukee, in the US state of Wisconsin.",
-    "A 19-year-old armed with multiple weapons and wearing ballistic armour with a swastika on it shot and killed one person and injured a second outside of a Milwaukee mosque in a \"targeted attack\" on the Muslim community Friday, police said.",
-    "Police are treating the shooting as a \"targeted attack on the Muslim community."
+    "Former Catalan leader Carles Puigdemont has returned to Spain after nearly a decade in exile.",
+    "Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum in 2017.",
+    "Carles Puigdemont, who fled to Belgium after leading Catalonia's doomed bid for independence from Spain nearly a decade ago, returned home Saturday after the judge who for years had sought his extradition withdrew the warrant for his arrest."
+   ],
+   "date": "2026-12-12"
+  },
+  {
+   "id": "7e991d8d00",
+   "title": "Belgian prime minister Bart De Wever quits over year-long budget deadlock",
+   "link": "https://www.independent.co.uk/news/world/europe/bart-de-wever-resigns-belgium-b3101638.html",
+   "source": "The Independent",
+   "summary": "Belgium's Royal Palace says that Prime Minister Bart De Wever has resigned after failing to break a budget deadlock that has plagued his government for more than a year",
+   "image_url": "https://static.independent.co.uk/2026/12/12/16/2026-12-12T112001Z_615951851_RC2HENA9Z02S_RTRMADP_3_BELGIUM-GOVERNMENT-DE-WEVER.JPG?width=1200&auto=webp&trim=8%2C0%2C8%2C0",
+   "published": "2026-12-12T16:05:25+00:00",
+   "updated": "2026-12-12T19:03:04+00:00",
+   "first_reported": {
+    "source": "Breitbart",
+    "published": "2026-12-12T16:05:25+00:00"
+   },
+   "all_sources": [
+    "Breitbart",
+    "The Independent",
+    "Deutsche Welle",
+    "New York Times",
+    "BBC News"
+   ],
+   "source_count": 5,
+   "article_count": 5,
+   "bias_breakdown": {
+    "Lean Left": 2,
+    "Center": 2,
+    "Right": 1
+   },
+   "bias_bar": {
+    "left_pct": 40,
+    "center_pct": 40,
+    "right_pct": 20,
+    "left": 2,
+    "center": 2,
+    "right": 1,
+    "unrated": 0,
+    "total": 5
+   },
+   "blindspot": null,
+   "is_blindspot": false,
+   "ownership_breakdown": {
+    "Government": 2,
+    "Other": 1,
+    "Individual": 1,
+    "Corporation": 1
+   },
+   "topic": "Politics",
+   "places": [],
+   "region": "Global",
+   "score": 6.478,
+   "is_trending": true,
+   "bullet_points": [
+    "Belgian Prime Minister Bart De Wever resigned on Saturday after failing to break a budget deadlock that has plagued his government for more than a year, the Royal Palace said in a statement.",
+    "Bart De Wever quits after months of failed negotiations over the country's budget.",
+    "PM Bart de Wever has stepped down over a budget impasse, tendering his government's resignation to King Philippe on Saturday."
    ],
    "date": "2026-12-12"
   },
@@ -753,6 +1012,282 @@
     "The sword passed down through the family before its only previous auction appearance, in 2007."
    ],
    "date": "2026-12-11"
+  },
+  {
+   "id": "7379eed810",
+   "title": "Netanyahu is out, but Israel’s tension with Washington is far from over.",
+   "link": "https://thehill.com/policy/international/6273153-eisenkot-us-israel-relationship-netanyahu/",
+   "source": "The Hill",
+   "summary": "Gadi Eisenkot was voted in as Israel’s prime minister on Thursday, marking a new era in the country and an opportunity to reset relations with the U.S. that were badly damaged during the tenure of former Prime Minister Benjamin Netanyahu. President Trump has already endorsed Eisenkot’s leadership, calling him “excellent” before Thursday’s vote in the...",
+   "image_url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/eisenkot_121026_AP-e1796994761842.jpg?w=900",
+   "published": "2026-12-11T11:00:00+00:00",
+   "updated": "2026-12-12T22:54:07+00:00",
+   "first_reported": {
+    "source": "The Hill",
+    "published": "2026-12-11T11:00:00+00:00"
+   },
+   "all_sources": [
+    "The Hill",
+    "Christian Science Monitor",
+    "New York Times",
+    "The Independent"
+   ],
+   "source_count": 4,
+   "article_count": 8,
+   "bias_breakdown": {
+    "Lean Left": 2,
+    "Center": 2
+   },
+   "bias_bar": {
+    "left_pct": 50,
+    "center_pct": 50,
+    "right_pct": 0,
+    "left": 2,
+    "center": 2,
+    "right": 0,
+    "unrated": 0,
+    "total": 4
+   },
+   "blindspot": "right",
+   "is_blindspot": true,
+   "ownership_breakdown": {
+    "Media Conglomerate": 1,
+    "Other": 1,
+    "Corporation": 1,
+    "Individual": 1
+   },
+   "topic": "Politics",
+   "places": [
+    {
+     "name": "Israel",
+     "region": "Middle East"
+    },
+    {
+     "name": "US",
+     "region": "Americas"
+    },
+    {
+     "name": "Gaza",
+     "region": "Middle East"
+    }
+   ],
+   "region": "Middle East",
+   "score": 7.044,
+   "is_trending": false,
+   "bullet_points": [
+    "Sen. John Fetterman (D-Pa.) declared his support for Israel is “unbreakable” as the country enters a new era under Prime Minister Gadi Eisenkot following Benjamin Netanyahu’s ouster.",
+    "Gadi Eisenkot was voted in as Israel’s prime minister on Thursday, marking a new era in the country and an opportunity to reset relations with the U.S. that were badly damaged during the tenure of former Prime Minister Benjamin Netanyahu.",
+    "Andy Burnham has already said a new phase in UK-Israeli relations could be possible after Gadi Eisenkot became Israel’s prime minister."
+   ],
+   "date": "2026-12-12"
+  },
+  {
+   "id": "6c0195d9d6",
+   "title": "Ethel Caterham, world's oldest person, dies at 117",
+   "link": "https://www.dw.com/en/ethel-caterham-world-s-oldest-person-dies-at-117/a-80207786?maca=en-rss-en-top-1022-rdf",
+   "source": "Deutsche Welle",
+   "summary": "She lived through two world wars, traveled across continents and survived COVID-19 at 110. Ethel Caterham, the world's oldest person, has died at 117.",
+   "image_url": "https://i.cbc.ca/ais/d9cc6349-c604-4681-8a38-e56118abf3e9,1797089834921/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C59%2C3500%2C1968%29%3B",
+   "published": "2026-12-12T11:36:00+00:00",
+   "updated": "2026-12-12T22:37:02+00:00",
+   "first_reported": {
+    "source": "Deutsche Welle",
+    "published": "2026-12-12T11:36:00+00:00"
+   },
+   "all_sources": [
+    "Deutsche Welle",
+    "CBC News",
+    "Breitbart",
+    "New York Times"
+   ],
+   "source_count": 4,
+   "article_count": 4,
+   "bias_breakdown": {
+    "Lean Left": 2,
+    "Center": 1,
+    "Right": 1
+   },
+   "bias_bar": {
+    "left_pct": 50,
+    "center_pct": 25,
+    "right_pct": 25,
+    "left": 2,
+    "center": 1,
+    "right": 1,
+    "unrated": 0,
+    "total": 4
+   },
+   "blindspot": null,
+   "is_blindspot": false,
+   "ownership_breakdown": {
+    "Government": 2,
+    "Other": 1,
+    "Corporation": 1
+   },
+   "topic": "World",
+   "places": [
+    {
+     "name": "UK",
+     "region": "Europe"
+    },
+    {
+     "name": "US",
+     "region": "Americas"
+    }
+   ],
+   "region": "Europe",
+   "score": 6.233,
+   "is_trending": false,
+   "bullet_points": [
+    "Ethel Caterham, the world's oldest person, has died at 117.",
+    "Ms. Caterham was the first British person to reach 117 years old.",
+    "An American woman was named the world's oldest living person on Friday, and her secret to longevity appears to be quite simple."
+   ],
+   "date": "2026-12-12"
+  },
+  {
+   "id": "1d80e31418",
+   "title": "Why Saudi Arabia is struggling to stop Houthi drones from hitting Riyadh's skyline",
+   "link": "https://www.cbc.ca/news/world/houthi-attacks-saudi-arabia-riyadh-skyscrapers-9.7457627?cmp=rss",
+   "source": "CBC News",
+   "summary": "Shattered windows on Riyadh's iconic Kingdom Tower have become the latest symbol of a conflict Saudi Arabia can no longer contain. As Iran-backed Houthi strikes batter the Saudi economy and threaten Crown Prince Mohammed bin Salman's Vision 2030 ambitions, Riyadh is running out of good options.",
+   "image_url": "https://i.cbc.ca/ais/e7a2d444-b8af-4c0b-b784-5fee63915661,1797009454022/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+   "published": "2026-12-11T03:23:06+00:00",
+   "updated": "2026-12-12T16:03:04+00:00",
+   "first_reported": {
+    "source": "Fox News",
+    "published": "2026-12-11T03:23:06+00:00"
+   },
+   "all_sources": [
+    "Fox News",
+    "CBC News",
+    "The Independent",
+    "New York Times"
+   ],
+   "source_count": 4,
+   "article_count": 4,
+   "bias_breakdown": {
+    "Lean Left": 3,
+    "Right": 1
+   },
+   "bias_bar": {
+    "left_pct": 75,
+    "center_pct": 0,
+    "right_pct": 25,
+    "left": 3,
+    "center": 0,
+    "right": 1,
+    "unrated": 0,
+    "total": 4
+   },
+   "blindspot": "right",
+   "is_blindspot": true,
+   "ownership_breakdown": {
+    "Media Conglomerate": 1,
+    "Government": 1,
+    "Individual": 1,
+    "Corporation": 1
+   },
+   "topic": "Conflict",
+   "places": [
+    {
+     "name": "Saudi Arabia",
+     "region": "Middle East"
+    },
+    {
+     "name": "Yemen",
+     "region": "Middle East"
+    },
+    {
+     "name": "Iran",
+     "region": "Middle East"
+    },
+    {
+     "name": "US",
+     "region": "Americas"
+    }
+   ],
+   "region": "Middle East",
+   "score": 4.782,
+   "is_trending": false,
+   "bullet_points": [
+    "Saudi Crown Prince Mohammed bin Salman skips Trump's Miami G20 summit to stay home amid Houthi attacks after a Riyadh Kingdom Tower strike hurt 13.",
+    "Shattered windows on Riyadh's iconic Kingdom Tower have become the latest symbol of a conflict Saudi Arabia can no longer contain.",
+    "The Houthis blamed Saudi Arabia for the deadly attack, which occurred days after the Iran-backed group struck a major skyscraper in the heart of the Saudi capital."
+   ],
+   "date": "2026-12-12"
+  },
+  {
+   "id": "f2f2bd9eff",
+   "title": "Security flaws exposed passport data of Modi, Macron and other world leaders",
+   "link": "https://www.cbc.ca/news/world/nigeria-immigration-agency-hack-9.7457056?cmp=rss",
+   "source": "CBC News",
+   "summary": "Britain said ‌on Friday it was urgently investigating a potential breach of British nationals' data after security flaws in immigration systems across six countries exposed records linked to Prince Harry, Meghan and millions of other travellers.",
+   "image_url": "https://i.cbc.ca/ais/3c8c8f17-d410-490c-b8da-f92923be0b38,1796987240691/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C600%2C6095%2C3428%29%3B",
+   "published": "2026-12-11T09:45:23+00:00",
+   "updated": "2026-12-12T09:02:33+00:00",
+   "first_reported": {
+    "source": "BBC News",
+    "published": "2026-12-11T09:45:23+00:00"
+   },
+   "all_sources": [
+    "BBC News",
+    "CBC News",
+    "Fox News",
+    "New York Times"
+   ],
+   "source_count": 4,
+   "article_count": 4,
+   "bias_breakdown": {
+    "Lean Left": 2,
+    "Center": 1,
+    "Right": 1
+   },
+   "bias_bar": {
+    "left_pct": 50,
+    "center_pct": 25,
+    "right_pct": 25,
+    "left": 2,
+    "center": 1,
+    "right": 1,
+    "unrated": 0,
+    "total": 4
+   },
+   "blindspot": null,
+   "is_blindspot": false,
+   "ownership_breakdown": {
+    "Government": 2,
+    "Media Conglomerate": 1,
+    "Corporation": 1
+   },
+   "topic": "Migration",
+   "places": [
+    {
+     "name": "France",
+     "region": "Europe"
+    },
+    {
+     "name": "India",
+     "region": "South Asia"
+    },
+    {
+     "name": "UK",
+     "region": "Europe"
+    },
+    {
+     "name": "Sri Lanka",
+     "region": "South Asia"
+    }
+   ],
+   "region": "Europe",
+   "score": 3.696,
+   "is_trending": false,
+   "bullet_points": [
+    "Britain said ‌on Friday it was urgently investigating a potential breach of British nationals' data after security flaws in immigration systems across six countries exposed records linked to Prince Harry, Meghan and millions of other travellers.",
+    "Security researcher Eaton Zveare revealed he breached the immigration systems of six countries—Nigeria, Zambia, Fiji, Ethiopia, Sri Lanka, and Ghana—exposing the passport and visa records of millions of travelers.",
+    "A researcher said he breached the border control systems of six nations, accessing travel documents of Emmanuel Macron, Narendra Modi, Prince Harry, Bill Gates and others."
+   ],
+   "date": "2026-12-12"
   },
   {
    "id": "7307a537c0",
@@ -1090,494 +1625,6 @@
     "Colombian President Abelardo De La Espriella said on Wednesday that a drone attack in Nariño province which killed one person was directed at him.",
     "Some 500 drone attacks have taken place in Colombia since the beginning of 2024.",
     "Cheap explosive drones, once concentrated on rural battlefields, are increasingly threatening civilians in cities and towns."
-   ],
-   "date": "2026-12-11"
-  },
-  {
-   "id": "39b3257fa3",
-   "title": "What to know about the new US ban on popular hemp products",
-   "link": "https://www.bbc.co.uk/news/articles/cm0qjyljzvx3o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "summary": "Gummies, drinks and vapes will be taken off shelves across the country as a new hemp ban comes into effect.",
-   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/094a/live/582919a0-f4e6-11f1-b049-71404b6b1b11.jpg",
-   "published": "2026-12-11T16:54:17+00:00",
-   "updated": "2026-12-12T00:52:09+00:00",
-   "first_reported": {
-    "source": "BBC News",
-    "published": "2026-12-11T16:54:17+00:00"
-   },
-   "all_sources": [
-    "BBC News",
-    "The Independent",
-    "Washington Examiner"
-   ],
-   "source_count": 3,
-   "article_count": 3,
-   "bias_breakdown": {
-    "Lean Left": 1,
-    "Center": 1,
-    "Lean Right": 1
-   },
-   "bias_bar": {
-    "left_pct": 34,
-    "center_pct": 33,
-    "right_pct": 33,
-    "left": 1,
-    "center": 1,
-    "right": 1,
-    "unrated": 0,
-    "total": 3
-   },
-   "blindspot": null,
-   "is_blindspot": false,
-   "ownership_breakdown": {
-    "Individual": 2,
-    "Government": 1
-   },
-   "topic": "Crime & Justice",
-   "places": [
-    {
-     "name": "US",
-     "region": "Americas"
-    }
-   ],
-   "region": "Americas",
-   "score": 5.189,
-   "is_trending": true,
-   "bullet_points": [
-    "Gummies, drinks and vapes will be taken off shelves across the country as a new hemp ban comes into effect.",
-    "Total Wine has taken all THC beverage products off its shelves as the hemp ban takes effect across the country on Friday.",
-    "Therefore, an estimated 90% to 95% of hemp products"
-   ],
-   "date": "2026-12-12"
-  },
-  {
-   "id": "b74d3117ca",
-   "title": "What is a US government shutdown?",
-   "link": "https://www.dw.com/en/what-is-a-us-government-shutdown/a-71119963?maca=en-rss-en-top-1022-rdf",
-   "source": "Deutsche Welle",
-   "summary": "The US government is close to another shutdown as lawmakers in Congress struggle to agree on a stopgap federal funding deal. Who is impacted when the government can't pay its bills?",
-   "image_url": null,
-   "published": "2026-12-11T10:09:00+00:00",
-   "updated": "2026-12-11T22:23:45+00:00",
-   "first_reported": {
-    "source": "Deutsche Welle",
-    "published": "2026-12-11T10:09:00+00:00"
-   },
-   "all_sources": [
-    "Deutsche Welle",
-    "Al Jazeera",
-    "Breitbart"
-   ],
-   "source_count": 3,
-   "article_count": 3,
-   "bias_breakdown": {
-    "Lean Left": 1,
-    "Center": 1,
-    "Right": 1
-   },
-   "bias_bar": {
-    "left_pct": 34,
-    "center_pct": 33,
-    "right_pct": 33,
-    "left": 1,
-    "center": 1,
-    "right": 1,
-    "unrated": 0,
-    "total": 3
-   },
-   "blindspot": null,
-   "is_blindspot": false,
-   "ownership_breakdown": {
-    "Government": 2,
-    "Other": 1
-   },
-   "topic": "Politics",
-   "places": [
-    {
-     "name": "US",
-     "region": "Americas"
-    },
-    {
-     "name": "Iran",
-     "region": "Middle East"
-    }
-   ],
-   "region": "Americas",
-   "score": 4.718,
-   "is_trending": true,
-   "bullet_points": [
-    "The US government is close to another shutdown as lawmakers in Congress struggle to agree on a stopgap federal funding deal.",
-    "With government shutdown looming, Congress appears poised to pass stopgap funding bill without Iran war constraints.",
-    "The Iranian regime announced another nationwide shutdown will be imposed on Saturday, three days after a special “holiday” was announced on Wednesday to reduce fuel consumption and slow the spread of influenza."
-   ],
-   "date": "2026-12-12"
-  },
-  {
-   "id": "a29c1c657e",
-   "title": "FIFA Women's World Cup draw: USA face Sweden rematch",
-   "link": "https://www.dw.com/en/fifa-women-s-world-cup-draw-usa-face-sweden-rematch/a-80205098?maca=en-rss-en-top-1022-rdf",
-   "source": "Deutsche Welle",
-   "summary": "The United States have a chance for revenge against Sweden while holders Spain will play debutants Malawi. Hosts Brazil face an intriguing tie against North Korea and Germany face a challenge against Norway.",
-   "image_url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7892x5261+0+0/resize/7892x5261!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F43%2Ff3%2F545cf03b433cba69004895810640%2Fgettyimages-2308807486.jpg",
-   "published": "2026-12-11T18:36:00+00:00",
-   "updated": "2026-12-11T22:05:31+00:00",
-   "first_reported": {
-    "source": "Deutsche Welle",
-    "published": "2026-12-11T18:36:00+00:00"
-   },
-   "all_sources": [
-    "Deutsche Welle",
-    "Al Jazeera",
-    "NPR"
-   ],
-   "source_count": 3,
-   "article_count": 3,
-   "bias_breakdown": {
-    "Lean Left": 2,
-    "Center": 1
-   },
-   "bias_bar": {
-    "left_pct": 67,
-    "center_pct": 33,
-    "right_pct": 0,
-    "left": 2,
-    "center": 1,
-    "right": 0,
-    "unrated": 0,
-    "total": 3
-   },
-   "blindspot": "right",
-   "is_blindspot": true,
-   "ownership_breakdown": {
-    "Government": 2,
-    "Independent": 1
-   },
-   "topic": "Sports",
-   "places": [
-    {
-     "name": "Brazil",
-     "region": "Americas"
-    },
-    {
-     "name": "US",
-     "region": "Americas"
-    },
-    {
-     "name": "Germany",
-     "region": "Europe"
-    },
-    {
-     "name": "Spain",
-     "region": "Europe"
-    }
-   ],
-   "region": "Americas",
-   "score": 4.497,
-   "is_trending": true,
-   "bullet_points": [
-    "The U.S. will face familiar rival Sweden and two other opponents in Group H when the 2027 FIFA Women's World Cup kicks off in Brazil next June.",
-    "The 32-team tournament will be held in Brazil in June and July 2027, marking South America’s first Women’s World Cup.",
-    "The United States have a chance for revenge against Sweden while holders Spain will play debutants Malawi."
-   ],
-   "date": "2026-12-12"
-  },
-  {
-   "id": "86c5069a27",
-   "title": "China’s Xi to attend G20 in Miami",
-   "link": "https://thehill.com/policy/international/6273970-xi-jinping-to-attend-g20-summit-florida-trump/",
-   "source": "The Hill",
-   "summary": "Chinese President Xi Jinping will attend the Group of 20 (G20) summit in Miami next week at the invitation of President Trump and will deliver an address on the global economy, according to the nation's Foreign Ministry. “President Xi Jinping will attend and address the summit and elaborate on China’s positions and propositions on promoting...",
-   "image_url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26323327946792-e1796993429874.jpg?w=900",
-   "published": "2026-12-11T12:50:43+00:00",
-   "updated": "2026-12-11T22:22:14+00:00",
-   "first_reported": {
-    "source": "The Hill",
-    "published": "2026-12-11T12:50:43+00:00"
-   },
-   "all_sources": [
-    "The Hill",
-    "Deutsche Welle",
-    "Breitbart"
-   ],
-   "source_count": 3,
-   "article_count": 3,
-   "bias_breakdown": {
-    "Center": 2,
-    "Right": 1
-   },
-   "bias_bar": {
-    "left_pct": 0,
-    "center_pct": 67,
-    "right_pct": 33,
-    "left": 0,
-    "center": 2,
-    "right": 1,
-    "unrated": 0,
-    "total": 3
-   },
-   "blindspot": null,
-   "is_blindspot": false,
-   "ownership_breakdown": {
-    "Media Conglomerate": 1,
-    "Government": 1,
-    "Other": 1
-   },
-   "topic": "Politics",
-   "places": [
-    {
-     "name": "China",
-     "region": "Asia-Pacific"
-    },
-    {
-     "name": "US",
-     "region": "Americas"
-    }
-   ],
-   "region": "Asia-Pacific",
-   "score": 4.04,
-   "is_trending": true,
-   "bullet_points": [
-    "Chinese President Xi Jinping will attend the Group of 20 (G20) summit in Miami next week at the invitation of President Trump and will deliver an address on the global economy, according to the nation's Foreign Ministry.",
-    "At the G20 summit in Miami next week, China will have a prominent stage to highlight its vision of the future of the global economic order.",
-    "“President Xi Jinping will attend and address the summit and elaborate on China’s positions and propositions on promoting..."
-   ],
-   "date": "2026-12-12"
-  },
-  {
-   "id": "2a0cb012eb",
-   "title": "Nvidia cuts Jensen Huang's salary by 99.9999%",
-   "link": "https://news.sky.com/story/nvidia-cuts-jensen-huangs-salary-to-1-and-admits-it-could-face-large-penalties-13622153",
-   "source": "Sky News",
-   "summary": "Nvidia has cut the annual base salary of its reinstated CEO Jensen Huang to $1 (77p) - with the company warning it could face large penalties for potential breaches of US export laws.",
-   "image_url": "https://e3.365dm.com/26/12/1920x1080/skynews-nvidia-ceo-jensen-huang_7429364.jpg?20261210071610",
-   "published": "2026-12-10T02:04:00+00:00",
-   "updated": "2026-12-11T18:04:35+00:00",
-   "first_reported": {
-    "source": "Sky News",
-    "published": "2026-12-10T02:04:00+00:00"
-   },
-   "all_sources": [
-    "Sky News",
-    "The Independent",
-    "Breitbart"
-   ],
-   "source_count": 3,
-   "article_count": 5,
-   "bias_breakdown": {
-    "Lean Left": 2,
-    "Right": 1
-   },
-   "bias_bar": {
-    "left_pct": 67,
-    "center_pct": 0,
-    "right_pct": 33,
-    "left": 2,
-    "center": 0,
-    "right": 1,
-    "unrated": 0,
-    "total": 3
-   },
-   "blindspot": null,
-   "is_blindspot": false,
-   "ownership_breakdown": {
-    "Telecom": 1,
-    "Individual": 1,
-    "Other": 1
-   },
-   "topic": "Politics",
-   "places": [
-    {
-     "name": "US",
-     "region": "Americas"
-    },
-    {
-     "name": "China",
-     "region": "Asia-Pacific"
-    }
-   ],
-   "region": "Americas",
-   "score": 3.805,
-   "is_trending": true,
-   "bullet_points": [
-    "Nvidia CEO Jensen Huang sat for a closed-door hearing before the House Intelligence Committee on Thursday, his third appearance before Congress in recent weeks, as lawmakers pressed him again over chip export compliance and his relationship with an alleged Chinese spy.",
-    "Jensen Huang testified behind closed doors before the House Intelligence Committee on Thursday, his third appearance before Congress in two weeks, as Nvidia moved to tighten control over who ends up with its most advanced chips.",
-    "Nvidia has cut the annual base salary of its reinstated CEO Jensen Huang to $1 (77p) - with the company warning it could face large penalties for potential breaches of US export laws."
-   ],
-   "date": "2026-12-12"
-  },
-  {
-   "id": "c3e1043d6e",
-   "title": "Cubans' mental health at breaking point as US blockade bites",
-   "link": "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "summary": "The Trump administration's policy of \"maximum pressure\" on Cuba has worsened an already dire energy crisis.",
-   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f026/live/280ecc60-f3d8-11f1-a177-cdd300155b36.jpg",
-   "published": "2026-12-11T06:03:06+00:00",
-   "updated": "2026-12-11T14:03:40+00:00",
-   "first_reported": {
-    "source": "BBC News",
-    "published": "2026-12-11T06:03:06+00:00"
-   },
-   "all_sources": [
-    "BBC News",
-    "New York Times"
-   ],
-   "source_count": 2,
-   "article_count": 2,
-   "bias_breakdown": {
-    "Lean Left": 1,
-    "Center": 1
-   },
-   "bias_bar": {
-    "left_pct": 50,
-    "center_pct": 50,
-    "right_pct": 0,
-    "left": 1,
-    "center": 1,
-    "right": 0,
-    "unrated": 0,
-    "total": 2
-   },
-   "blindspot": null,
-   "is_blindspot": false,
-   "ownership_breakdown": {
-    "Government": 1,
-    "Corporation": 1
-   },
-   "topic": "Politics",
-   "places": [
-    {
-     "name": "US",
-     "region": "Americas"
-    },
-    {
-     "name": "Cuba",
-     "region": "Americas"
-    }
-   ],
-   "region": "Americas",
-   "score": 3.204,
-   "is_trending": false,
-   "bullet_points": [
-    "The Trump administration's policy of \"maximum pressure\" on Cuba has worsened an already dire energy crisis.",
-    "The Trump administration has cut off oil imports for nearly a year, worsening a humanitarian crisis."
-   ],
-   "date": "2026-12-11"
-  },
-  {
-   "id": "0e04c671e0",
-   "title": "Cyberattacks Hit Australia Every Six Minutes, Authorities Say",
-   "link": "https://www.nytimes.com/2026/12/11/world/asia/australia-ai-cyberattacks.html",
-   "source": "New York Times",
-   "summary": "Prime Minister Anthony Albanese said he would raise concerns with artificial intelligence leaders next week at the Group of 20 after a wave of attacks.",
-   "image_url": "https://static01.nyt.com/images/2026/12/11/multimedia/11int-oz-hack-pwmq/11int-oz-hack-pwmq-mediumSquareAt3X.jpg",
-   "published": "2026-12-11T10:02:17+00:00",
-   "updated": "2026-12-11T13:57:34+00:00",
-   "first_reported": {
-    "source": "The Independent",
-    "published": "2026-12-11T10:02:17+00:00"
-   },
-   "all_sources": [
-    "The Independent",
-    "New York Times"
-   ],
-   "source_count": 2,
-   "article_count": 2,
-   "bias_breakdown": {
-    "Lean Left": 2
-   },
-   "bias_bar": {
-    "left_pct": 100,
-    "center_pct": 0,
-    "right_pct": 0,
-    "left": 2,
-    "center": 0,
-    "right": 0,
-    "unrated": 0,
-    "total": 2
-   },
-   "blindspot": "right",
-   "is_blindspot": true,
-   "ownership_breakdown": {
-    "Individual": 1,
-    "Corporation": 1
-   },
-   "topic": "Politics",
-   "places": [
-    {
-     "name": "Australia",
-     "region": "Asia-Pacific"
-    }
-   ],
-   "region": "Asia-Pacific",
-   "score": 2.955,
-   "is_trending": false,
-   "bullet_points": [
-    "Prime Minister Anthony Albanese said he would raise concerns with artificial intelligence leaders next week at the Group of 20 after a wave of attacks.",
-    "Anthony Albanese meeting AI industry leaders at G20 summit to discuss cyberattack crisis."
-   ],
-   "date": "2026-12-11"
-  },
-  {
-   "id": "42f81f969b",
-   "title": "Ireland warns Israel’s new government it will be judged on actions in Gaza",
-   "link": "https://www.independent.co.uk/news/world/europe/ireland-judge-israel-new-government-b3101033.html",
-   "source": "The Independent",
-   "summary": "Simon Harris said Gadi Eisenkot must demonstrate a change of direction, calling for more humanitarian aid to reach Gaza and action to tackle settler violence in the West Bank.",
-   "image_url": "https://static.independent.co.uk/2026/12/11/10/2308307295..?width=1200&auto=webp&crop=3%3A2",
-   "published": "2026-12-11T10:58:43+00:00",
-   "updated": "2026-12-11T13:24:53+00:00",
-   "first_reported": {
-    "source": "The Independent",
-    "published": "2026-12-11T10:58:43+00:00"
-   },
-   "all_sources": [
-    "The Independent",
-    "Al Jazeera"
-   ],
-   "source_count": 2,
-   "article_count": 2,
-   "bias_breakdown": {
-    "Lean Left": 2
-   },
-   "bias_bar": {
-    "left_pct": 100,
-    "center_pct": 0,
-    "right_pct": 0,
-    "left": 2,
-    "center": 0,
-    "right": 0,
-    "unrated": 0,
-    "total": 2
-   },
-   "blindspot": "right",
-   "is_blindspot": true,
-   "ownership_breakdown": {
-    "Individual": 1,
-    "Government": 1
-   },
-   "topic": "Politics",
-   "places": [
-    {
-     "name": "Gaza",
-     "region": "Middle East"
-    },
-    {
-     "name": "Israel",
-     "region": "Middle East"
-    },
-    {
-     "name": "Ireland",
-     "region": "Europe"
-    }
-   ],
-   "region": "Middle East",
-   "score": 2.904,
-   "is_trending": false,
-   "bullet_points": [
-    "Simon Harris said Gadi Eisenkot must demonstrate a change of direction, calling for more humanitarian aid to reach Gaza and action to tackle settler violence in the West Bank.",
-    "The continued violence increases concern that change of Israeli leadership unlikely to improve situation on the ground."
    ],
    "date": "2026-12-11"
   }
