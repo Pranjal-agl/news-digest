@@ -1,20 +1,20 @@
 {
- "start": "2026-12-06",
- "end": "2026-12-12",
- "days": 2,
+ "start": "2026-12-07",
+ "end": "2026-12-13",
+ "days": 3,
  "coverage": {
-  "left": 130,
-  "center": 86,
-  "right": 73,
-  "left_pct": 45,
-  "center_pct": 30,
-  "right_pct": 25
+  "left": 195,
+  "center": 118,
+  "right": 112,
+  "left_pct": 46,
+  "center_pct": 28,
+  "right_pct": 26
  },
  "stats": {
-  "stories": 116,
-  "blindspots": 11,
-  "blindspot_left": 2,
-  "blindspot_right": 9
+  "stories": 163,
+  "blindspots": 24,
+  "blindspot_left": 7,
+  "blindspot_right": 17
  },
  "stories": [
   {
@@ -88,6 +88,78 @@
     "Gadi Eisenkot has replaced Benjamin Netanyahu as prime minister of Israel after lawmakers voted in favor of his minority coalition government."
    ],
    "date": "2026-12-11"
+  },
+  {
+   "id": "3ab4a58b30",
+   "title": "Three days of mourning begin after deadly blast at Serbia explosives factory",
+   "link": "https://news.sky.com/story/three-days-of-mourning-begin-after-deadly-blast-at-serbia-explosives-factory-13623247",
+   "source": "Sky News",
+   "summary": "Three days of mourning have begun in Serbia after a deadly blast at a defence facility near the capital Belgrade.",
+   "image_url": "https://e3.365dm.com/26/12/1920x1080/skynews-serbia-explosion_7430994.jpg?20261212080118",
+   "published": "2026-12-12T11:33:13+00:00",
+   "updated": "2026-12-13T20:59:41+00:00",
+   "first_reported": {
+    "source": "BBC News",
+    "published": "2026-12-12T11:33:13+00:00"
+   },
+   "all_sources": [
+    "BBC News",
+    "HuffPost",
+    "Fox News",
+    "New York Times",
+    "Sky News",
+    "New York Post",
+    "Breitbart",
+    "The Independent",
+    "CBC News",
+    "Al Jazeera",
+    "Deutsche Welle"
+   ],
+   "source_count": 11,
+   "article_count": 17,
+   "bias_breakdown": {
+    "Left": 1,
+    "Lean Left": 5,
+    "Center": 2,
+    "Lean Right": 1,
+    "Right": 2
+   },
+   "bias_bar": {
+    "left_pct": 55,
+    "center_pct": 18,
+    "right_pct": 27,
+    "left": 6,
+    "center": 2,
+    "right": 3,
+    "unrated": 0,
+    "total": 11
+   },
+   "blindspot": null,
+   "is_blindspot": false,
+   "ownership_breakdown": {
+    "Government": 4,
+    "Corporation": 2,
+    "Media Conglomerate": 2,
+    "Telecom": 1,
+    "Other": 1,
+    "Individual": 1
+   },
+   "topic": "Conflict",
+   "places": [
+    {
+     "name": "Serbia",
+     "region": "Europe"
+    }
+   ],
+   "region": "Europe",
+   "score": 15.214,
+   "is_trending": true,
+   "bullet_points": [
+    "A series of powerful blasts at an explosives factory in Serbia early on Saturday killed at least 11 people and injured more than 1,770.",
+    "Serbia increased security at military and defence industry facilities following blasts at an explosives factory that killed 14 people and injured more than 1,700, the acting president said Sunday.",
+    "Three days of mourning have begun in Serbia after a deadly blast at a defence facility near the capital Belgrade."
+   ],
+   "date": "2026-12-13"
   },
   {
    "id": "a71a5a065f",
@@ -381,6 +453,72 @@
     "US President Donald Trump urged Ukrainian President Volodymyr Zelenskyy to reach a peace deal with Russia."
    ],
    "date": "2026-12-12"
+  },
+  {
+   "id": "64f26982bf",
+   "title": "Netanyahu vows political comeback as supporters rally against Israel's new government: 'We will return'",
+   "link": "https://www.foxnews.com/world/netanyahu-vows-political-comeback-supporters-rally-against-israels-new-government-we-will-return",
+   "source": "Fox News",
+   "summary": "Benjamin Netanyahu vowed to fight his way back to power as thousands rallied in Tel Aviv against Israel's new government just two days after his ouster.",
+   "image_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/10/931/523/benjamin-netanyahu-october.jpg?ve=1&tl=1",
+   "published": "2026-12-12T15:46:35+00:00",
+   "updated": "2026-12-13T21:04:55+00:00",
+   "first_reported": {
+    "source": "New York Times",
+    "published": "2026-12-12T15:46:35+00:00"
+   },
+   "all_sources": [
+    "New York Times",
+    "Fox News",
+    "Breitbart",
+    "NPR",
+    "Sky News",
+    "Washington Examiner",
+    "New York Post"
+   ],
+   "source_count": 7,
+   "article_count": 9,
+   "bias_breakdown": {
+    "Lean Left": 3,
+    "Lean Right": 2,
+    "Right": 2
+   },
+   "bias_bar": {
+    "left_pct": 43,
+    "center_pct": 0,
+    "right_pct": 57,
+    "left": 3,
+    "center": 0,
+    "right": 4,
+    "unrated": 0,
+    "total": 7
+   },
+   "blindspot": null,
+   "is_blindspot": false,
+   "ownership_breakdown": {
+    "Media Conglomerate": 2,
+    "Corporation": 1,
+    "Other": 1,
+    "Independent": 1,
+    "Telecom": 1,
+    "Individual": 1
+   },
+   "topic": "Politics",
+   "places": [
+    {
+     "name": "Israel",
+     "region": "Middle East"
+    }
+   ],
+   "region": "Middle East",
+   "score": 9.114,
+   "is_trending": true,
+   "bullet_points": [
+    "Former prime minister Benjamin Netanyahu praised the thousands of supporters who rallied in Tel Aviv against Israel's new government last night, saying \"we've only just begun\".",
+    "Former Israeli Prime Minister Benjamin Netanyahu vowed to continue opposing Israel’s new government after violent protests erupted in Tel Aviv late Saturday.",
+    "Benjamin Netanyahu vowed to fight his way back to power as thousands rallied in Tel Aviv against Israel's new government just two days after his ouster."
+   ],
+   "date": "2026-12-13"
   },
   {
    "id": "a3b6fbcf9f",
@@ -691,6 +829,70 @@
     "PM Bart de Wever has stepped down over a budget impasse, tendering his government's resignation to King Philippe on Saturday."
    ],
    "date": "2026-12-12"
+  },
+  {
+   "id": "77d5f7f053",
+   "title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
+   "link": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "summary": "Leaders for the two countries say they have successfully concluded negotiations on a trade deal.",
+   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f30c/live/4b0efbc0-f691-11f1-8bfd-71fd1cda83ea.jpg",
+   "published": "2026-12-11T23:37:14+00:00",
+   "updated": "2026-12-13T16:55:58+00:00",
+   "first_reported": {
+    "source": "BBC News",
+    "published": "2026-12-11T23:37:14+00:00"
+   },
+   "all_sources": [
+    "BBC News",
+    "Deutsche Welle",
+    "New York Times",
+    "The Independent",
+    "Al Jazeera"
+   ],
+   "source_count": 5,
+   "article_count": 6,
+   "bias_breakdown": {
+    "Lean Left": 3,
+    "Center": 2
+   },
+   "bias_bar": {
+    "left_pct": 60,
+    "center_pct": 40,
+    "right_pct": 0,
+    "left": 3,
+    "center": 2,
+    "right": 0,
+    "unrated": 0,
+    "total": 5
+   },
+   "blindspot": "right",
+   "is_blindspot": true,
+   "ownership_breakdown": {
+    "Government": 3,
+    "Corporation": 1,
+    "Individual": 1
+   },
+   "topic": "Business",
+   "places": [
+    {
+     "name": "Canada",
+     "region": "Americas"
+    },
+    {
+     "name": "India",
+     "region": "South Asia"
+    }
+   ],
+   "region": "Americas",
+   "score": 6.132,
+   "is_trending": true,
+   "bullet_points": [
+    "India and Canada have finalised a landmark deal, aiming to double bilateral trade by 2030.",
+    "Prime Minister Mark Carney of Canada said the “historic” trade agreement would decrease or remove tariffs on 95 percent of mutual trade.",
+    "Prime ministers Mark Carney and Narendra Modi announced the conclusion of talks over a free trade agreement that will cut or eliminate tariffs on 95% of trade."
+   ],
+   "date": "2026-12-13"
   },
   {
    "id": "2eec8a2a82",
@@ -1290,105 +1492,46 @@
    "date": "2026-12-12"
   },
   {
-   "id": "7307a537c0",
-   "title": "'American Pie' singer-songwriter Don McLean dies at 81",
-   "link": "https://www.dw.com/en/american-pie-singer-songwriter-don-mclean-dies-at-81/a-80195650?maca=en-rss-en-top-1022-rdf",
+   "id": "c811af188d",
+   "title": "India: Escaped tiger recaptured after days on the loose",
+   "link": "https://www.dw.com/en/india-escaped-tiger-recaptured-after-days-on-the-loose/a-80211086?maca=en-rss-en-top-1022-rdf",
    "source": "Deutsche Welle",
-   "summary": "A plane crash that killed three rock 'n' roll stars inspired a song that generations would sing together. Don McLean, who turned that loss into the nearly nine-minute hit \"American Pie,\" has died at the age of 81.",
-   "image_url": "https://static.independent.co.uk/2026/08/26/10/01M0YQSNPG6HW8AHMWX3F9RS51.jpg?width=1200&auto=webp&trim=0%2C447%2C388%2C141",
-   "published": "2026-12-10T22:12:52+00:00",
-   "updated": "2026-12-11T10:00:51+00:00",
+   "summary": "A dayslong search for an escaped tiger using drones and even elephants has been successful. The prodigal animal is now in the care of vets.",
+   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/632f/live/8acd1ec0-f693-11f1-8f90-d52a49eac251.jpg",
+   "published": "2026-12-13T02:25:54+00:00",
+   "updated": "2026-12-13T22:28:54+00:00",
    "first_reported": {
-    "source": "Breitbart",
-    "published": "2026-12-10T22:12:52+00:00"
+    "source": "BBC News",
+    "published": "2026-12-13T02:25:54+00:00"
    },
    "all_sources": [
-    "Breitbart",
+    "BBC News",
     "Deutsche Welle",
-    "The Independent"
-   ],
-   "source_count": 3,
-   "article_count": 3,
-   "bias_breakdown": {
-    "Lean Left": 1,
-    "Center": 1,
-    "Right": 1
-   },
-   "bias_bar": {
-    "left_pct": 34,
-    "center_pct": 33,
-    "right_pct": 33,
-    "left": 1,
-    "center": 1,
-    "right": 1,
-    "unrated": 0,
-    "total": 3
-   },
-   "blindspot": null,
-   "is_blindspot": false,
-   "ownership_breakdown": {
-    "Other": 1,
-    "Government": 1,
-    "Individual": 1
-   },
-   "topic": "Culture",
-   "places": [
-    {
-     "name": "US",
-     "region": "Americas"
-    }
-   ],
-   "region": "Americas",
-   "score": 4.428,
-   "is_trending": false,
-   "bullet_points": [
-    "NEW YORK (AP) — Don McLean, the singer-songwriter whose eulogy for the American dream set on the “day the music died” in the song “American Pie” became a nostalgic anthem for generations, died Thursday.",
-    "Don McLean, who turned that loss into the nearly nine-minute hit \"American Pie,\" has died at the age of 81.",
-    "From music and film to politics and sport, the notable people who died in 2026."
-   ],
-   "date": "2026-12-11"
-  },
-  {
-   "id": "26d8bf296d",
-   "title": "India searches for escaped tiger with drones, elephants and commandos",
-   "link": "https://www.dw.com/en/india-searches-for-escaped-tiger-with-drones-elephants-and-commandos/a-80196544?maca=en-rss-en-top-1022-rdf",
-   "source": "Deutsche Welle",
-   "summary": "A tiger that escaped from an Indian rescue center has continued to evade some 300 people searching for it. Special forces are using sniffer dogs, two elephants, live bait and the urine of female tigers in the search.",
-   "image_url": "https://static01.nyt.com/images/2026/12/10/multimedia/10xp-tiger-bhcp/10xp-tiger-bhcp-mediumSquareAt3X.jpg",
-   "published": "2026-12-10T16:59:26+00:00",
-   "updated": "2026-12-11T07:54:00+00:00",
-   "first_reported": {
-    "source": "New York Times",
-    "published": "2026-12-10T16:59:26+00:00"
-   },
-   "all_sources": [
     "New York Times",
-    "New York Post",
-    "Deutsche Welle"
+    "NPR"
    ],
-   "source_count": 3,
-   "article_count": 3,
+   "source_count": 4,
+   "article_count": 4,
    "bias_breakdown": {
-    "Lean Left": 1,
-    "Center": 1,
-    "Lean Right": 1
+    "Lean Left": 2,
+    "Center": 2
    },
    "bias_bar": {
-    "left_pct": 34,
-    "center_pct": 33,
-    "right_pct": 33,
-    "left": 1,
-    "center": 1,
-    "right": 1,
+    "left_pct": 50,
+    "center_pct": 50,
+    "right_pct": 0,
+    "left": 2,
+    "center": 2,
+    "right": 0,
     "unrated": 0,
-    "total": 3
+    "total": 4
    },
-   "blindspot": null,
-   "is_blindspot": false,
+   "blindspot": "right",
+   "is_blindspot": true,
    "ownership_breakdown": {
+    "Government": 2,
     "Corporation": 1,
-    "Media Conglomerate": 1,
-    "Government": 1
+    "Independent": 1
    },
    "topic": "World",
    "places": [
@@ -1398,235 +1541,146 @@
     }
    ],
    "region": "South Asia",
-   "score": 4.082,
-   "is_trending": false,
+   "score": 6.031,
+   "is_trending": true,
    "bullet_points": [
-    "Indian rescuers are using trained elephants to track T37, an injured 12-year-old tiger that escaped from a Chennai zoo six days ago.",
-    "A tiger that escaped from an Indian rescue center has continued to evade some 300 people searching for it.",
-    "Special forces are using sniffer dogs, two elephants, live bait and the urine of female tigers in the search."
+    "A dayslong search for an escaped tiger using drones and even elephants has been successful.",
+    "The escaped tiger triggered an intensive search using elephants, armed commandos, thermal drones and even live goats.",
+    "The animal, which also escaped from its zoo enclosure earlier this year, evaded a sprawling search operation that involved drones, elephants and dogs."
    ],
-   "date": "2026-12-11"
+   "date": "2026-12-13"
   },
   {
-   "id": "466dfd7fb5",
-   "title": "What can Germany's far-right AfD do with its new power in east?",
-   "link": "https://www.bbc.co.uk/news/articles/cm2d92w5ze3do?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "summary": "The AfD has spelt out its plans in a lengthy manifesto as well as a 100-day action plan for government.",
-   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/278e/live/3f9cd330-f3f7-11f1-a443-271e54337b63.jpg",
-   "published": "2026-12-10T16:12:12+00:00",
-   "updated": "2026-12-11T10:34:23+00:00",
+   "id": "b310737131",
+   "title": "Zelensky renews Trump invite to Ukraine, fires back at claims he’s ‘ungrateful’",
+   "link": "https://nypost.com/2026/12/12/world-news/zelensky-invites-trump-to-ukraine-again-hits-back-at-rubios-ungrateful-criticism/",
+   "source": "New York Post",
+   "summary": "Ukrainian President Volodymyr Zelensky renewed his invitation Saturday for President Trump to visit Ukraine -- insisting his war-weary country wants peace and firing back at accusations from the White House that he's \"ungrateful\" for US support.",
+   "image_url": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fukrainian-president-volodymyr-zelenskyy-arrives-149543936.jpg?w%3D683",
+   "published": "2026-12-12T00:23:59+00:00",
+   "updated": "2026-12-13T18:02:21+00:00",
    "first_reported": {
-    "source": "BBC News",
-    "published": "2026-12-10T16:12:12+00:00"
+    "source": "Fox News",
+    "published": "2026-12-12T00:23:59+00:00"
    },
    "all_sources": [
-    "BBC News",
-    "Deutsche Welle",
-    "New York Times"
+    "Fox News",
+    "New York Post",
+    "Breitbart",
+    "Deutsche Welle"
    ],
-   "source_count": 3,
-   "article_count": 3,
+   "source_count": 4,
+   "article_count": 5,
    "bias_breakdown": {
-    "Lean Left": 1,
-    "Center": 2
+    "Center": 1,
+    "Lean Right": 1,
+    "Right": 2
    },
    "bias_bar": {
-    "left_pct": 33,
-    "center_pct": 67,
-    "right_pct": 0,
-    "left": 1,
-    "center": 2,
-    "right": 0,
+    "left_pct": 0,
+    "center_pct": 25,
+    "right_pct": 75,
+    "left": 0,
+    "center": 1,
+    "right": 3,
     "unrated": 0,
-    "total": 3
+    "total": 4
    },
-   "blindspot": null,
-   "is_blindspot": false,
+   "blindspot": "left",
+   "is_blindspot": true,
    "ownership_breakdown": {
-    "Government": 2,
-    "Corporation": 1
+    "Media Conglomerate": 2,
+    "Other": 1,
+    "Government": 1
    },
    "topic": "Politics",
    "places": [
     {
-     "name": "Germany",
+     "name": "Ukraine",
+     "region": "Europe"
+    },
+    {
+     "name": "US",
+     "region": "Americas"
+    },
+    {
+     "name": "Russia",
      "region": "Europe"
     }
    ],
    "region": "Europe",
-   "score": 3.878,
-   "is_trending": false,
+   "score": 5.364,
+   "is_trending": true,
    "bullet_points": [
-    "Mike Mohring, a former state leader from Friedrich Merz's CDU party, has taken a job in Saxony-Anhalt's new AfD government.",
-    "The AfD has spelt out its plans in a lengthy manifesto as well as a 100-day action plan for government.",
-    "The Alternative for Germany took power in an eastern state on Tuesday."
+    "Volodymyr Zelensky warned against welcoming Russia back to the G20 as Donald Trump urged Ukraine to make a deal after a 1,702-prisoner swap.",
+    "Ukrainian President Volodymyr Zelensky renewed his invitation Saturday for President Trump to visit Ukraine -- insisting his war-weary country wants peace and firing back at accusations from the White House that he's \"ungrateful\" for US support.",
+    "Volodymyr Zelenskyy invited President Donald Trump to visit Ukraine after a 50-minute call, hoping he would hear firsthand that Ukrainians seek peace."
    ],
-   "date": "2026-12-11"
+   "date": "2026-12-13"
   },
   {
-   "id": "c1314a79b6",
-   "title": "Watch: BBC inside court as Thomas Markle pleads not guilty",
-   "link": "https://www.bbc.co.uk/news/videos/ck7v2yj681qdo?at_medium=RSS&at_campaign=rss",
+   "id": "0d7d547872",
+   "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+   "link": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
-   "summary": "The BBC's Shaimaa Khalil was in the room as the estranged father of Meghan, Duchess of Sussex, appeared before a judge on charges of possessing child sex abuse images",
-   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b4f5/live/e2048900-f4fc-11f1-8195-9b194497d3ab.jpg",
-   "published": "2026-12-10T22:35:08+00:00",
-   "updated": "2026-12-11T00:57:03+00:00",
+   "summary": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
+   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2707/live/b8e27460-f619-11f1-86ec-f5133ef2b269.jpg",
+   "published": "2026-12-12T12:44:39+00:00",
+   "updated": "2026-12-13T16:07:42+00:00",
    "first_reported": {
-    "source": "Breitbart",
-    "published": "2026-12-10T22:35:08+00:00"
+    "source": "BBC News",
+    "published": "2026-12-12T12:44:39+00:00"
    },
    "all_sources": [
-    "Breitbart",
-    "New York Times",
-    "BBC News"
-   ],
-   "source_count": 3,
-   "article_count": 3,
-   "bias_breakdown": {
-    "Lean Left": 1,
-    "Center": 1,
-    "Right": 1
-   },
-   "bias_bar": {
-    "left_pct": 34,
-    "center_pct": 33,
-    "right_pct": 33,
-    "left": 1,
-    "center": 1,
-    "right": 1,
-    "unrated": 0,
-    "total": 3
-   },
-   "blindspot": null,
-   "is_blindspot": false,
-   "ownership_breakdown": {
-    "Other": 1,
-    "Corporation": 1,
-    "Government": 1
-   },
-   "topic": "Crime & Justice",
-   "places": [],
-   "region": "Global",
-   "score": 3.124,
-   "is_trending": false,
-   "bullet_points": [
-    "Thomas Markle Sr., the estranged father of Duchess of Sussex Meghan Markle, is scheduled to appear in federal court in Los Angeles for the first time on Thursday, to face charges of possession of child pornography.",
-    "The BBC's Shaimaa Khalil was in the room as the estranged father of Meghan, Duchess of Sussex, appeared before a judge on charges of possessing child sex abuse images",
-    "He was indicted last month on charges of possessing 35-millimeter film negatives of minors and other materials, prosecutors said."
-   ],
-   "date": "2026-12-11"
-  },
-  {
-   "id": "4da680635b",
-   "title": "Salman Rushdie attacker sentenced to additional 10 years in federal prison",
-   "link": "https://www.cbc.ca/news/world/salman-rushdie-hadi-matar-sentence-federal-prison-9.7456279?cmp=rss",
-   "source": "CBC News",
-   "summary": "The man who stabbed author Salman Rushdie on a lecture stage was sentenced on Thursday to an additional 10 years in federal prison for the attack, which jurors deemed an act of terrorism.",
-   "image_url": "https://i.cbc.ca/ais/991d63e5-f35b-4bc9-b8c3-3c4594bd5b25,1796931052761/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C277%2C3687%2C2073%29%3B",
-   "published": "2026-12-10T20:19:56+00:00",
-   "updated": "2026-12-11T02:21:25+00:00",
-   "first_reported": {
-    "source": "CBC News",
-    "published": "2026-12-10T20:19:56+00:00"
-   },
-   "all_sources": [
-    "CBC News",
-    "The Independent",
-    "Breitbart"
-   ],
-   "source_count": 3,
-   "article_count": 3,
-   "bias_breakdown": {
-    "Lean Left": 2,
-    "Right": 1
-   },
-   "bias_bar": {
-    "left_pct": 67,
-    "center_pct": 0,
-    "right_pct": 33,
-    "left": 2,
-    "center": 0,
-    "right": 1,
-    "unrated": 0,
-    "total": 3
-   },
-   "blindspot": null,
-   "is_blindspot": false,
-   "ownership_breakdown": {
-    "Government": 1,
-    "Individual": 1,
-    "Other": 1
-   },
-   "topic": "Crime & Justice",
-   "places": [],
-   "region": "Global",
-   "score": 2.826,
-   "is_trending": false,
-   "bullet_points": [
-    "The man who stabbed author Salman Rushdie on a lecture stage was sentenced on Thursday to an additional 10 years in federal prison for the attack, which jurors deemed an act of terrorism.",
-    "Rushdie was slashed 15 times before he was set to talk about writers’ safety at a New York conference."
-   ],
-   "date": "2026-12-11"
-  },
-  {
-   "id": "9e3d99e876",
-   "title": "Colombia President Says He Was Target In Attack Which Killed One Person",
-   "link": "https://www.huffpost.com/entry/colombia-president-says-he-was-target-in-attackwhich-killed-one-person_n_6b19f325e4b0d3b4e9382016",
-   "source": "HuffPost",
-   "summary": "Some 500 drone attacks have taken place in Colombia since the beginning of 2024.",
-   "image_url": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fcolombian-president-abelardo-de-la-151623764.jpg?w%3D1024",
-   "published": "2026-12-10T00:38:17+00:00",
-   "updated": "2026-12-10T23:40:01+00:00",
-   "first_reported": {
-    "source": "HuffPost",
-    "published": "2026-12-10T00:38:17+00:00"
-   },
-   "all_sources": [
+    "BBC News",
     "HuffPost",
-    "New York Post",
-    "New York Times"
+    "Sky News",
+    "Al Jazeera"
    ],
-   "source_count": 3,
-   "article_count": 3,
+   "source_count": 4,
+   "article_count": 4,
    "bias_breakdown": {
     "Left": 1,
-    "Lean Left": 1,
-    "Lean Right": 1
+    "Lean Left": 2,
+    "Center": 1
    },
    "bias_bar": {
-    "left_pct": 67,
-    "center_pct": 0,
-    "right_pct": 33,
-    "left": 2,
-    "center": 0,
-    "right": 1,
+    "left_pct": 75,
+    "center_pct": 25,
+    "right_pct": 0,
+    "left": 3,
+    "center": 1,
+    "right": 0,
     "unrated": 0,
-    "total": 3
+    "total": 4
    },
-   "blindspot": null,
-   "is_blindspot": false,
+   "blindspot": "right",
+   "is_blindspot": true,
    "ownership_breakdown": {
-    "Corporation": 2,
-    "Media Conglomerate": 1
+    "Government": 2,
+    "Corporation": 1,
+    "Telecom": 1
    },
    "topic": "Conflict",
    "places": [
     {
-     "name": "Colombia",
-     "region": "Americas"
+     "name": "Israel",
+     "region": "Middle East"
+    },
+    {
+     "name": "Gaza",
+     "region": "Middle East"
     }
    ],
-   "region": "Americas",
-   "score": 2.548,
-   "is_trending": false,
+   "region": "Middle East",
+   "score": 4.83,
+   "is_trending": true,
    "bullet_points": [
-    "Colombian President Abelardo De La Espriella said on Wednesday that a drone attack in Nariño province which killed one person was directed at him.",
-    "Some 500 drone attacks have taken place in Colombia since the beginning of 2024.",
-    "Cheap explosive drones, once concentrated on rural battlefields, are increasingly threatening civilians in cities and towns."
+    "Doctors delivered a baby by emergency caesarean at a Gaza hospital overnight after his parents were killed in an Israeli airstrike.",
+    "Health officials in Gaza say a newborn is in critical condition with shrapnel near his heart after an emergency delivery operation on his mother, who was killed by an Israeli strike.",
+    "Three Palestinians killed in a strike on a tent as Israeli attacks continue despite a year-old 'ceasefire'."
    ],
-   "date": "2026-12-11"
+   "date": "2026-12-13"
   }
  ]
 }

@@ -1,353 +1,452 @@
-# News Digest - 2026-12-12
+# News Digest - 2026-12-13
 
-**60 stories** · 25 covered by 2+ outlets · 5 blindspots (1 missed by the left, 4 missed by the right)
+**60 stories** · 34 covered by 2+ outlets · 15 blindspots (6 missed by the left, 9 missed by the right)
 
 Ranked by how widely each story was covered. Bias ratings: AllSides (outlet level).
 
 ---
 
-## 1. Huge blast at Serbian explosives factory kills at least 11 and injures over 1,700
+## 1. Three days of mourning begin after deadly blast at Serbia explosives factory
 
-**World** · Serbia · 10 sources · Coverage: L 50% · C 20% · R 30%
+**Conflict** · Serbia · 11 sources · Coverage: L 55% · C 18% · R 27%
 
-- An explosion at a Serbian explosives factory has killed at least 11 people and injured more than 1,700, authorities have said.
-- A huge blast early Saturday at an explosives factory near the Serbian capital caused fatalities and injured more than 1,000 people, damaging houses and forcing evacuations, officials said.
-- A massive blast at a Serbian explosives factory has killed 11 people and injured nearly 1,800 others, Serbia's PM says.
+- A series of powerful blasts at an explosives factory in Serbia early on Saturday killed at least 11 people and injured more than 1,770.
+- Serbia increased security at military and defence industry facilities following blasts at an explosives factory that killed 14 people and injured more than 1,700, the acting president said Sunday.
+- Three days of mourning have begun in Serbia after a deadly blast at a defence facility near the capital Belgrade.
 
 **Headlines by outlet:**
 
-- New York Post (Lean Right): [At least 11 killed, 1,770 injured in ‘very suspicious’ Serbian defense facility blast](https://nypost.com/2026/12/12/world-news/serbia-explosion-rips-through-industrial-complex-near-belgrade/)
-- NPR (Lean Left): [Huge blast at Serbian explosives factory kills at least 11 and injures over 1,700](https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds)
-- CBC News (Lean Left): [Massive blast at Serbian explosives factory leaves at least 11 dead, 1,770 injured and town evacuated](https://www.cbc.ca/news/world/serbia-industrial-explosion-9.7458927?cmp=rss)
 - BBC News (Center): ['It's a catastrophe': Moment blast rips through Serbia explosives factory](https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss)
-- Breitbart (Right): [Huge Blast at Serbian Explosives Factory Causes Fatalities and Injures over 1,000](https://www.breitbart.com/europe/2026/12/12/huge-blast-at-serbian-explosives-factory-causes-fatalities-and-injures-over-1000/)
-- Deutsche Welle (Center): [Blast at Serbian explosives factory kills 11, injures over 1,700](https://www.dw.com/en/blast-at-serbian-explosives-factory-kills-11-injures-over-1-700/a-80206839?maca=en-rss-en-top-1022-rdf)
-- HuffPost (Left): [Huge Blast Levels Serbian Explosives Factory, Killing 7 And Injuring Over 1,300](https://www.huffpost.com/entry/ap-eu-serbia-blast-explosives-factory_n_6b1d41ade4b09299d34a542a)
+- HuffPost (Left): [Huge Blast Levels Serbian Explosives Factory, Killing At Least 11 And Injuring More Than 1,770](https://www.huffpost.com/entry/ap-eu-serbia-blast-explosives-factory_n_6b1d41ade4b09299d34a542a)
 - Fox News (Right): [Massive factory blasts kill at least 11, injure more than 1,700 as officials refuse to rule out 'sabotage'](https://www.foxnews.com/world/massive-factory-blasts-kill-least-11-injure-more-1600-officials-refuse-rule-out-sabotage)
-- BBC News (Center): ['Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast](https://www.bbc.co.uk/news/videos/cwj3k6vd008jo?at_medium=RSS&at_campaign=rss)
 - New York Times (Lean Left): [Blasts at Serbian Explosives Factory Kill at Least 11 and Injure Hundreds](https://www.nytimes.com/2026/12/12/world/europe/serbia-explosives-factory-disaster.html)
-- BBC News (Center): [Blast at Serbia explosives factory kills 11 and injures more than 1,700](https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss)
-- The Independent (Lean Left): [Eleven dead and more than 1,700 injured after massive explosion in Serbia’s capital Belgrade](https://www.independent.co.uk/news/world/europe/serbia-explosion-belgrade-today-latest-baric-blast-b3101531.html)
+- Sky News (Lean Left): [Three days of mourning begin after deadly blast at Serbia explosives factory](https://news.sky.com/story/three-days-of-mourning-begin-after-deadly-blast-at-serbia-explosives-factory-13623247)
+- New York Post (Lean Right): [Serbia still investigating cause of blasts at factory explosive plant that killed 13, injured 1,700](https://nypost.com/2026/12/13/world-news/serbia-investigating-cause-of-explosives-factory-blast-that-killed-11-injured-1700/)
+- BBC News (Center): [Smoke rises from site of Serbia blast as cause remains unclear](https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss)
+- New York Times (Lean Left): [Death Toll Rises to 13 in Serbia Explosions](https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-what-to-know.html)
+- Breitbart (Right): [Serbian Authorities Consider Potential Sabotage Attack After Explosive Factory Destroyed in Enormous Blast](https://www.breitbart.com/europe/2026/12/13/serbian-authorities-consider-potential-sabotage-attack-after-explosive-factory-destroyed-in-enormous-blast/)
+- The Independent (Lean Left): [What caused Serbia factory explosion: PM hints blast is ‘suspicious’](https://www.independent.co.uk/news/world/europe/serbia-belgrade-factory-explosion-cause-b3101801.html)
+- CBC News (Lean Left): [Serbia increases security at military facilities following deadly blasts as death toll rises to 14](https://www.cbc.ca/news/world/serbia-explosives-factory-blast-death-toll-9.7459608?cmp=rss)
+- Al Jazeera (Lean Left): [Aid pours in for survivors of Serbia’s deadly factory blasts](https://www.aljazeera.com/video/newsfeed/2026/12/13/aid-pours-in-for-survivors-of-serbias-deadly-factory-blasts?traffic_source=rss)
+- The Independent (Lean Left): [Serbia begins three days of mourning after factory explosion kills 14 and injures over 1,700 people](https://www.independent.co.uk/news/world/europe/serbia-explosions-belgrade-factory-blast-mourning-toll-b3101766.html)
+- Deutsche Welle (Center): [Serbian prosecutors probe deadly blast at explosives factory](https://www.dw.com/en/serbian-prosecutors-probe-deadly-blast-at-explosives-factory/a-80211425?maca=en-rss-en-top-1022-rdf)
+- Al Jazeera (Lean Left): [Prva Iskra explosives factory blast: What drives Serbia’s arms trade?](https://www.aljazeera.com/news/2026/12/13/prva-iskra-explosives-factory-blast-what-drives-serbias-arms-trade?traffic_source=rss)
+- New York Times (Lean Left): [Serbian Factory Blasts Fit a Pattern of Mayhem](https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-russia-ukraine.html)
+- BBC News (Center): [Serbia explosion death toll rises to 14 as thousands still displaced](https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss)
 
-## 2. Ukraine-Russia war latest: Zelensky invites Trump to make first visit to Kyiv as Putin ‘agrees to holiday ceasefire’
+## 2. Netanyahu vows political comeback as supporters rally against Israel's new government: 'We will return'
 
-**Politics** · Ukraine, US, Russia · 7 sources · Coverage: L 42% · C 29% · R 29%
+**Politics** · Israel · 7 sources · Coverage: L 43% · C 0% · R 57%
 
-- Volodymyr Zelenskyy invited President Donald Trump to visit Ukraine after a 50-minute call, hoping he would hear firsthand that Ukrainians seek peace.
-- Ukrainian President Volodymyr Zelensky renewed his invitation Saturday for President Trump to visit Ukraine -- insisting his war-weary country wants peace and firing back at accusations from the White House that he's "ungrateful" for US support.
-- US President Donald Trump urged Ukrainian President Volodymyr Zelenskyy to reach a peace deal with Russia.
-
-**Headlines by outlet:**
-
-- New York Times (Lean Left): [Trump and Putin Announce Holiday Cease-Fire in Ukraine War](https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html)
-- Deutsche Welle (Center): [Ukraine: Zelenskyy backs holiday ceasefires announced by Trump](https://www.dw.com/en/ukraine-zelenskyy-backs-holiday-ceasefires-announced-by-trump/live-80204878?maca=en-rss-en-top-1022-rdf)
-- Fox News (Right): [Zelenskyy invites Trump to war-torn Ukraine during phone call: 'See and hear for himself'](https://www.foxnews.com/world/zelenskyy-invites-trump-war-torn-ukraine-phone-call-see-hear-himself)
-- BBC News (Center): [Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires](https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss)
-- The Independent (Lean Left): [Ukraine-Russia war latest: Zelensky invites Trump to make first visit to Kyiv as Putin ‘agrees to holiday ceasefire’](https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-zelensky-putin-trump-news-b3101606.html)
-- New York Post (Lean Right): [Zelensky renews Trump invite to Ukraine, fires back at claims he’s ‘ungrateful’](https://nypost.com/2026/12/12/world-news/zelensky-invites-trump-to-ukraine-again-hits-back-at-rubios-ungrateful-criticism/)
-- The Independent (Lean Left): [Trump responds to Zelensky’s offer to visit Ukraine and insists Putin will ‘stop’ escalation](https://www.independent.co.uk/news/world/europe/trump-putin-zelensky-ukraine-war-peace-negotiations-b3101676.html)
-- Al Jazeera (Lean Left): [Trump urges Zelenskyy to make deal to end Ukraine war](https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-clip-trump-zelenskyy-ukraine-war-peace-deal?traffic_source=rss)
-
-## 3. Punch, the orphaned monkey in Japan that moved many worldwide, has died
-
-**World** · Japan, US · 9 sources · Coverage: L 22% · C 33% · R 45%
-
-- TOKYO (AP) — Punch, the orphaned monkey at a Japanese zoo that clung to a stuffed orangutan toy and stole the hearts of many people worldwide, has died at 16 months, zoo officials said Friday.
-- Viral Japanese zoo monkey Punch, beloved for hugging a stuffed orangutan toy, died after losing his appetite, with the Ichikawa zoo announcing a memorial.
-- Punch the monkey lay beside his beloved toy orangutan during his final moments at Ichikawa Zoo, the city's mayor has revealed, as the little macaque died aged 16 months.
+- Former prime minister Benjamin Netanyahu praised the thousands of supporters who rallied in Tel Aviv against Israel's new government last night, saying "we've only just begun".
+- Former Israeli Prime Minister Benjamin Netanyahu vowed to continue opposing Israel’s new government after violent protests erupted in Tel Aviv late Saturday.
+- Benjamin Netanyahu vowed to fight his way back to power as thousands rallied in Tel Aviv against Israel's new government just two days after his ouster.
 
 **Headlines by outlet:**
 
-- HuffPost (Left): [Punch, The Abandoned Monkey Who Captured Hearts Worldwide, Has Died](https://www.huffpost.com/entry/punch-monkey-dead_n_6b1bd2cee4b09299d3479227)
-- BBC News (Center): [Punch, the internet-famous monkey, dies aged one at Japanese zoo](https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss)
-- The Hill (Center): [Punch, the orphaned monkey in Japan that moved many worldwide, has died](https://thehill.com/policy/international/punch-orphaned-monkey-japan-zoo-dies/)
-- Fox News (Right): [Punch, viral Japanese zoo monkey known for hugging orangutan plush, dies at 1](https://www.foxnews.com/world/punch-viral-japanese-zoo-monkey-known-hugging-orangutan-plush-dies-1)
-- New York Times (Lean Left): [Punch the Monkey, Who Went Viral With His Stuffed Orangutan, Dies From Parasitic Infection](https://www.nytimes.com/2026/12/11/world/asia/japan-punch-monkey-dead.html)
-- Breitbart (Right): [Video: Beloved Punch the Monkey Dies in Japan Zoo Causing Viral Outpouring of Grief](https://www.breitbart.com/environment/2026/12/11/video-beloved-punch-the-monkey-dies-in-japan-zoo-causing-viral-outpouring-of-grief/)
-- Daily Mail (Lean Right): [Punch the monkey lay dying beside his beloved IKEA toy orangutan during his final moments, mayor reveals, as the little macaque loved by the world died aged 16 months](https://www.dailymail.com/news/article-16362693/Punch-monkey-toy-orangutan-final-moments.html?ns_mchannel=rss&ns_campaign=1490&ito=1490)
-- New York Post (Lean Right): [Punch the Monkey mourned by fans leaving flowers and fruit at Japan zoo memorial](https://nypost.com/2026/12/12/world-news/punch-the-monkey-mourned-by-fans-leaving-flowers-and-fruit-at-japan-zoo-memorial/)
-- Deutsche Welle (Center): [Japan: Fans of Punch gather at zoo to mourn his death](https://www.dw.com/en/japan-fans-of-punch-gather-at-zoo-to-mourn-his-death/a-80208832?maca=en-rss-en-top-1022-rdf)
-
-## 4. 🔍 At scene of Kyiv car bomb attack that killed Ukrainian military chiefs
-
-**Conflict** · Ukraine, Russia · 6 sources · Coverage: L 66% · C 17% · R 17%
-
-**Blindspot for the Right:** covered mostly by left-leaning outlets.
-
-- A car bomb in Kyiv also killed a Ukrainian general and three other people Friday.
-- A car bomb killed a decorated Ukrainian commander and three other people in central Kyiv on Friday, in an attack lauded in Russia as an overdue response to the assassinations of senior figures in that country since the start of the war.
-- Four people were killed in the apparent targeted attack in Kyiv, Ukraine correspondent Dan Johnson reports.
-
-**Headlines by outlet:**
-
-- CBC News (Lean Left): [Car bomb in central Kyiv kills senior Ukrainian military commander and 3 others](https://www.cbc.ca/news/world/car-bombing-ukraine-9.7457252?cmp=rss)
-- BBC News (Center): [At scene of Kyiv car bomb attack that killed Ukrainian military chiefs](https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss)
-- HuffPost (Left): [25 People Dead In ‘Insane’ Russian Strikes On Ukrainian Passenger Buses](https://www.huffpost.com/entry/kyiv-car-bomb-russia-strikes-buses_n_6b1c3d71e4b09299d349179c)
-- New York Times (Lean Left): [Car Bomb Attack, a First in Kyiv, Unnerves Ukraine’s Capital](https://www.nytimes.com/2026/12/11/world/europe/car-bomb-kyiv-ukraine-war.html)
-- Fox News (Right): [Russia strike unfolds amid Fox News interview after Kyiv car bomb: 'Explosions behind me'](https://www.foxnews.com/world/russia-strike-unfolds-fox-news-interview-kyiv-car-bomb-explosions-behind-me)
-- NPR (Lean Left): [As attacks ramp up on Kyiv, Russia says diplomats remain at their own peril](https://www.npr.org/2026/12/12/nx-s1-6070527/as-attacks-ramp-up-on-kyiv-russia-says-diplomats-remain-at-their-own-peril)
-
-## 5. Senate passes funding bill to avert US government shutdown
-
-**Politics** · US · 6 sources · Coverage: L 34% · C 33% · R 33%
-
-- President Donald Trump signed the congressionally approved funding patch to avert a government shutdown, he told White House press reporters on Saturday morning.
-- The bill extends government funding until
-- Following a series of obstacles, the Senate voted Friday night in favor of a House-approved stopgap funding bill, which passed a procedural hurdle in the upper chamber earlier in the day, to avoid a government shutdown just hours before the funding deadline.
-
-**Headlines by outlet:**
-
-- The Hill (Center): [Live updates: Senate passes bill to avoid government shutdown](https://thehill.com/homenews/administration/6273717-live-updates-trump-congress-government-shutdown/)
-- The Independent (Lean Left): [Senate avoids government shutdown with last-minute bill, pending Trump’s signature](https://www.independent.co.uk/news/world/americas/us-politics/trump-senate-government-shutdown-b3101628.html)
-- Breitbart (Right): [John Thune Warns 'Senate Is Running Out of Time' This Year to Pass Legislation](https://www.breitbart.com/politics/2026/12/12/john-thune-warns-senate-is-running-out-of-time-this-year-to-pass-legislation/)
-- BBC News (Center): [Senate passes funding bill to avert US government shutdown](https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss)
-- The Independent (Lean Left): [Trump signs bill and says ‘there’ll be no shutdown’ after Senate comes to last-minute deal](https://www.independent.co.uk/news/world/americas/us-politics/trump-senate-government-shutdown-bill-b3101677.html)
-- Washington Examiner (Lean Right): [Trump signs funding bill preventing government shutdown](https://www.washingtonexaminer.com/news/white-house/4832564/trump-sign-funding-bill-prevent-government-shutdown/)
-- Al Jazeera (Lean Left): [Trump signs spending bill, averting last-minute government shutdown](https://www.aljazeera.com/news/2026/12/12/trump-signs-spending-bill-averting-last-minute-government-shutdown?traffic_source=rss)
-
-## 6. One person killed in 'targeted attack on Muslim community' at Milwaukee mosque
-
-**Conflict** · US · 5 sources · Coverage: L 40% · C 40% · R 20%
-
-- A heavily armed gunman with a swastika on his ballistic armour opened fire outside a Milwaukee Islamic centre on Friday, killing ‌one person and wounding another before he was shot dead by an armed bystander, police said, calling it a targeted attack on Muslims.
-- Police are treating the shooting as a "targeted attack on the Muslim community.
-- Two people died, and one person was injured on Friday when a 19-year-old armed perpetrator targeted the Milwaukee Islamic Dawah Center in the city’s Old North Milwaukee neighborhood.
-
-**Headlines by outlet:**
-
-- CBC News (Lean Left): [Gunman who opened fire at Islamic centre mounted 'targeted attack' on Muslim community: police](https://www.cbc.ca/news/world/milwaukee-islamic-dawah-center-shooting-9.7458142?cmp=rss)
-- Deutsche Welle (Center): [Milwaukee shooting: Gunman kills 1, injures 1 outside mosque](https://www.dw.com/en/milwaukee-shooting-gunman-kills-1-injures-1-outside-mosque/a-80205992?maca=en-rss-en-top-1022-rdf)
-- BBC News (Center): [One person killed in 'targeted attack on Muslim community' at Milwaukee mosque](https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss)
-- CBC News (Lean Left): [Day after 'targeted attack,' Milwaukee mosque reopens with calls for strength, devotion](https://www.cbc.ca/news/world/milwaukee-mosque-attack-charity-9.7459237?cmp=rss)
-- Washington Examiner (Lean Right): [Trump thanks ‘very brave’ security guard in Milwaukee mosque shooting: ‘We got a little bit lucky’](https://www.washingtonexaminer.com/news/white-house/4832590/trump-security-guard-milwaukee-mosque-shooting/)
-- Al Jazeera (Lean Left): [Milwaukee Muslim leaders speak out after shooting: ‘Faiths are in danger’](https://www.aljazeera.com/news/2026/12/12/milwaukee-muslim-leaders-speak-out-after-shooting-faiths-are-in-danger?traffic_source=rss)
-
-## 7. Ex-Catalan president renews independence call after returning to Spain from exile
-
-**Politics** · Spain · 5 sources · Coverage: L 40% · C 40% · R 20%
-
-- Former Catalan leader Carles Puigdemont has returned to Spain after nearly a decade in exile.
-- Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum in 2017.
-- Carles Puigdemont, who fled to Belgium after leading Catalonia's doomed bid for independence from Spain nearly a decade ago, returned home Saturday after the judge who for years had sought his extradition withdrew the warrant for his arrest.
-
-**Headlines by outlet:**
-
-- Deutsche Welle (Center): [Catalan separatist Puigdemont lands in Spain as power shifts in Madrid](https://www.dw.com/en/catalan-separatist-puigdemont-lands-in-spain-as-power-shifts-in-madrid/a-80207334?maca=en-rss-en-top-1022-rdf)
-- Breitbart (Right): [Catalan Separatist Puigdemont Returns to Spain as Judge Withdraws Arrest Warrant](https://www.breitbart.com/europe/2026/12/12/catalan-separatist-puigdemont-returns-to-spain-as-judge-withdraws-arrest-warrant/)
-- BBC News (Center): [Ex-Catalan president renews independence call after returning to Spain from exile](https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss)
-- NPR (Lean Left): [Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile](https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain)
-- Al Jazeera (Lean Left): [‘Our victory and their defeat,’ Catalan separatist leader upon return](https://www.aljazeera.com/video/newsfeed/2026/12/12/our-victory-and-their-defeat-catalan-separatist-leader-upon-return?traffic_source=rss)
-
-## 8. 🔍 Netanyahu is out, but Israel’s tension with Washington is far from over.
-
-**Politics** · Israel, US, Gaza · 4 sources · Coverage: L 50% · C 50% · R 0%
-
-**Blindspot for the Right:** covered mostly by left-leaning outlets.
-
-- Sen. John Fetterman (D-Pa.) declared his support for Israel is “unbreakable” as the country enters a new era under Prime Minister Gadi Eisenkot following Benjamin Netanyahu’s ouster.
-- Gadi Eisenkot was voted in as Israel’s prime minister on Thursday, marking a new era in the country and an opportunity to reset relations with the U.S. that were badly damaged during the tenure of former Prime Minister Benjamin Netanyahu.
-- Andy Burnham has already said a new phase in UK-Israeli relations could be possible after Gadi Eisenkot became Israel’s prime minister.
-
-**Headlines by outlet:**
-
-- The Hill (Center): [Netanyahu is out, but Israel’s tension with Washington is far from over.](https://thehill.com/policy/international/6273153-eisenkot-us-israel-relationship-netanyahu/)
-- The Hill (Center): [Trump: 'It was time' for Netanyahu ouster](https://thehill.com/homenews/administration/6274013-donald-trump-benjamin-netanyahu-gadi-eisenkot-israel-election-reactio/)
-- Christian Science Monitor (Center): [World leaders congratulate Gadi Eisenkot as Israel's new prime minister](https://www.csmonitor.com/World/Middle-East/2026/1211/israel-eisenkot-netanyahu-reaction-government-jerusalem?icid=rss)
-- New York Times (Lean Left): [Palestinians React to New Israeli Government and Netanyahu’s Ouster](https://www.nytimes.com/2026/12/10/world/middleeast/palestinians-gaza-israel-government.html)
-- New York Times (Lean Left): [Gadi Eisenkot Replaces Benjamin Netanyahu as Israel’s Prime Minister](https://www.nytimes.com/2026/12/10/world/middleeast/israel-eisenkot-new-prime-minister-netanyahu.html)
-- The Hill (Center): [Fetterman after Eisenkot victory: 'My support for Israel is unbreakable'](https://thehill.com/homenews/senate/6275588-fetterman-supports-israel-eisenkot/)
 - New York Times (Lean Left): [Netanyahu Vows to Fight Israel’s New Government. It Might Be His Last Stand.](https://www.nytimes.com/2026/12/12/world/middleeast/netanyahu-israel-new-government.html)
-- The Independent (Lean Left): [Israel and UK urged to repair ties by new foreign minister](https://www.independent.co.uk/news/uk/politics/israel-gaza-uk-ed-miliband-b3101727.html)
+- Fox News (Right): [Netanyahu vows political comeback as supporters rally against Israel's new government: 'We will return'](https://www.foxnews.com/world/netanyahu-vows-political-comeback-supporters-rally-against-israels-new-government-we-will-return)
+- Breitbart (Right): [Thousands Rally Against Israel's Eisenkot Government — Netanyahu: ‘We've Only Just Begun’](https://www.breitbart.com/politics/2026/12/12/thousands-rally-against-israels-eisenkot-government-netanyahu-weve-only-just-begun/)
+- New York Times (Lean Left): [Thousands Heed Netanyahu’s Call to Protest Israel’s New Government](https://www.nytimes.com/2026/12/12/world/middleeast/tel-aviv-israel-protest-netanyahu.html)
+- NPR (Lean Left): [Protest against Israel's new government leads to arrests](https://www.npr.org/2026/12/13/nx-s1-6077374/protest-against-israels-new-government)
+- Sky News (Lean Left): [Netanyahu 'proud' of demonstrators after clashes in Tel Aviv, saying 'we've only just begun'](https://news.sky.com/story/netanyahu-proud-of-demonstrators-after-violent-clashes-in-tel-aviv-13623301)
+- Washington Examiner (Lean Right): [Netanyahu vows ‘struggle’ against new Israeli government after violent protests](https://www.washingtonexaminer.com/news/world/4832891/netanyahu-eisenkot-israel-government-violent-protests/)
+- New York Times (Lean Left): [Eisenkot Gets to Work in Israel Even as Protests Erupt](https://www.nytimes.com/2026/12/13/world/middleeast/eisenkot-israel-protests.html)
+- New York Post (Lean Right): [Netanyahu could get first chance to topple Israel’s new government and return as prime minister in just 111 days](https://nypost.com/2026/12/13/world-news/netanyahu-could-return-as-israels-prime-minister-in-just-111-days/)
 
-## 9. Belgian prime minister Bart De Wever quits over year-long budget deadlock
+## 3. 🔍 Canada and India will cut or eliminate most bilateral tariffs, Carney says
 
-**Politics** · 5 sources · Coverage: L 40% · C 40% · R 20%
+**Business** · Canada, India · 5 sources · Coverage: L 60% · C 40% · R 0%
 
-- Belgian Prime Minister Bart De Wever resigned on Saturday after failing to break a budget deadlock that has plagued his government for more than a year, the Royal Palace said in a statement.
-- Bart De Wever quits after months of failed negotiations over the country's budget.
-- PM Bart de Wever has stepped down over a budget impasse, tendering his government's resignation to King Philippe on Saturday.
+**Blindspot for the Right:** covered mostly by left-leaning outlets.
 
-**Headlines by outlet:**
-
-- Breitbart (Right): [Belgian Prime Minister De Wever Resigns over Budget Deadlock](https://www.breitbart.com/europe/2026/12/12/belgian-prime-minister-de-wever-resigns-over-budget-deadlock/)
-- The Independent (Lean Left): [Belgian prime minister Bart De Wever quits over year-long budget deadlock](https://www.independent.co.uk/news/world/europe/bart-de-wever-resigns-belgium-b3101638.html)
-- Deutsche Welle (Center): [Belgium: Prime Minister Bart de Wever resigns over budget impasse](https://www.dw.com/en/belgium-prime-minister-bart-de-wever-resigns-over-budget-impasse/a-80209316?maca=en-rss-en-top-1022-rdf)
-- New York Times (Lean Left): [Belgian Prime Minister Resigns as Budget Woes Topple Government](https://www.nytimes.com/2026/12/12/world/europe/belgium-prime-minister-bart-de-dewever-resigns.html)
-- BBC News (Center): [Belgium's prime minister resigns after failed budget negotiations](https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss)
-
-## 10. Ethel Caterham, world's oldest person, dies at 117
-
-**World** · UK, US · 4 sources · Coverage: L 50% · C 25% · R 25%
-
-- Ethel Caterham, the world's oldest person, has died at 117.
-- Ms. Caterham was the first British person to reach 117 years old.
-- An American woman was named the world's oldest living person on Friday, and her secret to longevity appears to be quite simple.
-
-**Headlines by outlet:**
-
-- Deutsche Welle (Center): [Ethel Caterham, world's oldest person, dies at 117](https://www.dw.com/en/ethel-caterham-world-s-oldest-person-dies-at-117/a-80207786?maca=en-rss-en-top-1022-rdf)
-- CBC News (Lean Left): [World's oldest person, British supercentenarian Ethel Caterham, dies at 117](https://www.cbc.ca/news/world/world-oldest-person-ethel-caterham-obit-9.7459072?cmp=rss)
-- Breitbart (Right): [VIDEO: American Woman Born in 1910 Named World's Oldest Person at 116](https://www.breitbart.com/local/2026/12/12/video-american-woman-born-1910-named-worlds-oldest-person-116/)
-- New York Times (Lean Left): [Ethel Caterham, World’s Oldest Person, Dies at 117](https://www.nytimes.com/2026/12/12/world/europe/oldest-person-dies-england.html)
-
-## 11. How Canada's Carney and India's Modi are mending ruptured ties
-
-**Business** · India, Canada · 3 sources · Coverage: L 33% · C 67% · R 0%
-
-- Prime Minister Narendra Modi of India began his first bilateral trip to Canada since 2015 with a rally that drew thousands.
-- Indian Prime Minister Narendra Modi's visit to Canada signals an effort to reset ties between the two governments.
+- India and Canada have finalised a landmark deal, aiming to double bilateral trade by 2030.
 - Prime Minister Mark Carney of Canada said the “historic” trade agreement would decrease or remove tariffs on 95 percent of mutual trade.
+- Prime ministers Mark Carney and Narendra Modi announced the conclusion of talks over a free trade agreement that will cut or eliminate tariffs on 95% of trade.
 
 **Headlines by outlet:**
 
-- New York Times (Lean Left): [Narenda Modi, India’s Prime Minister, Visits Canada and the U.S.: What to Know](https://www.nytimes.com/2026/12/11/world/asia/modi-canada-india-g20.html)
 - BBC News (Center): [How Canada's Carney and India's Modi are mending ruptured ties](https://www.bbc.co.uk/news/articles/cxq6e15l223vo?at_medium=RSS&at_campaign=rss)
-- New York Times (Lean Left): [Indian Prime Minister Modi Holds Rally in Toronto, Drawing Thousands](https://www.nytimes.com/2026/12/11/world/canada/modi-india-toronto-rally.html)
-- Deutsche Welle (Center): [India, Canada seek to rebuild ties after 2023 killing, diplomatic spat](https://www.dw.com/en/india-canada-seek-to-rebuild-ties-after-2023-killing-diplomatic-spat/a-80208203?maca=en-rss-en-top-1022-rdf)
 - Deutsche Welle (Center): [India, Canada end trade talks to cut tariffs, Carney says](https://www.dw.com/en/india-canada-end-trade-talks-to-cut-tariffs-carney-says/live-80206533?maca=en-rss-en-top-1022-rdf)
 - New York Times (Lean Left): [Canada and India Reach Sweeping Trade Deal](https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html)
+- BBC News (Center): [Canada and India will cut or eliminate most bilateral tariffs, Carney says](https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss)
+- The Independent (Lean Left): [India and Canada agree free trade deal to complete dramatic turnaround in relationship](https://www.independent.co.uk/asia/india/india-canada-free-trade-deal-modi-carney-visit-b3101803.html)
+- Al Jazeera (Lean Left): [India and Canada strike landmark trade deal after years of tensions](https://www.aljazeera.com/video/newsfeed/2026/12/13/india-and-canada-strike-landmark-trade-deal-after-years-of-tensions?traffic_source=rss)
 
-## 12. 🔍 Why Saudi Arabia is struggling to stop Houthi drones from hitting Riyadh's skyline
+## 4. 🔍 India: Escaped tiger recaptured after days on the loose
 
-**Conflict** · Saudi Arabia, Yemen, Iran · 4 sources · Coverage: L 75% · C 0% · R 25%
+**World** · India · 4 sources · Coverage: L 50% · C 50% · R 0%
 
 **Blindspot for the Right:** covered mostly by left-leaning outlets.
 
-- Saudi Crown Prince Mohammed bin Salman skips Trump's Miami G20 summit to stay home amid Houthi attacks after a Riyadh Kingdom Tower strike hurt 13.
-- Shattered windows on Riyadh's iconic Kingdom Tower have become the latest symbol of a conflict Saudi Arabia can no longer contain.
-- The Houthis blamed Saudi Arabia for the deadly attack, which occurred days after the Iran-backed group struck a major skyscraper in the heart of the Saudi capital.
+- A dayslong search for an escaped tiger using drones and even elephants has been successful.
+- The escaped tiger triggered an intensive search using elephants, armed commandos, thermal drones and even live goats.
+- The animal, which also escaped from its zoo enclosure earlier this year, evaded a sprawling search operation that involved drones, elephants and dogs.
 
 **Headlines by outlet:**
 
-- Fox News (Right): [Saudi crown prince pulls out of Trump's Miami G20 summit as Houthi terror attacks rock kingdom](https://www.foxnews.com/world/saudi-crown-prince-pulls-out-trump-miami-g20-summit-houthi-terror-attacks-rock-kingdom)
-- CBC News (Lean Left): [Why Saudi Arabia is struggling to stop Houthi drones from hitting Riyadh's skyline](https://www.cbc.ca/news/world/houthi-attacks-saudi-arabia-riyadh-skyscrapers-9.7457627?cmp=rss)
-- The Independent (Lean Left): [Inside the Houthi attacks on ‘safe haven’ Riyadh’s billion dollar skyscrapers](https://www.independent.co.uk/news/world/middle-east/houthis-saudi-arabia-skyscraper-strikes-riyadh-b3100557.html)
-- New York Times (Lean Left): [Strike on Yemen Prison Kills More Than 50, Houthi Health Ministry Says](https://www.nytimes.com/2026/12/12/world/middleeast/yemen-prison-strike-fatalities.html)
+- BBC News (Center): [Escaped tiger recaptured alive in India after a week on loose](https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss)
+- Deutsche Welle (Center): [India: Escaped tiger recaptured after days on the loose](https://www.dw.com/en/india-escaped-tiger-recaptured-after-days-on-the-loose/a-80211086?maca=en-rss-en-top-1022-rdf)
+- New York Times (Lean Left): [An Escaped Tiger Is Captured in India, Ending a Frantic Weeklong Search](https://www.nytimes.com/2026/12/13/world/asia/india-escaped-tiger-captured-tamil-nadu.html)
+- NPR (Lean Left): [After 8 days on the lam in an Indian forest, an escaped tiger has been captured](https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india)
 
-## 13. Trump thanks Xi for helping Jacky Liang's family travel to US for funeral
+## 5. 🔍 Zelensky renews Trump invite to Ukraine, fires back at claims he’s ‘ungrateful’
 
-**Politics** · US, China · 3 sources · Coverage: L 0% · C 67% · R 33%
+**Politics** · Ukraine, US, Russia · 4 sources · Coverage: L 0% · C 25% · R 75%
+
+**Blindspot for the Left:** covered mostly by right-leaning outlets.
+
+- Volodymyr Zelensky warned against welcoming Russia back to the G20 as Donald Trump urged Ukraine to make a deal after a 1,702-prisoner swap.
+- Ukrainian President Volodymyr Zelensky renewed his invitation Saturday for President Trump to visit Ukraine -- insisting his war-weary country wants peace and firing back at accusations from the White House that he's "ungrateful" for US support.
+- Volodymyr Zelenskyy invited President Donald Trump to visit Ukraine after a 50-minute call, hoping he would hear firsthand that Ukrainians seek peace.
+
+**Headlines by outlet:**
+
+- Fox News (Right): [Zelenskyy invites Trump to war-torn Ukraine during phone call: 'See and hear for himself'](https://www.foxnews.com/world/zelenskyy-invites-trump-war-torn-ukraine-phone-call-see-hear-himself)
+- New York Post (Lean Right): [Zelensky renews Trump invite to Ukraine, fires back at claims he’s ‘ungrateful’](https://nypost.com/2026/12/12/world-news/zelensky-invites-trump-to-ukraine-again-hits-back-at-rubios-ungrateful-criticism/)
+- Breitbart (Right): [Zelensky Again Invites President Trump to Visit Ukraine](https://www.breitbart.com/europe/2026/12/13/zelensky-again-invites-president-trump-to-visit-ukraine/)
+- Deutsche Welle (Center): [As Trump welcomes Russia to G20, Zelenskyy appeals to Ukraine's allies](https://www.dw.com/en/as-trump-welcomes-russia-to-g20-zelenskyy-appeals-to-ukraine-s-allies/a-80212564?maca=en-rss-en-top-1022-rdf)
+- New York Post (Lean Right): [Zelensky warns countries about welcoming Russia — amid Trump’s pressure for ‘deal’ with Moscow](https://nypost.com/2026/12/13/world-news/zelensky-warns-about-welcoming-russia-amid-trumps-pressure-for-deal/)
+
+## 6. Journey drummer Deen Castronovo dies aged 62
+
+**World** · US · 3 sources · Coverage: L 34% · C 33% · R 33%
+
+- Deen Castronovo, the long-time drummer for the 70s rock band Journey, has died.
+- The US rock band said they are ‘mourning the sudden loss’ of their drummer and friend.
+- Days after announcing that he was stepping away from the US rock band, Castronovo experienced a medical emergency at an event in Arizona.
+
+**Headlines by outlet:**
+
+- BBC News (Center): [Journey drummer Deen Castronovo dies aged 62](https://www.bbc.co.uk/news/articles/c6n4ekm4j18vo?at_medium=RSS&at_campaign=rss)
+- Breitbart (Right): [Deen Castronovo, Longtime Journey Drummer, Dead at 62 Following 'Medical Emergency' on Stage](https://www.breitbart.com/entertainment/2026/12/13/deen-castronovo-longtime-journey-drummer-dead-at-62-following-medical-emergency-on-stage/)
+- The Independent (Lean Left): [Journey drummer Deen Castronovo dies following medical emergency](https://www.independent.co.uk/arts-entertainment/music/news/deen-castronovo-death-journey-cause-b3101908.html)
+
+## 7. Japan removes a beloved princess from succession, inspiring calls for gender equality
+
+**Politics** · Japan · 3 sources · Coverage: L 34% · C 33% · R 33%
+
+- Admirers of Japan's beloved Princess Aiko have long hoped to see the only daughter of Emperor Naruhito and Empress Masako become empress someday.
+- Experts say the government underestimated the huge support for the imperial family, especially Princess Aiko, who many hoped would become empress someday.
+- Japan’s first female prime minister, Sanae Takaichi, backed new rules reinforcing male-only royal succession.
+
+**Headlines by outlet:**
+
+- NPR (Lean Left): [New law bans Japanese princess from becoming empress, prompting protests](https://www.npr.org/2026/12/13/nx-s1-6077346/japanese-princess-banned-from-becoming-empress)
+- New York Post (Lean Right): [Princess Aiko fans take to streets in fury over law blocking her from becoming Japan’s empress](https://nypost.com/2026/12/13/world-news/princess-aiko-fans-take-to-streets-in-japan-over-law-blocking-her-from-becoming-empress/)
+- Christian Science Monitor (Center): [Japan removes a beloved princess from succession, inspiring calls for gender equality](https://www.csmonitor.com/World/Asia-Pacific/2026/1213/Japan-princess-aiko-gender-equality?icid=rss)
+
+## 8. 🔍 Gaza doctors save baby delivered from mother killed in Israeli air strike
+
+**Conflict** · Israel, Gaza · 4 sources · Coverage: L 75% · C 25% · R 0%
+
+**Blindspot for the Right:** covered mostly by left-leaning outlets.
+
+- Doctors delivered a baby by emergency caesarean at a Gaza hospital overnight after his parents were killed in an Israeli airstrike.
+- Health officials in Gaza say a newborn is in critical condition with shrapnel near his heart after an emergency delivery operation on his mother, who was killed by an Israeli strike.
+- Three Palestinians killed in a strike on a tent as Israeli attacks continue despite a year-old 'ceasefire'.
+
+**Headlines by outlet:**
+
+- BBC News (Center): [Gaza doctors save baby delivered from mother killed in Israeli air strike](https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss)
+- HuffPost (Left): [A Baby In Gaza Is Delivered Alive But In Critical Condition After An Israeli Strike Kills His Mother](https://www.huffpost.com/entry/gaza-israel-strike-newborn-critical_n_6b1daa34e4b0ae36ddeb55d1)
+- Sky News (Lean Left): [Doctors save baby in Gaza by C-section after mother killed in Israeli airstrike](https://news.sky.com/story/doctors-save-baby-in-gaza-by-c-section-after-mother-killed-in-israeli-airstrike-13623246)
+- Al Jazeera (Lean Left): [Israeli forces kill Palestinian girl as deadly attacks continue in Gaza](https://www.aljazeera.com/news/2026/12/13/israeli-forces-kill-palestinian-girl-as-deadly-attacks-continue-in-gaza?traffic_source=rss)
+
+## 9. 🔍 Republicans win last two House seats of midterms following Louisiana runoffs
+
+**Politics** · US · 3 sources · Coverage: L 67% · C 33% · R 0%
+
+**Blindspot for the Right:** covered mostly by left-leaning outlets.
+
+- Republicans have secured the final congressional runoffs.
+- President Donald Trump congratulated both Republicans on his Truth Social platform.
+- Saturday's vote was triggered after no candidate won a majority in November's midterm elections.
+
+**Headlines by outlet:**
+
+- BBC News (Center): [Republicans win last two House seats of midterms following Louisiana runoffs](https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss)
+- Al Jazeera (Lean Left): [Republicans win final two seats in US Congress](https://www.aljazeera.com/video/newsfeed/2026/12/13/republicans-win-final-two-seats-in-us-congress?traffic_source=rss)
+- The Independent (Lean Left): [Republicans claim final Louisiana House seats in runoff elections following brutal midterms](https://www.independent.co.uk/news/world/americas/us-politics/louisiana-house-runoffs-results-election-b3101949.html)
+
+## 10. 🔍 Pope Leo XIV appoints 7 new cardinals in first papal picks
+
+**Culture** · UK, France · 3 sources · Coverage: L 67% · C 33% · R 0%
+
+**Blindspot for the Right:** covered mostly by left-leaning outlets.
+
+- Archbishop Ronald A. Hicks will be among the first seven cardinals appointed by Leo, the pontiff announced on Sunday.
+- Leo had surprised many Vatican-watchers by letting more than a year pass before naming new cardinals.
+- The group of new cardinals include the archbishops of New York, Paris and London.
+
+**Headlines by outlet:**
+
+- Deutsche Welle (Center): [Pope Leo XIV appoints 7 new cardinals in first papal picks](https://www.dw.com/en/pope-leo-xiv-appoints-7-new-cardinals-in-first-papal-picks/a-80212320?maca=en-rss-en-top-1022-rdf)
+- The Independent (Lean Left): [Pope Leo names seven new cardinals in first move to shape his succession](https://www.independent.co.uk/news/world/europe/pope-leo-cardinals-new-york-westminster-b3101852.html)
+- New York Times (Lean Left): [Pope Leo XIV To Make Ronald A. Hicks of New York a Cardinal](https://www.nytimes.com/2026/12/13/world/americas/pope-leo-archbishop-new-york-cardinal.html)
+
+## 11. 🔍 Judge blocks Trump's Washington golf course renovation until trial can be held
+
+**Politics** · US · 3 sources · Coverage: L 100% · C 0% · R 0%
+
+**Blindspot for the Right:** covered mostly by left-leaning outlets.
+
+- A federal judge on Saturday issued a preliminary injunction blocking President Donald Trump's planned renovation of one of Washington's historic public golf courses, in the latest legal setback for the president's vision to remake the nation's capital.
+- The order is the latest hurdle to the US president's efforts to reimagine the capital through construction projects.
+- Trump wants to close the public park for four years and turn it into a professional site.
+
+**Headlines by outlet:**
+
+- The Independent (Lean Left): [Trump hit with major legal setback over controversial plan to redo DC golf course](https://www.independent.co.uk/news/world/americas/us-politics/trump-golf-course-east-potomac-b3101785.html)
+- CBC News (Lean Left): [Judge blocks Trump's Washington golf course renovation until trial can be held](https://www.cbc.ca/news/world/judge-blocks-trump-washington-golf-course-revamp-9.7459629?cmp=rss)
+- Al Jazeera (Lean Left): [US judge blocks Trump’s plans to redevelop East Potomac golf course](https://www.aljazeera.com/news/2026/12/13/us-judge-blocks-trumps-plans-to-redevelop-east-potomac-golf-course?traffic_source=rss)
+
+## 12. Trump thanks Xi for helping Jacky Liang's family travel to US for funeral
+
+**Politics** · US, China · 3 sources · Coverage: L 33% · C 67% · R 0%
 
 - President Trump thanked Chinese President Xi Jinping on Saturday for helping bring the family of Liang Jie Cai — or "Jacky," a chef and Chinese immigrant who was fatally beaten at a New York subway station late last month, to the U.S. for his funeral.
-- A fundraiser in honor of “Jacky” Jie Cai Liang, a Brooklyn chef who died from the injuries he incurred during a beating on the New York City subway, has raised over $12 million to support Liang’s family and cover his outstanding medical costs.
+- The family of a Chinese immigrant who died after being attacked by teenagers on a New York City subway have arrived in the US.
 - “It was my Great Honor to bring the family of...
 
 **Headlines by outlet:**
 
 - The Hill (Center): [Trump thanks Xi for helping Jacky Liang's family travel to US for funeral](https://thehill.com/homenews/administration/6276903-trump-thanks-xi-for-helping-jacky-liangs-family-travel-to-us-for-funeral/)
-- Washington Examiner (Lean Right): [NYC subway victim’s family raises over $12 million](https://www.washingtonexaminer.com/news/crime/4832614/nyc-subway-victim-family-raises-over-12-million/)
+- Sky News (Lean Left): [Family of Chinese chef killed in subway attack arrive in US, Trump confirms](https://news.sky.com/story/family-of-chinese-chef-killed-in-subway-attack-arrive-in-us-trump-confirms-13623244)
 - BBC News (Center): [Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US](https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss)
 
-## 14. Security flaws exposed passport data of Modi, Macron and other world leaders
+## 13. JD Vance to Declare ‘The Era of Globalism Is Over’ in Address to World Business Leaders
 
-**Migration** · France, India, UK · 4 sources · Coverage: L 50% · C 25% · R 25%
+**Politics** · US · 2 sources · Coverage: L 50% · C 0% · R 50%
 
-- Britain said ‌on Friday it was urgently investigating a potential breach of British nationals' data after security flaws in immigration systems across six countries exposed records linked to Prince Harry, Meghan and millions of other travellers.
-- Security researcher Eaton Zveare revealed he breached the immigration systems of six countries—Nigeria, Zambia, Fiji, Ethiopia, Sri Lanka, and Ghana—exposing the passport and visa records of millions of travelers.
-- A researcher said he breached the border control systems of six nations, accessing travel documents of Emmanuel Macron, Narendra Modi, Prince Harry, Bill Gates and others.
-
-**Headlines by outlet:**
-
-- BBC News (Center): [Watch: Researcher tells BBC why he wanted to expose security flaws in immigration systems](https://www.bbc.co.uk/news/videos/cw1mdy122vk3o?at_medium=RSS&at_campaign=rss)
-- CBC News (Lean Left): [Security flaws exposed passport data of Modi, Macron and other world leaders](https://www.cbc.ca/news/world/nigeria-immigration-agency-hack-9.7457056?cmp=rss)
-- Fox News (Right): [Hacker dumps passport info of millions of people, including Bill Gates, Prince Harry, Angelina Jolie](https://www.foxnews.com/world/hacker-dumps-passport-info-millions-people-after-exploiting-six-nations-immigration-systems)
-- New York Times (Lean Left): [Hack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders](https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-harry-meghan-bill-gates.html)
-
-## 15. Ryanair and Jet2 hit by data breach on 575,000 passengers
-
-**World** · 3 sources · Coverage: L 0% · C 67% · R 33%
-
-- Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their "limited personal data" impacted
-- Three European budget carriers reveal passenger data was compromised in fresh cybersecurity breaches.
-- A cyberattack on a third-party payment provider exposed the personal information of hundreds of thousands of Ryanair customers.
+- Vice President JD Vance is expected to credit President Donald Trump with reshaping the American political debate over immigration, domestic manufacturing, and the offshoring of American jobs during an address to leading business executives at Trump National Doral on Saturday ahead of next week’s G20 summit.
+- Speaking to business leaders ahead of the G20 Leaders' Summit in Miami that officially kicks off on Monday, the vice president took on critics and lauded administration policies that have ended the era of globalism.
+- Vice President JD Vance said socialists like New York City Mayor Zohran Mamdani are selling retribution against success, cautioning business leaders that improving the lives of employees matters when people stop seeing growth in their own lives.
 
 **Headlines by outlet:**
 
-- Deutsche Welle (Center): [Ryanair data breach exposes personal details of 500,000 passengers](https://www.dw.com/en/ryanair-data-breach-exposes-personal-details-of-500-000-passengers/a-80206375?maca=en-rss-en-top-1022-rdf)
-- BBC News (Center): [Ryanair and Jet2 hit by data breach on 575,000 passengers](https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss)
-- New York Post (Lean Right): [Budget airlines say data from over half a million customers has been compromised](https://nypost.com/2026/12/12/world-news/airlines-say-data-from-over-half-a-million-customers-has-been-compromised/)
+- Breitbart (Right): [JD Vance to Declare ‘The Era of Globalism Is Over’ in Address to World Business Leaders](https://www.breitbart.com/politics/2026/12/12/jd-vance-to-declare-the-era-of-globalism-is-over-in-address-to-world-business-leaders/)
+- Breitbart (Right): [JD Vance: Socialists Like Mamdani Sell Retribution](https://www.breitbart.com/politics/2026/12/12/jd-vance-socialists-like-mamdani-sell-retribution/)
+- NPR (Lean Left): [The era of globalism is over, says the Trump administration ahead of G20 summit](https://www.npr.org/2026/12/13/nx-s1-6072193/the-era-of-globalism-is-over-says-the-trump-administration-ahead-of-g20-summit)
 
-## 16. Germany news: Anti-AfD protests take place nationwide
+## 14. Trump to meet with Eisenkot next week
 
-**Human Rights** · Germany · 2 sources · Coverage: L 50% · C 50% · R 0%
+**Politics** · US, Israel · 2 sources · Coverage: L 50% · C 50% · R 0%
 
-- Mass nationwide protests have taken place in response to Saxony-Anhalt's election of a far-right premier on Tuesday.
-- Mass protests held after a far-right politician was elected state premier for the first time since the Nazi era.
-- The number of mpox infections in Germany is on the rise again.
-
-**Headlines by outlet:**
-
-- Deutsche Welle (Center): [Germany news: Anti-AfD protests take place nationwide](https://www.dw.com/en/germany-news-anti-afd-protests-take-place-nationwide/live-80206830?maca=en-rss-en-top-1022-rdf)
-- Al Jazeera (Lean Left): [Tens of thousands rally against far-right AfD across Germany](https://www.aljazeera.com/news/2026/12/12/tens-of-thousands-rally-against-far-right-afd-across-germany?traffic_source=rss)
-
-## 17. White House reports Trump will sign trade deal with Vietnam during G20 summit
-
-**Politics** · US, Vietnam, China · 2 sources · Coverage: L 0% · C 50% · R 50%
-
-- President Trump will sign a trade deal with Vietnam at the Group of 20 (G20) summit in Miami next week as he prepares to meet with other world leaders for bilateral meetings, including with Chinese leader Xi Jinping.
-- The White House said Trump will sign the deal alongside Vietnamese President To Lam, Reuters reported Saturday,...
-- President Trump will host Chinese President Xi Jinping for a bilateral dinner after the Group of 20 (G20) summit in Florida on Tuesday evening, a White House official confirmed to The Hill Saturday.
+- President Trump and new Israeli Prime Minister Gadi Eisenkot are set to meet next week, according to a White House official.
+- Trump said he spoke with Eisenkot several times following his appointment, adding that he will make an ‘excellent’ prime minister.
+- Last week, the Knesset approved a government led by Eisenkot, ending Israeli Prime...
 
 **Headlines by outlet:**
 
-- The Hill (Center): [Trump to host Xi for bilateral dinner after G20](https://thehill.com/homenews/administration/6276864-trump-xi-g20-bilateral-meeting-dinner/)
-- The Hill (Center): [White House reports Trump will sign trade deal with Vietnam during G20 summit](https://thehill.com/homenews/administration/6276872-trump-vietnam-trade-deal-g20/)
-- New York Post (Lean Right): [Trump to sign Vietnam trade deal days after $919M Trump Tower unveiled in Hanoi](https://nypost.com/2026/12/12/world-news/trump-to-sign-vietnam-trade-deal-at-miami-g20-summit-after-trump-tower-announcement/)
+- The Hill (Center): [Trump to meet with Eisenkot next week](https://thehill.com/policy/international/6277626-trump-eisenkot-mar-a-lago-meeting/)
+- The Independent (Lean Left): [Trump to meet new Israeli prime minister Eisenkot at Mar-a-Lago before Christmas](https://www.independent.co.uk/news/world/americas/us-politics/trump-eisenkot-meeting-israel-maraalago-b3101935.html)
 
-## 18. Gaza doctors save baby delivered from mother killed in Israeli air strike
+## 15. Israeli PM Eisenkot to launch independent probe into October 7 attacks
 
 **Conflict** · Israel, Gaza · 2 sources · Coverage: L 50% · C 50% · R 0%
 
-- Doctors have delivered a newborn alive after an Israeli strike in Gaza killed his parents
-- The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.
+- New Israeli Prime Minister Gadi Eisenkot has promised to set up an independent state inquiry into the Hamas attack.
+- Israeli Prime Minister Gadi Eisenkot says his new government will launch a long-sought inquiry this week into the security failures that preceded the Hamas-led attack on Oct. 7, 2023, the deadliest day in Israel's history.
+- His predecessor, Benjamin Netanyahu, long opposed such demands.
 
 **Headlines by outlet:**
 
-- BBC News (Center): [Gaza doctors save baby delivered from mother killed in Israeli air strike](https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss)
-- The Independent (Lean Left): [Gaza doctors save baby after mother killed in Israeli airstrike](https://www.independent.co.uk/news/world/middle-east/gaza-baby-hospital-israel-strike-palestine-b3101719.html)
+- Deutsche Welle (Center): [Israeli PM Eisenkot to launch independent probe into October 7 attacks](https://www.dw.com/en/israeli-pm-eisenkot-to-launch-independent-probe-into-october-7-attacks/a-80213057?maca=en-rss-en-top-1022-rdf)
+- CBC News (Lean Left): [Eisenkot says new Israeli government will launch inquiry into Oct. 7 security failures](https://www.cbc.ca/news/world/inquiry-oct-7-security-failures-eisenkot-9.7460055?cmp=rss)
 
-## 19. Israeli PM Eisenkot names diplomat Ron Prosor as next ambassador to US
+## 16. 🔍 Putin warns Europe, touts ‘Satan 2’ nuclear missile on 'combat duty' as leaders arrive for G20
 
-**Politics** · Israel, US, UK · 2 sources · Coverage: L 50% · C 0% · R 50%
+**Conflict** · Russia · 2 sources · Coverage: L 0% · C 0% · R 100%
 
-- Israeli Prime Minister Gadi Eisenkot has selected longtime diplomat Ron Prosor to represent the Jewish state in Washington as his administration seeks to strengthen Israel’s strategic alliance with the United States, expand regional partnerships through the Abraham Accords, and advance peace, security, and prosperity across the Middle East.
-- Prosor, 68, has held diplomatic posts in the UK, US, at the UN and most recently as Israeli ambassador to Germany.
-- Israel's new leader Gadi Eisenkot announced the appointment as Israel looks to strengthen ties with its top ally.
+**Blindspot for the Left:** covered mostly by right-leaning outlets.
 
-**Headlines by outlet:**
-
-- Al Jazeera (Lean Left): [Israeli PM Eisenkot names diplomat Ron Prosor as next ambassador to US](https://www.aljazeera.com/news/2026/12/12/israeli-pm-eisenkot-names-diplomat-ron-prosor-as-next-ambassador-to-us?traffic_source=rss)
-- Al Jazeera (Lean Left): [Who is Ron Prosor, Eisenkot’s pick for Israeli Ambassador to the US?](https://www.aljazeera.com/news/2026/12/12/who-is-ron-prosor-eisenkots-pick-for-israeli-ambassador-to-the-us?traffic_source=rss)
-- Breitbart (Right): [Israeli Prime Minister Gadi Eisenkot Taps Veteran Diplomat Ron Prosor as Ambassador to U.S.](https://www.breitbart.com/middle-east/2026/12/12/israeli-prime-minister-gadi-eisenkot-taps-veteran-diplomat-ron-prosor-as-ambassador-to-u-s/)
-
-## 20. Race to replace UN Secretary General Antonio Guterres still hazy 3 weeks before his term ends
-
-**Politics** · UK, US · 3 sources · Coverage: L 67% · C 0% · R 33%
-
-- The second and final term for UN Secretary General Antonio Guterres ends on Dec. 31, and the global body is now heading toward a record 11th vote to try and break the impasse.
-- With United Nations Secretary-General António Guterres leaving office, the Trump administration backs Lana Nusseibeh as Britain blocks her U.N. bid.
-- Will the Security Council finally agree on who should be the next Secretary General or will the world body be leaderless in the new year?
+- Russian President Vladimir Putin says the Sarmat missile system, dubbed Satan II, is on combat duty, claiming it can overcome all missile defense systems.
+- Putin also wildly claimed that the Sarmat was the world's "most powerful missile system," capable of "traveling across both the North and South Poles."
 
 **Headlines by outlet:**
 
-- Fox News (Right): [World powers remain divided over next UN secretary-general as Guterres' term nears its end](https://www.foxnews.com/world/world-powers-remain-divided-next-un-secretary-general-guterres-term-nears-end)
-- CBC News (Lean Left): [Race to replace UN Secretary General Antonio Guterres still hazy 3 weeks before his term ends](https://www.cbc.ca/news/world/un-secretary-general-11th-vote-needed-9.7455423?cmp=rss)
-- NPR (Lean Left): [Will the UN enter the new year without a secretary-general?](https://www.npr.org/2026/12/12/nx-s1-6071595/will-the-un-enter-the-new-year-without-a-secretary-general)
+- Fox News (Right): [Putin warns Europe, touts ‘Satan 2’ nuclear missile on 'combat duty' as leaders arrive for G20](https://www.foxnews.com/world/putin-warns-europe-touts-satan-2-nuclear-missile-combat-duty-leaders-arrive-g20)
+- New York Post (Lean Right): [Putin claims world’s ‘most powerful’ nuclear-capable missiles are now on ‘combat duty’ after years of delays](https://nypost.com/2026/12/13/world-news/putin-claims-sarmat-nuclear-capable-missiles-are-now-on-combat-duty/)
 
-## 21. Man held over suspected Cologne Christmas market attack plot
+## 17. Foreign Minister Lapid says Israel will reset international relations
 
-**Business** · Germany, Iraq · 2 sources · Coverage: L 0% · C 50% · R 50%
+**Politics** · Israel, EU, US · 2 sources · Coverage: L 50% · C 50% · R 0%
 
-- An Iraqi man has been detained in Germany over an alleged plot to attack a Christmas market in Cologne on behalf of ISIS.
-- The Iraqi man is believed to have ties to the "Islamic State" (IS) terror group, police said.
-- Authorities also warned that the threat to Christmas markets across Germany remains "high."
+- Israel's new government has begun reaching out to allies and neighbors in hopes of repairing relations damaged under the Netanyahu administration.
+- The EU praised Prime Minister Gadi Eisenkot's "reset" initiative.
+- Benjamin Netanyahu’s exit ends a turbulent era and gives his successor, Gadi Eisenkot, a fragile opening to repair ties with Washington.
 
 **Headlines by outlet:**
 
-- Deutsche Welle (Center): [Man held over suspected Cologne Christmas market attack plot](https://www.dw.com/en/man-held-over-suspected-cologne-christmas-market-attack-plot/a-80206348?maca=en-rss-en-top-1022-rdf)
-- Breitbart (Right): [Iraqi Detained in Cologne over Suspected Christmas Market Terror Plot](https://www.breitbart.com/europe/2026/12/12/iraqi-detained-in-cologne-over-suspected-christmas-market-terror-plot/)
+- New York Times (Lean Left): [A Chance for a U.S.-Israel Reset](https://www.nytimes.com/2026/12/13/world/us-israel-netanyahu-us.html)
+- Deutsche Welle (Center): [Foreign Minister Lapid says Israel will reset international relations](https://www.dw.com/en/foreign-minister-lapid-says-israel-will-reset-international-relations/a-80213988?maca=en-rss-en-top-1022-rdf)
 
-## 22. 🔍 Iran calls Trump’s reported $300M medical aid offer a ‘shameful lie’ as flu outbreak rages
+## 18. 🔍 Mikie Sherrill says she will be ‘furious’ if 2028 Democratic field is ‘all straight white men’
+
+**World** · 2 sources · Coverage: L 0% · C 0% · R 100%
+
+**Blindspot for the Left:** covered mostly by right-leaning outlets.
+
+- Sunday on CNN’s “State of the Union,” Gov. Mikie Sherrill (D-NJ) said she would be “furious” if the 2028 Democratic presidential debate stage featured only straight white men.
+- Gov. Mikie Sherrill (D-NJ) said she plans not to run for president in 2028 before commenting on the gender split among potential Democratic contenders over the weekend.
+- “The landscape of potential 2028 Democratic candidates is full of men,” CNN’s Dana Bash told Sherrill during an interview ahead of the Army-Navy football game Saturday, which was
+
+**Headlines by outlet:**
+
+- Breitbart (Right): [Gov. Sherrill: If Dem Presidential Candidates Are All Straight White Men, I'll Be 'Furious'](https://www.breitbart.com/clips/2026/12/13/gov-sherrill-if-dem-presidential-candidates-are-all-straight-white-men-ill-be-furious/)
+- Washington Examiner (Lean Right): [Mikie Sherrill says she will be ‘furious’ if 2028 Democratic field is ‘all straight white men’](https://www.washingtonexaminer.com/news/campaigns/presidential/4833005/mikie-sherrill-furious-2028-democratic-field-all-straight-white-men/)
+
+## 19. 🔍 GiveSendGo crowdfunding site removes campaign for Milwaukee mosque shooter
+
+**Politics** · 2 sources · Coverage: L 100% · C 0% · R 0%
+
+**Blindspot for the Right:** covered mostly by left-leaning outlets.
+
+- David Alston, is being remembered as a hero after being shot dead in an attack on a Milwaukee mosque.
+- The shooting killed 21-year-old volunteer security guard David Alston.
+
+**Headlines by outlet:**
+
+- The Independent (Lean Left): [GiveSendGo crowdfunding site removes campaign for Milwaukee mosque shooter](https://www.independent.co.uk/news/world/americas/milwaukee-mosque-shooter-givesendgo-b3101833.html)
+- Al Jazeera (Lean Left): [Milwaukee mourns David Alston, mosque volunteer killed in shooting](https://www.aljazeera.com/video/newsfeed/2026/12/13/milwaukee-mourns-david-alston-mosque-volunteer-killed-in-shooting?traffic_source=rss)
+
+## 20. 🔍 From the French Riviera, the Mayor of Cannes Shakes Up France’s Election
+
+**Politics** · France · 2 sources · Coverage: L 100% · C 0% · R 0%
+
+**Blindspot for the Right:** covered mostly by left-leaning outlets.
+
+- David Lisnard, a conservative, has shot up in the polls for next year’s presidential election.
+- Polls have shown David Lisnard rising in popularity as he promotes himself as 'the best antidote to the extemes'.
+- Supporters say he is the candidate likeliest to defeat the far right.
+
+**Headlines by outlet:**
+
+- New York Times (Lean Left): [From the French Riviera, the Mayor of Cannes Shakes Up France’s Election](https://www.nytimes.com/2026/12/12/world/europe/david-lisnard-france-president.html)
+- Al Jazeera (Lean Left): [French right-wing presidential candidate draws 15,000 people in first rally](https://www.aljazeera.com/news/2026/12/13/french-right-wing-presidential-candidate-draws-15000-people-in-first-rally?traffic_source=rss)
+
+## 21. A year on from Bondi shooting, a divided Australia looks for hope
+
+**World** · Australia · 2 sources · Coverage: L 50% · C 50% · R 0%
+
+- Many had called for the country to emerge more unified after the deadly mass shooting.
+- Australia's image of itself - a harmonious, safe nation - remains shattered by the tragedy.
+- Those efforts remain very much a work in progress.
+
+**Headlines by outlet:**
+
+- New York Times (Lean Left): [A Year After Bondi Massacre, Australia Struggles for Unity](https://www.nytimes.com/2026/12/13/world/australia/bondi-massacre-anniversary.html)
+- BBC News (Center): [A year on from Bondi shooting, a divided Australia looks for hope](https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss)
+
+## 22. Trump plays down reports of possible US military action against Cuba
+
+**Politics** · US, Cuba · 2 sources · Coverage: L 0% · C 50% · R 50%
+
+- Trump says the US is not considering immediate military action against Cuba, as President Miguel Diaz-Canel warns of a growing threat and says the island is strengthening its defenses.
+- Sunday on CBS’s “Face the Nation,” Rep. Dan Crenshaw (R-TX) said he would support military action in Cuba if proposed by the Trump administration.
+- Partial transcript as follows: MARGARET BRENNAN: Well, let me ask you about another possible action here.
+
+**Headlines by outlet:**
+
+- Deutsche Welle (Center): [Trump plays down reports of possible US military action against Cuba](https://www.dw.com/en/trump-plays-down-reports-of-possible-us-military-action-against-cuba/a-80211462?maca=en-rss-en-top-1022-rdf)
+- Breitbart (Right): [Rep. Crenshaw: I Would Support Trump Administration Military Action in Cuba](https://www.breitbart.com/clips/2026/12/13/rep-crenshaw-i-would-support-trump-administration-military-action-in-cuba/)
+
+## 23. 🔍 Vance and Rubio tied in 2028 GOP primary poll as Harris leads Democratic field
+
+**Politics** · 2 sources · Coverage: L 0% · C 0% · R 100%
+
+**Blindspot for the Left:** covered mostly by right-leaning outlets.
+
+- Vice President JD Vance and Secretary of State Marco Rubio are tied in the latest 2028 Republican Party presidential primary poll, while former Vice President Kamala Harris leads the possible Democratic primary field.
+- Former Vice President Kamala Harris (D) appears to be sitting at the top of the pile when it comes to who some Democrats want as the next leader of the nation.
+- Vance and Rubio both stand at 32% in an NBC News Decision Desk poll, doubling the support of Gov. Ron DeSantis (R-FL)
+
+**Headlines by outlet:**
+
+- Breitbart (Right): [Poll: Kamala Harris Dominates List of Possible 2028 Democrat Presidential Candidates](https://www.breitbart.com/politics/2026/12/13/poll-kamala-harris-dominates-list-of-possible-2028-democrat-presidential-candidates/)
+- Washington Examiner (Lean Right): [Vance and Rubio tied in 2028 GOP primary poll as Harris leads Democratic field](https://www.washingtonexaminer.com/news/campaigns/presidential/4832950/jd-vance-marco-rubio-2028-gop-primary-poll/)
+
+## 24. France's hard left hails Greens' backing of Melenchon for president
+
+**Politics** · France · 2 sources · Coverage: L 50% · C 50% · R 0%
+
+- The backing from France's Greens gives hard-left politician Jean-Luc Melenchon a boost in his bid to reach next year's presidential runoff.
+- Green leader Marine Tondelier withdraws from presidential race, throws support behind Melenchon to defeat far right.
+- Far-right leader Marine Le Pen is currently topping the polls.
+
+**Headlines by outlet:**
+
+- Deutsche Welle (Center): [France's hard left hails Greens' backing of Melenchon for president](https://www.dw.com/en/france-s-hard-left-hails-greens-backing-of-melenchon-for-president/a-80212184?maca=en-rss-en-top-1022-rdf)
+- Al Jazeera (Lean Left): [France’s Greens vote to back Melenchon for president](https://www.aljazeera.com/news/2026/12/13/frances-greens-vote-to-back-melenchon-for-president?traffic_source=rss)
+
+## 25. 🔍 Mamdani blames ‘normalization of bigotry’ for rise in mosque attacks after Milwaukee shooting
+
+**Conflict** · 2 sources · Coverage: L 0% · C 0% · R 100%
+
+**Blindspot for the Left:** covered mostly by right-leaning outlets.
+
+- Sunday on NBC’s “Meet the Press,” New York City Mayor Zohran Mamdani (D) said the Republican Party’s “normalization of bigotry” contributes to incidents like Friday’s deadly shooting at a Milwaukee mosque.
+- New York City Mayor Zohran Mamdani commented on the recent rise in attacks on Islamic places of worship following Friday’s targeted shooting at a Milwaukee mosque.
+- Speaking with NBC News’s Meet the Press host Kristen Welker on Sunday, Mamdani blamed the violence on the “normalization of bigotry” against Muslims in the United States.
+
+**Headlines by outlet:**
+
+- Breitbart (Right): [Mamdani: Republican Party's 'Normalization of Bigotry' Contributes to Shootings](https://www.breitbart.com/politics/2026/12/13/mamdani-republican-partys-normalization-of-bigotry-contributes-to-shootings/)
+- Washington Examiner (Lean Right): [Mamdani blames ‘normalization of bigotry’ for rise in mosque attacks after Milwaukee shooting](https://www.washingtonexaminer.com/news/crime/4832934/mamdani-bigotry-mosque-attacks-milwaukee-shooting/)
+
+## 26. A 116-year-old Pennsylvania woman has been named the world's oldest person
+
+**World** · US · 2 sources · Coverage: L 50% · C 0% · R 50%
+
+- An American woman was named the world's oldest living person on Friday, and her secret to longevity appears to be quite simple.
+- Naomi Whitehead becomes the first American to be named the world's oldest person in over a decade.
+
+**Headlines by outlet:**
+
+- Breitbart (Right): [VIDEO: American Woman Born in 1910 Named World's Oldest Person at 116](https://www.breitbart.com/local/2026/12/12/video-american-woman-born-1910-named-worlds-oldest-person-116/)
+- NPR (Lean Left): [A 116-year-old Pennsylvania woman has been named the world's oldest person](https://www.npr.org/2026/12/13/nx-s1-6076865/oldest-person-in-world-american-naomi-whitehead-116)
+
+## 27. Ex-Catalan president renews independence call after returning to Spain from exile
+
+**Politics** · Spain · 2 sources · Coverage: L 50% · C 50% · R 0%
+
+- Carles Puigdemont, Catalonia's former separatist leader, has returned to Spain after nine years in exile and has renewed calls for the region to break away from the country.
+- Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum in 2017.
+
+**Headlines by outlet:**
+
+- BBC News (Center): [Ex-Catalan president renews independence call after returning to Spain from exile](https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss)
+- Sky News (Lean Left): [Former Catalan leader returns to Spain after years in exile](https://news.sky.com/story/former-catalan-leader-carles-puigdemont-returns-to-spain-after-nine-years-in-exile-in-belgium-13623285)
+
+## 28. 🔍 World's oldest person, British supercentenarian Ethel Caterham, dies at 117
+
+**World** · UK · 2 sources · Coverage: L 100% · C 0% · R 0%
+
+**Blindspot for the Right:** covered mostly by left-leaning outlets.
+
+- British supercentenarian Ethel Caterham, the world's oldest person, has died at the age of 117.
+- Ms. Caterham was the first British person to reach 117 years old.
+- Asked last year about the secret to her longevity, Caterham said: "Never arguing with anyone.
+
+**Headlines by outlet:**
+
+- CBC News (Lean Left): [World's oldest person, British supercentenarian Ethel Caterham, dies at 117](https://www.cbc.ca/news/world/world-oldest-person-ethel-caterham-obit-9.7459072?cmp=rss)
+- New York Times (Lean Left): [Ethel Caterham, World’s Oldest Person, Dies at 117](https://www.nytimes.com/2026/12/12/world/europe/oldest-person-dies-england.html)
+
+## 29. Somalia relaunches national airline after 35-year absence from the skies
+
+**Business** · Somalia · 1 source · Coverage: L 100% · C 0% · R 0%
+
+- Somalia seeks to boost its economy and strengthen ties with its diaspora as its airline enters a competitive market.
+- Three Somali aircraft have landed at Mogadishu’s international airport to mark the relaunch of the national airline.
+
+**Headlines by outlet:**
+
+- Al Jazeera (Lean Left): [Somalia relaunches national airline after 35-year absence from the skies](https://www.aljazeera.com/news/2026/12/13/somalia-relaunches-national-airline-after-35-year-absence-from-the-skies?traffic_source=rss)
+- Al Jazeera (Lean Left): [Somalia relaunches its national airline after a 35-year hiatus](https://www.aljazeera.com/video/newsfeed/2026/12/13/somalia-relaunches-its-national-airline-after-a-35-year-hiatus?traffic_source=rss)
+
+## 30. 🔍 Iran calls Trump’s reported $300M medical aid offer a ‘shameful lie’ as flu outbreak rages
 
 **Politics** · US, Iran · 2 sources · Coverage: L 0% · C 0% · R 100%
 
@@ -361,95 +460,176 @@ Ranked by how widely each story was covered. Bias ratings: AllSides (outlet leve
 - Fox News (Right): [Trump offers Iran $300M medical lifeline amid wartime shortages, looming shutdown: report](https://www.foxnews.com/world/trump-offers-iran-300m-medical-lifeline-wartime-shortages-looming-shutdown-report)
 - New York Post (Lean Right): [Iran calls Trump’s reported $300M medical aid offer a ‘shameful lie’ as flu outbreak rages](https://nypost.com/2026/12/12/world-news/iran-calls-trumps-reported-300m-medical-aid-offer-a-shameful-lie-as-flu-outbreak-rages/)
 
-## 23. 🔍 U.S. draw sets up Sweden showdown at 2027 Women's World Cup
+## 31. White House reports Trump will sign trade deal with Vietnam during G20 summit
 
-**Sports** · US, Brazil, Italy · 2 sources · Coverage: L 100% · C 0% · R 0%
+**Politics** · US, Vietnam, China · 2 sources · Coverage: L 0% · C 50% · R 50%
 
-**Blindspot for the Right:** covered mostly by left-leaning outlets.
-
-- The U.S. will face familiar rival Sweden and two other opponents in Group H when the 2027 FIFA Women's World Cup kicks off in Brazil next June.
-- Canada on Friday drew Italy, China and either Venezuela or South Africa as its group stage opponents for the Women's World Cup next summer in Brazil.
-- Here's what to know about the draw and the road ahead.
+- President Trump will sign a trade deal with Vietnam at the Group of 20 (G20) summit in Miami next week as he prepares to meet with other world leaders for bilateral meetings, including with Chinese leader Xi Jinping.
+- The White House said Trump will sign the deal alongside Vietnamese President To Lam, Reuters reported Saturday,...
+- President Trump will host Chinese President Xi Jinping for a bilateral dinner after the Group of 20 (G20) summit in Florida on Tuesday evening, a White House official confirmed to The Hill Saturday.
 
 **Headlines by outlet:**
 
-- CBC News (Lean Left): [Women's World Cup 2027: Canada's squad in Group D with Italy, China and Venezuela/South Africa](https://www.cbc.ca/sports/soccer/soccer-women-s-world-cup-draw-9.7457323?cmp=rss)
-- NPR (Lean Left): [U.S. draw sets up Sweden showdown at 2027 Women's World Cup](https://www.npr.org/2026/12/11/nx-s1-6069495/fifa-womens-world-cup-soccer-brazil-2027)
+- The Hill (Center): [Trump to host Xi for bilateral dinner after G20](https://thehill.com/homenews/administration/6276864-trump-xi-g20-bilateral-meeting-dinner/)
+- The Hill (Center): [White House reports Trump will sign trade deal with Vietnam during G20 summit](https://thehill.com/homenews/administration/6276872-trump-vietnam-trade-deal-g20/)
+- New York Post (Lean Right): [Trump to sign Vietnam trade deal days after $919M Trump Tower unveiled in Hanoi](https://nypost.com/2026/12/12/world-news/trump-to-sign-vietnam-trade-deal-at-miami-g20-summit-after-trump-tower-announcement/)
 
-## 24. Rallies and recrimination in wake of brutal NY killing of Asian cook
+## 32. Texas teen and sister found shot and buried under concrete in Mexico after vanishing on ATV ride: officials
 
-**Politics** · US · 1 source · Coverage: L 0% · C 100% · R 0%
+**Crime & Justice** · Mexico · 1 source · Coverage: L 0% · C 0% · R 100%
 
-- "National Jacky Liang Day" rallies are underway in the US in the wake of a brutal murder in New York City.
-- The killing has set off a political blame game, with President Donald Trump among the loudest voices.
+- El Paso teen Karla Hernández Talavera and her sister Alexa were found dead under concrete in a Ciudad Juárez ditch after police arrested her boyfriend.
 
-**Source:** [Deutsche Welle](https://www.dw.com/en/rallies-and-recrimination-in-wake-of-brutal-ny-killing-of-asian-cook/a-80210725?maca=en-rss-en-top-1022-rdf) (Center)
+**Source:** [Fox News](https://www.foxnews.com/world/texas-teen-sister-found-shot-buried-under-concrete-mexico-after-vanishing-atv-ride-officials) (Right)
 
-## 25. Dozens arrested in Israel as Netanyahu backers set fire to highways after his ouster: ‘We will paralyze the country’
+## 33. China’s Xi fretting over AI’s rapid growth, nervous tech could be too powerful to control: report
 
-**Crime & Justice** · Israel · 1 source · Coverage: L 0% · C 0% · R 100%
+**Tech** · China · 1 source · Coverage: L 0% · C 0% · R 100%
 
-- At least 24 people were arrested during the skirmishes, including two on suspicion of assaulting officers, while at least five cops were injured, including one who had a stone thrown at him, according to police.
+- Xi and top Beijing officials have pushed for a unified national approach to AI development, referring to it as "one chessboard for the whole country."
 
-**Source:** [New York Post](https://nypost.com/2026/12/12/world-news/clashes-erupt-in-israel-after-netanyahu-backers-block-tel-aviv-highway-we-will-paralyze-the-country/) (Lean Right)
+**Source:** [New York Post](https://nypost.com/2026/12/13/world-news/telltale-sign-xi-jinping-is-uneasy-ai-is-growing-too-powerful-in-china-report/) (Lean Right)
 
-## 26. Forget traffic! Futuristic Chinese SUV carries its own flying machine
+## 34. Rare Earth Shortages Raise the Stakes for Trump’s Meeting With Xi
 
-**Business** · China, Indonesia · 1 source · Coverage: L 0% · C 0% · R 100%
+**Politics** · US, China · 1 source · Coverage: L 100% · C 0% · R 0%
 
-- The maiden flight of the "flying car," made by Chinese company Aridge, went off without a hitch over Bali, Indonesia.
-- The Chinese company signed an agreement with Garuda Indonesia airlines to start operations in the 17,000-island nation in 2028.
-- Transportation Minister Dudy Purwagandhi attended.
+- Prices for some metals have soared to more than 100 times their price in China, and supply disruptions could threaten production of Nvidia’s advanced chips.
 
-**Source:** [New York Post](https://nypost.com/2026/12/12/world-news/chinese-300k-suv-with-detachable-aircraft-makes-flight-debut-in-indonesia/) (Lean Right)
+**Source:** [New York Times](https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html) (Lean Left)
 
-## 27. Massive explosion rips through Serbian sky early Saturday morning
+## 35. Visions of Apocalypse for Neighbors of Explosives Plant That Blew Up
 
-**World** · Serbia · 1 source · Coverage: L 100% · C 0% · R 0%
+**World** · 1 source · Coverage: L 100% · C 0% · R 0%
 
-- NPR's Felix Contreras speaks with veteran journalist Guy De Launey about the massive explosion at a weapon manufacturing facility near the Serbian capital Belgrade.
+- Serbians who witnessed the deadly blast could not find enough superlatives to describe it.
 
-**Source:** [NPR](https://www.npr.org/2026/12/12/nx-s1-6076858/massive-explosion-rips-through-serbian-sky-early-saturday-morning) (Lean Left)
+**Source:** [New York Times](https://www.nytimes.com/2026/12/13/world/europe/serbia-explosive-factory-survivors.html) (Lean Left)
 
-## 28. China’s Xi to attend G20 in Miami
+## 36. Why is Lula meeting Xi, Carney and Sheinbaum at Trump’s G20?
 
-**Politics** · China, US · 2 sources · Coverage: L 0% · C 50% · R 50%
+**Politics** · Brazil, US, Canada · 1 source · Coverage: L 100% · C 0% · R 0%
 
-- Chinese President Xi Jinping will attend the Group of 20 (G20) summit in Miami next week at the invitation of President Trump and will deliver an address on the global economy, according to the nation's Foreign Ministry.
-- “President Xi Jinping will attend and address the summit and elaborate on China’s positions and propositions on promoting...
-- The Chinese Foreign Ministry confirmed that genocidal communist dictator Xi Jinping will be attending the G20 summit on December 14.
+- Brazil’s Lula has confirmed talks with China and a trilateral with Canada and Mexico, but no one-on-one set with Trump.
+
+**Source:** [Al Jazeera](https://www.aljazeera.com/news/2026/12/13/why-is-lula-meeting-xi-carney-and-sheinbaum-at-trumps-g20?traffic_source=rss) (Lean Left)
+
+## 37. Explosions and bombs in Rome stoke fear of criminal turf war in Italy's capital
+
+**Conflict** · Italy · 1 source · Coverage: L 100% · C 0% · R 0%
+
+- A wave of homemade bombings is shaking Rome's working-class neighborhoods, raising fears of a turf war among rival crime groups and exposing deeper social problems fueling the violence.
+
+**Source:** [NPR](https://www.npr.org/2026/12/13/nx-s1-6070533/explosions-and-bombs-in-rome-stoke-fear-of-criminal-turf-war-in-italys-capital) (Lean Left)
+
+## 38. A return to Haiti's Hotel Oloffson
+
+**World** · Haiti · 1 source · Coverage: L 100% · C 0% · R 0%
+
+- After gang violence and fire destroyed Haiti's iconic Hotel Oloffson, the man who ran it for nearly four decades returns to the ruins – and finds a reason for hope.
+
+**Source:** [NPR](https://www.npr.org/2026/12/13/nx-s1-6069754-e1/a-return-to-haitis-hotel-oloffson) (Lean Left)
+
+## 39. Indonesia military helicopter crash kills six soldiers, injures another
+
+**Conflict** · Indonesia · 1 source · Coverage: L 100% · C 0% · R 0%
+
+- Preliminary information indicates the helicopter deployed to support a training exercise.
+
+**Source:** [Al Jazeera](https://www.aljazeera.com/news/2026/12/13/indonesia-military-helicopter-crash-kills-six-soldiers-injures-another?traffic_source=rss) (Lean Left)
+
+## 40. Inside Gaza’s surprising beauty boom — Nips, tucks and ‘skinny shots’
+
+**World** · Gaza · 1 source · Coverage: L 0% · C 0% · R 100%
+
+- “As we age, we have to keep up with these things.
+
+**Source:** [New York Post](https://nypost.com/2026/12/13/world-news/inside-gazas-surprising-beauty-boom-nips-tucks-and-skinny-shots/) (Lean Right)
+
+## 41. Atlanta strip club thief makes off with cash, booze and a golf cart. One employee’s reaction is surprising
+
+**World** · 1 source · Coverage: L 100% · C 0% · R 0%
+
+- The break-in at the Blue Flame Lounge was all caught on camera.
+
+**Source:** [The Independent](https://www.independent.co.uk/news/world/americas/crime/atlanta-strip-club-thief-money-golf-cart-b3101927.html) (Lean Left)
+
+## 42. Greer waves off concern about China retaliation with export controls
+
+**World** · China, US · 1 source · Coverage: L 0% · C 100% · R 0%
+
+- U.S. Trade Representative Jamieson Greer on Sunday waved off concern about China retaliating against the U.S. for tightening export controls in the wake of the Nvidia scandal.
+- “China always likes to retaliate whenever any country does anything that they don't like.
+
+**Source:** [The Hill](https://thehill.com/business/6277758-greer-dismisses-china-retaliation/) (Center)
+
+## 43. Trump says Putin will join G20 via Zoom
+
+**Politics** · Russia, US, China · 2 sources · Coverage: L 0% · C 100% · R 0%
+
+- President Trump said Saturday evening that Russian President Vladimir Putin would join the upcoming Group of 20 (G20) leaders summit virtually, after previously indicating the leader would likely skip the annual meeting.
+- Russia's Vladimir Putin is expected to join G20 talks virtually.
+- Donald Trump and Xi Jinping are set to meet for the fourth time this year on Tuesday after the G20 summit in Miami.
 
 **Headlines by outlet:**
 
-- The Hill (Center): [China’s Xi to attend G20 in Miami](https://thehill.com/policy/international/6273970-xi-jinping-to-attend-g20-summit-florida-trump/)
-- Breitbart (Right): [China Confirms Xi Jinping Will Visit Miami for G20 Summit](https://www.breitbart.com/asia/2026/12/11/china-confirms-xi-jinping-will-visit-miami-g20-summit/)
+- Deutsche Welle (Center): [G20 summit: US downplays expectations for Trump-Xi dinner](https://www.dw.com/en/g20-summit-us-downplays-expectations-for-trump-xi-dinner/a-80210928?maca=en-rss-en-top-1022-rdf)
+- The Hill (Center): [Trump says Putin will join G20 via Zoom](https://thehill.com/homenews/administration/6277092-putin-to-join-g20-summit-virtually/)
 
-## 29. Ben-Gvir sprayed with sewage water during anti-Eisenkot protest
+## 44. Crystal Palace beat Manchester United 2-1 in Premier League relegation spar
 
-**Human Rights** · Israel · 1 source · Coverage: L 100% · C 0% · R 0%
+**Sports** · 1 source · Coverage: L 100% · C 0% · R 0%
 
-- Israel’s ex-National Security Minister Ben-Gvir was sprayed by a water cannon at protests against Eisenkot’s government.
+- Bottom-of-the-table Crystal Palace move level on points with Man United in latest shock for Premier League giants.
 
-**Source:** [Al Jazeera](https://www.aljazeera.com/video/newsfeed/2026/12/12/ben-gvir-sprayed-with-sewage-water-during-anti-eisenkot-protest?traffic_source=rss) (Lean Left)
+**Source:** [Al Jazeera](https://www.aljazeera.com/sports/2026/12/13/crystal-palace-beat-manchester-united-2-1-in-premier-league-relegation-spar?traffic_source=rss) (Lean Left)
 
-## 30. Prosecutors pursue life sentence in Mangione case: ‘Crime of terrorism’
+## 45. One person killed in 'targeted attack on Muslim community' at Milwaukee mosque
 
-**World** · 1 source · Coverage: L 0% · C 0% · R 100%
+**Conflict** · 2 sources · Coverage: L 50% · C 50% · R 0%
 
-- Federal prosecutors argued in a court filing Saturday that Luigi Mangione’s killing of UnitedHealthcare CEO Brian Thompson is deserving of a life sentence and was akin to an act of terrorism.
-- “In murdering Mr. Thompson, the defendant advanced a profoundly dangerous proposition: that an individual who believes strongly enough in the righteousness of a cause
+- Imam Mohamed Camara, in a statement posted on the website of the Milwaukee Islamic Dawah Center, urged members of the community not to be changed by fear, or to abandon their worship.
+- The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.
 
-**Source:** [Washington Examiner](https://www.washingtonexaminer.com/news/crime/4832622/prosecutors-pursue-life-sentence-mangione-case/) (Lean Right)
+**Headlines by outlet:**
 
-## 31. 500 applications and no luck: A top student's battle to find a job in China
+- BBC News (Center): [One person killed in 'targeted attack on Muslim community' at Milwaukee mosque](https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss)
+- CBC News (Lean Left): [Day after 'targeted attack,' Milwaukee mosque reopens with calls for strength, devotion](https://www.cbc.ca/news/world/milwaukee-mosque-attack-charity-9.7459237?cmp=rss)
 
-**World** · China · 1 source · Coverage: L 0% · C 100% · R 0%
+## 46. Microsoft president warns of ‘perfect storm’ as AI outpaces cybersecurity
 
-- For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy.
+**Tech** · 1 source · Coverage: L 0% · C 0% · R 100%
 
-**Source:** [BBC News](https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss) (Center)
+- Microsoft President and Vice Chairman Brad Smith spoke on the dangers of artificial intelligence threatening the nation’s cybersecurity while making the case for federal legislation to tackle this growing problem.
+- “We’re really seeing a perfect storm,” Smith told Fox News host Peter Doocy on The Sunday Briefing.
 
-## 32. He Helped Topple Maduro. A Giant Oil Deal Was His Reward.
+**Source:** [Washington Examiner](https://www.washingtonexaminer.com/policy/technology/4832992/microsoft-brad-smith-perfect-storm-ai-cybersecurity/) (Lean Right)
+
+## 47. Trump tells Zelensky during heated phone call not to expect more Patriot interceptors, despite stockpiles in Europe: report
+
+**Politics** · Ukraine, US · 1 source · Coverage: L 0% · C 0% · R 100%
+
+- President Trump told his Ukrainian counterpart Volodymyr Zelensky not to expect any more American interceptor missiles during a heated phone call over the weekend — as dozens of rockets bound for Ukraine lie idle in Europe.
+
+**Source:** [New York Post](https://nypost.com/2026/12/13/world-news/trump-tells-zelensky-not-to-expect-more-us-interceptors-as-missiles-sit-idle-in-europe-report/) (Lean Right)
+
+## 48. Trump’s cheesy gift to world leaders will have them yelling fore heaven’s sake
+
+**Politics** · US · 1 source · Coverage: L 100% · C 0% · R 0%
+
+- The president is hosting the G20 summit at Trump National Doral Golf Club Monday and Tuesday.
+
+**Source:** [The Independent](https://www.independent.co.uk/news/world/americas/us-politics/trump-g20-gift-miami-golf-clubs-b3101911.html) (Lean Left)
+
+## 49. Hondurans burn sculpture of a Palestinian girl in anti-war protest
+
+**Conflict** · Gaza · 1 source · Coverage: L 100% · C 0% · R 0%
+
+- Hondurans have burned a sculpture of a Palestinian girl as part of an anti-war protest.
+
+**Source:** [Al Jazeera](https://www.aljazeera.com/video/newsfeed/2026/12/13/hondurans-burn-sculpture-of-a-palestinian-girl-in-anti-war-protest?traffic_source=rss) (Lean Left)
+
+## 50. He Helped Topple Maduro. A Giant Oil Deal Was His Reward.
 
 **Business** · Venezuela, US · 1 source · Coverage: L 100% · C 0% · R 0%
 
@@ -458,250 +638,95 @@ Ranked by how widely each story was covered. Bias ratings: AllSides (outlet leve
 
 **Source:** [New York Times](https://www.nytimes.com/2026/12/11/world/americas/venezuela-alejandro-betancourt-trump-oil.html) (Lean Left)
 
-## 33. Netanyahu faces reckoning after Eisenkot commits to probe Oct. 7 security failures
+## 51. Exclusive — ‘It Was Crazy’: Iraqi News Executive Whose Brother Was Slain by ISIS Recounts Witnessing Donald Trump Assassination Attempt in Butler, Pennsylvania
 
-**World** · Israel · 2 sources · Coverage: L 50% · C 0% · R 50%
+**Politics** · Iraq, US · 1 source · Coverage: L 0% · C 0% · R 100%
 
-- Benjamin Netanyahu could face a reckoning over the security failures leading to the October 7 attack.
-- "Come in your masses to the demonstration to save our country," Netanyahu posted on social media.
+- SULAYMANIYAH, Iraq — Ahmad Najm, the founder of one of the biggest news networks in the Middle East, based here in the Kurdistan region of Iraq, took Breitbart News for a tour of his operations at Channel 8 in mid-November.
 
-**Headlines by outlet:**
+**Source:** [Breitbart](https://www.breitbart.com/politics/2026/12/13/exclusive-it-was-crazy-iraqi-news-executive-whose-brother-was-slain-by-isis-recounts-witnessing-donald-trump-assassination-attempt-in-butler-pennsylvania/) (Right)
 
-- HuffPost (Left): [Netanyahu May Face October 7 Reckoning As Eisenkot Lines Up State Probe](https://www.huffpost.com/entry/netanyahu-face-october-7-reckoning-eisenkot-state-probe_n_6b1b7989e4b0043a1fe538bc)
-- New York Post (Lean Right): [Netanyahu faces reckoning after Eisenkot commits to probe Oct. 7 security failures](https://nypost.com/2026/12/11/world-news/bibi-faces-reckoning-after-eisenkot-commits-to-commission-to-probe-oct-7-security-failures/)
-
-## 34. Trump holds up Saudi nuclear deal over Israel
-
-**Politics** · Saudi Arabia, US, Israel · 1 source · Coverage: L 0% · C 100% · R 0%
-
-- President Trump is reportedly sticking to his demand for Saudi Arabia to establish diplomatic relations with Israel before it can access U.S. civil nuclear technology as part of an energy deal.
-- A Saudi source has denied reports claiming Saudi Arabia has to normalize relations with Isarel before it can access U.S. civil nuclear technology as part of an energy deal.
-- The president has yet to follow through on his multibillion-dollar deal with Saudi Arabia to build a civilian nuclear program because of Riyadh’s unwillingness...
-
-**Headlines by outlet:**
-
-- The Hill (Center): [Trump holds up Saudi nuclear deal over Israel](https://thehill.com/policy/international/6276084-trump-saudi-nuclear-deal-stalled-israel/)
-- The Hill (Center): [Saudi source shuts down report claiming Trump is holding nuclear deal over Israel](https://thehill.com/policy/international/6276768-trump-saudi-nuclear-program/)
-
-## 35. Taylor Farms plant linked to lettuce that sparked explosive diarrhea outbreak had string of violations
-
-**Health** · US, Mexico · 1 source · Coverage: L 100% · C 0% · R 0%
-
-- The FDA linked the Mexican plant to the largest cyclospora outbreak in US history just one day before the inspection.
-
-**Source:** [The Independent](https://www.independent.co.uk/news/world/americas/taylor-farms-mexico-cyclospora-lettuce-sanitation-violations-b3101657.html) (Lean Left)
-
-## 36. Two dead including swastika-clad shooter, 19, who livestreamed rapid-fire attack on Wisconsin mosque
-
-**Conflict** · 1 source · Coverage: L 100% · C 0% · R 0%
-
-- Video online shows black-clad gunman with a tactical vest and a helmet possibly armed with a camera, firing away and walked toward the entrance of the mosque as prayer services ended Friday before being taken down by counter fire.
-- David Alston, 21, who died in the shooting, was identified as a volunteer security guard.
-
-**Headlines by outlet:**
-
-- The Independent (Lean Left): [Two dead including swastika-clad shooter, 19, who livestreamed rapid-fire attack on Wisconsin mosque](https://www.independent.co.uk/news/world/americas/crime/milwaukee-islamic-center-shooting-updates-b3101410.html)
-- The Independent (Lean Left): [Teen named as shooter in ‘targeted attack’ on Wisconsin mosque that left 1 victim dead as racist screed found](https://www.independent.co.uk/news/world/americas/crime/wisconsin-shooting-kaiden-fitterer-suspect-milwaukee-b3101642.html)
-
-## 37. Belgrade rallies to help victims of deadly factory explosions
-
-**World** · Serbia · 1 source · Coverage: L 100% · C 0% · R 0%
-
-- Residents across Belgrade are donating blood and organising emergency supplies after a series of explosions.
-
-**Source:** [Al Jazeera](https://www.aljazeera.com/video/newsfeed/2026/12/12/belgrade-rallies-to-help-victims-of-deadly-factory-explosions?traffic_source=rss) (Lean Left)
-
-## 38. JD Vance to Declare ‘The Era of Globalism Is Over’ in Address to World Business Leaders
-
-**Politics** · US · 1 source · Coverage: L 0% · C 0% · R 100%
-
-- Vice President JD Vance is expected to credit President Donald Trump with reshaping the American political debate over immigration, domestic manufacturing, and the offshoring of American jobs during an address to leading business executives at Trump National Doral on Saturday ahead of next week’s G20 summit.
-
-**Source:** [Breitbart](https://www.breitbart.com/politics/2026/12/12/jd-vance-to-declare-the-era-of-globalism-is-over-in-address-to-world-business-leaders/) (Right)
-
-## 39. Italian police fire water cannon as clashes erupt at Rome protest
-
-**Politics** · Italy · 1 source · Coverage: L 100% · C 0% · R 0%
-
-- Thousands demand higher wages, affordable housing and the resignation of Prime Minister Giorgia Meloni’s government.
-
-**Source:** [Al Jazeera](https://www.aljazeera.com/news/2026/12/12/italian-police-fire-water-cannon-as-clashes-erupt-at-rome-protest?traffic_source=rss) (Lean Left)
-
-## 40. ‘It is not getting better’: Poverty rises again in Milei’s Argentina
-
-**World** · Argentina · 1 source · Coverage: L 100% · C 0% · R 0%
-
-- Inflation has fallen, but poverty is increasing with less than a year until Argentine elections.
-
-**Source:** [Al Jazeera](https://www.aljazeera.com/economy/2026/12/12/it-is-not-getting-better-poverty-rises-again-in-mileis-argentina?traffic_source=rss) (Lean Left)
-
-## 41. Democrat Strategist James Carville Pushes Back Prediction of Trump’s Resignation to Tax Day 2027
-
-**Politics** · US · 1 source · Coverage: L 0% · C 0% · R 100%
-
-- Democratic strategist James Carville has pushed back his prediction of when President Donald Trump will resign from office, claiming recent developments involving congressional Republicans and the Federal Reserve demonstrate the president’s diminishing political influence, the Hill reported.
-
-**Source:** [Breitbart](https://www.breitbart.com/politics/2026/12/12/democrat-strategist-james-carville-pushes-back-prediction-of-trumps-resignation-to-tax-day-2027/) (Right)
-
-## 42. Iowa Democrat who won after quitting race cannot resign, delaying special election
-
-**Politics** · 1 source · Coverage: L 0% · C 0% · R 100%
-
-- An Iowa Democrat who won a state House seat after dropping out of the race can’t resign from it because he never took office, according to Iowa Secretary of State Paul Pate (R-IA).
-- The ruling means voters in Council Bluffs and Carter Lake will start the 2027 legislative session without a representative.
-
-**Source:** [Washington Examiner](https://www.washingtonexaminer.com/news/campaigns/state/4832505/iowa-democrat-won-after-quit-race-cannot-resign/) (Lean Right)
-
-## 43. In Gaza, Morocco balances ties with Israel and aid for Palestinians
-
-**Conflict** · Gaza, Israel · 1 source · Coverage: L 0% · C 100% · R 0%
-
-- Morocco plans to send troops to join the international stabilization force in Gaza.
-- While Rabat has emphasized training and aid for the Palestinians, Israel expects the force to disarm Hamas.
-
-**Source:** [Deutsche Welle](https://www.dw.com/en/in-gaza-morocco-balances-ties-with-israel-and-aid-for-palestinians/a-80200219?maca=en-rss-en-top-1022-rdf) (Center)
-
-## 44. Mourning Jacky Liang, Asian New Yorkers grapple with what justice means
-
-**World** · 1 source · Coverage: L 100% · C 0% · R 0%
-
-- Community leaders warn that Liang Jie Cai's death should not be used to fuel anti-Black sentiment.
-
-**Source:** [Al Jazeera](https://www.aljazeera.com/news/2026/12/12/mourning-jacky-liang-asian-new-yorkers-grapple-with-what-justice-means?traffic_source=rss) (Lean Left)
-
-## 45. Manchester City and Chelsea share 6-goals as Haaland misses late sitter
-
-**World** · 1 source · Coverage: L 100% · C 0% · R 0%
-
-- City defy Chelsea fightback as Emilio Martinez clanger allows leveller in Premier League but fail to close on Arsenal.
-
-**Source:** [Al Jazeera](https://www.aljazeera.com/sports/2026/12/12/manchester-city-and-chelsea-share-6-goals-as-haaland-misses-late-sitter?traffic_source=rss) (Lean Left)
-
-## 46. Trump admin pushed FIFA to sack top World Cup offical who worked for Biden, leaked emails show
-
-**Sports** · US · 1 source · Coverage: L 0% · C 0% · R 100%
-
-- Newly leaked internal emails from FIFA from 2025 reference Trump administration pressure to fire a top security official who previously worked for President Joe Biden.
-
-**Source:** [New York Post](https://nypost.com/2026/12/12/world-news/fifa-emails-detail-trump-teams-push-to-sack-ex-biden-homeland-security-official/) (Lean Right)
-
-## 47. Chicago Democrats Want to Cancel Their Party's Founder, President Andrew Jackson, by Renaming Park
-
-**Politics** · US · 1 source · Coverage: L 0% · C 0% · R 100%
-
-- The historic Chicago park named after Andrew Jackson, the seventh president of the United States and military hero of the Battle of New Orleans, will be rechristened if Democrats have their way.
-
-**Source:** [Breitbart](https://www.breitbart.com/politics/2026/12/12/chicago-democrats-canceling-their-party-s-founder-president-andrew-jackson-renaming-park/) (Right)
-
-## 48. Serbia explosion survivors describe waking to screams and blasts rocking homes
-
-**World** · Serbia · 1 source · Coverage: L 0% · C 100% · R 0%
-
-- Three days of national mourning have been declared after the overnight explosion in Barič near Belgrade.
-
-**Source:** [BBC News](https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss) (Center)
-
-## 49. Sen. Cory Booker Blocks Bill to Protect Victims of Sex Crimes from Contact with Abusers
-
-**World** · 1 source · Coverage: L 0% · C 0% · R 100%
-
-- Sen. Cory Booker (D-NJ) blocked a bill from being passed that would have protected the victims of sex-crimes from having "contact with their perpetrators.".
-
-**Source:** [Breitbart](https://www.breitbart.com/politics/2026/12/12/sen-cory-booker-blocks-bill-to-protect-victims-of-sex-crimes-from-contact-with-abusers/) (Right)
-
-## 50. Trump faces messaging challenges as White House press shop sits dark until New Year
-
-**Politics** · US · 1 source · Coverage: L 0% · C 0% · R 100%
-
-- President Donald Trump’s decision to forgo having a press secretary for months has coincided with major public relations challenges for the White House, particularly since the midterm elections left Republicans on the back foot.
-- The president recently tapped U.S. ambassador to the United Nations Mike Waltz to serve as the White House’s next press secretary.
-
-**Source:** [Washington Examiner](https://www.washingtonexaminer.com/news/white-house/4832481/trump-messaging-challenge-white-house-press-secretary/) (Lean Right)
-
-## 51. Serbia: Is the Balkans' arms powerhouse in trouble?
-
-**World** · Serbia · 1 source · Coverage: L 0% · C 100% · R 0%
-
-- The deadly blasts at an explosives plant near Belgrade have shaken Serbia's defense industry, the largest in the Western Balkans.
-- How important is the sector at home and abroad?
-
-**Source:** [Deutsche Welle](https://www.dw.com/en/serbia-is-the-balkans-arms-powerhouse-in-trouble/a-80210125?maca=en-rss-en-top-1022-rdf) (Center)
-
-## 52. JFK assassination report revelations may not be where conspiracy theorists have been looking
-
-**Politics** · 1 source · Coverage: L 0% · C 0% · R 100%
-
-- The revelations from Rep. Anna Paulina Luna’s (R-FL) report on new records about the assassination of President John F. Kennedy are not the cover-ups that have been implied by some, historians and experts say, but rather that the government is still hesitating to disclose documents about unrelated activities the CIA was engaged in at the
-
-**Source:** [Washington Examiner](https://www.washingtonexaminer.com/in_focus/4826728/jfk-assassination-experts-worry-luna-report-fueling-conspiracy-theories/) (Lean Right)
-
-## 53. Don’t blame Trump. It’s the Fed that’s killing the economy
-
-**Business** · US · 1 source · Coverage: L 0% · C 0% · R 100%
-
-- On Dec. 4, the Bureau of Labor Statistics delivered more bad news about the U.S. economy.
-- It’s the latest indication that the economy, despite its
-- Total nonfarm employment fell by 6,000 jobs in November, well below economists’ expectations.
-
-**Source:** [Washington Examiner](https://www.washingtonexaminer.com/op-eds/4830345/fed-interest-rate-hikes-hurting-economy/) (Lean Right)
-
-## 54. Parents of ‘White Tiger’ online cult victim say cyber sadist’s conviction only the beginning of their fight for justice
-
-**Tech** · Germany · 1 source · Coverage: L 0% · C 0% · R 100%
-
-- The heartbroken parents of Jay Taylor, 13, who was driven to suicide by a German cyber sadist known as “White Tiger,” aren’t done fighting for justice after their son’s tormentor was sentenced to nine and a half years behind bars.
-
-**Source:** [New York Post](https://nypost.com/2026/12/12/world-news/parents-of-jay-taylor-vow-to-keep-fighting-after-white-tiger-cyber-predator-sentenced-to-prison/) (Lean Right)
-
-## 55. Serbia’s Arms Industry Sold to Ukraine For Years, Audit Shows
+## 52. Serbia’s Arms Industry Sold to Ukraine for Years, Audit Shows
 
 **World** · Ukraine, Serbia, Russia · 1 source · Coverage: L 100% · C 0% · R 0%
 
-- Serbia has long been allied with Russia, but it’s arms makers still sold to the Ukrainian military through intermediaries, the audit showed.
+- Serbia has long been allied with Russia, but its arms makers still sold to the Ukrainian military through intermediaries, the audit showed.
 
 **Source:** [New York Times](https://www.nytimes.com/2026/12/12/world/europe/serbia-arms-industry-ukraine-russia.html) (Lean Left)
 
-## 56. Trump to dine with Xi Jinping after G20 as US officials downplay tensions
-
-**Politics** · US, China · 1 source · Coverage: L 100% · C 0% · R 0%
-
-- Trump has publicly indicated that both he and Xi wish to prolong an ongoing trade truce before it expires on 10 January.
-
-**Source:** [The Independent](https://www.independent.co.uk/news/world/americas/us-politics/trump-xi-erdogan-g20-vietnam-b3101670.html) (Lean Left)
-
-## 57. WATCH: NYC's Muslim Mayor Zohran Mamdani Botches Hanukkah Speech and Blames His Jewish Speechwriter
-
-**World** · 1 source · Coverage: L 0% · C 0% · R 100%
-
-- New York City Mayor Zohran Mamdani's (D) speech during a Hanukkah celebration with the Jewish community at Gracie Mansion turned into an awkward moment for him.
-
-**Source:** [Breitbart](https://www.breitbart.com/middle-east/2026/12/12/watch-nycs-muslim-mayor-zohran-mamdani-botches-hanukkah-speech-blames-jewish-speechwriter/) (Right)
-
-## 58. Here’s the latest.
-
-**World** · 1 source · Coverage: L 100% · C 0% · R 0%
-
-
-**Source:** [New York Times](https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion/heres-the-latest) (Lean Left)
-
-## 59. JD Vance and Marco Rubio won’t say they are running for president in 2028 — but they sure look like they are
-
-**Politics** · 1 source · Coverage: L 100% · C 0% · R 0%
-
-- The vice president and secretary of state are shadow-boxing around each other as both men prepare to launch campaigns for the 2028 GOP presidential nomination, Andrew Feinberg writes.
-- The Independent exclusively reported last month that Rubio is on ‘resignation watch’.
-
-**Headlines by outlet:**
-
-- The Independent (Lean Left): [Marco Rubio’s leaked 2027 plans hint at a possible presidential bid](https://www.independent.co.uk/news/world/americas/us-politics/marco-rubio-president-plans-leaked-b3101199.html)
-- The Independent (Lean Left): [JD Vance and Marco Rubio won’t say they are running for president in 2028 — but they sure look like they are](https://www.independent.co.uk/news/world/americas/us-politics/vance-rubio-2028-election-race-president-b3101412.html)
-
-## 60. Joe Concha torches Mamdani over 2028 buzz: Why not beg him to ‘usurp the Constitution?’
+## 53. Mike Johnson says serving out term depends on where he can have ‘bigger influence’
 
 **Politics** · US · 1 source · Coverage: L 0% · C 0% · R 100%
 
-- “Why not beg Mamdani to usurp the Constitution and run for president?
-- Washington Examiner columnist Joe Concha torched New York City Mayor Zohran Mamdani over calls for him to run for president in 2028 despite being constitutionally ineligible.
-- Concha joked Friday on Fox News’s Fox & Friends First.
+- Outgoing House Speaker Mike Johnson (R-LA) said serving out his next term depends on where he can have a bigger influence, either inside or outside Congress.
+- Within the past week, rumors have circulated about Johnson’s resignation after he lost the speakership in the midterm elections with Democrats taking majority control of the House.
 
-**Source:** [Washington Examiner](https://www.washingtonexaminer.com/news/entertainment/4832514/joe-concha-2028-beg-mamdani-usurp-constitution/) (Lean Right)
+**Source:** [Washington Examiner](https://www.washingtonexaminer.com/news/house/4832980/mike-johnson-serve-full-term-influence-congress/) (Lean Right)
+
+## 54. Belgium's prime minister resigns after failed budget negotiations
+
+**Politics** · 2 sources · Coverage: L 50% · C 50% · R 0%
+
+- Bart De Wever quits after months of failed negotiations over the country's budget.
+- The Belgian king accepted Bart De Wever’s resignation on Saturday afternoon, plunging the country into political turmoil.
+
+**Headlines by outlet:**
+
+- New York Times (Lean Left): [Belgian Prime Minister Resigns as Budget Woes Topple Government](https://www.nytimes.com/2026/12/12/world/europe/belgium-prime-minister-bart-de-dewever-resigns.html)
+- BBC News (Center): [Belgium's prime minister resigns after failed budget negotiations](https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss)
+
+## 55. Are altered allegiances affecting the Ukraine war?
+
+**Conflict** · Ukraine, Russia, US · 1 source · Coverage: L 100% · C 0% · R 0%
+
+- Diplomatic relations between the United States, Russia and Ukraine are shifting.
+
+**Source:** [Al Jazeera](https://www.aljazeera.com/video/inside-story/2026/12/13/are-altered-allegiances-affecting-the-ukraine-war?traffic_source=rss) (Lean Left)
+
+## 56. Boston Marathon Bomber Remains on Death Row After Judge Refuses to Overturn Sentence
+
+**Crime & Justice** · 1 source · Coverage: L 0% · C 0% · R 100%
+
+- Boston Marathon bomber Dzhokhar Tsarnaev's death sentence remains in place after a Clinton-appointed federal judge rejected the bid to have his capital punishment overturned.
+
+**Source:** [Breitbart](https://www.breitbart.com/law-and-order/2026/12/13/boston-marathon-bomber-remains-on-death-row-after-judge-refuses-to-overturn-sentence/) (Right)
+
+## 57. Trump at war: The way forward in Iran
+
+**Conflict** · US, Iran · 1 source · Coverage: L 0% · C 0% · R 100%
+
+- Democrats have made it clear that they intend to cut funding for the war and impeach President Donald Trump and Secretary of War Pete Hegseth for a variety of issues related to the conflict.
+- Its unpopularity was a major contributor to the Republicans’ midterm debacle.
+
+**Source:** [Washington Examiner](https://www.washingtonexaminer.com/premium/4826083/trump-at-war-way-forward-iran/) (Lean Right)
+
+## 58. Israel’s government is changing. So is Washington’s posture toward it
+
+**Politics** · Israel, US · 1 source · Coverage: L 0% · C 0% · R 100%
+
+- As Israel observes eight days of Hanukkah remembrance, Knesset and U.S. congressional political wrangling foreshadow a reset in U.S.-Israeli relations with massive geopolitical implications.
+- As the Christmas season approaches, Israeli and American political coalition-forming and closed-door deal-making raise the stakes for an elusive “peace on earth.
+- Hours before the Dec. 6 government formation deadline, Gadi
+
+**Source:** [Washington Examiner](https://www.washingtonexaminer.com/restoring-america/courage-strength-optimism/4830088/us-israel-relations-reset/) (Lean Right)
+
+## 59. Turncoat Haley Stevens gets local honor yanked after public outcry
+
+**World** · 1 source · Coverage: L 100% · C 0% · R 0%
+
+- A resolution honoring the outcast Democrat in Ferndale, Michigan, has been pulled from a local city council agenda.
+
+**Source:** [The Independent](https://www.independent.co.uk/news/world/americas/us-politics/haley-stevens-ferndale-resolution-pulled-b3101896.html) (Lean Left)
+
+## 60. Live updates: Senate passes bill to avoid government shutdown
+
+**Politics** · US · 2 sources · Coverage: L 0% · C 50% · R 50%
+
+- Following a series of obstacles, the Senate voted Friday night in favor of a House-approved stopgap funding bill, which passed a procedural hurdle in the upper chamber earlier in the day, to avoid a government shutdown just hours before the funding deadline.
+- The Senate’s action sends the funding measure, which passed the House on Wednesday,...
+- Senate Majority Leader John Thune (R-SD) warned that the Senate "is running out of time" this year to get bills passed, adding that is why Senate Republicans were considering passing "multiple bills together.".
+
+**Headlines by outlet:**
+
+- The Hill (Center): [Live updates: Senate passes bill to avoid government shutdown](https://thehill.com/homenews/administration/6273717-live-updates-trump-congress-government-shutdown/)
+- Breitbart (Right): [John Thune Warns 'Senate Is Running Out of Time' This Year to Pass Legislation](https://www.breitbart.com/politics/2026/12/12/john-thune-warns-senate-is-running-out-of-time-this-year-to-pass-legislation/)
