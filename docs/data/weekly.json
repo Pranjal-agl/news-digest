@@ -1,20 +1,20 @@
 {
- "start": "2026-12-07",
- "end": "2026-12-13",
- "days": 3,
+ "start": "2026-12-09",
+ "end": "2026-12-15",
+ "days": 4,
  "coverage": {
-  "left": 195,
-  "center": 118,
-  "right": 112,
-  "left_pct": 46,
-  "center_pct": 28,
-  "right_pct": 26
+  "left": 264,
+  "center": 160,
+  "right": 170,
+  "left_pct": 44,
+  "center_pct": 27,
+  "right_pct": 29
  },
  "stats": {
-  "stories": 163,
-  "blindspots": 24,
-  "blindspot_left": 7,
-  "blindspot_right": 17
+  "stories": 214,
+  "blindspots": 41,
+  "blindspot_left": 13,
+  "blindspot_right": 28
  },
  "stories": [
   {
@@ -305,6 +305,224 @@
    "date": "2026-12-12"
   },
   {
+   "id": "401ea139e0",
+   "title": "Israel's new government approves powerful state inquiry into failures around the Oct. 7 attack",
+   "link": "https://thehill.com/policy/international/israel-inquiry-october-7-failures-hamas/",
+   "source": "The Hill",
+   "summary": "JERUSALEM (AP) — Israel’s new government on Monday unanimously approved a state commission of inquiry into the security and policy failures surrounding Hamas' Oct. 7, 2023, attack, fulfilling a major campaign pledge. The surprise attack was the deadliest in Israel's history and sparked the war in Gaza. Former Prime Minister Benjamin Netanyahu had refused to...",
+   "image_url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/6b2069ea0f6b62.34819150.jpeg?w=900",
+   "published": "2026-12-13T21:26:02+00:00",
+   "updated": "2026-12-14T22:57:56+00:00",
+   "first_reported": {
+    "source": "CBC News",
+    "published": "2026-12-13T21:26:02+00:00"
+   },
+   "all_sources": [
+    "CBC News",
+    "HuffPost",
+    "New York Post",
+    "NPR",
+    "Fox News",
+    "BBC News",
+    "New York Times",
+    "The Hill",
+    "Breitbart"
+   ],
+   "source_count": 9,
+   "article_count": 9,
+   "bias_breakdown": {
+    "Left": 1,
+    "Lean Left": 3,
+    "Center": 2,
+    "Lean Right": 1,
+    "Right": 2
+   },
+   "bias_bar": {
+    "left_pct": 45,
+    "center_pct": 22,
+    "right_pct": 33,
+    "left": 4,
+    "center": 2,
+    "right": 3,
+    "unrated": 0,
+    "total": 9
+   },
+   "blindspot": null,
+   "is_blindspot": false,
+   "ownership_breakdown": {
+    "Media Conglomerate": 3,
+    "Government": 2,
+    "Corporation": 2,
+    "Independent": 1,
+    "Other": 1
+   },
+   "topic": "Conflict",
+   "places": [
+    {
+     "name": "Israel",
+     "region": "Middle East"
+    },
+    {
+     "name": "Gaza",
+     "region": "Middle East"
+    },
+    {
+     "name": "Qatar",
+     "region": "Middle East"
+    }
+   ],
+   "region": "Middle East",
+   "score": 10.296,
+   "is_trending": true,
+   "bullet_points": [
+    "Israel’s new cabinet unanimously approved the formation of a state commission of inquiry on Monday to look into the Oct. 7, 2023, terrorist attack.",
+    "Israel’s new government has unanimously approved a state commission of inquiry into the October 7, 2023, Hamas massacre, which former Prime Minister Benjamin Netanyahu says will be a “political whitewash.”",
+    "Israel's cabinet unanimously approved a state commission of inquiry into Oct. 7 Hamas attack, examining intelligence failures and Qatari funds to Hamas."
+   ],
+   "date": "2026-12-15"
+  },
+  {
+   "id": "733a5ddd59",
+   "title": "Putin defends Ukraine War at G20: 'Not an invasion'",
+   "link": "https://www.washingtontimes.com/news/2026/dec/14/putin-defends-ukraine-war-g20-not-invasion/",
+   "source": "Washington Times",
+   "summary": "Russian President Vladimir Putin on Monday defended Russia's invasion of Ukraine in a video address to world leaders at the G20 summit in Florida.",
+   "image_url": "https://twt-thumbs.washtimes.com/media/image/2026/12/14/AP26348619586161_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
+   "published": "2026-12-14T02:56:14+00:00",
+   "updated": "2026-12-15T04:15:13+00:00",
+   "first_reported": {
+    "source": "Fox News",
+    "published": "2026-12-14T02:56:14+00:00"
+   },
+   "all_sources": [
+    "Fox News",
+    "New York Post",
+    "Washington Times",
+    "The Hill",
+    "CBC News",
+    "Deutsche Welle",
+    "New York Times",
+    "BBC News"
+   ],
+   "source_count": 8,
+   "article_count": 10,
+   "bias_breakdown": {
+    "Lean Left": 2,
+    "Center": 3,
+    "Lean Right": 2,
+    "Right": 1
+   },
+   "bias_bar": {
+    "left_pct": 25,
+    "center_pct": 37,
+    "right_pct": 38,
+    "left": 2,
+    "center": 3,
+    "right": 3,
+    "unrated": 0,
+    "total": 8
+   },
+   "blindspot": null,
+   "is_blindspot": false,
+   "ownership_breakdown": {
+    "Media Conglomerate": 3,
+    "Government": 3,
+    "Other": 1,
+    "Corporation": 1
+   },
+   "topic": "Politics",
+   "places": [
+    {
+     "name": "Russia",
+     "region": "Europe"
+    },
+    {
+     "name": "Ukraine",
+     "region": "Europe"
+    },
+    {
+     "name": "UK",
+     "region": "Europe"
+    }
+   ],
+   "region": "Europe",
+   "score": 11.879,
+   "is_trending": true,
+   "bullet_points": [
+    "Russian President Vladimir Putin on Monday defended Russia's invasion of Ukraine in a video address to world leaders at the G20 summit in Florida.",
+    "European leaders, including Germany's Friedrich Merz, called out Russia's Vladimir Putin for his war on Ukraine.",
+    "World leaders attending the Group of 20 (G20) summit Monday fired back at Russian President Vladimir Putin, condemning him and Russia's war with Ukraine, and directly lambasted his foreign minister Sergey Lavrov."
+   ],
+   "date": "2026-12-15"
+  },
+  {
+   "id": "29e86a0201",
+   "title": "Powerful quake in northwest China kills dozens as rescuers search in freezing temperatures",
+   "link": "https://www.cbc.ca/news/world/northwest-china-earthquake-9.7460279?cmp=rss",
+   "source": "CBC News",
+   "summary": "A strong earthquake struck northwestern China's Gansu province early Monday, killing at least 62 people and injuring more than 120 as authorities rescued dozens in freezing temperatures.",
+   "image_url": "https://i.cbc.ca/ais/c91571fb-011f-4570-af61-6c0aaea4cd20,1797243440782/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C349%2C4096%2C2304%29%3B",
+   "published": "2026-12-14T02:37:33+00:00",
+   "updated": "2026-12-14T15:03:43+00:00",
+   "first_reported": {
+    "source": "CBC News",
+    "published": "2026-12-14T02:37:33+00:00"
+   },
+   "all_sources": [
+    "CBC News",
+    "New York Post",
+    "Deutsche Welle",
+    "NPR",
+    "HuffPost",
+    "BBC News",
+    "Fox News",
+    "New York Times"
+   ],
+   "source_count": 8,
+   "article_count": 9,
+   "bias_breakdown": {
+    "Left": 1,
+    "Lean Left": 3,
+    "Center": 2,
+    "Lean Right": 1,
+    "Right": 1
+   },
+   "bias_bar": {
+    "left_pct": 50,
+    "center_pct": 25,
+    "right_pct": 25,
+    "left": 4,
+    "center": 2,
+    "right": 2,
+    "unrated": 0,
+    "total": 8
+   },
+   "blindspot": null,
+   "is_blindspot": false,
+   "ownership_breakdown": {
+    "Government": 3,
+    "Media Conglomerate": 2,
+    "Corporation": 2,
+    "Independent": 1
+   },
+   "topic": "Climate & Environment",
+   "places": [
+    {
+     "name": "China",
+     "region": "Asia-Pacific"
+    }
+   ],
+   "region": "Asia-Pacific",
+   "score": 6.999,
+   "is_trending": true,
+   "bullet_points": [
+    "A strong earthquake struck northwestern China's Gansu province early Monday, killing at least 62 people and injuring more than 120 as authorities rescued dozens in freezing temperatures.",
+    "A strong earthquake struck a rural area of northwestern China, toppling houses made of stone, killing at least 62 people, and trapping dozens more under the rubble in freezing temperatures",
+    "A Gansu province earthquake has rescue crews racing through sub-freezing cold as 41 people remain trapped beneath collapsed buildings in northwest China."
+   ],
+   "date": "2026-12-15"
+  },
+  {
    "id": "70547a8f85",
    "title": "Hacker dumps passport info of millions of people after exploiting six nations' immigration systems",
    "link": "https://www.foxnews.com/world/hacker-dumps-passport-info-millions-people-after-exploiting-six-nations-immigration-systems",
@@ -380,79 +598,6 @@
     "A security researcher claims to have breached immigration systems in Nigeria and five other countries, gaining access to the travel records of millions of people, including world leaders and royals."
    ],
    "date": "2026-12-11"
-  },
-  {
-   "id": "b310737131",
-   "title": "Ukraine-Russia war latest: Zelensky invites Trump to make first visit to Kyiv as Putin ‘agrees to holiday ceasefire’",
-   "link": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-zelensky-putin-trump-news-b3101606.html",
-   "source": "The Independent",
-   "summary": "Zelensky calls Christmas and New Year truce an ‘example of how much can happen when America wants it’.",
-   "image_url": "https://static.independent.co.uk/2026/12/12/13/2296063951..?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
-   "published": "2026-12-11T21:05:26+00:00",
-   "updated": "2026-12-12T21:35:21+00:00",
-   "first_reported": {
-    "source": "New York Times",
-    "published": "2026-12-11T21:05:26+00:00"
-   },
-   "all_sources": [
-    "New York Times",
-    "Deutsche Welle",
-    "Fox News",
-    "BBC News",
-    "The Independent",
-    "New York Post",
-    "Al Jazeera"
-   ],
-   "source_count": 7,
-   "article_count": 8,
-   "bias_breakdown": {
-    "Lean Left": 3,
-    "Center": 2,
-    "Lean Right": 1,
-    "Right": 1
-   },
-   "bias_bar": {
-    "left_pct": 42,
-    "center_pct": 29,
-    "right_pct": 29,
-    "left": 3,
-    "center": 2,
-    "right": 2,
-    "unrated": 0,
-    "total": 7
-   },
-   "blindspot": null,
-   "is_blindspot": false,
-   "ownership_breakdown": {
-    "Government": 3,
-    "Media Conglomerate": 2,
-    "Corporation": 1,
-    "Individual": 1
-   },
-   "topic": "Politics",
-   "places": [
-    {
-     "name": "Ukraine",
-     "region": "Europe"
-    },
-    {
-     "name": "US",
-     "region": "Americas"
-    },
-    {
-     "name": "Russia",
-     "region": "Europe"
-    }
-   ],
-   "region": "Europe",
-   "score": 9.678,
-   "is_trending": true,
-   "bullet_points": [
-    "Volodymyr Zelenskyy invited President Donald Trump to visit Ukraine after a 50-minute call, hoping he would hear firsthand that Ukrainians seek peace.",
-    "Ukrainian President Volodymyr Zelensky renewed his invitation Saturday for President Trump to visit Ukraine -- insisting his war-weary country wants peace and firing back at accusations from the White House that he's \"ungrateful\" for US support.",
-    "US President Donald Trump urged Ukrainian President Volodymyr Zelenskyy to reach a peace deal with Russia."
-   ],
-   "date": "2026-12-12"
   },
   {
    "id": "64f26982bf",
@@ -651,6 +796,79 @@
     "Following a series of obstacles, the Senate voted Friday night in favor of a House-approved stopgap funding bill, which passed a procedural hurdle in the upper chamber earlier in the day, to avoid a government shutdown just hours before the funding deadline."
    ],
    "date": "2026-12-12"
+  },
+  {
+   "id": "55bab880f8",
+   "title": "UK ‘almost certain’ Russia behind energy cyber attack in June, officials say",
+   "link": "https://nypost.com/2026/12/14/world-news/uk-almost-certain-russia-behind-energy-cyber-attack-in-june-officials-say/",
+   "source": "New York Post",
+   "summary": "Britain is \"almost certain\" that Russia's FSB security service launched a cyberattack on the UK energy sector in June, Prime Minister Andy Burnham said.",
+   "image_url": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fbritains-prime-minister-andy-burnham-151967007.jpg?w%3D1024",
+   "published": "2026-12-14T08:50:00+00:00",
+   "updated": "2026-12-15T00:16:42+00:00",
+   "first_reported": {
+    "source": "Deutsche Welle",
+    "published": "2026-12-14T08:50:00+00:00"
+   },
+   "all_sources": [
+    "Deutsche Welle",
+    "CBC News",
+    "HuffPost",
+    "New York Post",
+    "Breitbart",
+    "New York Times"
+   ],
+   "source_count": 6,
+   "article_count": 7,
+   "bias_breakdown": {
+    "Left": 1,
+    "Lean Left": 2,
+    "Center": 1,
+    "Lean Right": 1,
+    "Right": 1
+   },
+   "bias_bar": {
+    "left_pct": 50,
+    "center_pct": 17,
+    "right_pct": 33,
+    "left": 3,
+    "center": 1,
+    "right": 2,
+    "unrated": 0,
+    "total": 6
+   },
+   "blindspot": null,
+   "is_blindspot": false,
+   "ownership_breakdown": {
+    "Government": 2,
+    "Corporation": 2,
+    "Media Conglomerate": 1,
+    "Other": 1
+   },
+   "topic": "Politics",
+   "places": [
+    {
+     "name": "Russia",
+     "region": "Europe"
+    },
+    {
+     "name": "UK",
+     "region": "Europe"
+    },
+    {
+     "name": "Poland",
+     "region": "Europe"
+    }
+   ],
+   "region": "Europe",
+   "score": 7.857,
+   "is_trending": true,
+   "bullet_points": [
+    "Britain is \"almost certain\" that Russia's FSB security service launched a cyberattack on the UK energy sector in June, Prime Minister Andy Burnham said.",
+    "Russia launched a cyber attack against Britain's energy infrastructure and the UK is launching sanctions against Russian spies in return.",
+    "Andy Burnham called it “the first Russian state-inspired attack on U.K. energy infrastructure.”"
+   ],
+   "date": "2026-12-15"
   },
   {
    "id": "44db5c4160",
@@ -895,6 +1113,214 @@
    "date": "2026-12-13"
   },
   {
+   "id": "c430df46d1",
+   "title": "US signs trade deals with Vietnam and India at G20",
+   "link": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "summary": "Trump says the agreements would lower tariffs on US exports and boost American agriculture, defence and aerospace.",
+   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/917f/live/339ca9a0-f83b-11f1-aa6e-fb4b04ba0b85.jpg",
+   "published": "2026-12-14T18:10:41+00:00",
+   "updated": "2026-12-15T04:05:57+00:00",
+   "first_reported": {
+    "source": "The Hill",
+    "published": "2026-12-14T18:10:41+00:00"
+   },
+   "all_sources": [
+    "The Hill",
+    "Al Jazeera",
+    "Washington Times",
+    "Breitbart",
+    "BBC News"
+   ],
+   "source_count": 5,
+   "article_count": 5,
+   "bias_breakdown": {
+    "Lean Left": 1,
+    "Center": 2,
+    "Lean Right": 1,
+    "Right": 1
+   },
+   "bias_bar": {
+    "left_pct": 20,
+    "center_pct": 40,
+    "right_pct": 40,
+    "left": 1,
+    "center": 2,
+    "right": 2,
+    "unrated": 0,
+    "total": 5
+   },
+   "blindspot": null,
+   "is_blindspot": false,
+   "ownership_breakdown": {
+    "Government": 2,
+    "Other": 2,
+    "Media Conglomerate": 1
+   },
+   "topic": "Business",
+   "places": [
+    {
+     "name": "US",
+     "region": "Americas"
+    },
+    {
+     "name": "Vietnam",
+     "region": "Asia-Pacific"
+    },
+    {
+     "name": "India",
+     "region": "South Asia"
+    }
+   ],
+   "region": "Americas",
+   "score": 7.626,
+   "is_trending": true,
+   "bullet_points": [
+    "Vietnam will drop tariffs on American industrial goods via a deal President Trump will sign on Monday, the top U.S. trade negotiator said.",
+    "The U.S. inked new trade deals with India and Vietnam on Monday that reduce tariffs on American goods and benefit the agricultural, defense and aerospace industries.",
+    "President Donald Trump signed a trade deal with Vietnam, and U.S. Trade Representative Jamieson Greer signed an interim trade agreement with India on Monday on the sidelines of the G20 at Trump National Doral in Florida."
+   ],
+   "date": "2026-12-15"
+  },
+  {
+   "id": "3e6b934769",
+   "title": "Russia claims it will observe Christmas ceasefire with Ukraine",
+   "link": "https://www.independent.co.uk/news/world/europe/putin-ukraine-ceasefire-christmas-russia-b3102371.html",
+   "source": "The Independent",
+   "summary": "Trump has ‌backed the holiday ceasefires between the two countries.",
+   "image_url": "https://static.independent.co.uk/2026/12/14/10/Russia_Ukraine_War_67783.jpg?width=1200&auto=webp&crop=3%3A2",
+   "published": "2026-12-14T15:25:45+00:00",
+   "updated": "2026-12-15T02:21:00+00:00",
+   "first_reported": {
+    "source": "New York Post",
+    "published": "2026-12-14T15:25:45+00:00"
+   },
+   "all_sources": [
+    "New York Post",
+    "Breitbart",
+    "BBC News",
+    "Deutsche Welle",
+    "The Independent"
+   ],
+   "source_count": 5,
+   "article_count": 7,
+   "bias_breakdown": {
+    "Lean Left": 1,
+    "Center": 2,
+    "Lean Right": 1,
+    "Right": 1
+   },
+   "bias_bar": {
+    "left_pct": 20,
+    "center_pct": 40,
+    "right_pct": 40,
+    "left": 1,
+    "center": 2,
+    "right": 2,
+    "unrated": 0,
+    "total": 5
+   },
+   "blindspot": null,
+   "is_blindspot": false,
+   "ownership_breakdown": {
+    "Government": 2,
+    "Media Conglomerate": 1,
+    "Other": 1,
+    "Individual": 1
+   },
+   "topic": "Conflict",
+   "places": [
+    {
+     "name": "Ukraine",
+     "region": "Europe"
+    },
+    {
+     "name": "Russia",
+     "region": "Europe"
+    },
+    {
+     "name": "US",
+     "region": "Americas"
+    }
+   ],
+   "region": "Europe",
+   "score": 7.589,
+   "is_trending": true,
+   "bullet_points": [
+    "Russia will pause hostilities with Ukraine during three 48-hour ceasefires covering the Christmas and New Year's holidays, they claim.",
+    "President Donald Trump announced Monday at the G20 that Russia and Ukraine will hold a three-day ceasefire over Christmas, in addition to previously scheduled New Year's and Orthodox Christmas ceasefires.",
+    "Russia's military has said it will pause its invasion of Ukraine during the Christmas and New Year holidays."
+   ],
+   "date": "2026-12-15"
+  },
+  {
+   "id": "ac6d0c6bae",
+   "title": "WATCH: Trump welcomes G20 leaders to his Miami resort",
+   "link": "https://www.washingtontimes.com/news/2026/dec/14/watch-trump-welcomes-g20-leaders-miami-resort/",
+   "source": "Washington Times",
+   "summary": "World leaders are gathering Monday at President Trump's swanky Miami-area golf club for the start of two days of talks that are expected to touch on governance of artificial intelligence, trade and the war in Ukraine.",
+   "image_url": "https://twt-thumbs.washtimes.com/media/image/2026/12/14/G2__Summit_Trump_94891_s1440x1057.jpg?dd169a15466f5c5d1b791f5eadbe441ad5d7a4ce",
+   "published": "2026-12-14T11:20:14+00:00",
+   "updated": "2026-12-14T21:38:18+00:00",
+   "first_reported": {
+    "source": "The Independent",
+    "published": "2026-12-14T11:20:14+00:00"
+   },
+   "all_sources": [
+    "The Independent",
+    "Breitbart",
+    "The Hill",
+    "Washington Times",
+    "BBC News"
+   ],
+   "source_count": 5,
+   "article_count": 6,
+   "bias_breakdown": {
+    "Lean Left": 1,
+    "Center": 2,
+    "Lean Right": 1,
+    "Right": 1
+   },
+   "bias_bar": {
+    "left_pct": 20,
+    "center_pct": 40,
+    "right_pct": 40,
+    "left": 1,
+    "center": 2,
+    "right": 2,
+    "unrated": 0,
+    "total": 5
+   },
+   "blindspot": null,
+   "is_blindspot": false,
+   "ownership_breakdown": {
+    "Other": 2,
+    "Individual": 1,
+    "Media Conglomerate": 1,
+    "Government": 1
+   },
+   "topic": "Politics",
+   "places": [
+    {
+     "name": "US",
+     "region": "Americas"
+    },
+    {
+     "name": "Ukraine",
+     "region": "Europe"
+    }
+   ],
+   "region": "Americas",
+   "score": 6.138,
+   "is_trending": true,
+   "bullet_points": [
+    "Watch the G20 summit live as US president Donald Trump welcomes world leaders to Florida.",
+    "The annual G20 Summit is taking place at the US president’s South Florida golf resort, Trump National Doral Miami.",
+    "World leaders are gathering Monday at President Donald Trump's Miami-area golf club for the start of two days of talks."
+   ],
+   "date": "2026-12-15"
+  },
+  {
    "id": "2eec8a2a82",
    "title": "Ukraine: Kyiv car explosion kills several",
    "link": "https://www.dw.com/en/ukraine-kyiv-car-explosion-kills-several/a-80200258?maca=en-rss-en-top-1022-rdf",
@@ -1091,69 +1517,6 @@
    "date": "2026-12-11"
   },
   {
-   "id": "d8b084d558",
-   "title": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference",
-   "link": "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference",
-   "source": "NPR",
-   "summary": "Putin boasted that Russia has far more battlefield nuclear weapons than NATO and claimed his forces are making gains in Ukraine, even as the conflict takes an increasing toll on the Russian economy.",
-   "image_url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5863x3909+0+0/resize/5863x3909!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F8b%2Fd4%2Fa62e54a94db9b24adb3ccd2dc2a1%2Fap26344383101291.jpg",
-   "published": "2026-12-10T11:55:39+00:00",
-   "updated": "2026-12-10T20:40:48+00:00",
-   "first_reported": {
-    "source": "HuffPost",
-    "published": "2026-12-10T11:55:39+00:00"
-   },
-   "all_sources": [
-    "HuffPost",
-    "NPR",
-    "CBC News",
-    "New York Times"
-   ],
-   "source_count": 4,
-   "article_count": 4,
-   "bias_breakdown": {
-    "Left": 1,
-    "Lean Left": 3
-   },
-   "bias_bar": {
-    "left_pct": 100,
-    "center_pct": 0,
-    "right_pct": 0,
-    "left": 4,
-    "center": 0,
-    "right": 0,
-    "unrated": 0,
-    "total": 4
-   },
-   "blindspot": "right",
-   "is_blindspot": true,
-   "ownership_breakdown": {
-    "Corporation": 2,
-    "Independent": 1,
-    "Government": 1
-   },
-   "topic": "Politics",
-   "places": [
-    {
-     "name": "Russia",
-     "region": "Europe"
-    },
-    {
-     "name": "Ukraine",
-     "region": "Europe"
-    }
-   ],
-   "region": "Europe",
-   "score": 3.024,
-   "is_trending": true,
-   "bullet_points": [
-    "President Vladimir Putin boasted at a nationally televised news conference Thursday that Russia has far more battlefield nuclear weapons than NATO and claimed his forces are making gains in Ukraine, even as the nearly five-year conflict takes an increasing toll on the Russian economy.",
-    "The Russian president used the televised event to project strength as the nearly five-year conflict with Ukraine takes an increasing toll on the Russian economy.",
-    "President Vladimir V. Putin of Russia used his annual news conference to issue a broadside against Ukraine’s European allies."
-   ],
-   "date": "2026-12-11"
-  },
-  {
    "id": "3962dc0154",
    "title": "Napoleon's Sword Sells For $3.4 Million in Paris Auction",
    "link": "https://www.breitbart.com/europe/2026/12/10/napoleons-sword-sells-for-3-4-million-in-paris-auction/",
@@ -1346,341 +1709,6 @@
     "An American woman was named the world's oldest living person on Friday, and her secret to longevity appears to be quite simple."
    ],
    "date": "2026-12-12"
-  },
-  {
-   "id": "1d80e31418",
-   "title": "Why Saudi Arabia is struggling to stop Houthi drones from hitting Riyadh's skyline",
-   "link": "https://www.cbc.ca/news/world/houthi-attacks-saudi-arabia-riyadh-skyscrapers-9.7457627?cmp=rss",
-   "source": "CBC News",
-   "summary": "Shattered windows on Riyadh's iconic Kingdom Tower have become the latest symbol of a conflict Saudi Arabia can no longer contain. As Iran-backed Houthi strikes batter the Saudi economy and threaten Crown Prince Mohammed bin Salman's Vision 2030 ambitions, Riyadh is running out of good options.",
-   "image_url": "https://i.cbc.ca/ais/e7a2d444-b8af-4c0b-b784-5fee63915661,1797009454022/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
-   "published": "2026-12-11T03:23:06+00:00",
-   "updated": "2026-12-12T16:03:04+00:00",
-   "first_reported": {
-    "source": "Fox News",
-    "published": "2026-12-11T03:23:06+00:00"
-   },
-   "all_sources": [
-    "Fox News",
-    "CBC News",
-    "The Independent",
-    "New York Times"
-   ],
-   "source_count": 4,
-   "article_count": 4,
-   "bias_breakdown": {
-    "Lean Left": 3,
-    "Right": 1
-   },
-   "bias_bar": {
-    "left_pct": 75,
-    "center_pct": 0,
-    "right_pct": 25,
-    "left": 3,
-    "center": 0,
-    "right": 1,
-    "unrated": 0,
-    "total": 4
-   },
-   "blindspot": "right",
-   "is_blindspot": true,
-   "ownership_breakdown": {
-    "Media Conglomerate": 1,
-    "Government": 1,
-    "Individual": 1,
-    "Corporation": 1
-   },
-   "topic": "Conflict",
-   "places": [
-    {
-     "name": "Saudi Arabia",
-     "region": "Middle East"
-    },
-    {
-     "name": "Yemen",
-     "region": "Middle East"
-    },
-    {
-     "name": "Iran",
-     "region": "Middle East"
-    },
-    {
-     "name": "US",
-     "region": "Americas"
-    }
-   ],
-   "region": "Middle East",
-   "score": 4.782,
-   "is_trending": false,
-   "bullet_points": [
-    "Saudi Crown Prince Mohammed bin Salman skips Trump's Miami G20 summit to stay home amid Houthi attacks after a Riyadh Kingdom Tower strike hurt 13.",
-    "Shattered windows on Riyadh's iconic Kingdom Tower have become the latest symbol of a conflict Saudi Arabia can no longer contain.",
-    "The Houthis blamed Saudi Arabia for the deadly attack, which occurred days after the Iran-backed group struck a major skyscraper in the heart of the Saudi capital."
-   ],
-   "date": "2026-12-12"
-  },
-  {
-   "id": "f2f2bd9eff",
-   "title": "Security flaws exposed passport data of Modi, Macron and other world leaders",
-   "link": "https://www.cbc.ca/news/world/nigeria-immigration-agency-hack-9.7457056?cmp=rss",
-   "source": "CBC News",
-   "summary": "Britain said ‌on Friday it was urgently investigating a potential breach of British nationals' data after security flaws in immigration systems across six countries exposed records linked to Prince Harry, Meghan and millions of other travellers.",
-   "image_url": "https://i.cbc.ca/ais/3c8c8f17-d410-490c-b8da-f92923be0b38,1796987240691/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C600%2C6095%2C3428%29%3B",
-   "published": "2026-12-11T09:45:23+00:00",
-   "updated": "2026-12-12T09:02:33+00:00",
-   "first_reported": {
-    "source": "BBC News",
-    "published": "2026-12-11T09:45:23+00:00"
-   },
-   "all_sources": [
-    "BBC News",
-    "CBC News",
-    "Fox News",
-    "New York Times"
-   ],
-   "source_count": 4,
-   "article_count": 4,
-   "bias_breakdown": {
-    "Lean Left": 2,
-    "Center": 1,
-    "Right": 1
-   },
-   "bias_bar": {
-    "left_pct": 50,
-    "center_pct": 25,
-    "right_pct": 25,
-    "left": 2,
-    "center": 1,
-    "right": 1,
-    "unrated": 0,
-    "total": 4
-   },
-   "blindspot": null,
-   "is_blindspot": false,
-   "ownership_breakdown": {
-    "Government": 2,
-    "Media Conglomerate": 1,
-    "Corporation": 1
-   },
-   "topic": "Migration",
-   "places": [
-    {
-     "name": "France",
-     "region": "Europe"
-    },
-    {
-     "name": "India",
-     "region": "South Asia"
-    },
-    {
-     "name": "UK",
-     "region": "Europe"
-    },
-    {
-     "name": "Sri Lanka",
-     "region": "South Asia"
-    }
-   ],
-   "region": "Europe",
-   "score": 3.696,
-   "is_trending": false,
-   "bullet_points": [
-    "Britain said ‌on Friday it was urgently investigating a potential breach of British nationals' data after security flaws in immigration systems across six countries exposed records linked to Prince Harry, Meghan and millions of other travellers.",
-    "Security researcher Eaton Zveare revealed he breached the immigration systems of six countries—Nigeria, Zambia, Fiji, Ethiopia, Sri Lanka, and Ghana—exposing the passport and visa records of millions of travelers.",
-    "A researcher said he breached the border control systems of six nations, accessing travel documents of Emmanuel Macron, Narendra Modi, Prince Harry, Bill Gates and others."
-   ],
-   "date": "2026-12-12"
-  },
-  {
-   "id": "c811af188d",
-   "title": "India: Escaped tiger recaptured after days on the loose",
-   "link": "https://www.dw.com/en/india-escaped-tiger-recaptured-after-days-on-the-loose/a-80211086?maca=en-rss-en-top-1022-rdf",
-   "source": "Deutsche Welle",
-   "summary": "A dayslong search for an escaped tiger using drones and even elephants has been successful. The prodigal animal is now in the care of vets.",
-   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/632f/live/8acd1ec0-f693-11f1-8f90-d52a49eac251.jpg",
-   "published": "2026-12-13T02:25:54+00:00",
-   "updated": "2026-12-13T22:28:54+00:00",
-   "first_reported": {
-    "source": "BBC News",
-    "published": "2026-12-13T02:25:54+00:00"
-   },
-   "all_sources": [
-    "BBC News",
-    "Deutsche Welle",
-    "New York Times",
-    "NPR"
-   ],
-   "source_count": 4,
-   "article_count": 4,
-   "bias_breakdown": {
-    "Lean Left": 2,
-    "Center": 2
-   },
-   "bias_bar": {
-    "left_pct": 50,
-    "center_pct": 50,
-    "right_pct": 0,
-    "left": 2,
-    "center": 2,
-    "right": 0,
-    "unrated": 0,
-    "total": 4
-   },
-   "blindspot": "right",
-   "is_blindspot": true,
-   "ownership_breakdown": {
-    "Government": 2,
-    "Corporation": 1,
-    "Independent": 1
-   },
-   "topic": "World",
-   "places": [
-    {
-     "name": "India",
-     "region": "South Asia"
-    }
-   ],
-   "region": "South Asia",
-   "score": 6.031,
-   "is_trending": true,
-   "bullet_points": [
-    "A dayslong search for an escaped tiger using drones and even elephants has been successful.",
-    "The escaped tiger triggered an intensive search using elephants, armed commandos, thermal drones and even live goats.",
-    "The animal, which also escaped from its zoo enclosure earlier this year, evaded a sprawling search operation that involved drones, elephants and dogs."
-   ],
-   "date": "2026-12-13"
-  },
-  {
-   "id": "b310737131",
-   "title": "Zelensky renews Trump invite to Ukraine, fires back at claims he’s ‘ungrateful’",
-   "link": "https://nypost.com/2026/12/12/world-news/zelensky-invites-trump-to-ukraine-again-hits-back-at-rubios-ungrateful-criticism/",
-   "source": "New York Post",
-   "summary": "Ukrainian President Volodymyr Zelensky renewed his invitation Saturday for President Trump to visit Ukraine -- insisting his war-weary country wants peace and firing back at accusations from the White House that he's \"ungrateful\" for US support.",
-   "image_url": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fukrainian-president-volodymyr-zelenskyy-arrives-149543936.jpg?w%3D683",
-   "published": "2026-12-12T00:23:59+00:00",
-   "updated": "2026-12-13T18:02:21+00:00",
-   "first_reported": {
-    "source": "Fox News",
-    "published": "2026-12-12T00:23:59+00:00"
-   },
-   "all_sources": [
-    "Fox News",
-    "New York Post",
-    "Breitbart",
-    "Deutsche Welle"
-   ],
-   "source_count": 4,
-   "article_count": 5,
-   "bias_breakdown": {
-    "Center": 1,
-    "Lean Right": 1,
-    "Right": 2
-   },
-   "bias_bar": {
-    "left_pct": 0,
-    "center_pct": 25,
-    "right_pct": 75,
-    "left": 0,
-    "center": 1,
-    "right": 3,
-    "unrated": 0,
-    "total": 4
-   },
-   "blindspot": "left",
-   "is_blindspot": true,
-   "ownership_breakdown": {
-    "Media Conglomerate": 2,
-    "Other": 1,
-    "Government": 1
-   },
-   "topic": "Politics",
-   "places": [
-    {
-     "name": "Ukraine",
-     "region": "Europe"
-    },
-    {
-     "name": "US",
-     "region": "Americas"
-    },
-    {
-     "name": "Russia",
-     "region": "Europe"
-    }
-   ],
-   "region": "Europe",
-   "score": 5.364,
-   "is_trending": true,
-   "bullet_points": [
-    "Volodymyr Zelensky warned against welcoming Russia back to the G20 as Donald Trump urged Ukraine to make a deal after a 1,702-prisoner swap.",
-    "Ukrainian President Volodymyr Zelensky renewed his invitation Saturday for President Trump to visit Ukraine -- insisting his war-weary country wants peace and firing back at accusations from the White House that he's \"ungrateful\" for US support.",
-    "Volodymyr Zelenskyy invited President Donald Trump to visit Ukraine after a 50-minute call, hoping he would hear firsthand that Ukrainians seek peace."
-   ],
-   "date": "2026-12-13"
-  },
-  {
-   "id": "0d7d547872",
-   "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
-   "link": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "summary": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
-   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2707/live/b8e27460-f619-11f1-86ec-f5133ef2b269.jpg",
-   "published": "2026-12-12T12:44:39+00:00",
-   "updated": "2026-12-13T16:07:42+00:00",
-   "first_reported": {
-    "source": "BBC News",
-    "published": "2026-12-12T12:44:39+00:00"
-   },
-   "all_sources": [
-    "BBC News",
-    "HuffPost",
-    "Sky News",
-    "Al Jazeera"
-   ],
-   "source_count": 4,
-   "article_count": 4,
-   "bias_breakdown": {
-    "Left": 1,
-    "Lean Left": 2,
-    "Center": 1
-   },
-   "bias_bar": {
-    "left_pct": 75,
-    "center_pct": 25,
-    "right_pct": 0,
-    "left": 3,
-    "center": 1,
-    "right": 0,
-    "unrated": 0,
-    "total": 4
-   },
-   "blindspot": "right",
-   "is_blindspot": true,
-   "ownership_breakdown": {
-    "Government": 2,
-    "Corporation": 1,
-    "Telecom": 1
-   },
-   "topic": "Conflict",
-   "places": [
-    {
-     "name": "Israel",
-     "region": "Middle East"
-    },
-    {
-     "name": "Gaza",
-     "region": "Middle East"
-    }
-   ],
-   "region": "Middle East",
-   "score": 4.83,
-   "is_trending": true,
-   "bullet_points": [
-    "Doctors delivered a baby by emergency caesarean at a Gaza hospital overnight after his parents were killed in an Israeli airstrike.",
-    "Health officials in Gaza say a newborn is in critical condition with shrapnel near his heart after an emergency delivery operation on his mother, who was killed by an Israeli strike.",
-    "Three Palestinians killed in a strike on a tent as Israeli attacks continue despite a year-old 'ceasefire'."
-   ],
-   "date": "2026-12-13"
   }
  ]
 }
