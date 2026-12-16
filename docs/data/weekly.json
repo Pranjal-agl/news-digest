@@ -1,20 +1,20 @@
 {
- "start": "2026-12-09",
- "end": "2026-12-15",
- "days": 4,
+ "start": "2026-12-10",
+ "end": "2026-12-16",
+ "days": 5,
  "coverage": {
-  "left": 264,
-  "center": 160,
-  "right": 170,
-  "left_pct": 44,
-  "center_pct": 27,
-  "right_pct": 29
+  "left": 341,
+  "center": 195,
+  "right": 211,
+  "left_pct": 46,
+  "center_pct": 26,
+  "right_pct": 28
  },
  "stats": {
-  "stories": 214,
-  "blindspots": 41,
-  "blindspot_left": 13,
-  "blindspot_right": 28
+  "stories": 266,
+  "blindspots": 54,
+  "blindspot_left": 17,
+  "blindspot_right": 37
  },
  "stories": [
   {
@@ -666,6 +666,80 @@
    "date": "2026-12-13"
   },
   {
+   "id": "1308ea4311",
+   "title": "Trump says Putin wants to make a deal, Zelensky doesn't",
+   "link": "https://thehill.com/homenews/administration/6283548-trump-putin-deal-zelensky/",
+   "source": "The Hill",
+   "summary": "President Trump on Tuesday said he believed Russian President Vladimir Putin was ready to make a deal to end the war in Ukraine while Ukrainian President Voldoymyr Zelensky stonewalled progress. “I believe that Putin wants to make a deal. I don't believe that Zelensky wants to make a deal. Now I may be wrong, but...",
+   "image_url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/GettyImages-2309870162-e1797377861319.jpg?w=900",
+   "published": "2026-12-14T19:12:28+00:00",
+   "updated": "2026-12-16T03:05:43+00:00",
+   "first_reported": {
+    "source": "CBC News",
+    "published": "2026-12-14T19:12:28+00:00"
+   },
+   "all_sources": [
+    "CBC News",
+    "NPR",
+    "The Hill",
+    "Fox News",
+    "Washington Examiner",
+    "The Independent",
+    "New York Times"
+   ],
+   "source_count": 7,
+   "article_count": 9,
+   "bias_breakdown": {
+    "Lean Left": 4,
+    "Center": 1,
+    "Lean Right": 1,
+    "Right": 1
+   },
+   "bias_bar": {
+    "left_pct": 57,
+    "center_pct": 14,
+    "right_pct": 29,
+    "left": 4,
+    "center": 1,
+    "right": 2,
+    "unrated": 0,
+    "total": 7
+   },
+   "blindspot": null,
+   "is_blindspot": false,
+   "ownership_breakdown": {
+    "Media Conglomerate": 2,
+    "Individual": 2,
+    "Government": 1,
+    "Independent": 1,
+    "Corporation": 1
+   },
+   "topic": "Politics",
+   "places": [
+    {
+     "name": "Ukraine",
+     "region": "Europe"
+    },
+    {
+     "name": "Russia",
+     "region": "Europe"
+    },
+    {
+     "name": "US",
+     "region": "Americas"
+    }
+   ],
+   "region": "Europe",
+   "score": 10.59,
+   "is_trending": true,
+   "bullet_points": [
+    "President Trump on Tuesday said he believed Russian President Vladimir Putin was ready to make a deal to end the war in Ukraine while Ukrainian President Voldoymyr Zelensky stonewalled progress.",
+    "Ukrainian President Volodymyr Zelensky, on Monday, thanked the world leaders who stood up for his country at the Group of 20 (G20) summit and pushed back against Russian President Vladimir Putin.",
+    "Trump told reporters that while he believes Russian President Vladimir Putin wants to make a deal to..."
+   ],
+   "date": "2026-12-16"
+  },
+  {
    "id": "a3b6fbcf9f",
    "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
    "link": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
@@ -869,6 +943,74 @@
     "Andy Burnham called it “the first Russian state-inspired attack on U.K. energy infrastructure.”"
    ],
    "date": "2026-12-15"
+  },
+  {
+   "id": "bf64cecc8f",
+   "title": "Venezuela pardons more than 1,000 people detained over political protests",
+   "link": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "summary": "More than 141 political prisoners were released in the hours after the decree, an advocacy group confirmed.",
+   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e087/live/97c2eb10-f872-11f1-a11e-7d1d67700488.jpg",
+   "published": "2026-12-15T11:21:45+00:00",
+   "updated": "2026-12-15T22:27:49+00:00",
+   "first_reported": {
+    "source": "BBC News",
+    "published": "2026-12-15T11:21:45+00:00"
+   },
+   "all_sources": [
+    "BBC News",
+    "CBC News",
+    "New York Times",
+    "Breitbart",
+    "New York Post",
+    "Fox News"
+   ],
+   "source_count": 6,
+   "article_count": 6,
+   "bias_breakdown": {
+    "Lean Left": 2,
+    "Center": 1,
+    "Lean Right": 1,
+    "Right": 2
+   },
+   "bias_bar": {
+    "left_pct": 33,
+    "center_pct": 17,
+    "right_pct": 50,
+    "left": 2,
+    "center": 1,
+    "right": 3,
+    "unrated": 0,
+    "total": 6
+   },
+   "blindspot": null,
+   "is_blindspot": false,
+   "ownership_breakdown": {
+    "Government": 2,
+    "Media Conglomerate": 2,
+    "Corporation": 1,
+    "Other": 1
+   },
+   "topic": "Human Rights",
+   "places": [
+    {
+     "name": "Venezuela",
+     "region": "Americas"
+    },
+    {
+     "name": "US",
+     "region": "Americas"
+    }
+   ],
+   "region": "Americas",
+   "score": 7.418,
+   "is_trending": true,
+   "bullet_points": [
+    "Venezuela has started releasing some prisoners after acting President Delcy Rodríguez issued a decree Monday formally granting pardons for more than 1,000 people charged with or convicted of \"acts of violence and political destabilization,\" many of whom had taken part in opposition-led protests that security forces brutally suppressed over the past decades.",
+    "Rodriguez said the pardon will extend to more than 1,000 people prosecuted for, or convicted of, acts of political violence and destabilization.",
+    "More than 141 political prisoners were released in the hours after the decree, an advocacy group confirmed."
+   ],
+   "date": "2026-12-16"
   },
   {
    "id": "44db5c4160",
@@ -1321,6 +1463,146 @@
    "date": "2026-12-15"
   },
   {
+   "id": "c630a228ea",
+   "title": "Takeaways from the Trump-hosted G20 summit",
+   "link": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways",
+   "source": "NPR",
+   "summary": "Trump, who is hosting the summit, is expected to hold a press conference and meet with Chinese leader Xi Jinping one-on-one.",
+   "image_url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5878x3918+0+0/resize/5878x3918!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fbf%2Fe6%2Fe9b6b71d4094bcc3ef3f4dfd4a3b%2Fgettyimages-2310033668.jpg",
+   "published": "2026-12-14T09:00:00+00:00",
+   "updated": "2026-12-16T02:34:59+00:00",
+   "first_reported": {
+    "source": "CBC News",
+    "published": "2026-12-14T09:00:00+00:00"
+   },
+   "all_sources": [
+    "CBC News",
+    "NPR",
+    "The Hill",
+    "New York Times",
+    "BBC News"
+   ],
+   "source_count": 5,
+   "article_count": 5,
+   "bias_breakdown": {
+    "Lean Left": 3,
+    "Center": 2
+   },
+   "bias_bar": {
+    "left_pct": 60,
+    "center_pct": 40,
+    "right_pct": 0,
+    "left": 3,
+    "center": 2,
+    "right": 0,
+    "unrated": 0,
+    "total": 5
+   },
+   "blindspot": "right",
+   "is_blindspot": true,
+   "ownership_breakdown": {
+    "Government": 2,
+    "Independent": 1,
+    "Media Conglomerate": 1,
+    "Corporation": 1
+   },
+   "topic": "Politics",
+   "places": [
+    {
+     "name": "US",
+     "region": "Americas"
+    },
+    {
+     "name": "China",
+     "region": "Asia-Pacific"
+    },
+    {
+     "name": "UK",
+     "region": "Europe"
+    }
+   ],
+   "region": "Americas",
+   "score": 7.261,
+   "is_trending": true,
+   "bullet_points": [
+    "President Trump is holding a Tuesday afternoon press conference at the close of the Group of 20 (G20) summit in Miami, where world leaders have spent two days discussing foreign policy, energy, economics and artificial intelligence.",
+    "Trump, who is hosting the summit, is expected to hold a press conference and meet with Chinese leader Xi Jinping one-on-one.",
+    "President Trump held the Group of 20 gathering at his private golf club in Florida, where he insisted that America was the “undisputed leader of the world.”"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "id": "58fe2df75c",
+   "title": "Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry",
+   "link": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry",
+   "source": "NPR",
+   "summary": "Three years after Hamas launched attacks from Gaza, Israel's new Prime Minister Gadi Eisenkot has launched a long-delayed independent investigation into the country's intelligence failures.",
+   "image_url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7305x4870+0+0/resize/7305x4870!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F68%2F57%2Fe4f220f6414a8e549795a3758389%2Fap25281637940468.jpg",
+   "published": "2026-12-14T09:49:26+00:00",
+   "updated": "2026-12-15T23:17:48+00:00",
+   "first_reported": {
+    "source": "HuffPost",
+    "published": "2026-12-14T09:49:26+00:00"
+   },
+   "all_sources": [
+    "HuffPost",
+    "NPR",
+    "Fox News",
+    "New York Times",
+    "Christian Science Monitor"
+   ],
+   "source_count": 5,
+   "article_count": 5,
+   "bias_breakdown": {
+    "Left": 1,
+    "Lean Left": 2,
+    "Center": 1,
+    "Right": 1
+   },
+   "bias_bar": {
+    "left_pct": 60,
+    "center_pct": 20,
+    "right_pct": 20,
+    "left": 3,
+    "center": 1,
+    "right": 1,
+    "unrated": 0,
+    "total": 5
+   },
+   "blindspot": "right",
+   "is_blindspot": true,
+   "ownership_breakdown": {
+    "Corporation": 2,
+    "Independent": 1,
+    "Media Conglomerate": 1,
+    "Other": 1
+   },
+   "topic": "Politics",
+   "places": [
+    {
+     "name": "Israel",
+     "region": "Middle East"
+    },
+    {
+     "name": "Gaza",
+     "region": "Middle East"
+    },
+    {
+     "name": "Qatar",
+     "region": "Middle East"
+    }
+   ],
+   "region": "Middle East",
+   "score": 7.096,
+   "is_trending": true,
+   "bullet_points": [
+    "Israel’s new government says it has ordered an official inquiry into Oct. 7, 2023, and more than a decade leading up to it.",
+    "Israel's cabinet unanimously approved a state commission of inquiry into Oct. 7 Hamas attack, examining intelligence failures and Qatari funds to Hamas.",
+    "Three years after Hamas launched attacks from Gaza, Israel's new Prime Minister Gadi Eisenkot has launched a long-delayed independent investigation into the country's intelligence failures."
+   ],
+   "date": "2026-12-16"
+  },
+  {
    "id": "2eec8a2a82",
    "title": "Ukraine: Kyiv car explosion kills several",
    "link": "https://www.dw.com/en/ukraine-kyiv-car-explosion-kills-several/a-80200258?maca=en-rss-en-top-1022-rdf",
@@ -1446,269 +1728,6 @@
     "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security."
    ],
    "date": "2026-12-11"
-  },
-  {
-   "id": "18c301109b",
-   "title": "Carney says Canada to create foreign spy agency for the first time",
-   "link": "https://thehill.com/policy/international/6272139-carney-canada-foreign-spy-agency/",
-   "source": "The Hill",
-   "summary": "Canadian Prime Minister Mark Carney on Thursday announced Canada will create its first foreign spy agency similar to the CIA or the United Kingdom's MI6. \"In a more dangerous and divided world, the ability to anticipate emerging threats is crucial to Canada’s strategic autonomy,\" Carney said in a statement. \"Canada’s Intelligence Strategy empowers our intelligence...",
-   "image_url": "https://thehill.com/wp-content/uploads/sites/2/2026/10/carney_mark_09172026_AP26260403343343-2.jpg?w=900",
-   "published": "2026-12-10T17:58:02+00:00",
-   "updated": "2026-12-10T22:34:36+00:00",
-   "first_reported": {
-    "source": "The Hill",
-    "published": "2026-12-10T17:58:02+00:00"
-   },
-   "all_sources": [
-    "The Hill",
-    "BBC News",
-    "New York Times",
-    "Breitbart"
-   ],
-   "source_count": 4,
-   "article_count": 4,
-   "bias_breakdown": {
-    "Lean Left": 1,
-    "Center": 2,
-    "Right": 1
-   },
-   "bias_bar": {
-    "left_pct": 25,
-    "center_pct": 50,
-    "right_pct": 25,
-    "left": 1,
-    "center": 2,
-    "right": 1,
-    "unrated": 0,
-    "total": 4
-   },
-   "blindspot": null,
-   "is_blindspot": false,
-   "ownership_breakdown": {
-    "Media Conglomerate": 1,
-    "Government": 1,
-    "Corporation": 1,
-    "Other": 1
-   },
-   "topic": "Politics",
-   "places": [
-    {
-     "name": "Canada",
-     "region": "Americas"
-    },
-    {
-     "name": "UK",
-     "region": "Europe"
-    },
-    {
-     "name": "US",
-     "region": "Americas"
-    }
-   ],
-   "region": "Americas",
-   "score": 3.529,
-   "is_trending": true,
-   "bullet_points": [
-    "Canadian Prime Minister Mark Carney on Thursday announced Canada will create its first foreign spy agency similar to the CIA or the United Kingdom's MI6.",
-    "Canada is the only G7 nation without its own dedicate foreign spy service like the CIA or MI6, and has relied on intelligence collected from allies.",
-    "\"In a more dangerous and divided world, the ability to anticipate emerging threats is crucial to Canada’s strategic autonomy,\" Carney said in a statement."
-   ],
-   "date": "2026-12-11"
-  },
-  {
-   "id": "3962dc0154",
-   "title": "Napoleon's Sword Sells For $3.4 Million in Paris Auction",
-   "link": "https://www.breitbart.com/europe/2026/12/10/napoleons-sword-sells-for-3-4-million-in-paris-auction/",
-   "source": "Breitbart",
-   "summary": "A sword Napoleon Bonaparte carried into battle on his path to becoming emperor sold for $3.4 million at auction on Thursday.",
-   "image_url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7479x4986+0+0/resize/7479x4986!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6b%2F0c%2F158ed9674dfd81a7db59b06a40e4%2Fap26342392897246.jpg",
-   "published": "2026-12-10T07:13:14+00:00",
-   "updated": "2026-12-10T18:56:10+00:00",
-   "first_reported": {
-    "source": "NPR",
-    "published": "2026-12-10T07:13:14+00:00"
-   },
-   "all_sources": [
-    "NPR",
-    "New York Post",
-    "HuffPost",
-    "Breitbart"
-   ],
-   "source_count": 4,
-   "article_count": 4,
-   "bias_breakdown": {
-    "Left": 1,
-    "Lean Left": 1,
-    "Lean Right": 1,
-    "Right": 1
-   },
-   "bias_bar": {
-    "left_pct": 50,
-    "center_pct": 0,
-    "right_pct": 50,
-    "left": 2,
-    "center": 0,
-    "right": 2,
-    "unrated": 0,
-    "total": 4
-   },
-   "blindspot": null,
-   "is_blindspot": false,
-   "ownership_breakdown": {
-    "Independent": 1,
-    "Media Conglomerate": 1,
-    "Corporation": 1,
-    "Other": 1
-   },
-   "topic": "World",
-   "places": [
-    {
-     "name": "France",
-     "region": "Europe"
-    }
-   ],
-   "region": "Europe",
-   "score": 2.714,
-   "is_trending": true,
-   "bullet_points": [
-    "A sword Napoleon Bonaparte carried into battle on his path to becoming emperor sold for $3.4 million at auction on Thursday.",
-    "The buyer will get a piece of the legend, with one condition: it cannot permanently leave the country.",
-    "The sword passed down through the family before its only previous auction appearance, in 2007."
-   ],
-   "date": "2026-12-11"
-  },
-  {
-   "id": "7379eed810",
-   "title": "Netanyahu is out, but Israel’s tension with Washington is far from over.",
-   "link": "https://thehill.com/policy/international/6273153-eisenkot-us-israel-relationship-netanyahu/",
-   "source": "The Hill",
-   "summary": "Gadi Eisenkot was voted in as Israel’s prime minister on Thursday, marking a new era in the country and an opportunity to reset relations with the U.S. that were badly damaged during the tenure of former Prime Minister Benjamin Netanyahu. President Trump has already endorsed Eisenkot’s leadership, calling him “excellent” before Thursday’s vote in the...",
-   "image_url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/eisenkot_121026_AP-e1796994761842.jpg?w=900",
-   "published": "2026-12-11T11:00:00+00:00",
-   "updated": "2026-12-12T22:54:07+00:00",
-   "first_reported": {
-    "source": "The Hill",
-    "published": "2026-12-11T11:00:00+00:00"
-   },
-   "all_sources": [
-    "The Hill",
-    "Christian Science Monitor",
-    "New York Times",
-    "The Independent"
-   ],
-   "source_count": 4,
-   "article_count": 8,
-   "bias_breakdown": {
-    "Lean Left": 2,
-    "Center": 2
-   },
-   "bias_bar": {
-    "left_pct": 50,
-    "center_pct": 50,
-    "right_pct": 0,
-    "left": 2,
-    "center": 2,
-    "right": 0,
-    "unrated": 0,
-    "total": 4
-   },
-   "blindspot": "right",
-   "is_blindspot": true,
-   "ownership_breakdown": {
-    "Media Conglomerate": 1,
-    "Other": 1,
-    "Corporation": 1,
-    "Individual": 1
-   },
-   "topic": "Politics",
-   "places": [
-    {
-     "name": "Israel",
-     "region": "Middle East"
-    },
-    {
-     "name": "US",
-     "region": "Americas"
-    },
-    {
-     "name": "Gaza",
-     "region": "Middle East"
-    }
-   ],
-   "region": "Middle East",
-   "score": 7.044,
-   "is_trending": false,
-   "bullet_points": [
-    "Sen. John Fetterman (D-Pa.) declared his support for Israel is “unbreakable” as the country enters a new era under Prime Minister Gadi Eisenkot following Benjamin Netanyahu’s ouster.",
-    "Gadi Eisenkot was voted in as Israel’s prime minister on Thursday, marking a new era in the country and an opportunity to reset relations with the U.S. that were badly damaged during the tenure of former Prime Minister Benjamin Netanyahu.",
-    "Andy Burnham has already said a new phase in UK-Israeli relations could be possible after Gadi Eisenkot became Israel’s prime minister."
-   ],
-   "date": "2026-12-12"
-  },
-  {
-   "id": "6c0195d9d6",
-   "title": "Ethel Caterham, world's oldest person, dies at 117",
-   "link": "https://www.dw.com/en/ethel-caterham-world-s-oldest-person-dies-at-117/a-80207786?maca=en-rss-en-top-1022-rdf",
-   "source": "Deutsche Welle",
-   "summary": "She lived through two world wars, traveled across continents and survived COVID-19 at 110. Ethel Caterham, the world's oldest person, has died at 117.",
-   "image_url": "https://i.cbc.ca/ais/d9cc6349-c604-4681-8a38-e56118abf3e9,1797089834921/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C59%2C3500%2C1968%29%3B",
-   "published": "2026-12-12T11:36:00+00:00",
-   "updated": "2026-12-12T22:37:02+00:00",
-   "first_reported": {
-    "source": "Deutsche Welle",
-    "published": "2026-12-12T11:36:00+00:00"
-   },
-   "all_sources": [
-    "Deutsche Welle",
-    "CBC News",
-    "Breitbart",
-    "New York Times"
-   ],
-   "source_count": 4,
-   "article_count": 4,
-   "bias_breakdown": {
-    "Lean Left": 2,
-    "Center": 1,
-    "Right": 1
-   },
-   "bias_bar": {
-    "left_pct": 50,
-    "center_pct": 25,
-    "right_pct": 25,
-    "left": 2,
-    "center": 1,
-    "right": 1,
-    "unrated": 0,
-    "total": 4
-   },
-   "blindspot": null,
-   "is_blindspot": false,
-   "ownership_breakdown": {
-    "Government": 2,
-    "Other": 1,
-    "Corporation": 1
-   },
-   "topic": "World",
-   "places": [
-    {
-     "name": "UK",
-     "region": "Europe"
-    },
-    {
-     "name": "US",
-     "region": "Americas"
-    }
-   ],
-   "region": "Europe",
-   "score": 6.233,
-   "is_trending": false,
-   "bullet_points": [
-    "Ethel Caterham, the world's oldest person, has died at 117.",
-    "Ms. Caterham was the first British person to reach 117 years old.",
-    "An American woman was named the world's oldest living person on Friday, and her secret to longevity appears to be quite simple."
-   ],
-   "date": "2026-12-12"
   }
  ]
 }
