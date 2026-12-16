@@ -3,18 +3,18 @@
  "end": "2026-12-16",
  "days": 5,
  "coverage": {
-  "left": 341,
-  "center": 195,
-  "right": 211,
-  "left_pct": 46,
+  "left": 331,
+  "center": 196,
+  "right": 213,
+  "left_pct": 45,
   "center_pct": 26,
-  "right_pct": 28
+  "right_pct": 29
  },
  "stats": {
-  "stories": 266,
-  "blindspots": 54,
-  "blindspot_left": 17,
-  "blindspot_right": 37
+  "stories": 271,
+  "blindspots": 51,
+  "blindspot_left": 16,
+  "blindspot_right": 35
  },
  "stories": [
   {
@@ -382,6 +382,86 @@
    "date": "2026-12-15"
   },
   {
+   "id": "251091cd12",
+   "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+   "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "summary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
+   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb67/live/7908c820-f94e-11f1-a11e-7d1d67700488.jpg",
+   "published": "2026-12-15T13:37:14+00:00",
+   "updated": "2026-12-16T15:38:52+00:00",
+   "first_reported": {
+    "source": "CBC News",
+    "published": "2026-12-15T13:37:14+00:00"
+   },
+   "all_sources": [
+    "CBC News",
+    "HuffPost",
+    "BBC News",
+    "The Hill",
+    "New York Times",
+    "NPR",
+    "The Independent",
+    "New York Post",
+    "Deutsche Welle"
+   ],
+   "source_count": 9,
+   "article_count": 13,
+   "bias_breakdown": {
+    "Left": 1,
+    "Lean Left": 4,
+    "Center": 3,
+    "Lean Right": 1
+   },
+   "bias_bar": {
+    "left_pct": 56,
+    "center_pct": 33,
+    "right_pct": 11,
+    "left": 5,
+    "center": 3,
+    "right": 1,
+    "unrated": 0,
+    "total": 9
+   },
+   "blindspot": "right",
+   "is_blindspot": true,
+   "ownership_breakdown": {
+    "Government": 3,
+    "Corporation": 2,
+    "Media Conglomerate": 2,
+    "Independent": 1,
+    "Individual": 1
+   },
+   "topic": "Conflict",
+   "places": [
+    {
+     "name": "Russia",
+     "region": "Europe"
+    },
+    {
+     "name": "Ukraine",
+     "region": "Europe"
+    },
+    {
+     "name": "Belarus",
+     "region": "Europe"
+    },
+    {
+     "name": "US",
+     "region": "Americas"
+    }
+   ],
+   "region": "Europe",
+   "score": 12.744,
+   "is_trending": true,
+   "bullet_points": [
+    "US envoys Steve Witkoff and Jared Kushner arrived in Belarus to witness a major Russia-Ukraine exchange of 3,404 prisoners of war.",
+    "US envoys visiting Belarus hailed a record Russia-Ukraine prisoner swap as a breakthrough.",
+    "Ukraine and Russia exchanged 1,000 prisoners for a second straight day on Wednesday, part of a swap billed as the war's biggest, ‌under the gaze of White House envoys Jared Kushner and Steve Witkoff, who hailed it as a breakthrough in U.S.-led diplomacy."
+   ],
+   "date": "2026-12-16"
+  },
+  {
    "id": "733a5ddd59",
    "title": "Putin defends Ukraine War at G20: 'Not an invasion'",
    "link": "https://www.washingtontimes.com/news/2026/dec/14/putin-defends-ukraine-war-g20-not-invasion/",
@@ -666,53 +746,51 @@
    "date": "2026-12-13"
   },
   {
-   "id": "1308ea4311",
-   "title": "Trump says Putin wants to make a deal, Zelensky doesn't",
-   "link": "https://thehill.com/homenews/administration/6283548-trump-putin-deal-zelensky/",
-   "source": "The Hill",
-   "summary": "President Trump on Tuesday said he believed Russian President Vladimir Putin was ready to make a deal to end the war in Ukraine while Ukrainian President Voldoymyr Zelensky stonewalled progress. “I believe that Putin wants to make a deal. I don't believe that Zelensky wants to make a deal. Now I may be wrong, but...",
-   "image_url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/GettyImages-2309870162-e1797377861319.jpg?w=900",
-   "published": "2026-12-14T19:12:28+00:00",
-   "updated": "2026-12-16T03:05:43+00:00",
+   "id": "32286380d0",
+   "title": "Zelensky says he is willing to step down if Putin ends the war",
+   "link": "https://www.independent.co.uk/news/world/europe/zelensky-step-down-putin-ukraine-war-russia-b3103500.html",
+   "source": "The Independent",
+   "summary": "Zelensky's five-year term officially ended in 2024, but Ukraine's martial law forbids holding elections during wartime.",
+   "image_url": "https://static.independent.co.uk/2026/12/16/04/2026-12-15T191704Z_2033135899_RC2G8PABDGG1_RTRMADP_3_UKRAINE-CRISIS-ZELENSKIY.JPG?width=1200&auto=webp&crop=3%3A2",
+   "published": "2026-12-15T10:00:25+00:00",
+   "updated": "2026-12-16T17:16:24+00:00",
    "first_reported": {
-    "source": "CBC News",
-    "published": "2026-12-14T19:12:28+00:00"
+    "source": "Fox News",
+    "published": "2026-12-15T10:00:25+00:00"
    },
    "all_sources": [
-    "CBC News",
-    "NPR",
-    "The Hill",
     "Fox News",
-    "Washington Examiner",
+    "The Hill",
     "The Independent",
-    "New York Times"
+    "BBC News",
+    "New York Post",
+    "Al Jazeera",
+    "Daily Mail"
    ],
    "source_count": 7,
-   "article_count": 9,
+   "article_count": 12,
    "bias_breakdown": {
-    "Lean Left": 4,
-    "Center": 1,
-    "Lean Right": 1,
+    "Lean Left": 2,
+    "Center": 2,
+    "Lean Right": 2,
     "Right": 1
    },
    "bias_bar": {
-    "left_pct": 57,
-    "center_pct": 14,
-    "right_pct": 29,
-    "left": 4,
-    "center": 1,
-    "right": 2,
+    "left_pct": 29,
+    "center_pct": 29,
+    "right_pct": 42,
+    "left": 2,
+    "center": 2,
+    "right": 3,
     "unrated": 0,
     "total": 7
    },
    "blindspot": null,
    "is_blindspot": false,
    "ownership_breakdown": {
-    "Media Conglomerate": 2,
-    "Individual": 2,
-    "Government": 1,
-    "Independent": 1,
-    "Corporation": 1
+    "Media Conglomerate": 4,
+    "Government": 2,
+    "Individual": 1
    },
    "topic": "Politics",
    "places": [
@@ -727,15 +805,87 @@
     {
      "name": "US",
      "region": "Americas"
+    },
+    {
+     "name": "EU",
+     "region": "Europe"
     }
    ],
    "region": "Europe",
-   "score": 10.59,
+   "score": 10.902,
    "is_trending": true,
    "bullet_points": [
     "President Trump on Tuesday said he believed Russian President Vladimir Putin was ready to make a deal to end the war in Ukraine while Ukrainian President Voldoymyr Zelensky stonewalled progress.",
-    "Ukrainian President Volodymyr Zelensky, on Monday, thanked the world leaders who stood up for his country at the Group of 20 (G20) summit and pushed back against Russian President Vladimir Putin.",
+    "Volodymyr Zelenskyy says he would step down and skip future elections if Vladimir Putin ends the Ukraine war and Kyiv gets security guarantees.",
     "Trump told reporters that while he believes Russian President Vladimir Putin wants to make a deal to..."
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "id": "bf64cecc8f",
+   "title": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
+   "link": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "summary": "Only a handful are reported by opposition media to have so far been released, including some political prisoners.",
+   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc7a/live/1b9e84f0-f966-11f1-aa4a-73337801dd7a.jpg",
+   "published": "2026-12-15T14:45:00+00:00",
+   "updated": "2026-12-16T17:45:34+00:00",
+   "first_reported": {
+    "source": "CBC News",
+    "published": "2026-12-15T14:45:00+00:00"
+   },
+   "all_sources": [
+    "CBC News",
+    "New York Times",
+    "New York Post",
+    "Fox News",
+    "Deutsche Welle",
+    "Al Jazeera",
+    "BBC News"
+   ],
+   "source_count": 7,
+   "article_count": 7,
+   "bias_breakdown": {
+    "Lean Left": 3,
+    "Center": 2,
+    "Lean Right": 1,
+    "Right": 1
+   },
+   "bias_bar": {
+    "left_pct": 42,
+    "center_pct": 29,
+    "right_pct": 29,
+    "left": 3,
+    "center": 2,
+    "right": 2,
+    "unrated": 0,
+    "total": 7
+   },
+   "blindspot": null,
+   "is_blindspot": false,
+   "ownership_breakdown": {
+    "Government": 4,
+    "Media Conglomerate": 2,
+    "Corporation": 1
+   },
+   "topic": "Politics",
+   "places": [
+    {
+     "name": "Cuba",
+     "region": "Americas"
+    },
+    {
+     "name": "Venezuela",
+     "region": "Americas"
+    }
+   ],
+   "region": "Americas",
+   "score": 9.901,
+   "is_trending": true,
+   "bullet_points": [
+    "Venezuela has started releasing some prisoners after acting President Delcy Rodríguez issued a decree Monday formally granting pardons for more than 1,000 people charged with or convicted of \"acts of violence and political destabilization,\" many of whom had taken part in opposition-led protests that security forces brutally suppressed over the past decades.",
+    "The Cuban government has not specified if political prisoners are among the people who will be released early.",
+    "Cuba announces pardons for 709 prisoners, citing health, behaviour and offence types ahead of Christmas celebrations."
    ],
    "date": "2026-12-16"
   },
@@ -945,70 +1095,69 @@
    "date": "2026-12-15"
   },
   {
-   "id": "bf64cecc8f",
-   "title": "Venezuela pardons more than 1,000 people detained over political protests",
-   "link": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
+   "id": "a74e7a38af",
+   "title": "US immigration agent charged with murder over Alex Pretti shooting",
+   "link": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
-   "summary": "More than 141 political prisoners were released in the hours after the decree, an advocacy group confirmed.",
-   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e087/live/97c2eb10-f872-11f1-a11e-7d1d67700488.jpg",
-   "published": "2026-12-15T11:21:45+00:00",
-   "updated": "2026-12-15T22:27:49+00:00",
+   "summary": "Border Patrol agent Jesus Ochoa faces two counts of murder over the killing of Pretti, a US citizen, whose death sparked nationwide protests.",
+   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1190/live/aa8fc810-f8d8-11f1-8709-8773894d26e4.jpg",
+   "published": "2026-12-15T20:09:05+00:00",
+   "updated": "2026-12-16T17:13:28+00:00",
    "first_reported": {
-    "source": "BBC News",
-    "published": "2026-12-15T11:21:45+00:00"
+    "source": "CBC News",
+    "published": "2026-12-15T20:09:05+00:00"
    },
    "all_sources": [
-    "BBC News",
     "CBC News",
-    "New York Times",
     "Breitbart",
-    "New York Post",
-    "Fox News"
+    "BBC News",
+    "Deutsche Welle",
+    "NPR",
+    "The Independent"
    ],
    "source_count": 6,
-   "article_count": 6,
+   "article_count": 9,
    "bias_breakdown": {
-    "Lean Left": 2,
-    "Center": 1,
-    "Lean Right": 1,
-    "Right": 2
+    "Lean Left": 3,
+    "Center": 2,
+    "Right": 1
    },
    "bias_bar": {
-    "left_pct": 33,
-    "center_pct": 17,
-    "right_pct": 50,
-    "left": 2,
-    "center": 1,
-    "right": 3,
+    "left_pct": 50,
+    "center_pct": 33,
+    "right_pct": 17,
+    "left": 3,
+    "center": 2,
+    "right": 1,
     "unrated": 0,
     "total": 6
    },
    "blindspot": null,
    "is_blindspot": false,
    "ownership_breakdown": {
-    "Government": 2,
-    "Media Conglomerate": 2,
-    "Corporation": 1,
-    "Other": 1
+    "Government": 3,
+    "Other": 1,
+    "Independent": 1,
+    "Individual": 1
    },
-   "topic": "Human Rights",
+   "topic": "Crime & Justice",
    "places": [
-    {
-     "name": "Venezuela",
-     "region": "Americas"
-    },
     {
      "name": "US",
      "region": "Americas"
+    },
+    {
+     "name": "China",
+     "region": "Asia-Pacific"
     }
    ],
    "region": "Americas",
-   "score": 7.418,
+   "score": 9.226,
    "is_trending": true,
    "bullet_points": [
-    "Venezuela has started releasing some prisoners after acting President Delcy Rodríguez issued a decree Monday formally granting pardons for more than 1,000 people charged with or convicted of \"acts of violence and political destabilization,\" many of whom had taken part in opposition-led protests that security forces brutally suppressed over the past decades.",
-    "Rodriguez said the pardon will extend to more than 1,000 people prosecuted for, or convicted of, acts of political violence and destabilization.",
-    "More than 141 political prisoners were released in the hours after the decree, an advocacy group confirmed."
+    "A Border Patrol agent was charged with second-degree murder on Tuesday regarding the fatal shooting of Alex Pretti in January.",
+    "Minnesota authorities are waiting to see if a U.S. Border Patrol agent turns himself in to face murder charges in the shooting of Alex Pretti",
+    "Border Patrol agent Jesus Ochoa faces two counts of murder over the killing of Pretti, a US citizen, whose death sparked nationwide protests."
    ],
    "date": "2026-12-16"
   },
@@ -1463,27 +1612,27 @@
    "date": "2026-12-15"
   },
   {
-   "id": "c630a228ea",
-   "title": "Takeaways from the Trump-hosted G20 summit",
-   "link": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways",
-   "source": "NPR",
-   "summary": "Trump, who is hosting the summit, is expected to hold a press conference and meet with Chinese leader Xi Jinping one-on-one.",
-   "image_url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5878x3918+0+0/resize/5878x3918!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fbf%2Fe6%2Fe9b6b71d4094bcc3ef3f4dfd4a3b%2Fgettyimages-2310033668.jpg",
-   "published": "2026-12-14T09:00:00+00:00",
-   "updated": "2026-12-16T02:34:59+00:00",
+   "id": "9f2bd77a6e",
+   "title": "Two UN peacekeepers killed by Israeli artillery in southern Syria, Guterres says",
+   "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN facility.",
+   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/17a6/live/ed326f20-f963-11f1-86f1-6bc2a33d8627.jpg",
+   "published": "2026-12-16T14:53:16+00:00",
+   "updated": "2026-12-16T18:08:21+00:00",
    "first_reported": {
-    "source": "CBC News",
-    "published": "2026-12-14T09:00:00+00:00"
+    "source": "Al Jazeera",
+    "published": "2026-12-16T14:53:16+00:00"
    },
    "all_sources": [
+    "Al Jazeera",
     "CBC News",
-    "NPR",
-    "The Hill",
+    "Deutsche Welle",
     "New York Times",
     "BBC News"
    ],
    "source_count": 5,
-   "article_count": 5,
+   "article_count": 7,
    "bias_breakdown": {
     "Lean Left": 3,
     "Center": 2
@@ -1501,233 +1650,100 @@
    "blindspot": "right",
    "is_blindspot": true,
    "ownership_breakdown": {
-    "Government": 2,
-    "Independent": 1,
-    "Media Conglomerate": 1,
+    "Government": 4,
     "Corporation": 1
    },
-   "topic": "Politics",
-   "places": [
-    {
-     "name": "US",
-     "region": "Americas"
-    },
-    {
-     "name": "China",
-     "region": "Asia-Pacific"
-    },
-    {
-     "name": "UK",
-     "region": "Europe"
-    }
-   ],
-   "region": "Americas",
-   "score": 7.261,
-   "is_trending": true,
-   "bullet_points": [
-    "President Trump is holding a Tuesday afternoon press conference at the close of the Group of 20 (G20) summit in Miami, where world leaders have spent two days discussing foreign policy, energy, economics and artificial intelligence.",
-    "Trump, who is hosting the summit, is expected to hold a press conference and meet with Chinese leader Xi Jinping one-on-one.",
-    "President Trump held the Group of 20 gathering at his private golf club in Florida, where he insisted that America was the “undisputed leader of the world.”"
-   ],
-   "date": "2026-12-16"
-  },
-  {
-   "id": "58fe2df75c",
-   "title": "Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry",
-   "link": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry",
-   "source": "NPR",
-   "summary": "Three years after Hamas launched attacks from Gaza, Israel's new Prime Minister Gadi Eisenkot has launched a long-delayed independent investigation into the country's intelligence failures.",
-   "image_url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7305x4870+0+0/resize/7305x4870!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F68%2F57%2Fe4f220f6414a8e549795a3758389%2Fap25281637940468.jpg",
-   "published": "2026-12-14T09:49:26+00:00",
-   "updated": "2026-12-15T23:17:48+00:00",
-   "first_reported": {
-    "source": "HuffPost",
-    "published": "2026-12-14T09:49:26+00:00"
-   },
-   "all_sources": [
-    "HuffPost",
-    "NPR",
-    "Fox News",
-    "New York Times",
-    "Christian Science Monitor"
-   ],
-   "source_count": 5,
-   "article_count": 5,
-   "bias_breakdown": {
-    "Left": 1,
-    "Lean Left": 2,
-    "Center": 1,
-    "Right": 1
-   },
-   "bias_bar": {
-    "left_pct": 60,
-    "center_pct": 20,
-    "right_pct": 20,
-    "left": 3,
-    "center": 1,
-    "right": 1,
-    "unrated": 0,
-    "total": 5
-   },
-   "blindspot": "right",
-   "is_blindspot": true,
-   "ownership_breakdown": {
-    "Corporation": 2,
-    "Independent": 1,
-    "Media Conglomerate": 1,
-    "Other": 1
-   },
-   "topic": "Politics",
+   "topic": "Conflict",
    "places": [
     {
      "name": "Israel",
      "region": "Middle East"
     },
     {
-     "name": "Gaza",
+     "name": "Syria",
      "region": "Middle East"
     },
     {
-     "name": "Qatar",
-     "region": "Middle East"
+     "name": "Nepal",
+     "region": "South Asia"
     }
    ],
    "region": "Middle East",
-   "score": 7.096,
+   "score": 7.851,
    "is_trending": true,
    "bullet_points": [
-    "Israel’s new government says it has ordered an official inquiry into Oct. 7, 2023, and more than a decade leading up to it.",
-    "Israel's cabinet unanimously approved a state commission of inquiry into Oct. 7 Hamas attack, examining intelligence failures and Qatari funds to Hamas.",
-    "Three years after Hamas launched attacks from Gaza, Israel's new Prime Minister Gadi Eisenkot has launched a long-delayed independent investigation into the country's intelligence failures."
+    "Israeli military says an artillery shell “inadvertently” struck the UN facility in southern Syria.",
+    "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN facility.",
+    "Israeli artillery fire hit a United Nations facility in southern Syria on Wednesday, killing two UN peacekeepers from Nepal and injuring 12 other people, UN Secretary-General Antonio Guterres said."
    ],
    "date": "2026-12-16"
   },
   {
-   "id": "2eec8a2a82",
-   "title": "Ukraine: Kyiv car explosion kills several",
-   "link": "https://www.dw.com/en/ukraine-kyiv-car-explosion-kills-several/a-80200258?maca=en-rss-en-top-1022-rdf",
-   "source": "Deutsche Welle",
-   "summary": "Local authorities said at least four people were killed in a car explosion in Kyiv. More deaths were reported in Russian strikes elsewhere in the country.",
-   "image_url": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fcar-burns-explosion-street-amid-151781330.jpg?w%3D1024",
-   "published": "2026-12-11T12:10:53+00:00",
-   "updated": "2026-12-11T14:22:47+00:00",
+   "id": "c630a228ea",
+   "title": "Watch: Trump gives remarks as G20 summit wraps up",
+   "link": "https://thehill.com/homenews/administration/6282475-watch-live-donald-trump-press-conference-g20-summit-wrap/",
+   "source": "The Hill",
+   "summary": "President Trump is holding a Tuesday afternoon press conference at the close of the Group of 20 (G20) summit in Miami, where world leaders have spent two days discussing foreign policy, energy, economics and artificial intelligence. The press conference comes after the first day of meetings included criticism of Russian President Vladimir Putin over the...",
+   "image_url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26349563746734-e1797361289132.jpg?w=900",
+   "published": "2026-12-15T17:01:00+00:00",
+   "updated": "2026-12-16T02:42:29+00:00",
    "first_reported": {
-    "source": "New York Post",
-    "published": "2026-12-11T12:10:53+00:00"
+    "source": "NPR",
+    "published": "2026-12-15T17:01:00+00:00"
    },
    "all_sources": [
-    "New York Post",
-    "BBC News",
-    "Deutsche Welle",
-    "New York Times"
+    "NPR",
+    "The Hill",
+    "Breitbart",
+    "New York Times",
+    "BBC News"
    ],
-   "source_count": 4,
+   "source_count": 5,
    "article_count": 5,
    "bias_breakdown": {
-    "Lean Left": 1,
+    "Lean Left": 2,
     "Center": 2,
-    "Lean Right": 1
+    "Right": 1
    },
    "bias_bar": {
-    "left_pct": 25,
-    "center_pct": 50,
-    "right_pct": 25,
-    "left": 1,
+    "left_pct": 40,
+    "center_pct": 40,
+    "right_pct": 20,
+    "left": 2,
     "center": 2,
     "right": 1,
     "unrated": 0,
-    "total": 4
+    "total": 5
    },
    "blindspot": null,
    "is_blindspot": false,
    "ownership_breakdown": {
-    "Government": 2,
+    "Independent": 1,
     "Media Conglomerate": 1,
-    "Corporation": 1
+    "Other": 1,
+    "Corporation": 1,
+    "Government": 1
    },
-   "topic": "Conflict",
+   "topic": "Politics",
    "places": [
-    {
-     "name": "Ukraine",
-     "region": "Europe"
-    },
-    {
-     "name": "Russia",
-     "region": "Europe"
-    }
-   ],
-   "region": "Europe",
-   "score": 6.736,
-   "is_trending": true,
-   "bullet_points": [
-    "Local authorities said at least four people were killed in a car explosion in Kyiv.",
-    "BBC correspondent Dan Johnson was reporting on a car explosion in Kyiv when Ukrainian officials ordered everyone to take shelter.",
-    "Brig Gen Serhiy Sirchenko is the highest-ranking Ukrainian soldier figure killed for 12 years, in a series of deadly attacks on Ukraine."
-   ],
-   "date": "2026-12-11"
-  },
-  {
-   "id": "8b477c8404",
-   "title": "Rubio distances himself from Lutnick on Megaspeed, Nvidia chips",
-   "link": "https://thehill.com/homenews/administration/6269867-rubio-distances-himself-from-lutnick-on-megaspeed-nvidia-chips/",
-   "source": "The Hill",
-   "summary": "Secretary of State Marco Rubio on Wednesday distanced himself from the Commerce Department’s decisions related to the export of Nvidia's computer chips, as lawmakers prepare to grill Commerce Secretary Howard Lutnick later this month. Many of Nvidia’s advanced chips have ended up in China despite export controls, and Lutnick reportedly resisted advice from other Trump...",
-   "image_url": "https://thehill.com/wp-content/uploads/sites/2/2025/09/AP25261458719826-e1796850115899.jpg?w=900",
-   "published": "2026-12-09T21:17:42+00:00",
-   "updated": "2026-12-11T11:15:53+00:00",
-   "first_reported": {
-    "source": "The Hill",
-    "published": "2026-12-09T21:17:42+00:00"
-   },
-   "all_sources": [
-    "The Hill",
-    "New York Times",
-    "Deutsche Welle",
-    "BBC News"
-   ],
-   "source_count": 4,
-   "article_count": 4,
-   "bias_breakdown": {
-    "Lean Left": 1,
-    "Center": 3
-   },
-   "bias_bar": {
-    "left_pct": 25,
-    "center_pct": 75,
-    "right_pct": 0,
-    "left": 1,
-    "center": 3,
-    "right": 0,
-    "unrated": 0,
-    "total": 4
-   },
-   "blindspot": null,
-   "is_blindspot": false,
-   "ownership_breakdown": {
-    "Government": 2,
-    "Media Conglomerate": 1,
-    "Corporation": 1
-   },
-   "topic": "Tech",
-   "places": [
-    {
-     "name": "China",
-     "region": "Asia-Pacific"
-    },
     {
      "name": "US",
      "region": "Americas"
+    },
+    {
+     "name": "China",
+     "region": "Asia-Pacific"
     }
    ],
-   "region": "Asia-Pacific",
-   "score": 5.089,
+   "region": "Americas",
+   "score": 4.193,
    "is_trending": true,
    "bullet_points": [
-    "Secretary of State Marco Rubio on Wednesday distanced himself from the Commerce Department’s decisions related to the export of Nvidia's computer chips, as lawmakers prepare to grill Commerce Secretary Howard Lutnick later this month.",
-    "Many of Nvidia’s advanced chips have ended up in China despite export controls, and Lutnick reportedly resisted advice from other Trump...",
-    "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security."
+    "President Trump is holding a Tuesday afternoon press conference at the close of the Group of 20 (G20) summit in Miami, where world leaders have spent two days discussing foreign policy, energy, economics and artificial intelligence.",
+    "President Donald Trump spoke at the closing press conference of the G20 Leaders’ Summit in Miami following two packed days of meetings, a 70-mile trip to his Mar-a-Lago Estate on Monday night, and a surprise working lunch that seemed to catch some world leaders off guard.",
+    "Trump, who is hosting the summit, is expected to hold a press conference and meet with Chinese leader Xi Jinping one-on-one."
    ],
-   "date": "2026-12-11"
+   "date": "2026-12-16"
   }
  ]
 }
