@@ -1,20 +1,20 @@
 {
- "start": "2026-12-10",
- "end": "2026-12-16",
- "days": 5,
+ "start": "2026-12-11",
+ "end": "2026-12-17",
+ "days": 6,
  "coverage": {
-  "left": 331,
-  "center": 196,
-  "right": 213,
-  "left_pct": 45,
+  "left": 407,
+  "center": 229,
+  "right": 253,
+  "left_pct": 46,
   "center_pct": 26,
-  "right_pct": 29
+  "right_pct": 28
  },
  "stats": {
-  "stories": 271,
-  "blindspots": 51,
-  "blindspot_left": 16,
-  "blindspot_right": 35
+  "stories": 312,
+  "blindspots": 58,
+  "blindspot_left": 18,
+  "blindspot_right": 40
  },
  "stories": [
   {
@@ -603,6 +603,141 @@
    "date": "2026-12-15"
   },
   {
+   "id": "3d71975176",
+   "title": "US President Donald Trump vetoes Epstein files bill",
+   "link": "https://www.dw.com/en/us-president-donald-trump-vetoes-epstein-files-bill/a-80246739?maca=en-rss-en-top-1022-rdf",
+   "source": "Deutsche Welle",
+   "summary": "Trump reportedly called the transparency bill unconstitutional and said it \"would harm victims and innocent witnesses.\"",
+   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb20/live/537b7d30-fa22-11f1-91c1-c7d81c9d339a.png",
+   "published": "2026-12-17T07:06:00+00:00",
+   "updated": "2026-12-17T14:49:30+00:00",
+   "first_reported": {
+    "source": "Deutsche Welle",
+    "published": "2026-12-17T07:06:00+00:00"
+   },
+   "all_sources": [
+    "Deutsche Welle",
+    "BBC News",
+    "CBC News",
+    "The Independent",
+    "NPR",
+    "Daily Mail",
+    "Washington Examiner",
+    "Al Jazeera"
+   ],
+   "source_count": 8,
+   "article_count": 12,
+   "bias_breakdown": {
+    "Lean Left": 4,
+    "Center": 2,
+    "Lean Right": 2
+   },
+   "bias_bar": {
+    "left_pct": 50,
+    "center_pct": 25,
+    "right_pct": 25,
+    "left": 4,
+    "center": 2,
+    "right": 2,
+    "unrated": 0,
+    "total": 8
+   },
+   "blindspot": null,
+   "is_blindspot": false,
+   "ownership_breakdown": {
+    "Government": 4,
+    "Individual": 2,
+    "Independent": 1,
+    "Media Conglomerate": 1
+   },
+   "topic": "Politics",
+   "places": [
+    {
+     "name": "US",
+     "region": "Americas"
+    }
+   ],
+   "region": "Americas",
+   "score": 12.475,
+   "is_trending": true,
+   "bullet_points": [
+    "President Donald Trump vowed to again veto the Epstein transparency bill if Congress moves to overturn his executive block on the legislation — a power he is not granted by the Constitution.",
+    "President Donald Trump defended his late-night veto of legislation seeking greater disclosure of files related to Jeffrey Epstein, arguing the measure was unconstitutional and would jeopardize victims’ privacy.",
+    "U.S. President Donald Trump vetoed a bill on Wednesday that aims to force the release of more records related to the convicted sex offender Jeffrey Epstein for survivors and prosecutors, setting up a likely clash with Congress over an issue that has dogged his administration."
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "id": "b55da4b16c",
+   "title": "Philippine Senate ousts VP Sara Duterte from office",
+   "link": "https://www.dw.com/en/philippine-senate-ousts-vp-sara-duterte-from-office/a-80247305?maca=en-rss-en-top-1022-rdf",
+   "source": "Deutsche Welle",
+   "summary": "Vice President Sara Duterte faced impeachment over alleged accumulation of unexplained wealth. The move makes Duterte ineligible to be the next president of the Philippines.",
+   "image_url": "https://static01.nyt.com/images/2026/12/16/multimedia/16int-philippines-impeachment-01-htmb/16int-philippines-impeachment-01-htmb-mediumSquareAt3X.jpg",
+   "published": "2026-12-17T05:01:57+00:00",
+   "updated": "2026-12-17T13:18:10+00:00",
+   "first_reported": {
+    "source": "New York Times",
+    "published": "2026-12-17T05:01:57+00:00"
+   },
+   "all_sources": [
+    "New York Times",
+    "Deutsche Welle",
+    "New York Post",
+    "Al Jazeera",
+    "NPR",
+    "Sky News",
+    "CBC News",
+    "BBC News"
+   ],
+   "source_count": 8,
+   "article_count": 9,
+   "bias_breakdown": {
+    "Lean Left": 5,
+    "Center": 2,
+    "Lean Right": 1
+   },
+   "bias_bar": {
+    "left_pct": 63,
+    "center_pct": 25,
+    "right_pct": 12,
+    "left": 5,
+    "center": 2,
+    "right": 1,
+    "unrated": 0,
+    "total": 8
+   },
+   "blindspot": "right",
+   "is_blindspot": true,
+   "ownership_breakdown": {
+    "Government": 4,
+    "Corporation": 1,
+    "Media Conglomerate": 1,
+    "Independent": 1,
+    "Telecom": 1
+   },
+   "topic": "Politics",
+   "places": [
+    {
+     "name": "Philippines",
+     "region": "Asia-Pacific"
+    },
+    {
+     "name": "US",
+     "region": "Americas"
+    }
+   ],
+   "region": "Asia-Pacific",
+   "score": 11.559,
+   "is_trending": true,
+   "bullet_points": [
+    "Philippine senators, acting as impeachment judges, on Thursday found Vice President Sara Duterte guilty of amassing unexplained wealth in a verdict punishable by her expulsion from her post and permanent ban from public office.",
+    "Philippine senators voted to convict Vice President Sara Duterte of unexplained wealth, triggering her removal and permanent ban from office.",
+    "Vice President Sara Duterte faced impeachment over alleged accumulation of unexplained wealth."
+   ],
+   "date": "2026-12-17"
+  },
+  {
    "id": "70547a8f85",
    "title": "Hacker dumps passport info of millions of people after exploiting six nations' immigration systems",
    "link": "https://www.foxnews.com/world/hacker-dumps-passport-info-millions-people-after-exploiting-six-nations-immigration-systems",
@@ -1162,6 +1297,73 @@
    "date": "2026-12-16"
   },
   {
+   "id": "cf43e944b5",
+   "title": "Andy Burnham says UK will abolish Parliament's unelected House of Lords before 2030",
+   "link": "https://thehill.com/policy/international/uk-andy-burnham-house-of-lords/",
+   "source": "The Hill",
+   "summary": "LONDON (AP) — The U.K. will sweep away 700 years of tradition by abolishing Parliament’s unelected House of Lords as part of a major package of economic and political reforms, Prime Minister Andy Burnham said Thursday. Burnham said that the chamber will be replaced with an elected “Senate of the Nations and Regions” after the...",
+   "image_url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/6b23dfcca00809.39556872.jpeg?w=900",
+   "published": "2026-12-17T13:09:00+00:00",
+   "updated": "2026-12-17T14:26:48+00:00",
+   "first_reported": {
+    "source": "Deutsche Welle",
+    "published": "2026-12-17T13:09:00+00:00"
+   },
+   "all_sources": [
+    "Deutsche Welle",
+    "New York Times",
+    "Washington Examiner",
+    "CBC News",
+    "The Hill",
+    "Al Jazeera"
+   ],
+   "source_count": 6,
+   "article_count": 6,
+   "bias_breakdown": {
+    "Lean Left": 3,
+    "Center": 2,
+    "Lean Right": 1
+   },
+   "bias_bar": {
+    "left_pct": 50,
+    "center_pct": 33,
+    "right_pct": 17,
+    "left": 3,
+    "center": 2,
+    "right": 1,
+    "unrated": 0,
+    "total": 6
+   },
+   "blindspot": null,
+   "is_blindspot": false,
+   "ownership_breakdown": {
+    "Government": 3,
+    "Corporation": 1,
+    "Individual": 1,
+    "Media Conglomerate": 1
+   },
+   "topic": "Politics",
+   "places": [
+    {
+     "name": "UK",
+     "region": "Europe"
+    },
+    {
+     "name": "US",
+     "region": "Americas"
+    }
+   ],
+   "region": "Europe",
+   "score": 8.852,
+   "is_trending": true,
+   "bullet_points": [
+    "Prime Minister Andy Burnham unveiled a proposal to abolish the centuries-old unelected chamber as part of a 10-year plan for the country.",
+    "British Prime Minister Andy Burnham unveiled plans to replace the House of Lords with an elected Senate.",
+    "British Prime Minister Andy Burnham on Thursday announced an ambitious plan to abolish the House of Lords, one of the country’s oldest political institutions."
+   ],
+   "date": "2026-12-17"
+  },
+  {
    "id": "44db5c4160",
    "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
    "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
@@ -1543,207 +1745,6 @@
     "Russia's military has said it will pause its invasion of Ukraine during the Christmas and New Year holidays."
    ],
    "date": "2026-12-15"
-  },
-  {
-   "id": "ac6d0c6bae",
-   "title": "WATCH: Trump welcomes G20 leaders to his Miami resort",
-   "link": "https://www.washingtontimes.com/news/2026/dec/14/watch-trump-welcomes-g20-leaders-miami-resort/",
-   "source": "Washington Times",
-   "summary": "World leaders are gathering Monday at President Trump's swanky Miami-area golf club for the start of two days of talks that are expected to touch on governance of artificial intelligence, trade and the war in Ukraine.",
-   "image_url": "https://twt-thumbs.washtimes.com/media/image/2026/12/14/G2__Summit_Trump_94891_s1440x1057.jpg?dd169a15466f5c5d1b791f5eadbe441ad5d7a4ce",
-   "published": "2026-12-14T11:20:14+00:00",
-   "updated": "2026-12-14T21:38:18+00:00",
-   "first_reported": {
-    "source": "The Independent",
-    "published": "2026-12-14T11:20:14+00:00"
-   },
-   "all_sources": [
-    "The Independent",
-    "Breitbart",
-    "The Hill",
-    "Washington Times",
-    "BBC News"
-   ],
-   "source_count": 5,
-   "article_count": 6,
-   "bias_breakdown": {
-    "Lean Left": 1,
-    "Center": 2,
-    "Lean Right": 1,
-    "Right": 1
-   },
-   "bias_bar": {
-    "left_pct": 20,
-    "center_pct": 40,
-    "right_pct": 40,
-    "left": 1,
-    "center": 2,
-    "right": 2,
-    "unrated": 0,
-    "total": 5
-   },
-   "blindspot": null,
-   "is_blindspot": false,
-   "ownership_breakdown": {
-    "Other": 2,
-    "Individual": 1,
-    "Media Conglomerate": 1,
-    "Government": 1
-   },
-   "topic": "Politics",
-   "places": [
-    {
-     "name": "US",
-     "region": "Americas"
-    },
-    {
-     "name": "Ukraine",
-     "region": "Europe"
-    }
-   ],
-   "region": "Americas",
-   "score": 6.138,
-   "is_trending": true,
-   "bullet_points": [
-    "Watch the G20 summit live as US president Donald Trump welcomes world leaders to Florida.",
-    "The annual G20 Summit is taking place at the US president’s South Florida golf resort, Trump National Doral Miami.",
-    "World leaders are gathering Monday at President Donald Trump's Miami-area golf club for the start of two days of talks."
-   ],
-   "date": "2026-12-15"
-  },
-  {
-   "id": "9f2bd77a6e",
-   "title": "Two UN peacekeepers killed by Israeli artillery in southern Syria, Guterres says",
-   "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN facility.",
-   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/17a6/live/ed326f20-f963-11f1-86f1-6bc2a33d8627.jpg",
-   "published": "2026-12-16T14:53:16+00:00",
-   "updated": "2026-12-16T18:08:21+00:00",
-   "first_reported": {
-    "source": "Al Jazeera",
-    "published": "2026-12-16T14:53:16+00:00"
-   },
-   "all_sources": [
-    "Al Jazeera",
-    "CBC News",
-    "Deutsche Welle",
-    "New York Times",
-    "BBC News"
-   ],
-   "source_count": 5,
-   "article_count": 7,
-   "bias_breakdown": {
-    "Lean Left": 3,
-    "Center": 2
-   },
-   "bias_bar": {
-    "left_pct": 60,
-    "center_pct": 40,
-    "right_pct": 0,
-    "left": 3,
-    "center": 2,
-    "right": 0,
-    "unrated": 0,
-    "total": 5
-   },
-   "blindspot": "right",
-   "is_blindspot": true,
-   "ownership_breakdown": {
-    "Government": 4,
-    "Corporation": 1
-   },
-   "topic": "Conflict",
-   "places": [
-    {
-     "name": "Israel",
-     "region": "Middle East"
-    },
-    {
-     "name": "Syria",
-     "region": "Middle East"
-    },
-    {
-     "name": "Nepal",
-     "region": "South Asia"
-    }
-   ],
-   "region": "Middle East",
-   "score": 7.851,
-   "is_trending": true,
-   "bullet_points": [
-    "Israeli military says an artillery shell “inadvertently” struck the UN facility in southern Syria.",
-    "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN facility.",
-    "Israeli artillery fire hit a United Nations facility in southern Syria on Wednesday, killing two UN peacekeepers from Nepal and injuring 12 other people, UN Secretary-General Antonio Guterres said."
-   ],
-   "date": "2026-12-16"
-  },
-  {
-   "id": "c630a228ea",
-   "title": "Watch: Trump gives remarks as G20 summit wraps up",
-   "link": "https://thehill.com/homenews/administration/6282475-watch-live-donald-trump-press-conference-g20-summit-wrap/",
-   "source": "The Hill",
-   "summary": "President Trump is holding a Tuesday afternoon press conference at the close of the Group of 20 (G20) summit in Miami, where world leaders have spent two days discussing foreign policy, energy, economics and artificial intelligence. The press conference comes after the first day of meetings included criticism of Russian President Vladimir Putin over the...",
-   "image_url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26349563746734-e1797361289132.jpg?w=900",
-   "published": "2026-12-15T17:01:00+00:00",
-   "updated": "2026-12-16T02:42:29+00:00",
-   "first_reported": {
-    "source": "NPR",
-    "published": "2026-12-15T17:01:00+00:00"
-   },
-   "all_sources": [
-    "NPR",
-    "The Hill",
-    "Breitbart",
-    "New York Times",
-    "BBC News"
-   ],
-   "source_count": 5,
-   "article_count": 5,
-   "bias_breakdown": {
-    "Lean Left": 2,
-    "Center": 2,
-    "Right": 1
-   },
-   "bias_bar": {
-    "left_pct": 40,
-    "center_pct": 40,
-    "right_pct": 20,
-    "left": 2,
-    "center": 2,
-    "right": 1,
-    "unrated": 0,
-    "total": 5
-   },
-   "blindspot": null,
-   "is_blindspot": false,
-   "ownership_breakdown": {
-    "Independent": 1,
-    "Media Conglomerate": 1,
-    "Other": 1,
-    "Corporation": 1,
-    "Government": 1
-   },
-   "topic": "Politics",
-   "places": [
-    {
-     "name": "US",
-     "region": "Americas"
-    },
-    {
-     "name": "China",
-     "region": "Asia-Pacific"
-    }
-   ],
-   "region": "Americas",
-   "score": 4.193,
-   "is_trending": true,
-   "bullet_points": [
-    "President Trump is holding a Tuesday afternoon press conference at the close of the Group of 20 (G20) summit in Miami, where world leaders have spent two days discussing foreign policy, energy, economics and artificial intelligence.",
-    "President Donald Trump spoke at the closing press conference of the G20 Leaders’ Summit in Miami following two packed days of meetings, a 70-mile trip to his Mar-a-Lago Estate on Monday night, and a surprise working lunch that seemed to catch some world leaders off guard.",
-    "Trump, who is hosting the summit, is expected to hold a press conference and meet with Chinese leader Xi Jinping one-on-one."
-   ],
-   "date": "2026-12-16"
   }
  ]
 }
