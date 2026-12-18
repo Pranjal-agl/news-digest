@@ -1,94 +1,22 @@
 {
- "start": "2026-12-11",
- "end": "2026-12-17",
+ "start": "2026-12-12",
+ "end": "2026-12-18",
  "days": 6,
  "coverage": {
-  "left": 407,
-  "center": 229,
-  "right": 253,
+  "left": 420,
+  "center": 225,
+  "right": 263,
   "left_pct": 46,
-  "center_pct": 26,
-  "right_pct": 28
+  "center_pct": 25,
+  "right_pct": 29
  },
  "stats": {
   "stories": 312,
-  "blindspots": 58,
-  "blindspot_left": 18,
-  "blindspot_right": 40
+  "blindspots": 62,
+  "blindspot_left": 20,
+  "blindspot_right": 42
  },
  "stories": [
-  {
-   "id": "ea92241660",
-   "title": "Gadi Eisenkot becomes Israel's new prime minister, ousting Netanyahu",
-   "link": "https://www.dw.com/en/gadi-eisenkot-becomes-israel-s-new-prime-minister-ousting-netanyahu/a-80193422?maca=en-rss-en-top-1022-rdf",
-   "source": "Deutsche Welle",
-   "summary": "Gadi Eisenkot has replaced Benjamin Netanyahu as prime minister of Israel after lawmakers voted in favor of his minority coalition government.",
-   "image_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/Gadi_Eisenkot.jpg?ve=1&tl=1",
-   "published": "2026-12-10T20:15:51+00:00",
-   "updated": "2026-12-11T13:34:44+00:00",
-   "first_reported": {
-    "source": "Fox News",
-    "published": "2026-12-10T20:15:51+00:00"
-   },
-   "all_sources": [
-    "Fox News",
-    "New York Post",
-    "CBC News",
-    "HuffPost",
-    "The Hill",
-    "Breitbart",
-    "Deutsche Welle",
-    "New York Times",
-    "BBC News",
-    "Christian Science Monitor",
-    "The Independent",
-    "Al Jazeera"
-   ],
-   "source_count": 12,
-   "article_count": 27,
-   "bias_breakdown": {
-    "Left": 1,
-    "Lean Left": 4,
-    "Center": 4,
-    "Lean Right": 1,
-    "Right": 2
-   },
-   "bias_bar": {
-    "left_pct": 42,
-    "center_pct": 33,
-    "right_pct": 25,
-    "left": 5,
-    "center": 4,
-    "right": 3,
-    "unrated": 0,
-    "total": 12
-   },
-   "blindspot": null,
-   "is_blindspot": false,
-   "ownership_breakdown": {
-    "Government": 4,
-    "Media Conglomerate": 3,
-    "Corporation": 2,
-    "Other": 2,
-    "Individual": 1
-   },
-   "topic": "Politics",
-   "places": [
-    {
-     "name": "Israel",
-     "region": "Middle East"
-    }
-   ],
-   "region": "Middle East",
-   "score": 19.593,
-   "is_trending": true,
-   "bullet_points": [
-    "Gadi Eisenkot has been sworn in as Israel's new prime minister.",
-    "Israel's former military chief Gadi Eisenkot has replaced Benjamin Netanyahu as prime minister and vowed to \"change the course\" of the country.",
-    "Gadi Eisenkot has replaced Benjamin Netanyahu as prime minister of Israel after lawmakers voted in favor of his minority coalition government."
-   ],
-   "date": "2026-12-11"
-  },
   {
    "id": "3ab4a58b30",
    "title": "Three days of mourning begin after deadly blast at Serbia explosives factory",
@@ -231,6 +159,81 @@
     "A massive blast at a Serbian explosives factory has killed 11 people and injured nearly 1,800 others, Serbia's PM says."
    ],
    "date": "2026-12-12"
+  },
+  {
+   "id": "cf43e944b5",
+   "title": "Andy Burnham says UK will abolish Parliament's unelected House of Lords before 2030",
+   "link": "https://thehill.com/policy/international/uk-andy-burnham-house-of-lords/",
+   "source": "The Hill",
+   "summary": "LONDON (AP) — The U.K. will sweep away 700 years of tradition by abolishing Parliament’s unelected House of Lords as part of a major package of economic and political reforms, Prime Minister Andy Burnham said Thursday. Burnham said that the chamber will be replaced with an elected “Senate of the Nations and Regions” after the...",
+   "image_url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/6b2405444a3b09.23022969.jpeg?w=900",
+   "published": "2026-12-17T12:48:23+00:00",
+   "updated": "2026-12-18T11:05:00+00:00",
+   "first_reported": {
+    "source": "HuffPost",
+    "published": "2026-12-17T12:48:23+00:00"
+   },
+   "all_sources": [
+    "HuffPost",
+    "CBC News",
+    "The Hill",
+    "Fox News",
+    "Breitbart",
+    "New York Times",
+    "NPR",
+    "Al Jazeera",
+    "Deutsche Welle",
+    "Washington Examiner"
+   ],
+   "source_count": 10,
+   "article_count": 11,
+   "bias_breakdown": {
+    "Left": 1,
+    "Lean Left": 4,
+    "Center": 2,
+    "Lean Right": 1,
+    "Right": 2
+   },
+   "bias_bar": {
+    "left_pct": 50,
+    "center_pct": 20,
+    "right_pct": 30,
+    "left": 5,
+    "center": 2,
+    "right": 3,
+    "unrated": 0,
+    "total": 10
+   },
+   "blindspot": null,
+   "is_blindspot": false,
+   "ownership_breakdown": {
+    "Government": 3,
+    "Corporation": 2,
+    "Media Conglomerate": 2,
+    "Other": 1,
+    "Independent": 1,
+    "Individual": 1
+   },
+   "topic": "Politics",
+   "places": [
+    {
+     "name": "UK",
+     "region": "Europe"
+    },
+    {
+     "name": "US",
+     "region": "Americas"
+    }
+   ],
+   "region": "Europe",
+   "score": 12.404,
+   "is_trending": true,
+   "bullet_points": [
+    "Prime Minister Andy Burnham says the U.K. will abolish Parliament’s unelected 700-year-old House of Lords under sweeping reforms designed to “rewire” the British state and spread power around the country.",
+    "Prime Minister Andy Burnham wants to replace the 700-year-old upper house of Parliament with an elected \"Senate of the Nations and Regions.\"",
+    "Prime Minister Andy Burnham unveiled a proposal to abolish the centuries-old unelected chamber as part of a 10-year plan for the country."
+   ],
+   "date": "2026-12-18"
   },
   {
    "id": "bfc835608a",
@@ -460,6 +463,74 @@
     "Ukraine and Russia exchanged 1,000 prisoners for a second straight day on Wednesday, part of a swap billed as the war's biggest, ‌under the gaze of White House envoys Jared Kushner and Steve Witkoff, who hailed it as a breakthrough in U.S.-led diplomacy."
    ],
    "date": "2026-12-16"
+  },
+  {
+   "id": "b55da4b16c",
+   "title": "Philippine senators find Sara Duterte guilty of having unexplained wealth",
+   "link": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
+   "source": "NPR",
+   "summary": "Philippine senators, acting as impeachment judges, on Thursday found Vice President Sara Duterte guilty of amassing unexplained wealth in a verdict punishable by her expulsion from her post and permanent ban from public office.",
+   "image_url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7716x5144+0+0/resize/7716x5144!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6c%2F8a%2F253293e14c5eb74f2061084ab2a7%2Fap26350344681522.jpg",
+   "published": "2026-12-17T05:01:57+00:00",
+   "updated": "2026-12-18T13:35:00+00:00",
+   "first_reported": {
+    "source": "New York Times",
+    "published": "2026-12-17T05:01:57+00:00"
+   },
+   "all_sources": [
+    "New York Times",
+    "HuffPost",
+    "New York Post",
+    "NPR",
+    "Sky News",
+    "CBC News",
+    "BBC News",
+    "Al Jazeera",
+    "Deutsche Welle"
+   ],
+   "source_count": 9,
+   "article_count": 11,
+   "bias_breakdown": {
+    "Left": 1,
+    "Lean Left": 5,
+    "Center": 2,
+    "Lean Right": 1
+   },
+   "bias_bar": {
+    "left_pct": 67,
+    "center_pct": 22,
+    "right_pct": 11,
+    "left": 6,
+    "center": 2,
+    "right": 1,
+    "unrated": 0,
+    "total": 9
+   },
+   "blindspot": "right",
+   "is_blindspot": true,
+   "ownership_breakdown": {
+    "Government": 4,
+    "Corporation": 2,
+    "Media Conglomerate": 1,
+    "Independent": 1,
+    "Telecom": 1
+   },
+   "topic": "Politics",
+   "places": [
+    {
+     "name": "Philippines",
+     "region": "Asia-Pacific"
+    }
+   ],
+   "region": "Asia-Pacific",
+   "score": 13.199,
+   "is_trending": true,
+   "bullet_points": [
+    "Philippine senators, acting as impeachment judges, on Thursday found Vice President Sara Duterte guilty of amassing unexplained wealth in a verdict punishable by her expulsion from her post and permanent ban from public office.",
+    "Philippine senators voted to convict Vice President Sara Duterte of unexplained wealth, triggering her removal and permanent ban from office.",
+    "Former Philippine Vice President Sara Duterte accepted her impeachment for unexplained wealth and urged followers not to stage protests."
+   ],
+   "date": "2026-12-18"
   },
   {
    "id": "733a5ddd59",
@@ -736,83 +807,6 @@
     "Vice President Sara Duterte faced impeachment over alleged accumulation of unexplained wealth."
    ],
    "date": "2026-12-17"
-  },
-  {
-   "id": "70547a8f85",
-   "title": "Hacker dumps passport info of millions of people after exploiting six nations' immigration systems",
-   "link": "https://www.foxnews.com/world/hacker-dumps-passport-info-millions-people-after-exploiting-six-nations-immigration-systems",
-   "source": "Fox News",
-   "summary": "Security researcher Eaton Zveare revealed he breached the immigration systems of six countries—Nigeria, Zambia, Fiji, Ethiopia, Sri Lanka, and Ghana—exposing the passport and visa records of millions of travelers. High-profile individuals caught in the API vulnerabilities included Angelina Jolie, Sam Altman, Bill Gates, Prince Harry, Meghan Markle, Boris Johnson, and Tony Blair. Zveare stated that all security flaws have since been patched and sensitive personal details redacted.",
-   "image_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/02/931/523/angelina-jolie-sheer-dress.jpg?ve=1&tl=1",
-   "published": "2026-12-11T04:06:00+00:00",
-   "updated": "2026-12-11T14:15:58+00:00",
-   "first_reported": {
-    "source": "Sky News",
-    "published": "2026-12-11T04:06:00+00:00"
-   },
-   "all_sources": [
-    "Sky News",
-    "New York Post",
-    "BBC News",
-    "Deutsche Welle",
-    "CBC News",
-    "Fox News",
-    "The Independent"
-   ],
-   "source_count": 7,
-   "article_count": 7,
-   "bias_breakdown": {
-    "Lean Left": 3,
-    "Center": 2,
-    "Lean Right": 1,
-    "Right": 1
-   },
-   "bias_bar": {
-    "left_pct": 42,
-    "center_pct": 29,
-    "right_pct": 29,
-    "left": 3,
-    "center": 2,
-    "right": 2,
-    "unrated": 0,
-    "total": 7
-   },
-   "blindspot": null,
-   "is_blindspot": false,
-   "ownership_breakdown": {
-    "Government": 3,
-    "Media Conglomerate": 2,
-    "Telecom": 1,
-    "Individual": 1
-   },
-   "topic": "Migration",
-   "places": [
-    {
-     "name": "UK",
-     "region": "Europe"
-    },
-    {
-     "name": "Nigeria",
-     "region": "Africa"
-    },
-    {
-     "name": "Sri Lanka",
-     "region": "South Asia"
-    },
-    {
-     "name": "Ethiopia",
-     "region": "Africa"
-    }
-   ],
-   "region": "Europe",
-   "score": 10.184,
-   "is_trending": true,
-   "bullet_points": [
-    "A cybersecurity researcher says he accessed millions of personal records on immigration systems in six countries.",
-    "Britain said ‌on Friday it was urgently investigating a potential breach of British nationals' data after security flaws in immigration systems across six countries exposed records linked to Prince Harry, Meghan and millions of other travellers.",
-    "A security researcher claims to have breached immigration systems in Nigeria and five other countries, gaining access to the travel records of millions of people, including world leaders and royals."
-   ],
-   "date": "2026-12-11"
   },
   {
    "id": "64f26982bf",
@@ -1297,32 +1291,32 @@
    "date": "2026-12-16"
   },
   {
-   "id": "cf43e944b5",
-   "title": "Andy Burnham says UK will abolish Parliament's unelected House of Lords before 2030",
-   "link": "https://thehill.com/policy/international/uk-andy-burnham-house-of-lords/",
-   "source": "The Hill",
-   "summary": "LONDON (AP) — The U.K. will sweep away 700 years of tradition by abolishing Parliament’s unelected House of Lords as part of a major package of economic and political reforms, Prime Minister Andy Burnham said Thursday. Burnham said that the chamber will be replaced with an elected “Senate of the Nations and Regions” after the...",
-   "image_url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/6b23dfcca00809.39556872.jpeg?w=900",
-   "published": "2026-12-17T13:09:00+00:00",
-   "updated": "2026-12-17T14:26:48+00:00",
+   "id": "a2244a4892",
+   "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
+   "link": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "summary": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December.",
+   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/10a2/live/6a98efa0-fa88-11f1-8d8a-73ac6882da44.jpg",
+   "published": "2026-12-18T04:09:00+00:00",
+   "updated": "2026-12-18T11:36:43+00:00",
    "first_reported": {
     "source": "Deutsche Welle",
-    "published": "2026-12-17T13:09:00+00:00"
+    "published": "2026-12-18T04:09:00+00:00"
    },
    "all_sources": [
     "Deutsche Welle",
+    "The Independent",
     "New York Times",
-    "Washington Examiner",
-    "CBC News",
-    "The Hill",
-    "Al Jazeera"
+    "BBC News",
+    "Sky News",
+    "Breitbart"
    ],
    "source_count": 6,
    "article_count": 6,
    "bias_breakdown": {
     "Lean Left": 3,
     "Center": 2,
-    "Lean Right": 1
+    "Right": 1
    },
    "bias_bar": {
     "left_pct": 50,
@@ -1337,31 +1331,28 @@
    "blindspot": null,
    "is_blindspot": false,
    "ownership_breakdown": {
-    "Government": 3,
-    "Corporation": 1,
+    "Government": 2,
     "Individual": 1,
-    "Media Conglomerate": 1
+    "Corporation": 1,
+    "Telecom": 1,
+    "Other": 1
    },
-   "topic": "Politics",
+   "topic": "Conflict",
    "places": [
     {
-     "name": "UK",
-     "region": "Europe"
-    },
-    {
-     "name": "US",
-     "region": "Americas"
+     "name": "Australia",
+     "region": "Asia-Pacific"
     }
    ],
-   "region": "Europe",
-   "score": 8.852,
+   "region": "Asia-Pacific",
+   "score": 7.995,
    "is_trending": true,
    "bullet_points": [
-    "Prime Minister Andy Burnham unveiled a proposal to abolish the centuries-old unelected chamber as part of a 10-year plan for the country.",
-    "British Prime Minister Andy Burnham unveiled plans to replace the House of Lords with an elected Senate.",
-    "British Prime Minister Andy Burnham on Thursday announced an ambitious plan to abolish the House of Lords, one of the country’s oldest political institutions."
+    "Additional counter-terrorism resources in Australia would have not prevented the December 2025 terrorist shooting at a Jewish festival in Bondi Beach, a final report stated on Friday.",
+    "The exhaustive final report from a royal commission probe on the worst terrorist attack in Australia detailed the prevalence of antisemitism but said there was no intelligence failure.",
+    "An inquiry into the mass shooting at Bondi Beach has found \"no reasonable basis\" that intelligence agencies or more police could have prevented it."
    ],
-   "date": "2026-12-17"
+   "date": "2026-12-18"
   },
   {
    "id": "44db5c4160",
