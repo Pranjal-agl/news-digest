@@ -1,19 +1,19 @@
 {
- "start": "2026-12-12",
- "end": "2026-12-18",
+ "start": "2026-12-13",
+ "end": "2026-12-19",
  "days": 6,
  "coverage": {
-  "left": 420,
-  "center": 225,
-  "right": 263,
-  "left_pct": 46,
-  "center_pct": 25,
-  "right_pct": 29
+  "left": 417,
+  "center": 210,
+  "right": 267,
+  "left_pct": 47,
+  "center_pct": 23,
+  "right_pct": 30
  },
  "stats": {
-  "stories": 312,
-  "blindspots": 62,
-  "blindspot_left": 20,
+  "stories": 318,
+  "blindspots": 66,
+  "blindspot_left": 24,
   "blindspot_right": 42
  },
  "stories": [
@@ -90,77 +90,6 @@
    "date": "2026-12-13"
   },
   {
-   "id": "a71a5a065f",
-   "title": "Huge blast at Serbian explosives factory kills at least 11 and injures over 1,700",
-   "link": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
-   "source": "NPR",
-   "summary": "A massive explosion at an explosives factory near Serbia's capital has caused fatalities, injured more than 1,700, damaged houses and forced evacuations.",
-   "image_url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7000x4667+0+0/resize/7000x4667!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fc8%2F5b%2F17d519194361b6e25c072bb72b54%2Fap26346283460442.jpg",
-   "published": "2026-12-12T06:56:29+00:00",
-   "updated": "2026-12-12T21:37:28+00:00",
-   "first_reported": {
-    "source": "New York Post",
-    "published": "2026-12-12T06:56:29+00:00"
-   },
-   "all_sources": [
-    "New York Post",
-    "NPR",
-    "CBC News",
-    "BBC News",
-    "Breitbart",
-    "Deutsche Welle",
-    "HuffPost",
-    "Fox News",
-    "New York Times",
-    "The Independent"
-   ],
-   "source_count": 10,
-   "article_count": 12,
-   "bias_breakdown": {
-    "Left": 1,
-    "Lean Left": 4,
-    "Center": 2,
-    "Lean Right": 1,
-    "Right": 2
-   },
-   "bias_bar": {
-    "left_pct": 50,
-    "center_pct": 20,
-    "right_pct": 30,
-    "left": 5,
-    "center": 2,
-    "right": 3,
-    "unrated": 0,
-    "total": 10
-   },
-   "blindspot": null,
-   "is_blindspot": false,
-   "ownership_breakdown": {
-    "Government": 3,
-    "Media Conglomerate": 2,
-    "Corporation": 2,
-    "Independent": 1,
-    "Other": 1,
-    "Individual": 1
-   },
-   "topic": "World",
-   "places": [
-    {
-     "name": "Serbia",
-     "region": "Europe"
-    }
-   ],
-   "region": "Europe",
-   "score": 13.384,
-   "is_trending": true,
-   "bullet_points": [
-    "An explosion at a Serbian explosives factory has killed at least 11 people and injured more than 1,700, authorities have said.",
-    "A huge blast early Saturday at an explosives factory near the Serbian capital caused fatalities and injured more than 1,000 people, damaging houses and forcing evacuations, officials said.",
-    "A massive blast at a Serbian explosives factory has killed 11 people and injured nearly 1,800 others, Serbia's PM says."
-   ],
-   "date": "2026-12-12"
-  },
-  {
    "id": "cf43e944b5",
    "title": "Andy Burnham says UK will abolish Parliament's unelected House of Lords before 2030",
    "link": "https://thehill.com/policy/international/uk-andy-burnham-house-of-lords/",
@@ -234,78 +163,6 @@
     "Prime Minister Andy Burnham unveiled a proposal to abolish the centuries-old unelected chamber as part of a 10-year plan for the country."
    ],
    "date": "2026-12-18"
-  },
-  {
-   "id": "bfc835608a",
-   "title": "Punch, the orphaned monkey in Japan that moved many worldwide, has died",
-   "link": "https://thehill.com/policy/international/punch-orphaned-monkey-japan-zoo-dies/",
-   "source": "The Hill",
-   "summary": "TOKYO (AP) — Punch, the orphaned monkey at a Japanese zoo that clung to a stuffed orangutan toy and stole the hearts of many people worldwide, has died at 16 months, zoo officials said Friday. The macaque developed a loss of appetite two days ago and died Friday, the Ichikawa City Zoological and Botanical Gardens...",
-   "image_url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/6b1c0860332f21.09615463.jpeg?w=900",
-   "published": "2026-12-11T10:43:38+00:00",
-   "updated": "2026-12-12T15:49:00+00:00",
-   "first_reported": {
-    "source": "HuffPost",
-    "published": "2026-12-11T10:43:38+00:00"
-   },
-   "all_sources": [
-    "HuffPost",
-    "BBC News",
-    "The Hill",
-    "Fox News",
-    "New York Times",
-    "Breitbart",
-    "Daily Mail",
-    "New York Post",
-    "Deutsche Welle"
-   ],
-   "source_count": 9,
-   "article_count": 9,
-   "bias_breakdown": {
-    "Left": 1,
-    "Lean Left": 1,
-    "Center": 3,
-    "Lean Right": 2,
-    "Right": 2
-   },
-   "bias_bar": {
-    "left_pct": 22,
-    "center_pct": 33,
-    "right_pct": 45,
-    "left": 2,
-    "center": 3,
-    "right": 4,
-    "unrated": 0,
-    "total": 9
-   },
-   "blindspot": null,
-   "is_blindspot": false,
-   "ownership_breakdown": {
-    "Media Conglomerate": 4,
-    "Corporation": 2,
-    "Government": 2,
-    "Other": 1
-   },
-   "topic": "World",
-   "places": [
-    {
-     "name": "Japan",
-     "region": "Asia-Pacific"
-    },
-    {
-     "name": "US",
-     "region": "Americas"
-    }
-   ],
-   "region": "Asia-Pacific",
-   "score": 9.41,
-   "is_trending": true,
-   "bullet_points": [
-    "TOKYO (AP) — Punch, the orphaned monkey at a Japanese zoo that clung to a stuffed orangutan toy and stole the hearts of many people worldwide, has died at 16 months, zoo officials said Friday.",
-    "Viral Japanese zoo monkey Punch, beloved for hugging a stuffed orangutan toy, died after losing his appetite, with the Ichikawa zoo announcing a memorial.",
-    "Punch the monkey lay beside his beloved toy orangutan during his final moments at Ichikawa Zoo, the city's mayor has revealed, as the little macaque died aged 16 months."
-   ],
-   "date": "2026-12-12"
   },
   {
    "id": "401ea139e0",
@@ -1019,138 +876,6 @@
    "date": "2026-12-16"
   },
   {
-   "id": "a3b6fbcf9f",
-   "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
-   "link": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "summary": "Four people were killed in the apparent targeted attack in Kyiv, Ukraine correspondent Dan Johnson reports.",
-   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d4c5/live/8d65c780-f581-11f1-a11e-7d1d67700488.jpg",
-   "published": "2026-12-11T15:06:23+00:00",
-   "updated": "2026-12-12T22:35:46+00:00",
-   "first_reported": {
-    "source": "CBC News",
-    "published": "2026-12-11T15:06:23+00:00"
-   },
-   "all_sources": [
-    "CBC News",
-    "BBC News",
-    "HuffPost",
-    "New York Times",
-    "Fox News",
-    "NPR"
-   ],
-   "source_count": 6,
-   "article_count": 6,
-   "bias_breakdown": {
-    "Left": 1,
-    "Lean Left": 3,
-    "Center": 1,
-    "Right": 1
-   },
-   "bias_bar": {
-    "left_pct": 66,
-    "center_pct": 17,
-    "right_pct": 17,
-    "left": 4,
-    "center": 1,
-    "right": 1,
-    "unrated": 0,
-    "total": 6
-   },
-   "blindspot": "right",
-   "is_blindspot": true,
-   "ownership_breakdown": {
-    "Government": 2,
-    "Corporation": 2,
-    "Media Conglomerate": 1,
-    "Independent": 1
-   },
-   "topic": "Conflict",
-   "places": [
-    {
-     "name": "Ukraine",
-     "region": "Europe"
-    },
-    {
-     "name": "Russia",
-     "region": "Europe"
-    }
-   ],
-   "region": "Europe",
-   "score": 9.124,
-   "is_trending": true,
-   "bullet_points": [
-    "A car bomb in Kyiv also killed a Ukrainian general and three other people Friday.",
-    "A car bomb killed a decorated Ukrainian commander and three other people in central Kyiv on Friday, in an attack lauded in Russia as an overdue response to the assassinations of senior figures in that country since the start of the war.",
-    "Four people were killed in the apparent targeted attack in Kyiv, Ukraine correspondent Dan Johnson reports."
-   ],
-   "date": "2026-12-12"
-  },
-  {
-   "id": "ce499a7877",
-   "title": "Senate passes funding bill to avert US government shutdown",
-   "link": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "summary": "President Trump confirms on Saturday the government would remain funded and that \"there'll be no shutdown\".",
-   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a13f/live/45ee57e0-f59b-11f1-85d6-313907e4218c.jpg",
-   "published": "2026-12-12T02:04:57+00:00",
-   "updated": "2026-12-12T19:21:06+00:00",
-   "first_reported": {
-    "source": "The Hill",
-    "published": "2026-12-12T02:04:57+00:00"
-   },
-   "all_sources": [
-    "The Hill",
-    "The Independent",
-    "Breitbart",
-    "BBC News",
-    "Washington Examiner",
-    "Al Jazeera"
-   ],
-   "source_count": 6,
-   "article_count": 7,
-   "bias_breakdown": {
-    "Lean Left": 2,
-    "Center": 2,
-    "Lean Right": 1,
-    "Right": 1
-   },
-   "bias_bar": {
-    "left_pct": 34,
-    "center_pct": 33,
-    "right_pct": 33,
-    "left": 2,
-    "center": 2,
-    "right": 2,
-    "unrated": 0,
-    "total": 6
-   },
-   "blindspot": null,
-   "is_blindspot": false,
-   "ownership_breakdown": {
-    "Individual": 2,
-    "Government": 2,
-    "Media Conglomerate": 1,
-    "Other": 1
-   },
-   "topic": "Politics",
-   "places": [
-    {
-     "name": "US",
-     "region": "Americas"
-    }
-   ],
-   "region": "Americas",
-   "score": 7.822,
-   "is_trending": true,
-   "bullet_points": [
-    "President Donald Trump signed the congressionally approved funding patch to avert a government shutdown, he told White House press reporters on Saturday morning.",
-    "The bill extends government funding until",
-    "Following a series of obstacles, the Senate voted Friday night in favor of a House-approved stopgap funding bill, which passed a procedural hurdle in the upper chamber earlier in the day, to avoid a government shutdown just hours before the funding deadline."
-   ],
-   "date": "2026-12-12"
-  },
-  {
    "id": "55bab880f8",
    "title": "UK ‘almost certain’ Russia behind energy cyber attack in June, officials say",
    "link": "https://nypost.com/2026/12/14/world-news/uk-almost-certain-russia-behind-energy-cyber-attack-in-june-officials-say/",
@@ -1353,184 +1078,6 @@
     "An inquiry into the mass shooting at Bondi Beach has found \"no reasonable basis\" that intelligence agencies or more police could have prevented it."
    ],
    "date": "2026-12-18"
-  },
-  {
-   "id": "44db5c4160",
-   "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-   "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "summary": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
-   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/74f1/live/53fd1ac0-f5b8-11f1-a0b3-dd947cb09e37.jpg",
-   "published": "2026-12-11T20:51:50+00:00",
-   "updated": "2026-12-12T21:41:21+00:00",
-   "first_reported": {
-    "source": "CBC News",
-    "published": "2026-12-11T20:51:50+00:00"
-   },
-   "all_sources": [
-    "CBC News",
-    "Deutsche Welle",
-    "BBC News",
-    "Washington Examiner",
-    "Al Jazeera"
-   ],
-   "source_count": 5,
-   "article_count": 6,
-   "bias_breakdown": {
-    "Lean Left": 2,
-    "Center": 2,
-    "Lean Right": 1
-   },
-   "bias_bar": {
-    "left_pct": 40,
-    "center_pct": 40,
-    "right_pct": 20,
-    "left": 2,
-    "center": 2,
-    "right": 1,
-    "unrated": 0,
-    "total": 5
-   },
-   "blindspot": null,
-   "is_blindspot": false,
-   "ownership_breakdown": {
-    "Government": 4,
-    "Individual": 1
-   },
-   "topic": "Conflict",
-   "places": [
-    {
-     "name": "US",
-     "region": "Americas"
-    }
-   ],
-   "region": "Americas",
-   "score": 7.403,
-   "is_trending": true,
-   "bullet_points": [
-    "A heavily armed gunman with a swastika on his ballistic armour opened fire outside a Milwaukee Islamic centre on Friday, killing ‌one person and wounding another before he was shot dead by an armed bystander, police said, calling it a targeted attack on Muslims.",
-    "Police are treating the shooting as a \"targeted attack on the Muslim community.",
-    "Two people died, and one person was injured on Friday when a 19-year-old armed perpetrator targeted the Milwaukee Islamic Dawah Center in the city’s Old North Milwaukee neighborhood."
-   ],
-   "date": "2026-12-12"
-  },
-  {
-   "id": "5e4bdd10de",
-   "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
-   "link": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "summary": "Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum in 2017.",
-   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b316/live/1c2f5120-f622-11f1-a177-cdd300155b36.jpg",
-   "published": "2026-12-12T09:13:00+00:00",
-   "updated": "2026-12-12T21:24:37+00:00",
-   "first_reported": {
-    "source": "Deutsche Welle",
-    "published": "2026-12-12T09:13:00+00:00"
-   },
-   "all_sources": [
-    "Deutsche Welle",
-    "Breitbart",
-    "BBC News",
-    "NPR",
-    "Al Jazeera"
-   ],
-   "source_count": 5,
-   "article_count": 5,
-   "bias_breakdown": {
-    "Lean Left": 2,
-    "Center": 2,
-    "Right": 1
-   },
-   "bias_bar": {
-    "left_pct": 40,
-    "center_pct": 40,
-    "right_pct": 20,
-    "left": 2,
-    "center": 2,
-    "right": 1,
-    "unrated": 0,
-    "total": 5
-   },
-   "blindspot": null,
-   "is_blindspot": false,
-   "ownership_breakdown": {
-    "Government": 3,
-    "Other": 1,
-    "Independent": 1
-   },
-   "topic": "Politics",
-   "places": [
-    {
-     "name": "Spain",
-     "region": "Europe"
-    }
-   ],
-   "region": "Europe",
-   "score": 7.095,
-   "is_trending": true,
-   "bullet_points": [
-    "Former Catalan leader Carles Puigdemont has returned to Spain after nearly a decade in exile.",
-    "Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum in 2017.",
-    "Carles Puigdemont, who fled to Belgium after leading Catalonia's doomed bid for independence from Spain nearly a decade ago, returned home Saturday after the judge who for years had sought his extradition withdrew the warrant for his arrest."
-   ],
-   "date": "2026-12-12"
-  },
-  {
-   "id": "7e991d8d00",
-   "title": "Belgian prime minister Bart De Wever quits over year-long budget deadlock",
-   "link": "https://www.independent.co.uk/news/world/europe/bart-de-wever-resigns-belgium-b3101638.html",
-   "source": "The Independent",
-   "summary": "Belgium's Royal Palace says that Prime Minister Bart De Wever has resigned after failing to break a budget deadlock that has plagued his government for more than a year",
-   "image_url": "https://static.independent.co.uk/2026/12/12/16/2026-12-12T112001Z_615951851_RC2HENA9Z02S_RTRMADP_3_BELGIUM-GOVERNMENT-DE-WEVER.JPG?width=1200&auto=webp&trim=8%2C0%2C8%2C0",
-   "published": "2026-12-12T16:05:25+00:00",
-   "updated": "2026-12-12T19:03:04+00:00",
-   "first_reported": {
-    "source": "Breitbart",
-    "published": "2026-12-12T16:05:25+00:00"
-   },
-   "all_sources": [
-    "Breitbart",
-    "The Independent",
-    "Deutsche Welle",
-    "New York Times",
-    "BBC News"
-   ],
-   "source_count": 5,
-   "article_count": 5,
-   "bias_breakdown": {
-    "Lean Left": 2,
-    "Center": 2,
-    "Right": 1
-   },
-   "bias_bar": {
-    "left_pct": 40,
-    "center_pct": 40,
-    "right_pct": 20,
-    "left": 2,
-    "center": 2,
-    "right": 1,
-    "unrated": 0,
-    "total": 5
-   },
-   "blindspot": null,
-   "is_blindspot": false,
-   "ownership_breakdown": {
-    "Government": 2,
-    "Other": 1,
-    "Individual": 1,
-    "Corporation": 1
-   },
-   "topic": "Politics",
-   "places": [],
-   "region": "Global",
-   "score": 6.478,
-   "is_trending": true,
-   "bullet_points": [
-    "Belgian Prime Minister Bart De Wever resigned on Saturday after failing to break a budget deadlock that has plagued his government for more than a year, the Royal Palace said in a statement.",
-    "Bart De Wever quits after months of failed negotiations over the country's budget.",
-    "PM Bart de Wever has stepped down over a budget impasse, tendering his government's resignation to King Philippe on Saturday."
-   ],
-   "date": "2026-12-12"
   },
   {
    "id": "77d5f7f053",
@@ -1736,6 +1283,448 @@
     "Russia's military has said it will pause its invasion of Ukraine during the Christmas and New Year holidays."
    ],
    "date": "2026-12-15"
+  },
+  {
+   "id": "ac6d0c6bae",
+   "title": "WATCH: Trump welcomes G20 leaders to his Miami resort",
+   "link": "https://www.washingtontimes.com/news/2026/dec/14/watch-trump-welcomes-g20-leaders-miami-resort/",
+   "source": "Washington Times",
+   "summary": "World leaders are gathering Monday at President Trump's swanky Miami-area golf club for the start of two days of talks that are expected to touch on governance of artificial intelligence, trade and the war in Ukraine.",
+   "image_url": "https://twt-thumbs.washtimes.com/media/image/2026/12/14/G2__Summit_Trump_94891_s1440x1057.jpg?dd169a15466f5c5d1b791f5eadbe441ad5d7a4ce",
+   "published": "2026-12-14T11:20:14+00:00",
+   "updated": "2026-12-14T21:38:18+00:00",
+   "first_reported": {
+    "source": "The Independent",
+    "published": "2026-12-14T11:20:14+00:00"
+   },
+   "all_sources": [
+    "The Independent",
+    "Breitbart",
+    "The Hill",
+    "Washington Times",
+    "BBC News"
+   ],
+   "source_count": 5,
+   "article_count": 6,
+   "bias_breakdown": {
+    "Lean Left": 1,
+    "Center": 2,
+    "Lean Right": 1,
+    "Right": 1
+   },
+   "bias_bar": {
+    "left_pct": 20,
+    "center_pct": 40,
+    "right_pct": 40,
+    "left": 1,
+    "center": 2,
+    "right": 2,
+    "unrated": 0,
+    "total": 5
+   },
+   "blindspot": null,
+   "is_blindspot": false,
+   "ownership_breakdown": {
+    "Other": 2,
+    "Individual": 1,
+    "Media Conglomerate": 1,
+    "Government": 1
+   },
+   "topic": "Politics",
+   "places": [
+    {
+     "name": "US",
+     "region": "Americas"
+    },
+    {
+     "name": "Ukraine",
+     "region": "Europe"
+    }
+   ],
+   "region": "Americas",
+   "score": 6.138,
+   "is_trending": true,
+   "bullet_points": [
+    "Watch the G20 summit live as US president Donald Trump welcomes world leaders to Florida.",
+    "The annual G20 Summit is taking place at the US president’s South Florida golf resort, Trump National Doral Miami.",
+    "World leaders are gathering Monday at President Donald Trump's Miami-area golf club for the start of two days of talks."
+   ],
+   "date": "2026-12-15"
+  },
+  {
+   "id": "9f2bd77a6e",
+   "title": "Two UN peacekeepers killed by Israeli artillery in southern Syria, Guterres says",
+   "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN facility.",
+   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/17a6/live/ed326f20-f963-11f1-86f1-6bc2a33d8627.jpg",
+   "published": "2026-12-16T14:53:16+00:00",
+   "updated": "2026-12-16T18:08:21+00:00",
+   "first_reported": {
+    "source": "Al Jazeera",
+    "published": "2026-12-16T14:53:16+00:00"
+   },
+   "all_sources": [
+    "Al Jazeera",
+    "CBC News",
+    "Deutsche Welle",
+    "New York Times",
+    "BBC News"
+   ],
+   "source_count": 5,
+   "article_count": 7,
+   "bias_breakdown": {
+    "Lean Left": 3,
+    "Center": 2
+   },
+   "bias_bar": {
+    "left_pct": 60,
+    "center_pct": 40,
+    "right_pct": 0,
+    "left": 3,
+    "center": 2,
+    "right": 0,
+    "unrated": 0,
+    "total": 5
+   },
+   "blindspot": "right",
+   "is_blindspot": true,
+   "ownership_breakdown": {
+    "Government": 4,
+    "Corporation": 1
+   },
+   "topic": "Conflict",
+   "places": [
+    {
+     "name": "Israel",
+     "region": "Middle East"
+    },
+    {
+     "name": "Syria",
+     "region": "Middle East"
+    },
+    {
+     "name": "Nepal",
+     "region": "South Asia"
+    }
+   ],
+   "region": "Middle East",
+   "score": 7.851,
+   "is_trending": true,
+   "bullet_points": [
+    "Israeli military says an artillery shell “inadvertently” struck the UN facility in southern Syria.",
+    "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN facility.",
+    "Israeli artillery fire hit a United Nations facility in southern Syria on Wednesday, killing two UN peacekeepers from Nepal and injuring 12 other people, UN Secretary-General Antonio Guterres said."
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "id": "c630a228ea",
+   "title": "Watch: Trump gives remarks as G20 summit wraps up",
+   "link": "https://thehill.com/homenews/administration/6282475-watch-live-donald-trump-press-conference-g20-summit-wrap/",
+   "source": "The Hill",
+   "summary": "President Trump is holding a Tuesday afternoon press conference at the close of the Group of 20 (G20) summit in Miami, where world leaders have spent two days discussing foreign policy, energy, economics and artificial intelligence. The press conference comes after the first day of meetings included criticism of Russian President Vladimir Putin over the...",
+   "image_url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26349563746734-e1797361289132.jpg?w=900",
+   "published": "2026-12-15T17:01:00+00:00",
+   "updated": "2026-12-16T02:42:29+00:00",
+   "first_reported": {
+    "source": "NPR",
+    "published": "2026-12-15T17:01:00+00:00"
+   },
+   "all_sources": [
+    "NPR",
+    "The Hill",
+    "Breitbart",
+    "New York Times",
+    "BBC News"
+   ],
+   "source_count": 5,
+   "article_count": 5,
+   "bias_breakdown": {
+    "Lean Left": 2,
+    "Center": 2,
+    "Right": 1
+   },
+   "bias_bar": {
+    "left_pct": 40,
+    "center_pct": 40,
+    "right_pct": 20,
+    "left": 2,
+    "center": 2,
+    "right": 1,
+    "unrated": 0,
+    "total": 5
+   },
+   "blindspot": null,
+   "is_blindspot": false,
+   "ownership_breakdown": {
+    "Independent": 1,
+    "Media Conglomerate": 1,
+    "Other": 1,
+    "Corporation": 1,
+    "Government": 1
+   },
+   "topic": "Politics",
+   "places": [
+    {
+     "name": "US",
+     "region": "Americas"
+    },
+    {
+     "name": "China",
+     "region": "Asia-Pacific"
+    }
+   ],
+   "region": "Americas",
+   "score": 4.193,
+   "is_trending": true,
+   "bullet_points": [
+    "President Trump is holding a Tuesday afternoon press conference at the close of the Group of 20 (G20) summit in Miami, where world leaders have spent two days discussing foreign policy, energy, economics and artificial intelligence.",
+    "President Donald Trump spoke at the closing press conference of the G20 Leaders’ Summit in Miami following two packed days of meetings, a 70-mile trip to his Mar-a-Lago Estate on Monday night, and a surprise working lunch that seemed to catch some world leaders off guard.",
+    "Trump, who is hosting the summit, is expected to hold a press conference and meet with Chinese leader Xi Jinping one-on-one."
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "id": "b49039d0d3",
+   "title": "EU hits TikTok with record fine over addictive design",
+   "link": "https://www.dw.com/en/eu-hits-tiktok-with-record-fine-over-addictive-design/a-80254730?maca=en-rss-en-top-1022-rdf",
+   "source": "Deutsche Welle",
+   "summary": "The EU has imposed a record €1.91 billion fine on TikTok over its addictive design. Regulators want the video-sharing platform to disable features that encourage compulsive use and disrupt children's sleep.",
+   "image_url": "https://e3.365dm.com/26/12/1920x1080/skynews-tiktok-tiktok-logo_7435370.jpg?20261217112335",
+   "published": "2026-12-17T00:01:00+00:00",
+   "updated": "2026-12-17T14:03:48+00:00",
+   "first_reported": {
+    "source": "Sky News",
+    "published": "2026-12-17T00:01:00+00:00"
+   },
+   "all_sources": [
+    "Sky News",
+    "The Independent",
+    "Al Jazeera",
+    "Deutsche Welle",
+    "BBC News"
+   ],
+   "source_count": 5,
+   "article_count": 5,
+   "bias_breakdown": {
+    "Lean Left": 3,
+    "Center": 2
+   },
+   "bias_bar": {
+    "left_pct": 60,
+    "center_pct": 40,
+    "right_pct": 0,
+    "left": 3,
+    "center": 2,
+    "right": 0,
+    "unrated": 0,
+    "total": 5
+   },
+   "blindspot": "right",
+   "is_blindspot": true,
+   "ownership_breakdown": {
+    "Government": 3,
+    "Telecom": 1,
+    "Individual": 1
+   },
+   "topic": "Tech",
+   "places": [
+    {
+     "name": "EU",
+     "region": "Europe"
+    }
+   ],
+   "region": "Europe",
+   "score": 7.284,
+   "is_trending": true,
+   "bullet_points": [
+    "The EU has imposed a record €1.91 billion fine on TikTok over its addictive design.",
+    "TikTok has been fined a record £1.6bn (1.9bn euros) by the European Union.",
+    "European regulators have targeted some of the world's biggest technology companies with major fines and investigations over competition, privacy and online safety."
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "id": "9b3776562e",
+   "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+   "link": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "summary": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
+   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/81f2/live/8d272180-fb0b-11f1-a65e-c357c97eeb8b.jpg",
+   "published": "2026-12-18T17:17:04+00:00",
+   "updated": "2026-12-19T13:20:40+00:00",
+   "first_reported": {
+    "source": "CBC News",
+    "published": "2026-12-18T17:17:04+00:00"
+   },
+   "all_sources": [
+    "CBC News",
+    "BBC News",
+    "The Independent",
+    "Deutsche Welle",
+    "Fox News"
+   ],
+   "source_count": 5,
+   "article_count": 5,
+   "bias_breakdown": {
+    "Lean Left": 2,
+    "Center": 2,
+    "Right": 1
+   },
+   "bias_bar": {
+    "left_pct": 40,
+    "center_pct": 40,
+    "right_pct": 20,
+    "left": 2,
+    "center": 2,
+    "right": 1,
+    "unrated": 0,
+    "total": 5
+   },
+   "blindspot": null,
+   "is_blindspot": false,
+   "ownership_breakdown": {
+    "Government": 3,
+    "Individual": 1,
+    "Media Conglomerate": 1
+   },
+   "topic": "Conflict",
+   "places": [
+    {
+     "name": "China",
+     "region": "Asia-Pacific"
+    }
+   ],
+   "region": "Asia-Pacific",
+   "score": 7.595,
+   "is_trending": true,
+   "bullet_points": [
+    "On Friday, crowds of mourners gathered outside a Brooklyn funeral home to remember Liang Jie Cai, the 42-year-old chef who was beaten to death in a New York City subway station.",
+    "Hundreds of mourners, including New York City Mayor Zohran Mamdani, attended the funeral of Chinese immigrant Jacky Liang, who died from injuries sustained during a brutal attack by teenagers on a subway platform.",
+    "BTS condemned the \"senseless violence\" behind Jie Cai \"Jacky\" Liang's death as the GoFundMe soars past $12.8 million after his Brooklyn funeral."
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "id": "4b35dddc92",
+   "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+   "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "summary": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
+   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/026f/live/b6169770-fb2d-11f1-8cff-032d5705a4e0.jpg",
+   "published": "2026-12-18T14:44:40+00:00",
+   "updated": "2026-12-19T00:16:22+00:00",
+   "first_reported": {
+    "source": "The Independent",
+    "published": "2026-12-18T14:44:40+00:00"
+   },
+   "all_sources": [
+    "The Independent",
+    "CBC News",
+    "Deutsche Welle",
+    "Breitbart",
+    "BBC News"
+   ],
+   "source_count": 5,
+   "article_count": 7,
+   "bias_breakdown": {
+    "Lean Left": 2,
+    "Center": 2,
+    "Right": 1
+   },
+   "bias_bar": {
+    "left_pct": 40,
+    "center_pct": 40,
+    "right_pct": 20,
+    "left": 2,
+    "center": 2,
+    "right": 1,
+    "unrated": 0,
+    "total": 5
+   },
+   "blindspot": null,
+   "is_blindspot": false,
+   "ownership_breakdown": {
+    "Government": 3,
+    "Individual": 1,
+    "Other": 1
+   },
+   "topic": "Crime & Justice",
+   "places": [
+    {
+     "name": "US",
+     "region": "Americas"
+    }
+   ],
+   "region": "Americas",
+   "score": 4.887,
+   "is_trending": true,
+   "bullet_points": [
+    "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.",
+    "Luigi Mangione had admitted to stalking and killing UnitedHealthcare executive Brian Thompson in 2024.",
+    "Luigi Mangione was sentenced to more than 35 years in U.S. federal prison for stalking and fatally shooting health insurance executive Brian Thompson on a Manhattan sidewalk in 2024."
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "id": "c811af188d",
+   "title": "India: Escaped tiger recaptured after days on the loose",
+   "link": "https://www.dw.com/en/india-escaped-tiger-recaptured-after-days-on-the-loose/a-80211086?maca=en-rss-en-top-1022-rdf",
+   "source": "Deutsche Welle",
+   "summary": "A dayslong search for an escaped tiger using drones and even elephants has been successful. The prodigal animal is now in the care of vets.",
+   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/632f/live/8acd1ec0-f693-11f1-8f90-d52a49eac251.jpg",
+   "published": "2026-12-13T02:25:54+00:00",
+   "updated": "2026-12-13T22:28:54+00:00",
+   "first_reported": {
+    "source": "BBC News",
+    "published": "2026-12-13T02:25:54+00:00"
+   },
+   "all_sources": [
+    "BBC News",
+    "Deutsche Welle",
+    "New York Times",
+    "NPR"
+   ],
+   "source_count": 4,
+   "article_count": 4,
+   "bias_breakdown": {
+    "Lean Left": 2,
+    "Center": 2
+   },
+   "bias_bar": {
+    "left_pct": 50,
+    "center_pct": 50,
+    "right_pct": 0,
+    "left": 2,
+    "center": 2,
+    "right": 0,
+    "unrated": 0,
+    "total": 4
+   },
+   "blindspot": "right",
+   "is_blindspot": true,
+   "ownership_breakdown": {
+    "Government": 2,
+    "Corporation": 1,
+    "Independent": 1
+   },
+   "topic": "World",
+   "places": [
+    {
+     "name": "India",
+     "region": "South Asia"
+    }
+   ],
+   "region": "South Asia",
+   "score": 6.031,
+   "is_trending": true,
+   "bullet_points": [
+    "A dayslong search for an escaped tiger using drones and even elephants has been successful.",
+    "The escaped tiger triggered an intensive search using elephants, armed commandos, thermal drones and even live goats.",
+    "The animal, which also escaped from its zoo enclosure earlier this year, evaded a sprawling search operation that involved drones, elephants and dogs."
+   ],
+   "date": "2026-12-13"
   }
  ]
 }
