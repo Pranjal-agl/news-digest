@@ -1,94 +1,22 @@
 {
- "start": "2026-12-13",
- "end": "2026-12-19",
+ "start": "2026-12-14",
+ "end": "2026-12-20",
  "days": 6,
  "coverage": {
-  "left": 417,
-  "center": 210,
-  "right": 267,
-  "left_pct": 47,
+  "left": 409,
+  "center": 205,
+  "right": 278,
+  "left_pct": 46,
   "center_pct": 23,
-  "right_pct": 30
+  "right_pct": 31
  },
  "stats": {
-  "stories": 318,
-  "blindspots": 66,
-  "blindspot_left": 24,
-  "blindspot_right": 42
+  "stories": 313,
+  "blindspots": 59,
+  "blindspot_left": 22,
+  "blindspot_right": 37
  },
  "stories": [
-  {
-   "id": "3ab4a58b30",
-   "title": "Three days of mourning begin after deadly blast at Serbia explosives factory",
-   "link": "https://news.sky.com/story/three-days-of-mourning-begin-after-deadly-blast-at-serbia-explosives-factory-13623247",
-   "source": "Sky News",
-   "summary": "Three days of mourning have begun in Serbia after a deadly blast at a defence facility near the capital Belgrade.",
-   "image_url": "https://e3.365dm.com/26/12/1920x1080/skynews-serbia-explosion_7430994.jpg?20261212080118",
-   "published": "2026-12-12T11:33:13+00:00",
-   "updated": "2026-12-13T20:59:41+00:00",
-   "first_reported": {
-    "source": "BBC News",
-    "published": "2026-12-12T11:33:13+00:00"
-   },
-   "all_sources": [
-    "BBC News",
-    "HuffPost",
-    "Fox News",
-    "New York Times",
-    "Sky News",
-    "New York Post",
-    "Breitbart",
-    "The Independent",
-    "CBC News",
-    "Al Jazeera",
-    "Deutsche Welle"
-   ],
-   "source_count": 11,
-   "article_count": 17,
-   "bias_breakdown": {
-    "Left": 1,
-    "Lean Left": 5,
-    "Center": 2,
-    "Lean Right": 1,
-    "Right": 2
-   },
-   "bias_bar": {
-    "left_pct": 55,
-    "center_pct": 18,
-    "right_pct": 27,
-    "left": 6,
-    "center": 2,
-    "right": 3,
-    "unrated": 0,
-    "total": 11
-   },
-   "blindspot": null,
-   "is_blindspot": false,
-   "ownership_breakdown": {
-    "Government": 4,
-    "Corporation": 2,
-    "Media Conglomerate": 2,
-    "Telecom": 1,
-    "Other": 1,
-    "Individual": 1
-   },
-   "topic": "Conflict",
-   "places": [
-    {
-     "name": "Serbia",
-     "region": "Europe"
-    }
-   ],
-   "region": "Europe",
-   "score": 15.214,
-   "is_trending": true,
-   "bullet_points": [
-    "A series of powerful blasts at an explosives factory in Serbia early on Saturday killed at least 11 people and injured more than 1,770.",
-    "Serbia increased security at military and defence industry facilities following blasts at an explosives factory that killed 14 people and injured more than 1,700, the acting president said Sunday.",
-    "Three days of mourning have begun in Serbia after a deadly blast at a defence facility near the capital Belgrade."
-   ],
-   "date": "2026-12-13"
-  },
   {
    "id": "cf43e944b5",
    "title": "Andy Burnham says UK will abolish Parliament's unelected House of Lords before 2030",
@@ -163,6 +91,84 @@
     "Prime Minister Andy Burnham unveiled a proposal to abolish the centuries-old unelected chamber as part of a 10-year plan for the country."
    ],
    "date": "2026-12-18"
+  },
+  {
+   "id": "c644291bdc",
+   "title": "Israel protests turn violent as Netanyahu seeks Eisenkot ouster",
+   "link": "https://www.dw.com/en/israel-protests-turn-violent-as-netanyahu-seeks-eisenkot-ouster/a-80267265?maca=en-rss-en-top-1022-rdf",
+   "source": "Deutsche Welle",
+   "summary": "Thousands of supporters of former Prime Minister Benjamin Netanyahu took to the streets of Tel Aviv, demanding the removal of Prime Minister Gadi Eisenkot.",
+   "image_url": "https://twt-thumbs.washtimes.com/media/image/2026/12/19/Israel_Politics_53579_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
+   "published": "2026-12-19T19:12:24+00:00",
+   "updated": "2026-12-20T13:34:37+00:00",
+   "first_reported": {
+    "source": "Washington Times",
+    "published": "2026-12-19T19:12:24+00:00"
+   },
+   "all_sources": [
+    "Washington Times",
+    "CBC News",
+    "The Independent",
+    "New York Post",
+    "BBC News",
+    "Breitbart",
+    "Fox News",
+    "Deutsche Welle",
+    "NPR",
+    "New York Times"
+   ],
+   "source_count": 10,
+   "article_count": 14,
+   "bias_breakdown": {
+    "Lean Left": 4,
+    "Center": 2,
+    "Lean Right": 2,
+    "Right": 2
+   },
+   "bias_bar": {
+    "left_pct": 40,
+    "center_pct": 20,
+    "right_pct": 40,
+    "left": 4,
+    "center": 2,
+    "right": 4,
+    "unrated": 0,
+    "total": 10
+   },
+   "blindspot": null,
+   "is_blindspot": false,
+   "ownership_breakdown": {
+    "Government": 3,
+    "Other": 2,
+    "Media Conglomerate": 2,
+    "Individual": 1,
+    "Independent": 1,
+    "Corporation": 1
+   },
+   "topic": "Politics",
+   "places": [
+    {
+     "name": "Israel",
+     "region": "Middle East"
+    },
+    {
+     "name": "US",
+     "region": "Americas"
+    },
+    {
+     "name": "Iran",
+     "region": "Middle East"
+    }
+   ],
+   "region": "Middle East",
+   "score": 14.71,
+   "is_trending": true,
+   "bullet_points": [
+    "Thousands of anti-government protesters in Israel gathered on Saturday night for their largest rally yet since new Prime Minister Gadi Eisenkot took office earlier this month, while authorities stepped up warnings against protest violence targeting Arab citizens.",
+    "Thousands joined Israel's largest rally against Prime Minister Gadi Eisenkot as Benjamin Netanyahu urged crowds to bring down the government.",
+    "Thousands of supporters of former Prime Minister Benjamin Netanyahu took to the streets of Tel Aviv, demanding the removal of Prime Minister Gadi Eisenkot."
+   ],
+   "date": "2026-12-20"
   },
   {
    "id": "401ea139e0",
@@ -666,70 +672,71 @@
    "date": "2026-12-17"
   },
   {
-   "id": "64f26982bf",
-   "title": "Netanyahu vows political comeback as supporters rally against Israel's new government: 'We will return'",
-   "link": "https://www.foxnews.com/world/netanyahu-vows-political-comeback-supporters-rally-against-israels-new-government-we-will-return",
-   "source": "Fox News",
-   "summary": "Benjamin Netanyahu vowed to fight his way back to power as thousands rallied in Tel Aviv against Israel's new government just two days after his ouster.",
-   "image_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/10/931/523/benjamin-netanyahu-october.jpg?ve=1&tl=1",
-   "published": "2026-12-12T15:46:35+00:00",
-   "updated": "2026-12-13T21:04:55+00:00",
+   "id": "c00c6c30f8",
+   "title": "Hundreds arrested as cost-of-living protesters and police clash in France",
+   "link": "https://www.independent.co.uk/news/world/europe/france-protests-police-cost-of-living-paris-arrests-b3105801.html",
+   "source": "The Independent",
+   "summary": "70,000 police officers were deployed across France to deal with the protests on Saturday.",
+   "image_url": "https://static.independent.co.uk/2026/12/19/21/download..?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
+   "published": "2026-12-19T12:38:29+00:00",
+   "updated": "2026-12-20T01:55:00+00:00",
    "first_reported": {
-    "source": "New York Times",
-    "published": "2026-12-12T15:46:35+00:00"
+    "source": "Washington Times",
+    "published": "2026-12-19T12:38:29+00:00"
    },
    "all_sources": [
-    "New York Times",
-    "Fox News",
+    "Washington Times",
     "Breitbart",
-    "NPR",
     "Sky News",
-    "Washington Examiner",
-    "New York Post"
+    "Deutsche Welle",
+    "New York Post",
+    "Christian Science Monitor",
+    "The Independent",
+    "Fox News"
    ],
-   "source_count": 7,
+   "source_count": 8,
    "article_count": 9,
    "bias_breakdown": {
-    "Lean Left": 3,
+    "Lean Left": 2,
+    "Center": 2,
     "Lean Right": 2,
     "Right": 2
    },
    "bias_bar": {
-    "left_pct": 43,
-    "center_pct": 0,
-    "right_pct": 57,
-    "left": 3,
-    "center": 0,
+    "left_pct": 25,
+    "center_pct": 25,
+    "right_pct": 50,
+    "left": 2,
+    "center": 2,
     "right": 4,
     "unrated": 0,
-    "total": 7
+    "total": 8
    },
    "blindspot": null,
    "is_blindspot": false,
    "ownership_breakdown": {
+    "Other": 3,
     "Media Conglomerate": 2,
-    "Corporation": 1,
-    "Other": 1,
-    "Independent": 1,
     "Telecom": 1,
+    "Government": 1,
     "Individual": 1
    },
-   "topic": "Politics",
+   "topic": "Crime & Justice",
    "places": [
     {
-     "name": "Israel",
-     "region": "Middle East"
+     "name": "France",
+     "region": "Europe"
     }
    ],
-   "region": "Middle East",
-   "score": 9.114,
+   "region": "Europe",
+   "score": 7.354,
    "is_trending": true,
    "bullet_points": [
-    "Former prime minister Benjamin Netanyahu praised the thousands of supporters who rallied in Tel Aviv against Israel's new government last night, saying \"we've only just begun\".",
-    "Former Israeli Prime Minister Benjamin Netanyahu vowed to continue opposing Israel’s new government after violent protests erupted in Tel Aviv late Saturday.",
-    "Benjamin Netanyahu vowed to fight his way back to power as thousands rallied in Tel Aviv against Israel's new government just two days after his ouster."
+    "70,000 police officers were deployed across France to deal with the protests on Saturday.",
+    "France arrested 662 protesters as 70,000 officers policed cost-of-living protests on the last Saturday before Christmas, with 5,500 gathering in Paris.",
+    "French authorities deployed 70,000 police officers to ban and disperse new cost-of-living protests across Paris and other major cities."
    ],
-   "date": "2026-12-13"
+   "date": "2026-12-20"
   },
   {
    "id": "32286380d0",
@@ -1080,68 +1087,144 @@
    "date": "2026-12-18"
   },
   {
-   "id": "77d5f7f053",
-   "title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
-   "link": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
+   "id": "bc30a7db17",
+   "title": "Serbia seeks international help to investigate factory explosion",
+   "link": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
-   "summary": "Leaders for the two countries say they have successfully concluded negotiations on a trade deal.",
-   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f30c/live/4b0efbc0-f691-11f1-8bfd-71fd1cda83ea.jpg",
-   "published": "2026-12-11T23:37:14+00:00",
-   "updated": "2026-12-13T16:55:58+00:00",
+   "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7944/live/23d48cf0-fc0e-11f1-857b-116d6e26972c.jpg",
+   "published": "2026-12-19T18:44:01+00:00",
+   "updated": "2026-12-20T09:45:07+00:00",
    "first_reported": {
-    "source": "BBC News",
-    "published": "2026-12-11T23:37:14+00:00"
+    "source": "Washington Times",
+    "published": "2026-12-19T18:44:01+00:00"
    },
    "all_sources": [
-    "BBC News",
-    "Deutsche Welle",
+    "Washington Times",
     "New York Times",
-    "The Independent",
-    "Al Jazeera"
+    "New York Post",
+    "BBC News",
+    "The Hill",
+    "The Independent"
    ],
-   "source_count": 5,
-   "article_count": 6,
+   "source_count": 6,
+   "article_count": 7,
    "bias_breakdown": {
-    "Lean Left": 3,
-    "Center": 2
+    "Lean Left": 2,
+    "Center": 2,
+    "Lean Right": 2
    },
    "bias_bar": {
-    "left_pct": 60,
-    "center_pct": 40,
-    "right_pct": 0,
-    "left": 3,
+    "left_pct": 34,
+    "center_pct": 33,
+    "right_pct": 33,
+    "left": 2,
     "center": 2,
-    "right": 0,
+    "right": 2,
     "unrated": 0,
-    "total": 5
+    "total": 6
    },
-   "blindspot": "right",
-   "is_blindspot": true,
+   "blindspot": null,
+   "is_blindspot": false,
    "ownership_breakdown": {
-    "Government": 3,
+    "Media Conglomerate": 2,
+    "Other": 1,
     "Corporation": 1,
+    "Government": 1,
     "Individual": 1
    },
-   "topic": "Business",
+   "topic": "Conflict",
    "places": [
     {
-     "name": "Canada",
-     "region": "Americas"
+     "name": "Serbia",
+     "region": "Europe"
     },
     {
-     "name": "India",
-     "region": "South Asia"
+     "name": "Russia",
+     "region": "Europe"
+    },
+    {
+     "name": "US",
+     "region": "Americas"
     }
    ],
-   "region": "Americas",
-   "score": 6.132,
+   "region": "Europe",
+   "score": 7.829,
    "is_trending": true,
    "bullet_points": [
-    "India and Canada have finalised a landmark deal, aiming to double bilateral trade by 2030.",
-    "Prime Minister Mark Carney of Canada said the “historic” trade agreement would decrease or remove tariffs on 95 percent of mutual trade.",
-    "Prime ministers Mark Carney and Narendra Modi announced the conclusion of talks over a free trade agreement that will cut or eliminate tariffs on 95% of trade."
+    "Serbia is seeking international help with the investigation into a series of blasts at an explosives factory that killed 16 people, injured more than 1,700 and caused widespread destruction a week ago, acting President Aleksandar Cupic said on Saturday.",
+    "U.S. officials reportedly suspect Russian operatives are to blame for the series of deadly blasts at a Serbian explosives factory last week, which killed at least 16 people and injured over 1,700 others.",
+    "A series of “extremely powerful” blasts ripped through an explosives factory near Serbia’s capital Belgrade last Saturday, killing at least 16 people and injuring another 1,770."
    ],
-   "date": "2026-12-13"
+   "date": "2026-12-20"
+  },
+  {
+   "id": "19d5fb45d9",
+   "title": "Romanian president blames Russia for drone attacks against 3 ships in Black Sea",
+   "link": "https://www.washingtontimes.com/news/2026/dec/19/romanian-president-nicusor-dan-blames-russia-drone-attacks-3-ships/",
+   "source": "Washington Times",
+   "summary": "Romanian President Nicusor Dan said on Saturday that Russia was responsible for drone attacks against three commercial vessels a day earlier in the Black Sea, amid rising concerns that Moscow might seek escalation with Europe to undermine its support for Ukraine.",
+   "image_url": "https://twt-thumbs.washtimes.com/media/image/2026/12/19/Belgium_EU_Summit_33651_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
+   "published": "2026-12-19T14:04:15+00:00",
+   "updated": "2026-12-19T21:43:58+00:00",
+   "first_reported": {
+    "source": "Washington Times",
+    "published": "2026-12-19T14:04:15+00:00"
+   },
+   "all_sources": [
+    "Washington Times",
+    "Deutsche Welle",
+    "BBC News",
+    "The Independent",
+    "Fox News",
+    "CBC News"
+   ],
+   "source_count": 6,
+   "article_count": 6,
+   "bias_breakdown": {
+    "Lean Left": 2,
+    "Center": 2,
+    "Lean Right": 1,
+    "Right": 1
+   },
+   "bias_bar": {
+    "left_pct": 34,
+    "center_pct": 33,
+    "right_pct": 33,
+    "left": 2,
+    "center": 2,
+    "right": 2,
+    "unrated": 0,
+    "total": 6
+   },
+   "blindspot": null,
+   "is_blindspot": false,
+   "ownership_breakdown": {
+    "Government": 3,
+    "Other": 1,
+    "Individual": 1,
+    "Media Conglomerate": 1
+   },
+   "topic": "Conflict",
+   "places": [
+    {
+     "name": "Russia",
+     "region": "Europe"
+    },
+    {
+     "name": "Ukraine",
+     "region": "Europe"
+    }
+   ],
+   "region": "Europe",
+   "score": 4.795,
+   "is_trending": true,
+   "bullet_points": [
+    "Romanian President Nicusor Dan said Saturday that Russia was responsible for drone attacks on three commercial vessels in the Black Sea, as concerns grow that Moscow might seek escalation with Europe to undermine its support for Ukraine.",
+    "Nicușor Dan blamed Russia for drone strikes on three commercial vessels in the Black Sea, calling the attacks part of a wider war of aggression on Europe.",
+    "Romania accuses Russia of targeting three merchant ships in Black Sea drone attacks, setting one vessel ablaze."
+   ],
+   "date": "2026-12-20"
   },
   {
    "id": "c430df46d1",
@@ -1666,65 +1749,6 @@
     "Luigi Mangione was sentenced to more than 35 years in U.S. federal prison for stalking and fatally shooting health insurance executive Brian Thompson on a Manhattan sidewalk in 2024."
    ],
    "date": "2026-12-19"
-  },
-  {
-   "id": "c811af188d",
-   "title": "India: Escaped tiger recaptured after days on the loose",
-   "link": "https://www.dw.com/en/india-escaped-tiger-recaptured-after-days-on-the-loose/a-80211086?maca=en-rss-en-top-1022-rdf",
-   "source": "Deutsche Welle",
-   "summary": "A dayslong search for an escaped tiger using drones and even elephants has been successful. The prodigal animal is now in the care of vets.",
-   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/632f/live/8acd1ec0-f693-11f1-8f90-d52a49eac251.jpg",
-   "published": "2026-12-13T02:25:54+00:00",
-   "updated": "2026-12-13T22:28:54+00:00",
-   "first_reported": {
-    "source": "BBC News",
-    "published": "2026-12-13T02:25:54+00:00"
-   },
-   "all_sources": [
-    "BBC News",
-    "Deutsche Welle",
-    "New York Times",
-    "NPR"
-   ],
-   "source_count": 4,
-   "article_count": 4,
-   "bias_breakdown": {
-    "Lean Left": 2,
-    "Center": 2
-   },
-   "bias_bar": {
-    "left_pct": 50,
-    "center_pct": 50,
-    "right_pct": 0,
-    "left": 2,
-    "center": 2,
-    "right": 0,
-    "unrated": 0,
-    "total": 4
-   },
-   "blindspot": "right",
-   "is_blindspot": true,
-   "ownership_breakdown": {
-    "Government": 2,
-    "Corporation": 1,
-    "Independent": 1
-   },
-   "topic": "World",
-   "places": [
-    {
-     "name": "India",
-     "region": "South Asia"
-    }
-   ],
-   "region": "South Asia",
-   "score": 6.031,
-   "is_trending": true,
-   "bullet_points": [
-    "A dayslong search for an escaped tiger using drones and even elephants has been successful.",
-    "The escaped tiger triggered an intensive search using elephants, armed commandos, thermal drones and even live goats.",
-    "The animal, which also escaped from its zoo enclosure earlier this year, evaded a sprawling search operation that involved drones, elephants and dogs."
-   ],
-   "date": "2026-12-13"
   }
  ]
 }
