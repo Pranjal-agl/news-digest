@@ -1,20 +1,20 @@
 {
- "start": "2026-12-14",
- "end": "2026-12-20",
- "days": 6,
+ "start": "2026-12-15",
+ "end": "2026-12-21",
+ "days": 7,
  "coverage": {
-  "left": 409,
-  "center": 205,
-  "right": 278,
+  "left": 471,
+  "center": 234,
+  "right": 324,
   "left_pct": 46,
   "center_pct": 23,
   "right_pct": 31
  },
  "stats": {
-  "stories": 313,
-  "blindspots": 59,
-  "blindspot_left": 22,
-  "blindspot_right": 37
+  "stories": 365,
+  "blindspots": 67,
+  "blindspot_left": 24,
+  "blindspot_right": 43
  },
  "stories": [
   {
@@ -883,6 +883,144 @@
    "date": "2026-12-16"
   },
   {
+   "id": "94dd4fd323",
+   "title": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
+   "link": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-top-1022-rdf",
+   "source": "Deutsche Welle",
+   "summary": "Ukraine says its latest attacks have fully cut transport links between Russia and Russian-occupied Crimea.",
+   "image_url": "https://e3.365dm.com/26/12/1920x1080/skynews-crimea-reuters-bridge_7438246.jpg?20261220134409",
+   "published": "2026-12-20T19:04:00+00:00",
+   "updated": "2026-12-21T14:44:49+00:00",
+   "first_reported": {
+    "source": "Deutsche Welle",
+    "published": "2026-12-20T19:04:00+00:00"
+   },
+   "all_sources": [
+    "Deutsche Welle",
+    "Sky News",
+    "BBC News",
+    "The Independent",
+    "New York Times",
+    "Al Jazeera",
+    "Daily Mail"
+   ],
+   "source_count": 7,
+   "article_count": 9,
+   "bias_breakdown": {
+    "Lean Left": 4,
+    "Center": 2,
+    "Lean Right": 1
+   },
+   "bias_bar": {
+    "left_pct": 57,
+    "center_pct": 29,
+    "right_pct": 14,
+    "left": 4,
+    "center": 2,
+    "right": 1,
+    "unrated": 0,
+    "total": 7
+   },
+   "blindspot": "right",
+   "is_blindspot": true,
+   "ownership_breakdown": {
+    "Government": 3,
+    "Telecom": 1,
+    "Individual": 1,
+    "Corporation": 1,
+    "Media Conglomerate": 1
+   },
+   "topic": "Conflict",
+   "places": [
+    {
+     "name": "Russia",
+     "region": "Europe"
+    },
+    {
+     "name": "Ukraine",
+     "region": "Europe"
+    }
+   ],
+   "region": "Europe",
+   "score": 10.135,
+   "is_trending": true,
+   "bullet_points": [
+    "Ukraine has launched a fresh attack on Russia's Kerch Bridge, which links the Russian mainland to the occupied Crimea Peninsula.",
+    "Ukraine says its latest attacks have fully cut transport links between Russia and Russian-occupied Crimea.",
+    "Vladimir Putin faced humiliation today after relentless Ukrainian strikes on Crimea bridge 'cut off all connections' to Russia."
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "id": "e9367ad04c",
+   "title": "Lebanon: Hezbollah stages large anti-government protest in Beirut",
+   "link": "https://www.dw.com/en/lebanon-hezbollah-stages-large-anti-government-protest-in-beirut/a-80268112?maca=en-rss-en-top-1022-rdf",
+   "source": "Deutsche Welle",
+   "summary": "The Iran-backed group is resisting government moves to disarm it. One person was reportedly killed and several were injured after gunfire at the end of the rally.",
+   "image_url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7842x5228+0+0/resize/7842x5228!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F26%2F8a%2Fcfce4f3242f59b2aa318f796a9ee%2Fap26354332692069.jpg",
+   "published": "2026-12-20T13:41:34+00:00",
+   "updated": "2026-12-21T11:59:08+00:00",
+   "first_reported": {
+    "source": "NPR",
+    "published": "2026-12-20T13:41:34+00:00"
+   },
+   "all_sources": [
+    "NPR",
+    "Deutsche Welle",
+    "BBC News",
+    "New York Times",
+    "Sky News",
+    "Fox News",
+    "Al Jazeera"
+   ],
+   "source_count": 7,
+   "article_count": 8,
+   "bias_breakdown": {
+    "Lean Left": 4,
+    "Center": 2,
+    "Right": 1
+   },
+   "bias_bar": {
+    "left_pct": 57,
+    "center_pct": 29,
+    "right_pct": 14,
+    "left": 4,
+    "center": 2,
+    "right": 1,
+    "unrated": 0,
+    "total": 7
+   },
+   "blindspot": "right",
+   "is_blindspot": true,
+   "ownership_breakdown": {
+    "Government": 3,
+    "Independent": 1,
+    "Corporation": 1,
+    "Telecom": 1,
+    "Media Conglomerate": 1
+   },
+   "topic": "Conflict",
+   "places": [
+    {
+     "name": "Lebanon",
+     "region": "Middle East"
+    },
+    {
+     "name": "Iran",
+     "region": "Middle East"
+    }
+   ],
+   "region": "Middle East",
+   "score": 8.962,
+   "is_trending": true,
+   "bullet_points": [
+    "One man was killed and others wounded in a Beirut shooting as Hezbollah supporters dispersed from a mass anti-government protest in Lebanon.",
+    "One person was killed and several others injured when gunfire broke out shortly after a pro-Hezbollah mass protest in Lebanon.",
+    "Thousands of supporters of the Lebanese militant group Hezbollah on Sunday held their largest anti-government demonstrations in weeks in Beirut as a power struggle between the two sides intensifies."
+   ],
+   "date": "2026-12-21"
+  },
+  {
    "id": "55bab880f8",
    "title": "UK ‘almost certain’ Russia behind energy cyber attack in June, officials say",
    "link": "https://nypost.com/2026/12/14/world-news/uk-almost-certain-russia-behind-energy-cyber-attack-in-june-officials-say/",
@@ -1627,128 +1765,6 @@
     "European regulators have targeted some of the world's biggest technology companies with major fines and investigations over competition, privacy and online safety."
    ],
    "date": "2026-12-17"
-  },
-  {
-   "id": "9b3776562e",
-   "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-   "link": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "summary": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
-   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/81f2/live/8d272180-fb0b-11f1-a65e-c357c97eeb8b.jpg",
-   "published": "2026-12-18T17:17:04+00:00",
-   "updated": "2026-12-19T13:20:40+00:00",
-   "first_reported": {
-    "source": "CBC News",
-    "published": "2026-12-18T17:17:04+00:00"
-   },
-   "all_sources": [
-    "CBC News",
-    "BBC News",
-    "The Independent",
-    "Deutsche Welle",
-    "Fox News"
-   ],
-   "source_count": 5,
-   "article_count": 5,
-   "bias_breakdown": {
-    "Lean Left": 2,
-    "Center": 2,
-    "Right": 1
-   },
-   "bias_bar": {
-    "left_pct": 40,
-    "center_pct": 40,
-    "right_pct": 20,
-    "left": 2,
-    "center": 2,
-    "right": 1,
-    "unrated": 0,
-    "total": 5
-   },
-   "blindspot": null,
-   "is_blindspot": false,
-   "ownership_breakdown": {
-    "Government": 3,
-    "Individual": 1,
-    "Media Conglomerate": 1
-   },
-   "topic": "Conflict",
-   "places": [
-    {
-     "name": "China",
-     "region": "Asia-Pacific"
-    }
-   ],
-   "region": "Asia-Pacific",
-   "score": 7.595,
-   "is_trending": true,
-   "bullet_points": [
-    "On Friday, crowds of mourners gathered outside a Brooklyn funeral home to remember Liang Jie Cai, the 42-year-old chef who was beaten to death in a New York City subway station.",
-    "Hundreds of mourners, including New York City Mayor Zohran Mamdani, attended the funeral of Chinese immigrant Jacky Liang, who died from injuries sustained during a brutal attack by teenagers on a subway platform.",
-    "BTS condemned the \"senseless violence\" behind Jie Cai \"Jacky\" Liang's death as the GoFundMe soars past $12.8 million after his Brooklyn funeral."
-   ],
-   "date": "2026-12-19"
-  },
-  {
-   "id": "4b35dddc92",
-   "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-   "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "summary": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
-   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/026f/live/b6169770-fb2d-11f1-8cff-032d5705a4e0.jpg",
-   "published": "2026-12-18T14:44:40+00:00",
-   "updated": "2026-12-19T00:16:22+00:00",
-   "first_reported": {
-    "source": "The Independent",
-    "published": "2026-12-18T14:44:40+00:00"
-   },
-   "all_sources": [
-    "The Independent",
-    "CBC News",
-    "Deutsche Welle",
-    "Breitbart",
-    "BBC News"
-   ],
-   "source_count": 5,
-   "article_count": 7,
-   "bias_breakdown": {
-    "Lean Left": 2,
-    "Center": 2,
-    "Right": 1
-   },
-   "bias_bar": {
-    "left_pct": 40,
-    "center_pct": 40,
-    "right_pct": 20,
-    "left": 2,
-    "center": 2,
-    "right": 1,
-    "unrated": 0,
-    "total": 5
-   },
-   "blindspot": null,
-   "is_blindspot": false,
-   "ownership_breakdown": {
-    "Government": 3,
-    "Individual": 1,
-    "Other": 1
-   },
-   "topic": "Crime & Justice",
-   "places": [
-    {
-     "name": "US",
-     "region": "Americas"
-    }
-   ],
-   "region": "Americas",
-   "score": 4.887,
-   "is_trending": true,
-   "bullet_points": [
-    "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.",
-    "Luigi Mangione had admitted to stalking and killing UnitedHealthcare executive Brian Thompson in 2024.",
-    "Luigi Mangione was sentenced to more than 35 years in U.S. federal prison for stalking and fatally shooting health insurance executive Brian Thompson on a Manhattan sidewalk in 2024."
-   ],
-   "date": "2026-12-19"
   }
  ]
 }
