@@ -1,22 +1,105 @@
 {
- "start": "2026-12-16",
- "end": "2026-12-22",
+ "start": "2026-12-17",
+ "end": "2026-12-23",
  "days": 7,
  "coverage": {
-  "left": 461,
-  "center": 222,
-  "right": 307,
+  "left": 470,
+  "center": 230,
+  "right": 309,
   "left_pct": 47,
-  "center_pct": 22,
+  "center_pct": 23,
   "right_pct": 31
  },
  "stats": {
   "stories": 368,
   "blindspots": 56,
-  "blindspot_left": 21,
-  "blindspot_right": 35
+  "blindspot_left": 22,
+  "blindspot_right": 34
  },
  "stories": [
+  {
+   "id": "0baae3236a",
+   "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+   "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bb3/live/841edd70-fe9a-11f1-b462-6bbda1ac84cb.jpg",
+   "published": "2026-12-22T03:40:18+00:00",
+   "updated": "2026-12-23T15:26:37+00:00",
+   "first_reported": {
+    "source": "HuffPost",
+    "published": "2026-12-22T03:40:18+00:00"
+   },
+   "all_sources": [
+    "HuffPost",
+    "CBC News",
+    "The Hill",
+    "Fox News",
+    "BBC News",
+    "Deutsche Welle",
+    "Breitbart",
+    "NPR",
+    "The Independent",
+    "Al Jazeera",
+    "New York Times"
+   ],
+   "source_count": 11,
+   "article_count": 22,
+   "bias_breakdown": {
+    "Left": 1,
+    "Lean Left": 5,
+    "Center": 3,
+    "Right": 2
+   },
+   "bias_bar": {
+    "left_pct": 55,
+    "center_pct": 27,
+    "right_pct": 18,
+    "left": 6,
+    "center": 3,
+    "right": 2,
+    "unrated": 0,
+    "total": 11
+   },
+   "blindspot": null,
+   "is_blindspot": false,
+   "ownership_breakdown": {
+    "Government": 4,
+    "Corporation": 2,
+    "Media Conglomerate": 2,
+    "Other": 1,
+    "Independent": 1,
+    "Individual": 1
+   },
+   "topic": "Politics",
+   "places": [
+    {
+     "name": "US",
+     "region": "Americas"
+    },
+    {
+     "name": "Israel",
+     "region": "Middle East"
+    },
+    {
+     "name": "Iran",
+     "region": "Middle East"
+    },
+    {
+     "name": "Gaza",
+     "region": "Middle East"
+    }
+   ],
+   "region": "Americas",
+   "score": 17.954,
+   "is_trending": true,
+   "bullet_points": [
+    "President Trump will hold his first in-person meeting with new Israeli Prime Minister Gadi Eisenkot on Tuesday at Mar-a-Lago.",
+    "Israel's new prime minister, Gadi Eisenkot, is set to meet U.S. President Donald Trump on Tuesday in Florida.",
+    "Trump offered the comments after meeting with Israeli Prime Minister Gadi Eisenkot."
+   ],
+   "date": "2026-12-23"
+  },
   {
    "id": "cf43e944b5",
    "title": "Andy Burnham says UK will abolish Parliament's unelected House of Lords before 2030",
@@ -169,86 +252,6 @@
     "Thousands of supporters of former Prime Minister Benjamin Netanyahu took to the streets of Tel Aviv, demanding the removal of Prime Minister Gadi Eisenkot."
    ],
    "date": "2026-12-20"
-  },
-  {
-   "id": "251091cd12",
-   "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-   "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "summary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
-   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb67/live/7908c820-f94e-11f1-a11e-7d1d67700488.jpg",
-   "published": "2026-12-15T13:37:14+00:00",
-   "updated": "2026-12-16T15:38:52+00:00",
-   "first_reported": {
-    "source": "CBC News",
-    "published": "2026-12-15T13:37:14+00:00"
-   },
-   "all_sources": [
-    "CBC News",
-    "HuffPost",
-    "BBC News",
-    "The Hill",
-    "New York Times",
-    "NPR",
-    "The Independent",
-    "New York Post",
-    "Deutsche Welle"
-   ],
-   "source_count": 9,
-   "article_count": 13,
-   "bias_breakdown": {
-    "Left": 1,
-    "Lean Left": 4,
-    "Center": 3,
-    "Lean Right": 1
-   },
-   "bias_bar": {
-    "left_pct": 56,
-    "center_pct": 33,
-    "right_pct": 11,
-    "left": 5,
-    "center": 3,
-    "right": 1,
-    "unrated": 0,
-    "total": 9
-   },
-   "blindspot": "right",
-   "is_blindspot": true,
-   "ownership_breakdown": {
-    "Government": 3,
-    "Corporation": 2,
-    "Media Conglomerate": 2,
-    "Independent": 1,
-    "Individual": 1
-   },
-   "topic": "Conflict",
-   "places": [
-    {
-     "name": "Russia",
-     "region": "Europe"
-    },
-    {
-     "name": "Ukraine",
-     "region": "Europe"
-    },
-    {
-     "name": "Belarus",
-     "region": "Europe"
-    },
-    {
-     "name": "US",
-     "region": "Americas"
-    }
-   ],
-   "region": "Europe",
-   "score": 12.744,
-   "is_trending": true,
-   "bullet_points": [
-    "US envoys Steve Witkoff and Jared Kushner arrived in Belarus to witness a major Russia-Ukraine exchange of 3,404 prisoners of war.",
-    "US envoys visiting Belarus hailed a record Russia-Ukraine prisoner swap as a breakthrough.",
-    "Ukraine and Russia exchanged 1,000 prisoners for a second straight day on Wednesday, part of a swap billed as the war's biggest, ‌under the gaze of White House envoys Jared Kushner and Steve Witkoff, who hailed it as a breakthrough in U.S.-led diplomacy."
-   ],
-   "date": "2026-12-16"
   },
   {
    "id": "b55da4b16c",
@@ -598,53 +601,199 @@
    "date": "2026-12-20"
   },
   {
-   "id": "32286380d0",
-   "title": "Zelensky says he is willing to step down if Putin ends the war",
-   "link": "https://www.independent.co.uk/news/world/europe/zelensky-step-down-putin-ukraine-war-russia-b3103500.html",
-   "source": "The Independent",
-   "summary": "Zelensky's five-year term officially ended in 2024, but Ukraine's martial law forbids holding elections during wartime.",
-   "image_url": "https://static.independent.co.uk/2026/12/16/04/2026-12-15T191704Z_2033135899_RC2G8PABDGG1_RTRMADP_3_UKRAINE-CRISIS-ZELENSKIY.JPG?width=1200&auto=webp&crop=3%3A2",
-   "published": "2026-12-15T10:00:25+00:00",
-   "updated": "2026-12-16T17:16:24+00:00",
+   "id": "cfd4435eea",
+   "title": "Trump is caught between China and Congress on chip control bill",
+   "link": "https://www.cbc.ca/news/world/congress-chip-export-controls-bill-trump-china-9.7472479?cmp=rss",
+   "source": "CBC News",
+   "summary": "U.S. President Donald Trump risks a deepening high-tech materials trade war with China if he signs new chip export controls into law — or he could face another bipartisan rebuke in Congress if he doesn't.",
+   "image_url": "https://i.cbc.ca/ais/dfc2c670-d59d-4af9-84a2-803156924b30,1797979871977/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C427%2C8201%2C4613%29%3B",
+   "published": "2026-12-22T01:29:00+00:00",
+   "updated": "2026-12-23T15:28:50+00:00",
    "first_reported": {
-    "source": "Fox News",
-    "published": "2026-12-15T10:00:25+00:00"
+    "source": "Sky News",
+    "published": "2026-12-22T01:29:00+00:00"
    },
    "all_sources": [
-    "Fox News",
+    "Sky News",
+    "CBC News",
+    "NPR",
     "The Hill",
-    "The Independent",
-    "BBC News",
     "New York Post",
-    "Al Jazeera",
-    "Daily Mail"
+    "Deutsche Welle",
+    "The Independent",
+    "Washington Examiner"
    ],
-   "source_count": 7,
-   "article_count": 12,
+   "source_count": 8,
+   "article_count": 11,
    "bias_breakdown": {
-    "Lean Left": 2,
+    "Lean Left": 4,
     "Center": 2,
-    "Lean Right": 2,
-    "Right": 1
+    "Lean Right": 2
    },
    "bias_bar": {
-    "left_pct": 29,
-    "center_pct": 29,
-    "right_pct": 42,
-    "left": 2,
+    "left_pct": 50,
+    "center_pct": 25,
+    "right_pct": 25,
+    "left": 4,
     "center": 2,
-    "right": 3,
+    "right": 2,
     "unrated": 0,
-    "total": 7
+    "total": 8
    },
    "blindspot": null,
    "is_blindspot": false,
    "ownership_breakdown": {
-    "Media Conglomerate": 4,
     "Government": 2,
-    "Individual": 1
+    "Media Conglomerate": 2,
+    "Individual": 2,
+    "Telecom": 1,
+    "Independent": 1
    },
    "topic": "Politics",
+   "places": [
+    {
+     "name": "US",
+     "region": "Americas"
+    },
+    {
+     "name": "China",
+     "region": "Asia-Pacific"
+    },
+    {
+     "name": "EU",
+     "region": "Europe"
+    }
+   ],
+   "region": "Americas",
+   "score": 12.236,
+   "is_trending": true,
+   "bullet_points": [
+    "The House approved the Export Controls Modernization Act 331-0 on Monday, sending it to President Trump for his signature.",
+    "U.S. President Donald Trump risks a deepening high-tech materials trade war with China if he signs new chip export controls into law — or he could face another bipartisan rebuke in Congress if he doesn't.",
+    "President Donald Trump signaled early Wednesday morning that he is considering vetoing a legislative package cracking down on chip export controls, warning that the bills could lead to a sweeping tariff fight."
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "id": "d87780a3f4",
+   "title": "Ukraine: Russia strikes Kyiv ahead of Christmas ceasefire",
+   "link": "https://www.dw.com/en/ukraine-russia-strikes-kyiv-ahead-of-christmas-ceasefire/a-80282545?maca=en-rss-en-top-1022-rdf",
+   "source": "Deutsche Welle",
+   "summary": "At least two people were killed in Kyiv, and Russian attacks on the southern Ukrainian city of Zaporizhzhia killed seven people and wounded nine others. Russia confirmed it carried out a \"massive strike.\"",
+   "image_url": "https://i.cbc.ca/ais/b0be0e21-c583-4a12-8561-6874690bb2a0,1798036125187/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C297%2C5706%2C3209%29%3B",
+   "published": "2026-12-23T06:02:00+00:00",
+   "updated": "2026-12-23T15:19:55+00:00",
+   "first_reported": {
+    "source": "Deutsche Welle",
+    "published": "2026-12-23T06:02:00+00:00"
+   },
+   "all_sources": [
+    "Deutsche Welle",
+    "Al Jazeera",
+    "CBC News",
+    "The Independent",
+    "BBC News",
+    "New York Post",
+    "New York Times",
+    "Fox News"
+   ],
+   "source_count": 8,
+   "article_count": 11,
+   "bias_breakdown": {
+    "Lean Left": 4,
+    "Center": 2,
+    "Lean Right": 1,
+    "Right": 1
+   },
+   "bias_bar": {
+    "left_pct": 50,
+    "center_pct": 25,
+    "right_pct": 25,
+    "left": 4,
+    "center": 2,
+    "right": 2,
+    "unrated": 0,
+    "total": 8
+   },
+   "blindspot": null,
+   "is_blindspot": false,
+   "ownership_breakdown": {
+    "Government": 4,
+    "Media Conglomerate": 2,
+    "Individual": 1,
+    "Corporation": 1
+   },
+   "topic": "Conflict",
+   "places": [
+    {
+     "name": "Ukraine",
+     "region": "Europe"
+    },
+    {
+     "name": "Russia",
+     "region": "Europe"
+    }
+   ],
+   "region": "Europe",
+   "score": 12.166,
+   "is_trending": true,
+   "bullet_points": [
+    "Russia launched missiles and drones at Ukraine's capital Kyiv and other major cities on Wednesday just hours before a Christmas ceasefire was due to begin, after a heavy night of attacks that killed at least 19 people and left dozens injured.",
+    "Kyiv rejected a previous Russian proposal for a Christmas ceasefire as a ‘cynical trap’.",
+    "Russian missile attacks killed civilians in Ukraine hours before a planned Christmas ceasefire, as Volodymyr Zelenskyy slammed Vladimir Putin."
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "id": "251091cd12",
+   "title": "Trump thanks Putin, Zelensky, envoys for largest prisoner swap of Ukraine war",
+   "link": "https://thehill.com/policy/international/6286587-trump-largest-russia-ukraine-prisoner-swap/",
+   "source": "The Hill",
+   "summary": "President Trump on Wednesday thanked Russian President Vladimir Putin and Ukrainian President Volodymyr Zelensky, as well as special envoys Steve Witkoff and Jared Kushner, for the largest prisoner swap of the Russia-Ukraine war. “Today was a beautiful day for thousands of families in Ukraine and Russia. Over the past two days, 2,004 prisoners of war...",
+   "image_url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26348592720216-e1797266655197.jpg?w=900",
+   "published": "2026-12-15T15:37:02+00:00",
+   "updated": "2026-12-17T08:22:47+00:00",
+   "first_reported": {
+    "source": "HuffPost",
+    "published": "2026-12-15T15:37:02+00:00"
+   },
+   "all_sources": [
+    "HuffPost",
+    "NPR",
+    "New York Post",
+    "CBC News",
+    "New York Times",
+    "The Hill",
+    "The Independent"
+   ],
+   "source_count": 7,
+   "article_count": 9,
+   "bias_breakdown": {
+    "Left": 1,
+    "Lean Left": 4,
+    "Center": 1,
+    "Lean Right": 1
+   },
+   "bias_bar": {
+    "left_pct": 72,
+    "center_pct": 14,
+    "right_pct": 14,
+    "left": 5,
+    "center": 1,
+    "right": 1,
+    "unrated": 0,
+    "total": 7
+   },
+   "blindspot": "right",
+   "is_blindspot": true,
+   "ownership_breakdown": {
+    "Corporation": 2,
+    "Media Conglomerate": 2,
+    "Independent": 1,
+    "Government": 1,
+    "Individual": 1
+   },
+   "topic": "Conflict",
    "places": [
     {
      "name": "Ukraine",
@@ -659,87 +808,19 @@
      "region": "Americas"
     },
     {
-     "name": "EU",
+     "name": "Belarus",
      "region": "Europe"
     }
    ],
    "region": "Europe",
-   "score": 10.902,
+   "score": 8.871,
    "is_trending": true,
    "bullet_points": [
-    "President Trump on Tuesday said he believed Russian President Vladimir Putin was ready to make a deal to end the war in Ukraine while Ukrainian President Voldoymyr Zelensky stonewalled progress.",
-    "Volodymyr Zelenskyy says he would step down and skip future elections if Vladimir Putin ends the Ukraine war and Kyiv gets security guarantees.",
-    "Trump told reporters that while he believes Russian President Vladimir Putin wants to make a deal to..."
+    "US envoys Steve Witkoff and Jared Kushner arrived in Belarus to witness a major Russia-Ukraine exchange of 3,404 prisoners of war.",
+    "President Trump on Wednesday thanked Russian President Vladimir Putin and Ukrainian President Volodymyr Zelensky, as well as special envoys Steve Witkoff and Jared Kushner, for the largest prisoner swap of the Russia-Ukraine war.",
+    "Ukraine and Russia exchanged 500 prisoners of war from each side on Tuesday, in the first stage of what is expected to be the largest such swap of captives in the nearly 5-year-old war."
    ],
-   "date": "2026-12-16"
-  },
-  {
-   "id": "bf64cecc8f",
-   "title": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
-   "link": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "summary": "Only a handful are reported by opposition media to have so far been released, including some political prisoners.",
-   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc7a/live/1b9e84f0-f966-11f1-aa4a-73337801dd7a.jpg",
-   "published": "2026-12-15T14:45:00+00:00",
-   "updated": "2026-12-16T17:45:34+00:00",
-   "first_reported": {
-    "source": "CBC News",
-    "published": "2026-12-15T14:45:00+00:00"
-   },
-   "all_sources": [
-    "CBC News",
-    "New York Times",
-    "New York Post",
-    "Fox News",
-    "Deutsche Welle",
-    "Al Jazeera",
-    "BBC News"
-   ],
-   "source_count": 7,
-   "article_count": 7,
-   "bias_breakdown": {
-    "Lean Left": 3,
-    "Center": 2,
-    "Lean Right": 1,
-    "Right": 1
-   },
-   "bias_bar": {
-    "left_pct": 42,
-    "center_pct": 29,
-    "right_pct": 29,
-    "left": 3,
-    "center": 2,
-    "right": 2,
-    "unrated": 0,
-    "total": 7
-   },
-   "blindspot": null,
-   "is_blindspot": false,
-   "ownership_breakdown": {
-    "Government": 4,
-    "Media Conglomerate": 2,
-    "Corporation": 1
-   },
-   "topic": "Politics",
-   "places": [
-    {
-     "name": "Cuba",
-     "region": "Americas"
-    },
-    {
-     "name": "Venezuela",
-     "region": "Americas"
-    }
-   ],
-   "region": "Americas",
-   "score": 9.901,
-   "is_trending": true,
-   "bullet_points": [
-    "Venezuela has started releasing some prisoners after acting President Delcy Rodríguez issued a decree Monday formally granting pardons for more than 1,000 people charged with or convicted of \"acts of violence and political destabilization,\" many of whom had taken part in opposition-led protests that security forces brutally suppressed over the past decades.",
-    "The Cuban government has not specified if political prisoners are among the people who will be released early.",
-    "Cuba announces pardons for 709 prisoners, citing health, behaviour and offence types ahead of Christmas celebrations."
-   ],
-   "date": "2026-12-16"
+   "date": "2026-12-17"
   },
   {
    "id": "94dd4fd323",
@@ -880,71 +961,78 @@
    "date": "2026-12-21"
   },
   {
-   "id": "a74e7a38af",
-   "title": "US immigration agent charged with murder over Alex Pretti shooting",
-   "link": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "summary": "Border Patrol agent Jesus Ochoa faces two counts of murder over the killing of Pretti, a US citizen, whose death sparked nationwide protests.",
-   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1190/live/aa8fc810-f8d8-11f1-8709-8773894d26e4.jpg",
-   "published": "2026-12-15T20:09:05+00:00",
-   "updated": "2026-12-16T17:13:28+00:00",
+   "id": "fcb59055cf",
+   "title": "Iran blames US for a rare drone strike in Iraq that killed 3 Iranians and an Iraqi",
+   "link": "https://thehill.com/policy/international/iran-iraq-drone-strike-exchange/",
+   "source": "The Hill",
+   "summary": "BAGHDAD (AP) — Iran on Tuesday blamed the U.S. for a rare drone strike in Iraq that killed three Iranians and an Iraqi, a new escalation in the simmering regional conflict. The U.S. has not claimed responsibility for the strike, which hit a car Monday in southern Iraq's Dhi Qar province on the highway linking...",
+   "image_url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/6b2a94964e3449.61634457.jpeg?w=900",
+   "published": "2026-12-21T20:25:51+00:00",
+   "updated": "2026-12-22T22:27:51+00:00",
    "first_reported": {
-    "source": "CBC News",
-    "published": "2026-12-15T20:09:05+00:00"
+    "source": "Fox News",
+    "published": "2026-12-21T20:25:51+00:00"
    },
    "all_sources": [
-    "CBC News",
-    "Breitbart",
+    "Fox News",
+    "New York Times",
     "BBC News",
-    "Deutsche Welle",
-    "NPR",
-    "The Independent"
+    "New York Post",
+    "HuffPost",
+    "The Hill",
+    "Breitbart"
    ],
-   "source_count": 6,
-   "article_count": 9,
+   "source_count": 7,
+   "article_count": 8,
    "bias_breakdown": {
-    "Lean Left": 3,
+    "Left": 1,
+    "Lean Left": 1,
     "Center": 2,
-    "Right": 1
+    "Lean Right": 1,
+    "Right": 2
    },
    "bias_bar": {
-    "left_pct": 50,
-    "center_pct": 33,
-    "right_pct": 17,
-    "left": 3,
+    "left_pct": 29,
+    "center_pct": 29,
+    "right_pct": 42,
+    "left": 2,
     "center": 2,
-    "right": 1,
+    "right": 3,
     "unrated": 0,
-    "total": 6
+    "total": 7
    },
    "blindspot": null,
    "is_blindspot": false,
    "ownership_breakdown": {
-    "Government": 3,
-    "Other": 1,
-    "Independent": 1,
-    "Individual": 1
+    "Media Conglomerate": 3,
+    "Corporation": 2,
+    "Government": 1,
+    "Other": 1
    },
-   "topic": "Crime & Justice",
+   "topic": "Conflict",
    "places": [
+    {
+     "name": "Iraq",
+     "region": "Middle East"
+    },
     {
      "name": "US",
      "region": "Americas"
     },
     {
-     "name": "China",
-     "region": "Asia-Pacific"
+     "name": "Iran",
+     "region": "Middle East"
     }
    ],
-   "region": "Americas",
-   "score": 9.226,
+   "region": "Middle East",
+   "score": 5.447,
    "is_trending": true,
    "bullet_points": [
-    "A Border Patrol agent was charged with second-degree murder on Tuesday regarding the fatal shooting of Alex Pretti in January.",
-    "Minnesota authorities are waiting to see if a U.S. Border Patrol agent turns himself in to face murder charges in the shooting of Alex Pretti",
-    "Border Patrol agent Jesus Ochoa faces two counts of murder over the killing of Pretti, a US citizen, whose death sparked nationwide protests."
+    "BAGHDAD (AP) — Iran on Tuesday blamed the U.S. for a rare drone strike in Iraq that killed three Iranians and an Iraqi, a new escalation in the simmering regional conflict.",
+    "A drone strike killed three Iranians on the Baghdad-Basra highway, with Reuters reporting an Iraqi probe and the U.S. said to be behind the attack.",
+    "Iran on Tuesday condemned an alleged U.S. drone strike in Iraq that killed three members of Iran’s Islamic Revolutionary Guard Corps (IRGC) plus an Iraqi national."
    ],
-   "date": "2026-12-16"
+   "date": "2026-12-23"
   },
   {
    "id": "a2244a4892",
@@ -1151,25 +1239,25 @@
    "date": "2026-12-20"
   },
   {
-   "id": "fcb59055cf",
-   "title": "US blamed by Iran for rare drone strike in Iraq that killed 3 Iranians and Iraqi citizen",
-   "link": "https://nypost.com/2026/12/22/world-news/iran-blames-us-for-rare-iraq-drone-strike-that-killed-3-iranians-and-an-iraqi/",
-   "source": "New York Post",
-   "summary": "Iran has blamed the US for the strike, branding it a 'terrorist attack by American criminals.'",
-   "image_url": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Firaqi-security-forces-stand-guard-152852204.jpg?w%3D1024",
-   "published": "2026-12-21T20:25:51+00:00",
-   "updated": "2026-12-22T12:49:05+00:00",
+   "id": "2f19cfb944",
+   "title": "Inside Trump's $25m deal to buy American Red Cross building",
+   "link": "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "summary": "The Trump administration has agreed to sell the historic American Red Cross headquarters in Washington to the Trump presidential library foundation. BBC's Daniel Bush explains what this means and the pushback Trump is receiving.",
+   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/63f8/live/ef5f5f40-fe5b-11f1-83aa-1be806eb3ef7.jpg",
+   "published": "2026-12-22T02:07:30+00:00",
+   "updated": "2026-12-23T13:51:45+00:00",
    "first_reported": {
-    "source": "Fox News",
-    "published": "2026-12-21T20:25:51+00:00"
+    "source": "Breitbart",
+    "published": "2026-12-22T02:07:30+00:00"
    },
    "all_sources": [
-    "Fox News",
-    "New York Times",
+    "Breitbart",
+    "CBC News",
     "The Independent",
-    "Deutsche Welle",
+    "BBC News",
     "Al Jazeera",
-    "New York Post"
+    "Washington Examiner"
    ],
    "source_count": 6,
    "article_count": 7,
@@ -1192,169 +1280,26 @@
    "blindspot": null,
    "is_blindspot": false,
    "ownership_breakdown": {
-    "Media Conglomerate": 2,
-    "Government": 2,
-    "Corporation": 1,
-    "Individual": 1
-   },
-   "topic": "Conflict",
-   "places": [
-    {
-     "name": "Iraq",
-     "region": "Middle East"
-    },
-    {
-     "name": "Iran",
-     "region": "Middle East"
-    },
-    {
-     "name": "US",
-     "region": "Americas"
-    }
-   ],
-   "region": "Middle East",
-   "score": 8.32,
-   "is_trending": true,
-   "bullet_points": [
-    "The bodies of three Iranian nationals killed in a drone strike in southern Iraq have arrived in Iran",
-    "A drone strike killed three Iranians on the Baghdad-Basra highway, with Reuters reporting an Iraqi probe and the U.S. said to be behind the attack.",
-    "Iraqi prime minister denounces violation of country’s sovereignty after US strike kills four."
-   ],
-   "date": "2026-12-22"
-  },
-  {
-   "id": "9f2bd77a6e",
-   "title": "Two UN peacekeepers killed by Israeli artillery in southern Syria, Guterres says",
-   "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN facility.",
-   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/17a6/live/ed326f20-f963-11f1-86f1-6bc2a33d8627.jpg",
-   "published": "2026-12-16T14:53:16+00:00",
-   "updated": "2026-12-16T18:08:21+00:00",
-   "first_reported": {
-    "source": "Al Jazeera",
-    "published": "2026-12-16T14:53:16+00:00"
-   },
-   "all_sources": [
-    "Al Jazeera",
-    "CBC News",
-    "Deutsche Welle",
-    "New York Times",
-    "BBC News"
-   ],
-   "source_count": 5,
-   "article_count": 7,
-   "bias_breakdown": {
-    "Lean Left": 3,
-    "Center": 2
-   },
-   "bias_bar": {
-    "left_pct": 60,
-    "center_pct": 40,
-    "right_pct": 0,
-    "left": 3,
-    "center": 2,
-    "right": 0,
-    "unrated": 0,
-    "total": 5
-   },
-   "blindspot": "right",
-   "is_blindspot": true,
-   "ownership_breakdown": {
-    "Government": 4,
-    "Corporation": 1
-   },
-   "topic": "Conflict",
-   "places": [
-    {
-     "name": "Israel",
-     "region": "Middle East"
-    },
-    {
-     "name": "Syria",
-     "region": "Middle East"
-    },
-    {
-     "name": "Nepal",
-     "region": "South Asia"
-    }
-   ],
-   "region": "Middle East",
-   "score": 7.851,
-   "is_trending": true,
-   "bullet_points": [
-    "Israeli military says an artillery shell “inadvertently” struck the UN facility in southern Syria.",
-    "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN facility.",
-    "Israeli artillery fire hit a United Nations facility in southern Syria on Wednesday, killing two UN peacekeepers from Nepal and injuring 12 other people, UN Secretary-General Antonio Guterres said."
-   ],
-   "date": "2026-12-16"
-  },
-  {
-   "id": "c630a228ea",
-   "title": "Watch: Trump gives remarks as G20 summit wraps up",
-   "link": "https://thehill.com/homenews/administration/6282475-watch-live-donald-trump-press-conference-g20-summit-wrap/",
-   "source": "The Hill",
-   "summary": "President Trump is holding a Tuesday afternoon press conference at the close of the Group of 20 (G20) summit in Miami, where world leaders have spent two days discussing foreign policy, energy, economics and artificial intelligence. The press conference comes after the first day of meetings included criticism of Russian President Vladimir Putin over the...",
-   "image_url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26349563746734-e1797361289132.jpg?w=900",
-   "published": "2026-12-15T17:01:00+00:00",
-   "updated": "2026-12-16T02:42:29+00:00",
-   "first_reported": {
-    "source": "NPR",
-    "published": "2026-12-15T17:01:00+00:00"
-   },
-   "all_sources": [
-    "NPR",
-    "The Hill",
-    "Breitbart",
-    "New York Times",
-    "BBC News"
-   ],
-   "source_count": 5,
-   "article_count": 5,
-   "bias_breakdown": {
-    "Lean Left": 2,
-    "Center": 2,
-    "Right": 1
-   },
-   "bias_bar": {
-    "left_pct": 40,
-    "center_pct": 40,
-    "right_pct": 20,
-    "left": 2,
-    "center": 2,
-    "right": 1,
-    "unrated": 0,
-    "total": 5
-   },
-   "blindspot": null,
-   "is_blindspot": false,
-   "ownership_breakdown": {
-    "Independent": 1,
-    "Media Conglomerate": 1,
-    "Other": 1,
-    "Corporation": 1,
-    "Government": 1
+    "Government": 3,
+    "Individual": 2,
+    "Other": 1
    },
    "topic": "Politics",
    "places": [
     {
      "name": "US",
      "region": "Americas"
-    },
-    {
-     "name": "China",
-     "region": "Asia-Pacific"
     }
    ],
    "region": "Americas",
-   "score": 4.193,
+   "score": 8.681,
    "is_trending": true,
    "bullet_points": [
-    "President Trump is holding a Tuesday afternoon press conference at the close of the Group of 20 (G20) summit in Miami, where world leaders have spent two days discussing foreign policy, energy, economics and artificial intelligence.",
-    "President Donald Trump spoke at the closing press conference of the G20 Leaders’ Summit in Miami following two packed days of meetings, a 70-mile trip to his Mar-a-Lago Estate on Monday night, and a surprise working lunch that seemed to catch some world leaders off guard.",
-    "Trump, who is hosting the summit, is expected to hold a press conference and meet with Chinese leader Xi Jinping one-on-one."
+    "The Trump administration has agreed to sell the historic American Red Cross headquarters in Washington to the Trump presidential library foundation.",
+    "Democrats are vowing to stand against the reported sale of the American Red Cross headquarters in Washington, DC, to President Donald Trump's library foundation, the news coming as his administration has worked on beautification projects across the nation's capitol and also crack down on crime.",
+    "President Donald Trump’s plan to acquire the historic American Red Cross headquarters near the White House is drawing scrutiny over the $25 million price tag, the circumstances surrounding the sale, and how the property would ultimately be used."
    ],
-   "date": "2026-12-16"
+   "date": "2026-12-23"
   },
   {
    "id": "b49039d0d3",
@@ -1413,6 +1358,75 @@
     "The EU has imposed a record €1.91 billion fine on TikTok over its addictive design.",
     "TikTok has been fined a record £1.6bn (1.9bn euros) by the European Union.",
     "European regulators have targeted some of the world's biggest technology companies with major fines and investigations over competition, privacy and online safety."
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "id": "b51c2479aa",
+   "title": "Outcry as four UN peacekeepers killed in direct hit by Israeli artillery fire in Syria",
+   "link": "https://www.independent.co.uk/news/world/middle-east/israel-nepalese-un-peacekeepers-southern-syria-b3104249.html",
+   "source": "The Independent",
+   "summary": "Ten other UN personnel were wounded after an Israeli shell hit a peacekeeping mission in southern Syria.",
+   "image_url": "https://static.independent.co.uk/2026/12/16/17/Israel_Syria_UN_5_518.jpg?width=1200&auto=webp&crop=3%3A2",
+   "published": "2026-12-16T16:15:24+00:00",
+   "updated": "2026-12-17T10:07:29+00:00",
+   "first_reported": {
+    "source": "CBC News",
+    "published": "2026-12-16T16:15:24+00:00"
+   },
+   "all_sources": [
+    "CBC News",
+    "New York Times",
+    "Fox News",
+    "The Independent",
+    "Al Jazeera"
+   ],
+   "source_count": 5,
+   "article_count": 5,
+   "bias_breakdown": {
+    "Lean Left": 4,
+    "Right": 1
+   },
+   "bias_bar": {
+    "left_pct": 80,
+    "center_pct": 0,
+    "right_pct": 20,
+    "left": 4,
+    "center": 0,
+    "right": 1,
+    "unrated": 0,
+    "total": 5
+   },
+   "blindspot": "right",
+   "is_blindspot": true,
+   "ownership_breakdown": {
+    "Government": 2,
+    "Corporation": 1,
+    "Media Conglomerate": 1,
+    "Individual": 1
+   },
+   "topic": "Conflict",
+   "places": [
+    {
+     "name": "Israel",
+     "region": "Middle East"
+    },
+    {
+     "name": "Syria",
+     "region": "Middle East"
+    },
+    {
+     "name": "Nepal",
+     "region": "South Asia"
+    }
+   ],
+   "region": "Middle East",
+   "score": 6.33,
+   "is_trending": true,
+   "bullet_points": [
+    "Israeli artillery fire hit a United Nations facility in southern Syria on Wednesday, killing two UN peacekeepers from Nepal and injuring 12 other people, UN Secretary-General Antonio Guterres said.",
+    "Ten other UN personnel were wounded after an Israeli shell hit a peacekeeping mission in southern Syria.",
+    "The Israeli military said it had inadvertently fired an artillery shell at a U.N. facility."
    ],
    "date": "2026-12-17"
   },
