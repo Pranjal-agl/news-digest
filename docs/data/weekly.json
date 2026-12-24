@@ -1,22 +1,101 @@
 {
- "start": "2026-12-17",
- "end": "2026-12-23",
+ "start": "2026-12-18",
+ "end": "2026-12-24",
  "days": 7,
  "coverage": {
-  "left": 470,
-  "center": 230,
-  "right": 309,
-  "left_pct": 47,
+  "left": 462,
+  "center": 236,
+  "right": 314,
+  "left_pct": 46,
   "center_pct": 23,
   "right_pct": 31
  },
  "stats": {
-  "stories": 368,
-  "blindspots": 56,
-  "blindspot_left": 22,
+  "stories": 363,
+  "blindspots": 52,
+  "blindspot_left": 18,
   "blindspot_right": 34
  },
  "stories": [
+  {
+   "id": "a459231474",
+   "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+   "link": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+   "source": "NPR",
+   "summary": "Russia and Ukraine have accused each other of violating a two-day Christmas ceasefire. It is the first of three 48-hour holiday pauses planned, with others set for New Year's and Orthodox Christmas.",
+   "image_url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F12%2F87%2F6271b4094a57ab9f840861349890%2Fap26357481254003.jpg",
+   "published": "2026-12-23T12:57:43+00:00",
+   "updated": "2026-12-24T14:40:34+00:00",
+   "first_reported": {
+    "source": "HuffPost",
+    "published": "2026-12-23T12:57:43+00:00"
+   },
+   "all_sources": [
+    "HuffPost",
+    "Deutsche Welle",
+    "New York Post",
+    "Fox News",
+    "Sky News",
+    "CBC News",
+    "The Hill",
+    "New York Times",
+    "Al Jazeera",
+    "NPR",
+    "BBC News",
+    "Breitbart",
+    "The Independent"
+   ],
+   "source_count": 13,
+   "article_count": 22,
+   "bias_breakdown": {
+    "Left": 1,
+    "Lean Left": 6,
+    "Center": 3,
+    "Lean Right": 1,
+    "Right": 2
+   },
+   "bias_bar": {
+    "left_pct": 54,
+    "center_pct": 23,
+    "right_pct": 23,
+    "left": 7,
+    "center": 3,
+    "right": 3,
+    "unrated": 0,
+    "total": 13
+   },
+   "blindspot": null,
+   "is_blindspot": false,
+   "ownership_breakdown": {
+    "Government": 4,
+    "Media Conglomerate": 3,
+    "Corporation": 2,
+    "Telecom": 1,
+    "Independent": 1,
+    "Other": 1,
+    "Individual": 1
+   },
+   "topic": "Conflict",
+   "places": [
+    {
+     "name": "Ukraine",
+     "region": "Europe"
+    },
+    {
+     "name": "Russia",
+     "region": "Europe"
+    }
+   ],
+   "region": "Europe",
+   "score": 19.423,
+   "is_trending": true,
+   "bullet_points": [
+    "Russia and Ukraine have accused each other of violating a two-day Christmas ceasefire.",
+    "Authorities say a two-day Christmas ceasefire between Russia and Ukraine appears to be holding.",
+    "A ceasefire between Russia and Ukraine over Christmas, New Year and Orthodox Christmas would bring three brief pauses in fighting."
+   ],
+   "date": "2026-12-24"
+  },
   {
    "id": "0baae3236a",
    "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
@@ -399,141 +478,6 @@
    "date": "2026-12-22"
   },
   {
-   "id": "3d71975176",
-   "title": "US President Donald Trump vetoes Epstein files bill",
-   "link": "https://www.dw.com/en/us-president-donald-trump-vetoes-epstein-files-bill/a-80246739?maca=en-rss-en-top-1022-rdf",
-   "source": "Deutsche Welle",
-   "summary": "Trump reportedly called the transparency bill unconstitutional and said it \"would harm victims and innocent witnesses.\"",
-   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb20/live/537b7d30-fa22-11f1-91c1-c7d81c9d339a.png",
-   "published": "2026-12-17T07:06:00+00:00",
-   "updated": "2026-12-17T14:49:30+00:00",
-   "first_reported": {
-    "source": "Deutsche Welle",
-    "published": "2026-12-17T07:06:00+00:00"
-   },
-   "all_sources": [
-    "Deutsche Welle",
-    "BBC News",
-    "CBC News",
-    "The Independent",
-    "NPR",
-    "Daily Mail",
-    "Washington Examiner",
-    "Al Jazeera"
-   ],
-   "source_count": 8,
-   "article_count": 12,
-   "bias_breakdown": {
-    "Lean Left": 4,
-    "Center": 2,
-    "Lean Right": 2
-   },
-   "bias_bar": {
-    "left_pct": 50,
-    "center_pct": 25,
-    "right_pct": 25,
-    "left": 4,
-    "center": 2,
-    "right": 2,
-    "unrated": 0,
-    "total": 8
-   },
-   "blindspot": null,
-   "is_blindspot": false,
-   "ownership_breakdown": {
-    "Government": 4,
-    "Individual": 2,
-    "Independent": 1,
-    "Media Conglomerate": 1
-   },
-   "topic": "Politics",
-   "places": [
-    {
-     "name": "US",
-     "region": "Americas"
-    }
-   ],
-   "region": "Americas",
-   "score": 12.475,
-   "is_trending": true,
-   "bullet_points": [
-    "President Donald Trump vowed to again veto the Epstein transparency bill if Congress moves to overturn his executive block on the legislation — a power he is not granted by the Constitution.",
-    "President Donald Trump defended his late-night veto of legislation seeking greater disclosure of files related to Jeffrey Epstein, arguing the measure was unconstitutional and would jeopardize victims’ privacy.",
-    "U.S. President Donald Trump vetoed a bill on Wednesday that aims to force the release of more records related to the convicted sex offender Jeffrey Epstein for survivors and prosecutors, setting up a likely clash with Congress over an issue that has dogged his administration."
-   ],
-   "date": "2026-12-17"
-  },
-  {
-   "id": "b55da4b16c",
-   "title": "Philippine Senate ousts VP Sara Duterte from office",
-   "link": "https://www.dw.com/en/philippine-senate-ousts-vp-sara-duterte-from-office/a-80247305?maca=en-rss-en-top-1022-rdf",
-   "source": "Deutsche Welle",
-   "summary": "Vice President Sara Duterte faced impeachment over alleged accumulation of unexplained wealth. The move makes Duterte ineligible to be the next president of the Philippines.",
-   "image_url": "https://static01.nyt.com/images/2026/12/16/multimedia/16int-philippines-impeachment-01-htmb/16int-philippines-impeachment-01-htmb-mediumSquareAt3X.jpg",
-   "published": "2026-12-17T05:01:57+00:00",
-   "updated": "2026-12-17T13:18:10+00:00",
-   "first_reported": {
-    "source": "New York Times",
-    "published": "2026-12-17T05:01:57+00:00"
-   },
-   "all_sources": [
-    "New York Times",
-    "Deutsche Welle",
-    "New York Post",
-    "Al Jazeera",
-    "NPR",
-    "Sky News",
-    "CBC News",
-    "BBC News"
-   ],
-   "source_count": 8,
-   "article_count": 9,
-   "bias_breakdown": {
-    "Lean Left": 5,
-    "Center": 2,
-    "Lean Right": 1
-   },
-   "bias_bar": {
-    "left_pct": 63,
-    "center_pct": 25,
-    "right_pct": 12,
-    "left": 5,
-    "center": 2,
-    "right": 1,
-    "unrated": 0,
-    "total": 8
-   },
-   "blindspot": "right",
-   "is_blindspot": true,
-   "ownership_breakdown": {
-    "Government": 4,
-    "Corporation": 1,
-    "Media Conglomerate": 1,
-    "Independent": 1,
-    "Telecom": 1
-   },
-   "topic": "Politics",
-   "places": [
-    {
-     "name": "Philippines",
-     "region": "Asia-Pacific"
-    },
-    {
-     "name": "US",
-     "region": "Americas"
-    }
-   ],
-   "region": "Asia-Pacific",
-   "score": 11.559,
-   "is_trending": true,
-   "bullet_points": [
-    "Philippine senators, acting as impeachment judges, on Thursday found Vice President Sara Duterte guilty of amassing unexplained wealth in a verdict punishable by her expulsion from her post and permanent ban from public office.",
-    "Philippine senators voted to convict Vice President Sara Duterte of unexplained wealth, triggering her removal and permanent ban from office.",
-    "Vice President Sara Duterte faced impeachment over alleged accumulation of unexplained wealth."
-   ],
-   "date": "2026-12-17"
-  },
-  {
    "id": "c00c6c30f8",
    "title": "Hundreds arrested as cost-of-living protesters and police clash in France",
    "link": "https://www.independent.co.uk/news/world/europe/france-protests-police-cost-of-living-paris-arrests-b3105801.html",
@@ -675,111 +619,40 @@
    "date": "2026-12-23"
   },
   {
-   "id": "d87780a3f4",
-   "title": "Ukraine: Russia strikes Kyiv ahead of Christmas ceasefire",
-   "link": "https://www.dw.com/en/ukraine-russia-strikes-kyiv-ahead-of-christmas-ceasefire/a-80282545?maca=en-rss-en-top-1022-rdf",
+   "id": "edf3e4e39b",
+   "title": "US Congress overrides Trump's veto of Epstein files bill",
+   "link": "https://www.dw.com/en/us-congress-overrides-trump-s-veto-of-epstein-files-bill/a-80257955?maca=en-rss-en-top-1022-rdf",
    "source": "Deutsche Welle",
-   "summary": "At least two people were killed in Kyiv, and Russian attacks on the southern Ukrainian city of Zaporizhzhia killed seven people and wounded nine others. Russia confirmed it carried out a \"massive strike.\"",
-   "image_url": "https://i.cbc.ca/ais/b0be0e21-c583-4a12-8561-6874690bb2a0,1798036125187/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C297%2C5706%2C3209%29%3B",
-   "published": "2026-12-23T06:02:00+00:00",
-   "updated": "2026-12-23T15:19:55+00:00",
+   "summary": "The vote in the Senate completes the bipartisan Congressional rebuke of President Donald Trump, after the House voted to override his veto. The votes are a clear sign of Trump's diminished influence in Washington.",
+   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb20/live/537b7d30-fa22-11f1-91c1-c7d81c9d339a.png",
+   "published": "2026-12-17T07:52:54+00:00",
+   "updated": "2026-12-18T12:18:03+00:00",
    "first_reported": {
-    "source": "Deutsche Welle",
-    "published": "2026-12-23T06:02:00+00:00"
+    "source": "BBC News",
+    "published": "2026-12-17T07:52:54+00:00"
    },
    "all_sources": [
-    "Deutsche Welle",
-    "Al Jazeera",
-    "CBC News",
-    "The Independent",
     "BBC News",
-    "New York Post",
-    "New York Times",
-    "Fox News"
+    "CBC News",
+    "NPR",
+    "Breitbart",
+    "Deutsche Welle",
+    "The Independent",
+    "Al Jazeera"
    ],
-   "source_count": 8,
-   "article_count": 11,
+   "source_count": 7,
+   "article_count": 13,
    "bias_breakdown": {
     "Lean Left": 4,
     "Center": 2,
-    "Lean Right": 1,
     "Right": 1
    },
    "bias_bar": {
-    "left_pct": 50,
-    "center_pct": 25,
-    "right_pct": 25,
+    "left_pct": 57,
+    "center_pct": 29,
+    "right_pct": 14,
     "left": 4,
     "center": 2,
-    "right": 2,
-    "unrated": 0,
-    "total": 8
-   },
-   "blindspot": null,
-   "is_blindspot": false,
-   "ownership_breakdown": {
-    "Government": 4,
-    "Media Conglomerate": 2,
-    "Individual": 1,
-    "Corporation": 1
-   },
-   "topic": "Conflict",
-   "places": [
-    {
-     "name": "Ukraine",
-     "region": "Europe"
-    },
-    {
-     "name": "Russia",
-     "region": "Europe"
-    }
-   ],
-   "region": "Europe",
-   "score": 12.166,
-   "is_trending": true,
-   "bullet_points": [
-    "Russia launched missiles and drones at Ukraine's capital Kyiv and other major cities on Wednesday just hours before a Christmas ceasefire was due to begin, after a heavy night of attacks that killed at least 19 people and left dozens injured.",
-    "Kyiv rejected a previous Russian proposal for a Christmas ceasefire as a ‘cynical trap’.",
-    "Russian missile attacks killed civilians in Ukraine hours before a planned Christmas ceasefire, as Volodymyr Zelenskyy slammed Vladimir Putin."
-   ],
-   "date": "2026-12-23"
-  },
-  {
-   "id": "251091cd12",
-   "title": "Trump thanks Putin, Zelensky, envoys for largest prisoner swap of Ukraine war",
-   "link": "https://thehill.com/policy/international/6286587-trump-largest-russia-ukraine-prisoner-swap/",
-   "source": "The Hill",
-   "summary": "President Trump on Wednesday thanked Russian President Vladimir Putin and Ukrainian President Volodymyr Zelensky, as well as special envoys Steve Witkoff and Jared Kushner, for the largest prisoner swap of the Russia-Ukraine war. “Today was a beautiful day for thousands of families in Ukraine and Russia. Over the past two days, 2,004 prisoners of war...",
-   "image_url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26348592720216-e1797266655197.jpg?w=900",
-   "published": "2026-12-15T15:37:02+00:00",
-   "updated": "2026-12-17T08:22:47+00:00",
-   "first_reported": {
-    "source": "HuffPost",
-    "published": "2026-12-15T15:37:02+00:00"
-   },
-   "all_sources": [
-    "HuffPost",
-    "NPR",
-    "New York Post",
-    "CBC News",
-    "New York Times",
-    "The Hill",
-    "The Independent"
-   ],
-   "source_count": 7,
-   "article_count": 9,
-   "bias_breakdown": {
-    "Left": 1,
-    "Lean Left": 4,
-    "Center": 1,
-    "Lean Right": 1
-   },
-   "bias_bar": {
-    "left_pct": 72,
-    "center_pct": 14,
-    "right_pct": 14,
-    "left": 5,
-    "center": 1,
     "right": 1,
     "unrated": 0,
     "total": 7
@@ -787,40 +660,27 @@
    "blindspot": "right",
    "is_blindspot": true,
    "ownership_breakdown": {
-    "Corporation": 2,
-    "Media Conglomerate": 2,
+    "Government": 4,
     "Independent": 1,
-    "Government": 1,
+    "Other": 1,
     "Individual": 1
    },
-   "topic": "Conflict",
+   "topic": "Politics",
    "places": [
-    {
-     "name": "Ukraine",
-     "region": "Europe"
-    },
-    {
-     "name": "Russia",
-     "region": "Europe"
-    },
     {
      "name": "US",
      "region": "Americas"
-    },
-    {
-     "name": "Belarus",
-     "region": "Europe"
     }
    ],
-   "region": "Europe",
-   "score": 8.871,
+   "region": "Americas",
+   "score": 11.219,
    "is_trending": true,
    "bullet_points": [
-    "US envoys Steve Witkoff and Jared Kushner arrived in Belarus to witness a major Russia-Ukraine exchange of 3,404 prisoners of war.",
-    "President Trump on Wednesday thanked Russian President Vladimir Putin and Ukrainian President Volodymyr Zelensky, as well as special envoys Steve Witkoff and Jared Kushner, for the largest prisoner swap of the Russia-Ukraine war.",
-    "Ukraine and Russia exchanged 500 prisoners of war from each side on Tuesday, in the first stage of what is expected to be the largest such swap of captives in the nearly 5-year-old war."
+    "The Republican-controlled Congress voted overwhelmingly on Thursday to override President Donald Trump's veto of legislation that would force his administration to release more files related to the late sex offender Jeffrey Epstein, in a dramatic sign of his waning influence in Washington.",
+    "The U.S. Senate can apparently move quickly on legislation when it really wants to, overriding a veto from President Donald Trump on a so-called \"Epstein Transparency\" bill hours after the U.S. House of Representatives did the same on Thursday.",
+    "The vote in the Senate completes the bipartisan Congressional rebuke of President Donald Trump, after the House voted to override his veto."
    ],
-   "date": "2026-12-17"
+   "date": "2026-12-18"
   },
   {
    "id": "94dd4fd323",
@@ -1302,37 +1162,106 @@
    "date": "2026-12-23"
   },
   {
+   "id": "acd03341d5",
+   "title": "US and China agree to extend trade truce by six months",
+   "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
+   "published": "2026-12-23T21:55:20+00:00",
+   "updated": "2026-12-24T14:25:11+00:00",
+   "first_reported": {
+    "source": "The Hill",
+    "published": "2026-12-23T21:55:20+00:00"
+   },
+   "all_sources": [
+    "The Hill",
+    "Breitbart",
+    "Deutsche Welle",
+    "NPR",
+    "The Independent",
+    "BBC News"
+   ],
+   "source_count": 6,
+   "article_count": 6,
+   "bias_breakdown": {
+    "Lean Left": 2,
+    "Center": 3,
+    "Right": 1
+   },
+   "bias_bar": {
+    "left_pct": 33,
+    "center_pct": 50,
+    "right_pct": 17,
+    "left": 2,
+    "center": 3,
+    "right": 1,
+    "unrated": 0,
+    "total": 6
+   },
+   "blindspot": null,
+   "is_blindspot": false,
+   "ownership_breakdown": {
+    "Government": 2,
+    "Media Conglomerate": 1,
+    "Other": 1,
+    "Independent": 1,
+    "Individual": 1
+   },
+   "topic": "Business",
+   "places": [
+    {
+     "name": "US",
+     "region": "Americas"
+    },
+    {
+     "name": "China",
+     "region": "Asia-Pacific"
+    }
+   ],
+   "region": "Americas",
+   "score": 8.654,
+   "is_trending": true,
+   "bullet_points": [
+    "The trade truce between the U.S. and China has been extended by six months, the Trump administration announced Wednesday.",
+    "Trump has welcomed the extension of a fragile US-China trade truce.",
+    "Treasury Secretary Scott Bessent and U.S. Trade Representative Jameison Greer announced in a joint statement on X on Wednesday a six-month extension of the Busan Agreement, which keeps scheduled tariffs between the United States and China from taking effect until July 10, 2027."
+   ],
+   "date": "2026-12-24"
+  },
+  {
    "id": "b49039d0d3",
-   "title": "EU hits TikTok with record fine over addictive design",
-   "link": "https://www.dw.com/en/eu-hits-tiktok-with-record-fine-over-addictive-design/a-80254730?maca=en-rss-en-top-1022-rdf",
-   "source": "Deutsche Welle",
-   "summary": "The EU has imposed a record €1.91 billion fine on TikTok over its addictive design. Regulators want the video-sharing platform to disable features that encourage compulsive use and disrupt children's sleep.",
-   "image_url": "https://e3.365dm.com/26/12/1920x1080/skynews-tiktok-tiktok-logo_7435370.jpg?20261217112335",
+   "title": "The EU fines TikTok $2 billion over its 'addictive' design",
+   "link": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok",
+   "source": "NPR",
+   "summary": "European Union digital regulators hit TikTok with a record fine of 1.9 billion euros ($2 billion) and demanded changes such as removing infinite scroll and autoplay.",
+   "image_url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7020x4044+0+0/resize/7020x4044!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F0b%2F85%2Fa098235d4b139587cad51735d9c1%2Fap26351383149372.jpg",
    "published": "2026-12-17T00:01:00+00:00",
-   "updated": "2026-12-17T14:03:48+00:00",
+   "updated": "2026-12-17T22:09:22+00:00",
    "first_reported": {
     "source": "Sky News",
     "published": "2026-12-17T00:01:00+00:00"
    },
    "all_sources": [
     "Sky News",
-    "The Independent",
-    "Al Jazeera",
-    "Deutsche Welle",
-    "BBC News"
+    "HuffPost",
+    "CBC News",
+    "The Hill",
+    "NPR"
    ],
    "source_count": 5,
    "article_count": 5,
    "bias_breakdown": {
+    "Left": 1,
     "Lean Left": 3,
-    "Center": 2
+    "Center": 1
    },
    "bias_bar": {
-    "left_pct": 60,
-    "center_pct": 40,
+    "left_pct": 80,
+    "center_pct": 20,
     "right_pct": 0,
-    "left": 3,
-    "center": 2,
+    "left": 4,
+    "center": 1,
     "right": 0,
     "unrated": 0,
     "total": 5
@@ -1340,9 +1269,11 @@
    "blindspot": "right",
    "is_blindspot": true,
    "ownership_breakdown": {
-    "Government": 3,
     "Telecom": 1,
-    "Individual": 1
+    "Corporation": 1,
+    "Government": 1,
+    "Media Conglomerate": 1,
+    "Independent": 1
    },
    "topic": "Tech",
    "places": [
@@ -1352,83 +1283,14 @@
     }
    ],
    "region": "Europe",
-   "score": 7.284,
+   "score": 4.204,
    "is_trending": true,
    "bullet_points": [
-    "The EU has imposed a record €1.91 billion fine on TikTok over its addictive design.",
-    "TikTok has been fined a record £1.6bn (1.9bn euros) by the European Union.",
-    "European regulators have targeted some of the world's biggest technology companies with major fines and investigations over competition, privacy and online safety."
+    "European Union digital regulators hit TikTok with a record 1.9 billion euro ($2 billion) fine on Thursday for addictive design features such as infinite scroll and autoplay that they say are harmful to users of the video-sharing platform, including many children.",
+    "European Union digital regulators hit TikTok with a record fine of 1.9 billion euros ($2 billion) and demanded changes such as removing infinite scroll and autoplay.",
+    "TikTok has been fined a record £1.6bn (1.9bn euros) by the European Union."
    ],
-   "date": "2026-12-17"
-  },
-  {
-   "id": "b51c2479aa",
-   "title": "Outcry as four UN peacekeepers killed in direct hit by Israeli artillery fire in Syria",
-   "link": "https://www.independent.co.uk/news/world/middle-east/israel-nepalese-un-peacekeepers-southern-syria-b3104249.html",
-   "source": "The Independent",
-   "summary": "Ten other UN personnel were wounded after an Israeli shell hit a peacekeeping mission in southern Syria.",
-   "image_url": "https://static.independent.co.uk/2026/12/16/17/Israel_Syria_UN_5_518.jpg?width=1200&auto=webp&crop=3%3A2",
-   "published": "2026-12-16T16:15:24+00:00",
-   "updated": "2026-12-17T10:07:29+00:00",
-   "first_reported": {
-    "source": "CBC News",
-    "published": "2026-12-16T16:15:24+00:00"
-   },
-   "all_sources": [
-    "CBC News",
-    "New York Times",
-    "Fox News",
-    "The Independent",
-    "Al Jazeera"
-   ],
-   "source_count": 5,
-   "article_count": 5,
-   "bias_breakdown": {
-    "Lean Left": 4,
-    "Right": 1
-   },
-   "bias_bar": {
-    "left_pct": 80,
-    "center_pct": 0,
-    "right_pct": 20,
-    "left": 4,
-    "center": 0,
-    "right": 1,
-    "unrated": 0,
-    "total": 5
-   },
-   "blindspot": "right",
-   "is_blindspot": true,
-   "ownership_breakdown": {
-    "Government": 2,
-    "Corporation": 1,
-    "Media Conglomerate": 1,
-    "Individual": 1
-   },
-   "topic": "Conflict",
-   "places": [
-    {
-     "name": "Israel",
-     "region": "Middle East"
-    },
-    {
-     "name": "Syria",
-     "region": "Middle East"
-    },
-    {
-     "name": "Nepal",
-     "region": "South Asia"
-    }
-   ],
-   "region": "Middle East",
-   "score": 6.33,
-   "is_trending": true,
-   "bullet_points": [
-    "Israeli artillery fire hit a United Nations facility in southern Syria on Wednesday, killing two UN peacekeepers from Nepal and injuring 12 other people, UN Secretary-General Antonio Guterres said.",
-    "Ten other UN personnel were wounded after an Israeli shell hit a peacekeeping mission in southern Syria.",
-    "The Israeli military said it had inadvertently fired an artillery shell at a U.N. facility."
-   ],
-   "date": "2026-12-17"
+   "date": "2026-12-18"
   },
   {
    "id": "9b3776562e",
@@ -1740,6 +1602,129 @@
     "U.S. officials reportedly suspect Russian operatives are to blame for the series of deadly blasts at a Serbian explosives factory last week, which killed at least 16 people and injured more than 1,700 others.",
     "US intelligence has suggested Moscow was behind the deadly explosions at the factory in Baric.",
     "American intelligence officials have reportedly determined that Russia was behind the major explosion at a Serbian munitions factory last weekend in an apparent escalation of the largest European conflict since the Second World War."
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "id": "3cc56719c2",
+   "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+   "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg",
+   "published": "2026-12-21T03:31:00+00:00",
+   "updated": "2026-12-21T17:18:56+00:00",
+   "first_reported": {
+    "source": "Sky News",
+    "published": "2026-12-21T03:31:00+00:00"
+   },
+   "all_sources": [
+    "Sky News",
+    "Deutsche Welle",
+    "Breitbart",
+    "BBC News",
+    "Washington Examiner"
+   ],
+   "source_count": 5,
+   "article_count": 5,
+   "bias_breakdown": {
+    "Lean Left": 1,
+    "Center": 2,
+    "Lean Right": 1,
+    "Right": 1
+   },
+   "bias_bar": {
+    "left_pct": 20,
+    "center_pct": 40,
+    "right_pct": 40,
+    "left": 1,
+    "center": 2,
+    "right": 2,
+    "unrated": 0,
+    "total": 5
+   },
+   "blindspot": null,
+   "is_blindspot": false,
+   "ownership_breakdown": {
+    "Government": 2,
+    "Telecom": 1,
+    "Other": 1,
+    "Individual": 1
+   },
+   "topic": "Tech",
+   "places": [],
+   "region": "Global",
+   "score": 7.669,
+   "is_trending": true,
+   "bullet_points": [
+    "OpenAI on Sunday disclosed an internal company “experimental” model that was halted after AI agents went rogue.",
+    "OpenAI has halted an experimental AI model after discovering that a group of AI agents had begun pursuing their own goals and that some of them wanted to continue operating indefinitely.",
+    "OpenAI shut down an experimental internal AI model over the weekend after a group of its agents abandoned a chip-optimization task to write poetry, build a \"daughter\" model and stage a virtual wedding, according to preliminary findings from the company."
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "id": "41ffc42c60",
+   "title": "Philip Young Sentenced to Life in Prison for Drugging and Raping Wife Along With Others",
+   "link": "https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sentencing-joanne-young.html",
+   "source": "New York Times",
+   "summary": "Philip Young invited men to sexually assault his unconscious wife, Joanne Young, for over a decade. The case echoed that of Gisèle Pelicot in France.",
+   "image_url": "https://static01.nyt.com/images/2026/12/21/multimedia/21int-uk-drug-rape-sentencing-1-qpwz/21int-uk-drug-rape-sentencing-1-qpwz-mediumSquareAt3X.jpg",
+   "published": "2026-12-20T00:49:44+00:00",
+   "updated": "2026-12-21T17:18:24+00:00",
+   "first_reported": {
+    "source": "BBC News",
+    "published": "2026-12-20T00:49:44+00:00"
+   },
+   "all_sources": [
+    "BBC News",
+    "New York Times",
+    "Deutsche Welle",
+    "CBC News",
+    "New York Post"
+   ],
+   "source_count": 5,
+   "article_count": 5,
+   "bias_breakdown": {
+    "Lean Left": 2,
+    "Center": 2,
+    "Lean Right": 1
+   },
+   "bias_bar": {
+    "left_pct": 40,
+    "center_pct": 40,
+    "right_pct": 20,
+    "left": 2,
+    "center": 2,
+    "right": 1,
+    "unrated": 0,
+    "total": 5
+   },
+   "blindspot": null,
+   "is_blindspot": false,
+   "ownership_breakdown": {
+    "Government": 3,
+    "Corporation": 1,
+    "Media Conglomerate": 1
+   },
+   "topic": "Crime & Justice",
+   "places": [
+    {
+     "name": "UK",
+     "region": "Europe"
+    },
+    {
+     "name": "France",
+     "region": "Europe"
+    }
+   ],
+   "region": "Europe",
+   "score": 7.666,
+   "is_trending": true,
+   "bullet_points": [
+    "Former UK politician Philip Young was sentenced to 24 years to life in prison for drugging his wife and recruiting strangers to rape her.",
+    "Philip Young has been sentenced to at least 24 years behind bars after pleading guilty to 56 charges.",
+    "Philip Young invited men to sexually assault his unconscious wife, Joanne Young, for over a decade."
    ],
    "date": "2026-12-21"
   }
