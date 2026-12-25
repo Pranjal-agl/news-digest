@@ -1,20 +1,20 @@
 {
- "start": "2026-12-18",
- "end": "2026-12-24",
+ "start": "2026-12-19",
+ "end": "2026-12-25",
  "days": 7,
  "coverage": {
-  "left": 462,
-  "center": 236,
-  "right": 314,
+  "left": 454,
+  "center": 227,
+  "right": 312,
   "left_pct": 46,
   "center_pct": 23,
   "right_pct": 31
  },
  "stats": {
-  "stories": 363,
-  "blindspots": 52,
+  "stories": 355,
+  "blindspots": 49,
   "blindspot_left": 18,
-  "blindspot_right": 34
+  "blindspot_right": 31
  },
  "stories": [
   {
@@ -180,81 +180,6 @@
    "date": "2026-12-23"
   },
   {
-   "id": "cf43e944b5",
-   "title": "Andy Burnham says UK will abolish Parliament's unelected House of Lords before 2030",
-   "link": "https://thehill.com/policy/international/uk-andy-burnham-house-of-lords/",
-   "source": "The Hill",
-   "summary": "LONDON (AP) — The U.K. will sweep away 700 years of tradition by abolishing Parliament’s unelected House of Lords as part of a major package of economic and political reforms, Prime Minister Andy Burnham said Thursday. Burnham said that the chamber will be replaced with an elected “Senate of the Nations and Regions” after the...",
-   "image_url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/6b2405444a3b09.23022969.jpeg?w=900",
-   "published": "2026-12-17T12:48:23+00:00",
-   "updated": "2026-12-18T11:05:00+00:00",
-   "first_reported": {
-    "source": "HuffPost",
-    "published": "2026-12-17T12:48:23+00:00"
-   },
-   "all_sources": [
-    "HuffPost",
-    "CBC News",
-    "The Hill",
-    "Fox News",
-    "Breitbart",
-    "New York Times",
-    "NPR",
-    "Al Jazeera",
-    "Deutsche Welle",
-    "Washington Examiner"
-   ],
-   "source_count": 10,
-   "article_count": 11,
-   "bias_breakdown": {
-    "Left": 1,
-    "Lean Left": 4,
-    "Center": 2,
-    "Lean Right": 1,
-    "Right": 2
-   },
-   "bias_bar": {
-    "left_pct": 50,
-    "center_pct": 20,
-    "right_pct": 30,
-    "left": 5,
-    "center": 2,
-    "right": 3,
-    "unrated": 0,
-    "total": 10
-   },
-   "blindspot": null,
-   "is_blindspot": false,
-   "ownership_breakdown": {
-    "Government": 3,
-    "Corporation": 2,
-    "Media Conglomerate": 2,
-    "Other": 1,
-    "Independent": 1,
-    "Individual": 1
-   },
-   "topic": "Politics",
-   "places": [
-    {
-     "name": "UK",
-     "region": "Europe"
-    },
-    {
-     "name": "US",
-     "region": "Americas"
-    }
-   ],
-   "region": "Europe",
-   "score": 12.404,
-   "is_trending": true,
-   "bullet_points": [
-    "Prime Minister Andy Burnham says the U.K. will abolish Parliament’s unelected 700-year-old House of Lords under sweeping reforms designed to “rewire” the British state and spread power around the country.",
-    "Prime Minister Andy Burnham wants to replace the 700-year-old upper house of Parliament with an elected \"Senate of the Nations and Regions.\"",
-    "Prime Minister Andy Burnham unveiled a proposal to abolish the centuries-old unelected chamber as part of a 10-year plan for the country."
-   ],
-   "date": "2026-12-18"
-  },
-  {
    "id": "c644291bdc",
    "title": "Israel protests turn violent as Netanyahu seeks Eisenkot ouster",
    "link": "https://www.dw.com/en/israel-protests-turn-violent-as-netanyahu-seeks-eisenkot-ouster/a-80267265?maca=en-rss-en-top-1022-rdf",
@@ -331,74 +256,6 @@
     "Thousands of supporters of former Prime Minister Benjamin Netanyahu took to the streets of Tel Aviv, demanding the removal of Prime Minister Gadi Eisenkot."
    ],
    "date": "2026-12-20"
-  },
-  {
-   "id": "b55da4b16c",
-   "title": "Philippine senators find Sara Duterte guilty of having unexplained wealth",
-   "link": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
-   "source": "NPR",
-   "summary": "Philippine senators, acting as impeachment judges, on Thursday found Vice President Sara Duterte guilty of amassing unexplained wealth in a verdict punishable by her expulsion from her post and permanent ban from public office.",
-   "image_url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7716x5144+0+0/resize/7716x5144!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6c%2F8a%2F253293e14c5eb74f2061084ab2a7%2Fap26350344681522.jpg",
-   "published": "2026-12-17T05:01:57+00:00",
-   "updated": "2026-12-18T13:35:00+00:00",
-   "first_reported": {
-    "source": "New York Times",
-    "published": "2026-12-17T05:01:57+00:00"
-   },
-   "all_sources": [
-    "New York Times",
-    "HuffPost",
-    "New York Post",
-    "NPR",
-    "Sky News",
-    "CBC News",
-    "BBC News",
-    "Al Jazeera",
-    "Deutsche Welle"
-   ],
-   "source_count": 9,
-   "article_count": 11,
-   "bias_breakdown": {
-    "Left": 1,
-    "Lean Left": 5,
-    "Center": 2,
-    "Lean Right": 1
-   },
-   "bias_bar": {
-    "left_pct": 67,
-    "center_pct": 22,
-    "right_pct": 11,
-    "left": 6,
-    "center": 2,
-    "right": 1,
-    "unrated": 0,
-    "total": 9
-   },
-   "blindspot": "right",
-   "is_blindspot": true,
-   "ownership_breakdown": {
-    "Government": 4,
-    "Corporation": 2,
-    "Media Conglomerate": 1,
-    "Independent": 1,
-    "Telecom": 1
-   },
-   "topic": "Politics",
-   "places": [
-    {
-     "name": "Philippines",
-     "region": "Asia-Pacific"
-    }
-   ],
-   "region": "Asia-Pacific",
-   "score": 13.199,
-   "is_trending": true,
-   "bullet_points": [
-    "Philippine senators, acting as impeachment judges, on Thursday found Vice President Sara Duterte guilty of amassing unexplained wealth in a verdict punishable by her expulsion from her post and permanent ban from public office.",
-    "Philippine senators voted to convict Vice President Sara Duterte of unexplained wealth, triggering her removal and permanent ban from office.",
-    "Former Philippine Vice President Sara Duterte accepted her impeachment for unexplained wealth and urged followers not to stage protests."
-   ],
-   "date": "2026-12-18"
   },
   {
    "id": "8a82d65c93",
@@ -619,70 +476,6 @@
    "date": "2026-12-23"
   },
   {
-   "id": "edf3e4e39b",
-   "title": "US Congress overrides Trump's veto of Epstein files bill",
-   "link": "https://www.dw.com/en/us-congress-overrides-trump-s-veto-of-epstein-files-bill/a-80257955?maca=en-rss-en-top-1022-rdf",
-   "source": "Deutsche Welle",
-   "summary": "The vote in the Senate completes the bipartisan Congressional rebuke of President Donald Trump, after the House voted to override his veto. The votes are a clear sign of Trump's diminished influence in Washington.",
-   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb20/live/537b7d30-fa22-11f1-91c1-c7d81c9d339a.png",
-   "published": "2026-12-17T07:52:54+00:00",
-   "updated": "2026-12-18T12:18:03+00:00",
-   "first_reported": {
-    "source": "BBC News",
-    "published": "2026-12-17T07:52:54+00:00"
-   },
-   "all_sources": [
-    "BBC News",
-    "CBC News",
-    "NPR",
-    "Breitbart",
-    "Deutsche Welle",
-    "The Independent",
-    "Al Jazeera"
-   ],
-   "source_count": 7,
-   "article_count": 13,
-   "bias_breakdown": {
-    "Lean Left": 4,
-    "Center": 2,
-    "Right": 1
-   },
-   "bias_bar": {
-    "left_pct": 57,
-    "center_pct": 29,
-    "right_pct": 14,
-    "left": 4,
-    "center": 2,
-    "right": 1,
-    "unrated": 0,
-    "total": 7
-   },
-   "blindspot": "right",
-   "is_blindspot": true,
-   "ownership_breakdown": {
-    "Government": 4,
-    "Independent": 1,
-    "Other": 1,
-    "Individual": 1
-   },
-   "topic": "Politics",
-   "places": [
-    {
-     "name": "US",
-     "region": "Americas"
-    }
-   ],
-   "region": "Americas",
-   "score": 11.219,
-   "is_trending": true,
-   "bullet_points": [
-    "The Republican-controlled Congress voted overwhelmingly on Thursday to override President Donald Trump's veto of legislation that would force his administration to release more files related to the late sex offender Jeffrey Epstein, in a dramatic sign of his waning influence in Washington.",
-    "The U.S. Senate can apparently move quickly on legislation when it really wants to, overriding a veto from President Donald Trump on a so-called \"Epstein Transparency\" bill hours after the U.S. House of Representatives did the same on Thursday.",
-    "The vote in the Senate completes the bipartisan Congressional rebuke of President Donald Trump, after the House voted to override his veto."
-   ],
-   "date": "2026-12-18"
-  },
-  {
    "id": "94dd4fd323",
    "title": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
    "link": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-top-1022-rdf",
@@ -895,68 +688,73 @@
    "date": "2026-12-23"
   },
   {
-   "id": "a2244a4892",
-   "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
-   "link": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "summary": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December.",
-   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/10a2/live/6a98efa0-fa88-11f1-8d8a-73ac6882da44.jpg",
-   "published": "2026-12-18T04:09:00+00:00",
-   "updated": "2026-12-18T11:36:43+00:00",
+   "id": "cf43e944b5",
+   "title": "Andy Burnham says UK will abolish Parliament's unelected House of Lords before 2030",
+   "link": "https://thehill.com/policy/international/uk-andy-burnham-house-of-lords/",
+   "source": "The Hill",
+   "summary": "LONDON (AP) — The U.K. will sweep away 700 years of tradition by abolishing Parliament’s unelected House of Lords as part of a major package of economic and political reforms, Prime Minister Andy Burnham said Thursday. Burnham said that the chamber will be replaced with an elected “Senate of the Nations and Regions” after the...",
+   "image_url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/6b2405444a3b09.23022969.jpeg?w=900",
+   "published": "2026-12-17T14:17:15+00:00",
+   "updated": "2026-12-18T16:34:17+00:00",
    "first_reported": {
-    "source": "Deutsche Welle",
-    "published": "2026-12-18T04:09:00+00:00"
+    "source": "CBC News",
+    "published": "2026-12-17T14:17:15+00:00"
    },
    "all_sources": [
-    "Deutsche Welle",
-    "The Independent",
+    "CBC News",
+    "The Hill",
+    "Fox News",
     "New York Times",
-    "BBC News",
-    "Sky News",
-    "Breitbart"
+    "NPR",
+    "Washington Times"
    ],
    "source_count": 6,
-   "article_count": 6,
+   "article_count": 9,
    "bias_breakdown": {
     "Lean Left": 3,
-    "Center": 2,
+    "Center": 1,
+    "Lean Right": 1,
     "Right": 1
    },
    "bias_bar": {
     "left_pct": 50,
-    "center_pct": 33,
-    "right_pct": 17,
+    "center_pct": 17,
+    "right_pct": 33,
     "left": 3,
-    "center": 2,
-    "right": 1,
+    "center": 1,
+    "right": 2,
     "unrated": 0,
     "total": 6
    },
    "blindspot": null,
    "is_blindspot": false,
    "ownership_breakdown": {
-    "Government": 2,
-    "Individual": 1,
+    "Media Conglomerate": 2,
+    "Government": 1,
     "Corporation": 1,
-    "Telecom": 1,
+    "Independent": 1,
     "Other": 1
    },
-   "topic": "Conflict",
+   "topic": "Politics",
    "places": [
     {
-     "name": "Australia",
-     "region": "Asia-Pacific"
+     "name": "UK",
+     "region": "Europe"
+    },
+    {
+     "name": "US",
+     "region": "Americas"
     }
    ],
-   "region": "Asia-Pacific",
-   "score": 7.995,
+   "region": "Europe",
+   "score": 4.294,
    "is_trending": true,
    "bullet_points": [
-    "Additional counter-terrorism resources in Australia would have not prevented the December 2025 terrorist shooting at a Jewish festival in Bondi Beach, a final report stated on Friday.",
-    "The exhaustive final report from a royal commission probe on the worst terrorist attack in Australia detailed the prevalence of antisemitism but said there was no intelligence failure.",
-    "An inquiry into the mass shooting at Bondi Beach has found \"no reasonable basis\" that intelligence agencies or more police could have prevented it."
+    "Prime Minister Andy Burnham unveiled a proposal to abolish the centuries-old unelected chamber as part of a 10-year plan for the country.",
+    "Prime Minister Andy Burnham wants to replace the 700-year-old upper house of Parliament with an elected \"Senate of the Nations and Regions.\"",
+    "Prime Minister Andy Burnham’s plan to abolish the Lords and replace it with an elected British senate would represent a profound shift, likely to face robust opposition."
    ],
-   "date": "2026-12-18"
+   "date": "2026-12-19"
   },
   {
    "id": "bc30a7db17",
@@ -1230,67 +1028,71 @@
    "date": "2026-12-24"
   },
   {
-   "id": "b49039d0d3",
-   "title": "The EU fines TikTok $2 billion over its 'addictive' design",
-   "link": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok",
-   "source": "NPR",
-   "summary": "European Union digital regulators hit TikTok with a record fine of 1.9 billion euros ($2 billion) and demanded changes such as removing infinite scroll and autoplay.",
-   "image_url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7020x4044+0+0/resize/7020x4044!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F0b%2F85%2Fa098235d4b139587cad51735d9c1%2Fap26351383149372.jpg",
-   "published": "2026-12-17T00:01:00+00:00",
-   "updated": "2026-12-17T22:09:22+00:00",
+   "id": "dcda53e884",
+   "title": "Pakistan: Suicide bombing at funeral kills at least 27 people",
+   "link": "https://www.dw.com/en/pakistan-suicide-bombing-at-funeral-kills-at-least-27-people/a-80292052?maca=en-rss-en-top-1022-rdf",
+   "source": "Deutsche Welle",
+   "summary": "A suicide bomber blew himself up among mourners attending a funeral in the restive Khyber-Pakhtunkhwa province in northwestern Pakistan, in one of the deadliest attacks in the country in recent years.",
+   "image_url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4128x3096+0+0/resize/4128x3096!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fbd%2F24%2F60f4a21d4cc988610b01a8c1aaf4%2Fap26358333959409.jpg",
+   "published": "2026-12-24T11:13:06+00:00",
+   "updated": "2026-12-24T17:44:40+00:00",
    "first_reported": {
-    "source": "Sky News",
-    "published": "2026-12-17T00:01:00+00:00"
+    "source": "NPR",
+    "published": "2026-12-24T11:13:06+00:00"
    },
    "all_sources": [
-    "Sky News",
-    "HuffPost",
+    "NPR",
     "CBC News",
-    "The Hill",
-    "NPR"
+    "Deutsche Welle",
+    "BBC News",
+    "New York Post",
+    "New York Times"
    ],
-   "source_count": 5,
-   "article_count": 5,
+   "source_count": 6,
+   "article_count": 6,
    "bias_breakdown": {
-    "Left": 1,
     "Lean Left": 3,
-    "Center": 1
+    "Center": 2,
+    "Lean Right": 1
    },
    "bias_bar": {
-    "left_pct": 80,
-    "center_pct": 20,
-    "right_pct": 0,
-    "left": 4,
-    "center": 1,
-    "right": 0,
+    "left_pct": 50,
+    "center_pct": 33,
+    "right_pct": 17,
+    "left": 3,
+    "center": 2,
+    "right": 1,
     "unrated": 0,
-    "total": 5
+    "total": 6
    },
-   "blindspot": "right",
-   "is_blindspot": true,
+   "blindspot": null,
+   "is_blindspot": false,
    "ownership_breakdown": {
-    "Telecom": 1,
-    "Corporation": 1,
-    "Government": 1,
+    "Government": 3,
+    "Independent": 1,
     "Media Conglomerate": 1,
-    "Independent": 1
+    "Corporation": 1
    },
-   "topic": "Tech",
+   "topic": "Conflict",
    "places": [
     {
-     "name": "EU",
-     "region": "Europe"
+     "name": "Pakistan",
+     "region": "South Asia"
+    },
+    {
+     "name": "Afghanistan",
+     "region": "South Asia"
     }
    ],
-   "region": "Europe",
-   "score": 4.204,
+   "region": "South Asia",
+   "score": 3.897,
    "is_trending": true,
    "bullet_points": [
-    "European Union digital regulators hit TikTok with a record 1.9 billion euro ($2 billion) fine on Thursday for addictive design features such as infinite scroll and autoplay that they say are harmful to users of the video-sharing platform, including many children.",
-    "European Union digital regulators hit TikTok with a record fine of 1.9 billion euros ($2 billion) and demanded changes such as removing infinite scroll and autoplay.",
-    "TikTok has been fined a record £1.6bn (1.9bn euros) by the European Union."
+    "At least 27 people were killed and 20 wounded after a suicide bomber targeted a funeral in northwestern Pakistan, local officials said.",
+    "A suicide bomber blew himself up among mourners attending a funeral in the restive Khyber-Pakhtunkhwa province in northwestern Pakistan, in one of the deadliest attacks in the country in recent years.",
+    "A suspected suicide bombing at a funeral in the Khyber district of northwest Pakistan, along the border with Afghanistan, killed at least 19 people and wounded more than a dozen others on Thursday, police said."
    ],
-   "date": "2026-12-18"
+   "date": "2026-12-25"
   },
   {
    "id": "9b3776562e",
@@ -1727,6 +1529,204 @@
     "Philip Young invited men to sexually assault his unconscious wife, Joanne Young, for over a decade."
    ],
    "date": "2026-12-21"
+  },
+  {
+   "id": "b81dae90d9",
+   "title": "Two polar bears killed in Iceland after rare sighting in country",
+   "link": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "summary": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said.",
+   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/407e/live/fa308d90-fd6b-11f1-b462-6bbda1ac84cb.jpg",
+   "published": "2026-12-21T18:58:37+00:00",
+   "updated": "2026-12-22T14:58:11+00:00",
+   "first_reported": {
+    "source": "BBC News",
+    "published": "2026-12-21T18:58:37+00:00"
+   },
+   "all_sources": [
+    "BBC News",
+    "Deutsche Welle",
+    "New York Post",
+    "The Independent",
+    "Daily Mail"
+   ],
+   "source_count": 5,
+   "article_count": 5,
+   "bias_breakdown": {
+    "Lean Left": 1,
+    "Center": 2,
+    "Lean Right": 2
+   },
+   "bias_bar": {
+    "left_pct": 20,
+    "center_pct": 40,
+    "right_pct": 40,
+    "left": 1,
+    "center": 2,
+    "right": 2,
+    "unrated": 0,
+    "total": 5
+   },
+   "blindspot": null,
+   "is_blindspot": false,
+   "ownership_breakdown": {
+    "Government": 2,
+    "Media Conglomerate": 2,
+    "Individual": 1
+   },
+   "topic": "Conflict",
+   "places": [],
+   "region": "Global",
+   "score": 7.573,
+   "is_trending": true,
+   "bullet_points": [
+    "Icelandic authorities have killed two polar bears, believed to be a mother and her cub, following an extensive search operation.",
+    "Icelandic police shot and killed a mother polar bear and her cub 125 miles north of Reykjavik after the pair likely drifted ashore from Greenland.",
+    "Polar bear sightings are rare in Iceland, where the animals are not native."
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "id": "cfd4435eea",
+   "title": "China, EU push back on new US chip export legislation",
+   "link": "https://thehill.com/policy/international/6296530-china-european-union-reaction-new-us-chip-export-bills/",
+   "source": "The Hill",
+   "summary": "Leaders from China and the European Union are pushing back against the package of bills passed by the House on Monday that crack down on advanced chip sales to U.S. adversaries, marking a rare alignment following weeks of controversy around Nvidia exports. European Council President António Costa took issue with the Multilateral Alignment of Technology...",
+   "image_url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP22091126158255-e1797949067421.jpg?w=900",
+   "published": "2026-12-22T01:29:00+00:00",
+   "updated": "2026-12-22T14:38:28+00:00",
+   "first_reported": {
+    "source": "Sky News",
+    "published": "2026-12-22T01:29:00+00:00"
+   },
+   "all_sources": [
+    "Sky News",
+    "Deutsche Welle",
+    "The Independent",
+    "The Hill",
+    "BBC News"
+   ],
+   "source_count": 5,
+   "article_count": 5,
+   "bias_breakdown": {
+    "Lean Left": 2,
+    "Center": 3
+   },
+   "bias_bar": {
+    "left_pct": 40,
+    "center_pct": 60,
+    "right_pct": 0,
+    "left": 2,
+    "center": 3,
+    "right": 0,
+    "unrated": 0,
+    "total": 5
+   },
+   "blindspot": "right",
+   "is_blindspot": true,
+   "ownership_breakdown": {
+    "Government": 2,
+    "Telecom": 1,
+    "Individual": 1,
+    "Media Conglomerate": 1
+   },
+   "topic": "Tech",
+   "places": [
+    {
+     "name": "US",
+     "region": "Americas"
+    },
+    {
+     "name": "China",
+     "region": "Asia-Pacific"
+    },
+    {
+     "name": "EU",
+     "region": "Europe"
+    },
+    {
+     "name": "Netherlands",
+     "region": "Europe"
+    }
+   ],
+   "region": "Americas",
+   "score": 7.254,
+   "is_trending": true,
+   "bullet_points": [
+    "The US House of Representatives has approved legislation designed to prevent foreign adversaries from gaining access to US companies' most advanced computer chips.",
+    "Leaders from China and the European Union are pushing back against the package of bills passed by the House on Monday that crack down on advanced chip sales to U.S. adversaries, marking a rare alignment following weeks of controversy around Nvidia exports.",
+    "The measures aim to keep China from acquiring chips vital to the artificial intelligence industry."
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "id": "537c7f74f2",
+   "title": "What we know about Ukraine's new ballistic missile",
+   "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "summary": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
+   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c52d/live/4c430a20-fe40-11f1-b462-6bbda1ac84cb.jpg",
+   "published": "2026-12-22T12:41:35+00:00",
+   "updated": "2026-12-23T13:00:07+00:00",
+   "first_reported": {
+    "source": "New York Post",
+    "published": "2026-12-22T12:41:35+00:00"
+   },
+   "all_sources": [
+    "New York Post",
+    "Deutsche Welle",
+    "BBC News",
+    "Fox News",
+    "Breitbart"
+   ],
+   "source_count": 5,
+   "article_count": 6,
+   "bias_breakdown": {
+    "Center": 2,
+    "Lean Right": 1,
+    "Right": 2
+   },
+   "bias_bar": {
+    "left_pct": 0,
+    "center_pct": 40,
+    "right_pct": 60,
+    "left": 0,
+    "center": 2,
+    "right": 3,
+    "unrated": 0,
+    "total": 5
+   },
+   "blindspot": "left",
+   "is_blindspot": true,
+   "ownership_breakdown": {
+    "Media Conglomerate": 2,
+    "Government": 2,
+    "Other": 1
+   },
+   "topic": "Conflict",
+   "places": [
+    {
+     "name": "Ukraine",
+     "region": "Europe"
+    },
+    {
+     "name": "Russia",
+     "region": "Europe"
+    },
+    {
+     "name": "US",
+     "region": "Americas"
+    }
+   ],
+   "region": "Europe",
+   "score": 7.083,
+   "is_trending": true,
+   "bullet_points": [
+    "President Zelensky announced Ukraine's first successful strike on a Russian military target using its homemade FP-7 ballistic missile.",
+    "Ukraine says it has successfully struck a Russian military target with its own ballistic missile FP-7.",
+    "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time."
+   ],
+   "date": "2026-12-23"
   }
  ]
 }
