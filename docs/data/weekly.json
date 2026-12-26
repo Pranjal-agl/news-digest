@@ -1,20 +1,20 @@
 {
- "start": "2026-12-19",
- "end": "2026-12-25",
+ "start": "2026-12-20",
+ "end": "2026-12-26",
  "days": 7,
  "coverage": {
-  "left": 454,
-  "center": 227,
-  "right": 312,
+  "left": 452,
+  "center": 236,
+  "right": 304,
   "left_pct": 46,
-  "center_pct": 23,
+  "center_pct": 24,
   "right_pct": 31
  },
  "stats": {
-  "stories": 355,
-  "blindspots": 49,
-  "blindspot_left": 18,
-  "blindspot_right": 31
+  "stories": 357,
+  "blindspots": 51,
+  "blindspot_left": 19,
+  "blindspot_right": 32
  },
  "stories": [
   {
@@ -178,6 +178,86 @@
     "Trump offered the comments after meeting with Israeli Prime Minister Gadi Eisenkot."
    ],
    "date": "2026-12-23"
+  },
+  {
+   "id": "3a0477e767",
+   "title": "Ukraine: Russian missiles hit Kyiv as Christmas truce ends",
+   "link": "https://www.dw.com/en/ukraine-russian-missiles-hit-kyiv-as-christmas-truce-ends/live-80297150?maca=en-rss-en-top-1022-rdf",
+   "source": "Deutsche Welle",
+   "summary": "Russia has launched renewed missile attacks on Kyiv after ignoring calls to extend a truce beyond Christmas. Two more ceasefires are planned in the next weeks. DW has more.",
+   "image_url": "https://static01.nyt.com/images/2026/12/24/world/24int-ukraine-front-vid-cover/24int-ukraine-front-vid-cover-mediumSquareAt3X.jpg",
+   "published": "2026-12-24T18:10:23+00:00",
+   "updated": "2026-12-26T13:58:34+00:00",
+   "first_reported": {
+    "source": "New York Times",
+    "published": "2026-12-24T18:10:23+00:00"
+   },
+   "all_sources": [
+    "New York Times",
+    "Sky News",
+    "Deutsche Welle",
+    "CBC News",
+    "New York Post",
+    "HuffPost",
+    "The Independent",
+    "NPR",
+    "BBC News",
+    "Fox News",
+    "The Hill"
+   ],
+   "source_count": 11,
+   "article_count": 15,
+   "bias_breakdown": {
+    "Left": 1,
+    "Lean Left": 5,
+    "Center": 3,
+    "Lean Right": 1,
+    "Right": 1
+   },
+   "bias_bar": {
+    "left_pct": 55,
+    "center_pct": 27,
+    "right_pct": 18,
+    "left": 6,
+    "center": 3,
+    "right": 2,
+    "unrated": 0,
+    "total": 11
+   },
+   "blindspot": null,
+   "is_blindspot": false,
+   "ownership_breakdown": {
+    "Government": 3,
+    "Media Conglomerate": 3,
+    "Corporation": 2,
+    "Telecom": 1,
+    "Individual": 1,
+    "Independent": 1
+   },
+   "topic": "Conflict",
+   "places": [
+    {
+     "name": "Ukraine",
+     "region": "Europe"
+    },
+    {
+     "name": "Russia",
+     "region": "Europe"
+    },
+    {
+     "name": "US",
+     "region": "Americas"
+    }
+   ],
+   "region": "Europe",
+   "score": 15.814,
+   "is_trending": true,
+   "bullet_points": [
+    "The mayor of Kyiv said Ukraine’s capital city was hit by missiles just after the 48-hour Christmas ceasefire ended at midnight.",
+    "Kyiv Mayor Vitali Klitschko says a deadly Russian ballistic missile attack struck the capital an hour after the Trump-brokered Christmas ceasefire ended.",
+    "Russian attacks on Ukraine killed two people on Christmas Eve – as Moscow and Kyiv accuse one another of violating a US-brokered holiday ceasefire agreement."
+   ],
+   "date": "2026-12-26"
   },
   {
    "id": "c644291bdc",
@@ -476,6 +556,157 @@
    "date": "2026-12-23"
   },
   {
+   "id": "f116dfad2b",
+   "title": "Finnish president: Object shot down in Finnish airspace ‘highly likely’ Russian cruise missile",
+   "link": "https://thehill.com/homenews/6302150-finland-shoots-down-russian-missile/",
+   "source": "The Hill",
+   "summary": "Finnish President Alexander Stubb on Friday said that it is “highly likely” that an object shot down in his country’s airspace on Wednesday was a Russian cruise missile carrying explosives. “Finland is not facing a direct military threat,” Stubb said at a news conference according to a report from the Associated Press. “Nevertheless the incident...",
+   "image_url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26323487137385-e1798203328761.jpg?w=900",
+   "published": "2026-12-25T12:36:33+00:00",
+   "updated": "2026-12-26T13:50:26+00:00",
+   "first_reported": {
+    "source": "HuffPost",
+    "published": "2026-12-25T12:36:33+00:00"
+   },
+   "all_sources": [
+    "HuffPost",
+    "The Hill",
+    "Deutsche Welle",
+    "Breitbart",
+    "New York Times",
+    "CBC News",
+    "The Independent",
+    "BBC News"
+   ],
+   "source_count": 8,
+   "article_count": 8,
+   "bias_breakdown": {
+    "Left": 1,
+    "Lean Left": 3,
+    "Center": 3,
+    "Right": 1
+   },
+   "bias_bar": {
+    "left_pct": 50,
+    "center_pct": 38,
+    "right_pct": 12,
+    "left": 4,
+    "center": 3,
+    "right": 1,
+    "unrated": 0,
+    "total": 8
+   },
+   "blindspot": "right",
+   "is_blindspot": true,
+   "ownership_breakdown": {
+    "Government": 3,
+    "Corporation": 2,
+    "Media Conglomerate": 1,
+    "Other": 1,
+    "Individual": 1
+   },
+   "topic": "Conflict",
+   "places": [
+    {
+     "name": "Russia",
+     "region": "Europe"
+    },
+    {
+     "name": "Canada",
+     "region": "Americas"
+    },
+    {
+     "name": "Ukraine",
+     "region": "Europe"
+    }
+   ],
+   "region": "Europe",
+   "score": 11.633,
+   "is_trending": true,
+   "bullet_points": [
+    "Finnish President Alexander Stubb said Friday that the object shot down in his country's airspace was \"highly likely\" a Russian cruise missile carrying explosives.",
+    "Finland summoned Russia’s ambassador after shooting down what President Stubb said was likely an explosive-carrying Russian Kh-101 cruise missile in a \"serious and exceptional\" breach of airspace.",
+    "Finnish President Alexander Stubb said at a news conference that there was “no reason to believe” the incident was a “deliberate directed act against Finland, at least not so far."
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "id": "28bbd80356",
+   "title": "Pope Leo highlights suffering in Ukraine, Gaza and Sudan in Christmas address",
+   "link": "https://thehill.com/policy/international/6302231-pope-leo-christmas-address/",
+   "source": "The Hill",
+   "summary": "Pope Leo XIV highlighted the suffering of children in Ukraine, Gaza and Sudan amid war and humanitarian crises in his Christmas Day address, calling for the “awakening” of conscience. “Let us wake up, let us rise and let us recover our awareness of what it means to be human and to act with humanity,” the pope...",
+   "image_url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26359415394752-e1798214982930.jpg?w=900",
+   "published": "2026-12-25T01:34:38+00:00",
+   "updated": "2026-12-25T18:57:09+00:00",
+   "first_reported": {
+    "source": "New York Times",
+    "published": "2026-12-25T01:34:38+00:00"
+   },
+   "all_sources": [
+    "New York Times",
+    "NPR",
+    "Deutsche Welle",
+    "New York Post",
+    "Breitbart",
+    "BBC News",
+    "The Hill",
+    "HuffPost"
+   ],
+   "source_count": 8,
+   "article_count": 9,
+   "bias_breakdown": {
+    "Left": 1,
+    "Lean Left": 2,
+    "Center": 3,
+    "Lean Right": 1,
+    "Right": 1
+   },
+   "bias_bar": {
+    "left_pct": 37,
+    "center_pct": 38,
+    "right_pct": 25,
+    "left": 3,
+    "center": 3,
+    "right": 2,
+    "unrated": 0,
+    "total": 8
+   },
+   "blindspot": null,
+   "is_blindspot": false,
+   "ownership_breakdown": {
+    "Corporation": 2,
+    "Government": 2,
+    "Media Conglomerate": 2,
+    "Independent": 1,
+    "Other": 1
+   },
+   "topic": "Culture",
+   "places": [
+    {
+     "name": "Ukraine",
+     "region": "Europe"
+    },
+    {
+     "name": "Gaza",
+     "region": "Middle East"
+    },
+    {
+     "name": "Sudan",
+     "region": "Africa"
+    }
+   ],
+   "region": "Europe",
+   "score": 5.496,
+   "is_trending": true,
+   "bullet_points": [
+    "Pope Leo XIV highlighted the suffering of children in Ukraine, Gaza and Sudan amid war and humanitarian crises in his Christmas Day address, calling for the “awakening” of conscience.",
+    "Pope Leo XIV called for an awakening of the world's conscience in his traditional Christmas Day message, lamenting \"the darkness and cold\" suffered by children in Ukraine, Gaza and Sudan.",
+    "Pope Leo sounded the alarm about artificial intelligence in a Christmas sermon."
+   ],
+   "date": "2026-12-26"
+  },
+  {
    "id": "94dd4fd323",
    "title": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
    "link": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-top-1022-rdf",
@@ -686,75 +917,6 @@
     "Iran on Tuesday condemned an alleged U.S. drone strike in Iraq that killed three members of Iran’s Islamic Revolutionary Guard Corps (IRGC) plus an Iraqi national."
    ],
    "date": "2026-12-23"
-  },
-  {
-   "id": "cf43e944b5",
-   "title": "Andy Burnham says UK will abolish Parliament's unelected House of Lords before 2030",
-   "link": "https://thehill.com/policy/international/uk-andy-burnham-house-of-lords/",
-   "source": "The Hill",
-   "summary": "LONDON (AP) — The U.K. will sweep away 700 years of tradition by abolishing Parliament’s unelected House of Lords as part of a major package of economic and political reforms, Prime Minister Andy Burnham said Thursday. Burnham said that the chamber will be replaced with an elected “Senate of the Nations and Regions” after the...",
-   "image_url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/6b2405444a3b09.23022969.jpeg?w=900",
-   "published": "2026-12-17T14:17:15+00:00",
-   "updated": "2026-12-18T16:34:17+00:00",
-   "first_reported": {
-    "source": "CBC News",
-    "published": "2026-12-17T14:17:15+00:00"
-   },
-   "all_sources": [
-    "CBC News",
-    "The Hill",
-    "Fox News",
-    "New York Times",
-    "NPR",
-    "Washington Times"
-   ],
-   "source_count": 6,
-   "article_count": 9,
-   "bias_breakdown": {
-    "Lean Left": 3,
-    "Center": 1,
-    "Lean Right": 1,
-    "Right": 1
-   },
-   "bias_bar": {
-    "left_pct": 50,
-    "center_pct": 17,
-    "right_pct": 33,
-    "left": 3,
-    "center": 1,
-    "right": 2,
-    "unrated": 0,
-    "total": 6
-   },
-   "blindspot": null,
-   "is_blindspot": false,
-   "ownership_breakdown": {
-    "Media Conglomerate": 2,
-    "Government": 1,
-    "Corporation": 1,
-    "Independent": 1,
-    "Other": 1
-   },
-   "topic": "Politics",
-   "places": [
-    {
-     "name": "UK",
-     "region": "Europe"
-    },
-    {
-     "name": "US",
-     "region": "Americas"
-    }
-   ],
-   "region": "Europe",
-   "score": 4.294,
-   "is_trending": true,
-   "bullet_points": [
-    "Prime Minister Andy Burnham unveiled a proposal to abolish the centuries-old unelected chamber as part of a 10-year plan for the country.",
-    "Prime Minister Andy Burnham wants to replace the 700-year-old upper house of Parliament with an elected \"Senate of the Nations and Regions.\"",
-    "Prime Minister Andy Burnham’s plan to abolish the Lords and replace it with an elected British senate would represent a profound shift, likely to face robust opposition."
-   ],
-   "date": "2026-12-19"
   },
   {
    "id": "bc30a7db17",
@@ -1093,128 +1255,6 @@
     "A suspected suicide bombing at a funeral in the Khyber district of northwest Pakistan, along the border with Afghanistan, killed at least 19 people and wounded more than a dozen others on Thursday, police said."
    ],
    "date": "2026-12-25"
-  },
-  {
-   "id": "9b3776562e",
-   "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-   "link": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "summary": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
-   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/81f2/live/8d272180-fb0b-11f1-a65e-c357c97eeb8b.jpg",
-   "published": "2026-12-18T17:17:04+00:00",
-   "updated": "2026-12-19T13:20:40+00:00",
-   "first_reported": {
-    "source": "CBC News",
-    "published": "2026-12-18T17:17:04+00:00"
-   },
-   "all_sources": [
-    "CBC News",
-    "BBC News",
-    "The Independent",
-    "Deutsche Welle",
-    "Fox News"
-   ],
-   "source_count": 5,
-   "article_count": 5,
-   "bias_breakdown": {
-    "Lean Left": 2,
-    "Center": 2,
-    "Right": 1
-   },
-   "bias_bar": {
-    "left_pct": 40,
-    "center_pct": 40,
-    "right_pct": 20,
-    "left": 2,
-    "center": 2,
-    "right": 1,
-    "unrated": 0,
-    "total": 5
-   },
-   "blindspot": null,
-   "is_blindspot": false,
-   "ownership_breakdown": {
-    "Government": 3,
-    "Individual": 1,
-    "Media Conglomerate": 1
-   },
-   "topic": "Conflict",
-   "places": [
-    {
-     "name": "China",
-     "region": "Asia-Pacific"
-    }
-   ],
-   "region": "Asia-Pacific",
-   "score": 7.595,
-   "is_trending": true,
-   "bullet_points": [
-    "On Friday, crowds of mourners gathered outside a Brooklyn funeral home to remember Liang Jie Cai, the 42-year-old chef who was beaten to death in a New York City subway station.",
-    "Hundreds of mourners, including New York City Mayor Zohran Mamdani, attended the funeral of Chinese immigrant Jacky Liang, who died from injuries sustained during a brutal attack by teenagers on a subway platform.",
-    "BTS condemned the \"senseless violence\" behind Jie Cai \"Jacky\" Liang's death as the GoFundMe soars past $12.8 million after his Brooklyn funeral."
-   ],
-   "date": "2026-12-19"
-  },
-  {
-   "id": "4b35dddc92",
-   "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-   "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "summary": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
-   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/026f/live/b6169770-fb2d-11f1-8cff-032d5705a4e0.jpg",
-   "published": "2026-12-18T14:44:40+00:00",
-   "updated": "2026-12-19T00:16:22+00:00",
-   "first_reported": {
-    "source": "The Independent",
-    "published": "2026-12-18T14:44:40+00:00"
-   },
-   "all_sources": [
-    "The Independent",
-    "CBC News",
-    "Deutsche Welle",
-    "Breitbart",
-    "BBC News"
-   ],
-   "source_count": 5,
-   "article_count": 7,
-   "bias_breakdown": {
-    "Lean Left": 2,
-    "Center": 2,
-    "Right": 1
-   },
-   "bias_bar": {
-    "left_pct": 40,
-    "center_pct": 40,
-    "right_pct": 20,
-    "left": 2,
-    "center": 2,
-    "right": 1,
-    "unrated": 0,
-    "total": 5
-   },
-   "blindspot": null,
-   "is_blindspot": false,
-   "ownership_breakdown": {
-    "Government": 3,
-    "Individual": 1,
-    "Other": 1
-   },
-   "topic": "Crime & Justice",
-   "places": [
-    {
-     "name": "US",
-     "region": "Americas"
-    }
-   ],
-   "region": "Americas",
-   "score": 4.887,
-   "is_trending": true,
-   "bullet_points": [
-    "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.",
-    "Luigi Mangione had admitted to stalking and killing UnitedHealthcare executive Brian Thompson in 2024.",
-    "Luigi Mangione was sentenced to more than 35 years in U.S. federal prison for stalking and fatally shooting health insurance executive Brian Thompson on a Manhattan sidewalk in 2024."
-   ],
-   "date": "2026-12-19"
   },
   {
    "id": "6adcc81649",
