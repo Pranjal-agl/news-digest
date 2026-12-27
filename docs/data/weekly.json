@@ -1,20 +1,20 @@
 {
- "start": "2026-12-20",
- "end": "2026-12-26",
+ "start": "2026-12-21",
+ "end": "2026-12-27",
  "days": 7,
  "coverage": {
-  "left": 452,
-  "center": 236,
-  "right": 304,
+  "left": 466,
+  "center": 244,
+  "right": 295,
   "left_pct": 46,
   "center_pct": 24,
-  "right_pct": 31
+  "right_pct": 29
  },
  "stats": {
-  "stories": 357,
+  "stories": 353,
   "blindspots": 51,
-  "blindspot_left": 19,
-  "blindspot_right": 32
+  "blindspot_left": 17,
+  "blindspot_right": 34
  },
  "stories": [
   {
@@ -260,67 +260,67 @@
    "date": "2026-12-26"
   },
   {
-   "id": "c644291bdc",
-   "title": "Israel protests turn violent as Netanyahu seeks Eisenkot ouster",
-   "link": "https://www.dw.com/en/israel-protests-turn-violent-as-netanyahu-seeks-eisenkot-ouster/a-80267265?maca=en-rss-en-top-1022-rdf",
-   "source": "Deutsche Welle",
-   "summary": "Thousands of supporters of former Prime Minister Benjamin Netanyahu took to the streets of Tel Aviv, demanding the removal of Prime Minister Gadi Eisenkot.",
-   "image_url": "https://twt-thumbs.washtimes.com/media/image/2026/12/19/Israel_Politics_53579_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
-   "published": "2026-12-19T19:12:24+00:00",
-   "updated": "2026-12-20T13:34:37+00:00",
+   "id": "c50b47a162",
+   "title": "Israeli military targets Hezbollah's chief of staff in major strike south of Beirut",
+   "link": "https://www.foxnews.com/world/israeli-military-targets-hezbollahs-chief-staff-major-strike-south-beirut",
+   "source": "Fox News",
+   "summary": "The IDF targeted Hezbollah chief of staff Bilal Abu Issa near Mount Lebanon, its first strike on a senior figure since Gadi Eisenkot became prime minister.",
+   "image_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/idf-beirut-strike-aftermath.jpg?ve=1&tl=1",
+   "published": "2026-12-26T22:26:50+00:00",
+   "updated": "2026-12-27T14:56:47+00:00",
    "first_reported": {
-    "source": "Washington Times",
-    "published": "2026-12-19T19:12:24+00:00"
+    "source": "New York Times",
+    "published": "2026-12-26T22:26:50+00:00"
    },
    "all_sources": [
-    "Washington Times",
-    "CBC News",
-    "The Independent",
+    "New York Times",
     "New York Post",
-    "BBC News",
     "Breitbart",
     "Fox News",
     "Deutsche Welle",
-    "NPR",
-    "New York Times"
+    "Al Jazeera",
+    "The Independent",
+    "BBC News",
+    "CBC News",
+    "NPR"
    ],
    "source_count": 10,
    "article_count": 14,
    "bias_breakdown": {
-    "Lean Left": 4,
+    "Lean Left": 5,
     "Center": 2,
-    "Lean Right": 2,
+    "Lean Right": 1,
     "Right": 2
    },
    "bias_bar": {
-    "left_pct": 40,
+    "left_pct": 50,
     "center_pct": 20,
-    "right_pct": 40,
-    "left": 4,
+    "right_pct": 30,
+    "left": 5,
     "center": 2,
-    "right": 4,
+    "right": 3,
     "unrated": 0,
     "total": 10
    },
    "blindspot": null,
    "is_blindspot": false,
    "ownership_breakdown": {
-    "Government": 3,
-    "Other": 2,
+    "Government": 4,
     "Media Conglomerate": 2,
+    "Corporation": 1,
+    "Other": 1,
     "Individual": 1,
-    "Independent": 1,
-    "Corporation": 1
+    "Independent": 1
    },
-   "topic": "Politics",
+   "topic": "Conflict",
    "places": [
     {
-     "name": "Israel",
+     "name": "Lebanon",
      "region": "Middle East"
     },
     {
-     "name": "US",
-     "region": "Americas"
+     "name": "Israel",
+     "region": "Middle East"
     },
     {
      "name": "Iran",
@@ -328,14 +328,82 @@
     }
    ],
    "region": "Middle East",
-   "score": 14.71,
+   "score": 14.928,
    "is_trending": true,
    "bullet_points": [
-    "Thousands of anti-government protesters in Israel gathered on Saturday night for their largest rally yet since new Prime Minister Gadi Eisenkot took office earlier this month, while authorities stepped up warnings against protest violence targeting Arab citizens.",
-    "Thousands joined Israel's largest rally against Prime Minister Gadi Eisenkot as Benjamin Netanyahu urged crowds to bring down the government.",
-    "Thousands of supporters of former Prime Minister Benjamin Netanyahu took to the streets of Tel Aviv, demanding the removal of Prime Minister Gadi Eisenkot."
+    "The Israeli military said it had carried out a strike against Bilal Abu Issa, Hezbollah’s chief of staff.",
+    "Hezbollah said its military commander Abu Issa was killed in an Israeli strike on Mount Lebanon.",
+    "The IDF targeted Hezbollah chief of staff Bilal Abu Issa near Mount Lebanon, its first strike on a senior figure since Gadi Eisenkot became prime minister."
    ],
-   "date": "2026-12-20"
+   "date": "2026-12-27"
+  },
+  {
+   "id": "0052c77e76",
+   "title": "Israel: Eisenkot 'won't surrender' after violent far-right protests",
+   "link": "https://www.dw.com/en/israel-eisenkot-won-t-surrender-after-violent-far-right-protests/a-80267265?maca=en-rss-en-top-1022-rdf",
+   "source": "Deutsche Welle",
+   "summary": "Thousands of supporters of former Prime Minister Benjamin Netanyahu took to the streets of Tel Aviv, demanding the removal of current PM Gadi Eisenkot. The new PM says he \"will not surrender\" to violence.",
+   "image_url": "https://i.cbc.ca/ais/f514a1b1-7281-4e06-96cb-3be7c849b3d6,1797712784494/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C39%2C5437%2C3058%29%3B",
+   "published": "2026-12-19T21:00:21+00:00",
+   "updated": "2026-12-21T17:10:50+00:00",
+   "first_reported": {
+    "source": "CBC News",
+    "published": "2026-12-19T21:00:21+00:00"
+   },
+   "all_sources": [
+    "CBC News",
+    "BBC News",
+    "Fox News",
+    "NPR",
+    "New York Times",
+    "Deutsche Welle",
+    "New York Post",
+    "Al Jazeera",
+    "The Independent"
+   ],
+   "source_count": 9,
+   "article_count": 11,
+   "bias_breakdown": {
+    "Lean Left": 5,
+    "Center": 2,
+    "Lean Right": 1,
+    "Right": 1
+   },
+   "bias_bar": {
+    "left_pct": 56,
+    "center_pct": 22,
+    "right_pct": 22,
+    "left": 5,
+    "center": 2,
+    "right": 2,
+    "unrated": 0,
+    "total": 9
+   },
+   "blindspot": null,
+   "is_blindspot": false,
+   "ownership_breakdown": {
+    "Government": 4,
+    "Media Conglomerate": 2,
+    "Independent": 1,
+    "Corporation": 1,
+    "Individual": 1
+   },
+   "topic": "Politics",
+   "places": [
+    {
+     "name": "Israel",
+     "region": "Middle East"
+    }
+   ],
+   "region": "Middle East",
+   "score": 13.043,
+   "is_trending": true,
+   "bullet_points": [
+    "Thousands of supporters of former Prime Minister Benjamin Netanyahu took to the streets of Tel Aviv, demanding the removal of current PM Gadi Eisenkot.",
+    "Forty-three police officers were injured and 45 people arrested at a demonstration by Netanyahu supporters in Tel Aviv on Saturday night against Prime Minister Gadi Eisenkot’s government.",
+    "Ousted Prime Minister Benjamin Netanyahu has called for nationwide protests to bring down the newly elected Gadi Eisenkot."
+   ],
+   "date": "2026-12-21"
   },
   {
    "id": "8a82d65c93",
@@ -413,73 +481,6 @@
     "When Israeli Prime Minister Gadi Eisenkot meets President Donald Trump on Tuesday, he should remember a lesson Israel has learned repeatedly: Its survival cannot be entrusted even to its closest friends."
    ],
    "date": "2026-12-22"
-  },
-  {
-   "id": "c00c6c30f8",
-   "title": "Hundreds arrested as cost-of-living protesters and police clash in France",
-   "link": "https://www.independent.co.uk/news/world/europe/france-protests-police-cost-of-living-paris-arrests-b3105801.html",
-   "source": "The Independent",
-   "summary": "70,000 police officers were deployed across France to deal with the protests on Saturday.",
-   "image_url": "https://static.independent.co.uk/2026/12/19/21/download..?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
-   "published": "2026-12-19T12:38:29+00:00",
-   "updated": "2026-12-20T01:55:00+00:00",
-   "first_reported": {
-    "source": "Washington Times",
-    "published": "2026-12-19T12:38:29+00:00"
-   },
-   "all_sources": [
-    "Washington Times",
-    "Breitbart",
-    "Sky News",
-    "Deutsche Welle",
-    "New York Post",
-    "Christian Science Monitor",
-    "The Independent",
-    "Fox News"
-   ],
-   "source_count": 8,
-   "article_count": 9,
-   "bias_breakdown": {
-    "Lean Left": 2,
-    "Center": 2,
-    "Lean Right": 2,
-    "Right": 2
-   },
-   "bias_bar": {
-    "left_pct": 25,
-    "center_pct": 25,
-    "right_pct": 50,
-    "left": 2,
-    "center": 2,
-    "right": 4,
-    "unrated": 0,
-    "total": 8
-   },
-   "blindspot": null,
-   "is_blindspot": false,
-   "ownership_breakdown": {
-    "Other": 3,
-    "Media Conglomerate": 2,
-    "Telecom": 1,
-    "Government": 1,
-    "Individual": 1
-   },
-   "topic": "Crime & Justice",
-   "places": [
-    {
-     "name": "France",
-     "region": "Europe"
-    }
-   ],
-   "region": "Europe",
-   "score": 7.354,
-   "is_trending": true,
-   "bullet_points": [
-    "70,000 police officers were deployed across France to deal with the protests on Saturday.",
-    "France arrested 662 protesters as 70,000 officers policed cost-of-living protests on the last Saturday before Christmas, with 5,500 gathering in Paris.",
-    "French authorities deployed 70,000 police officers to ban and disperse new cost-of-living protests across Paris and other major cities."
-   ],
-   "date": "2026-12-20"
   },
   {
    "id": "cfd4435eea",
@@ -919,144 +920,149 @@
    "date": "2026-12-23"
   },
   {
-   "id": "bc30a7db17",
-   "title": "Serbia seeks international help to investigate factory explosion",
-   "link": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
-   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7944/live/23d48cf0-fc0e-11f1-857b-116d6e26972c.jpg",
-   "published": "2026-12-19T18:44:01+00:00",
-   "updated": "2026-12-20T09:45:07+00:00",
+   "id": "a710938c29",
+   "title": "US warship spotted off Cuba coast sparks military strike fears",
+   "link": "https://www.independent.co.uk/news/world/americas/cuba-us-hersel-warship-trump-b3108673.html",
+   "source": "The Independent",
+   "summary": "Tensions have escalated for months since Washington cut off fuel supplies to Cuba.",
+   "image_url": "https://static.independent.co.uk/2026/12/26/14/2026-12-26T055813Z_1807321151_RC2BFPACF8Z6_RTRMADP_3_USA-DEFENCE-CUBA.JPG?width=1200&auto=webp&trim=0%2C83%2C0%2C83",
+   "published": "2026-12-25T23:15:50+00:00",
+   "updated": "2026-12-27T14:02:39+00:00",
    "first_reported": {
-    "source": "Washington Times",
-    "published": "2026-12-19T18:44:01+00:00"
+    "source": "Fox News",
+    "published": "2026-12-25T23:15:50+00:00"
    },
    "all_sources": [
-    "Washington Times",
-    "New York Times",
-    "New York Post",
+    "Fox News",
+    "HuffPost",
     "BBC News",
+    "The Independent",
+    "Deutsche Welle",
     "The Hill",
-    "The Independent"
+    "Al Jazeera"
    ],
-   "source_count": 6,
-   "article_count": 7,
+   "source_count": 7,
+   "article_count": 9,
    "bias_breakdown": {
+    "Left": 1,
     "Lean Left": 2,
-    "Center": 2,
-    "Lean Right": 2
+    "Center": 3,
+    "Right": 1
    },
    "bias_bar": {
-    "left_pct": 34,
-    "center_pct": 33,
-    "right_pct": 33,
-    "left": 2,
-    "center": 2,
-    "right": 2,
+    "left_pct": 43,
+    "center_pct": 43,
+    "right_pct": 14,
+    "left": 3,
+    "center": 3,
+    "right": 1,
     "unrated": 0,
-    "total": 6
+    "total": 7
    },
    "blindspot": null,
    "is_blindspot": false,
    "ownership_breakdown": {
+    "Government": 3,
     "Media Conglomerate": 2,
-    "Other": 1,
     "Corporation": 1,
-    "Government": 1,
     "Individual": 1
    },
    "topic": "Conflict",
    "places": [
     {
-     "name": "Serbia",
-     "region": "Europe"
-    },
-    {
-     "name": "Russia",
-     "region": "Europe"
+     "name": "Cuba",
+     "region": "Americas"
     },
     {
      "name": "US",
      "region": "Americas"
     }
    ],
-   "region": "Europe",
-   "score": 7.829,
+   "region": "Americas",
+   "score": 10.333,
    "is_trending": true,
    "bullet_points": [
-    "Serbia is seeking international help with the investigation into a series of blasts at an explosives factory that killed 16 people, injured more than 1,700 and caused widespread destruction a week ago, acting President Aleksandar Cupic said on Saturday.",
-    "U.S. officials reportedly suspect Russian operatives are to blame for the series of deadly blasts at a Serbian explosives factory last week, which killed at least 16 people and injured over 1,700 others.",
-    "A series of “extremely powerful” blasts ripped through an explosives factory near Serbia’s capital Belgrade last Saturday, killing at least 16 people and injuring another 1,770."
+    "Tensions between the Trump administration and Cuba continue to escalate, fueling concerns about possible U.S. military action against the country.",
+    "The sighting comes amid mounting tensions between Washington and Havana and rumors of a potential U.S. military strike on Cuba.",
+    "Tensions between Cuba and the United States have been building up for months as the Trump administration amps up economic pressure and threatens military action against the island nation."
    ],
-   "date": "2026-12-20"
+   "date": "2026-12-27"
   },
   {
-   "id": "19d5fb45d9",
-   "title": "Romanian president blames Russia for drone attacks against 3 ships in Black Sea",
-   "link": "https://www.washingtontimes.com/news/2026/dec/19/romanian-president-nicusor-dan-blames-russia-drone-attacks-3-ships/",
-   "source": "Washington Times",
-   "summary": "Romanian President Nicusor Dan said on Saturday that Russia was responsible for drone attacks against three commercial vessels a day earlier in the Black Sea, amid rising concerns that Moscow might seek escalation with Europe to undermine its support for Ukraine.",
-   "image_url": "https://twt-thumbs.washtimes.com/media/image/2026/12/19/Belgium_EU_Summit_33651_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
-   "published": "2026-12-19T14:04:15+00:00",
-   "updated": "2026-12-19T21:43:58+00:00",
+   "id": "50fc05a0d7",
+   "title": "Iraq puts forces on highest alert after Kataib Hezbollah warns residents near US Embassy to leave",
+   "link": "https://nypost.com/2026/12/27/world-news/iraq-puts-forces-on-highest-alert-after-militia-warns-residents-near-us-embassy-to-leave/",
+   "source": "New York Post",
+   "summary": "The Iran-backed militia Kataib Hezbollah threatened business partners of Prime Minister Ali al-Zaidi.",
+   "image_url": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fsupporters-iran-backed-shiite-militia-152850068.jpg?w%3D1024",
+   "published": "2026-12-26T13:17:49+00:00",
+   "updated": "2026-12-27T13:07:15+00:00",
    "first_reported": {
-    "source": "Washington Times",
-    "published": "2026-12-19T14:04:15+00:00"
+    "source": "HuffPost",
+    "published": "2026-12-26T13:17:49+00:00"
    },
    "all_sources": [
-    "Washington Times",
+    "HuffPost",
+    "The Hill",
+    "CBC News",
     "Deutsche Welle",
-    "BBC News",
-    "The Independent",
-    "Fox News",
-    "CBC News"
+    "New York Times",
+    "New York Post",
+    "Al Jazeera"
    ],
-   "source_count": 6,
-   "article_count": 6,
+   "source_count": 7,
+   "article_count": 7,
    "bias_breakdown": {
-    "Lean Left": 2,
+    "Left": 1,
+    "Lean Left": 3,
     "Center": 2,
-    "Lean Right": 1,
-    "Right": 1
+    "Lean Right": 1
    },
    "bias_bar": {
-    "left_pct": 34,
-    "center_pct": 33,
-    "right_pct": 33,
-    "left": 2,
+    "left_pct": 57,
+    "center_pct": 29,
+    "right_pct": 14,
+    "left": 4,
     "center": 2,
-    "right": 2,
+    "right": 1,
     "unrated": 0,
-    "total": 6
+    "total": 7
    },
-   "blindspot": null,
-   "is_blindspot": false,
+   "blindspot": "right",
+   "is_blindspot": true,
    "ownership_breakdown": {
     "Government": 3,
-    "Other": 1,
-    "Individual": 1,
-    "Media Conglomerate": 1
+    "Corporation": 2,
+    "Media Conglomerate": 2
    },
    "topic": "Conflict",
    "places": [
     {
-     "name": "Russia",
-     "region": "Europe"
+     "name": "Iraq",
+     "region": "Middle East"
     },
     {
-     "name": "Ukraine",
-     "region": "Europe"
+     "name": "Lebanon",
+     "region": "Middle East"
+    },
+    {
+     "name": "US",
+     "region": "Americas"
+    },
+    {
+     "name": "Iran",
+     "region": "Middle East"
     }
    ],
-   "region": "Europe",
-   "score": 4.795,
+   "region": "Middle East",
+   "score": 10.008,
    "is_trending": true,
    "bullet_points": [
-    "Romanian President Nicusor Dan said Saturday that Russia was responsible for drone attacks on three commercial vessels in the Black Sea, as concerns grow that Moscow might seek escalation with Europe to undermine its support for Ukraine.",
-    "Nicușor Dan blamed Russia for drone strikes on three commercial vessels in the Black Sea, calling the attacks part of a wider war of aggression on Europe.",
-    "Romania accuses Russia of targeting three merchant ships in Black Sea drone attacks, setting one vessel ablaze."
+    "Iraq put its security and military forces on the highest alert on Saturday after the Iran-backed militia Kataib Hezbollah told people living near the U.S. Embassy in Baghdad to move away and threatened business partners of Prime Minister Ali al-Zaidi.",
+    "Iraq’s heavily armed Kataib Hezbollah militia on Saturday warned people living near the US embassy in Baghdad to move away",
+    "The Iran-backed militia Kataib Hezbollah threatened business partners of Prime Minister Ali al-Zaidi."
    ],
-   "date": "2026-12-20"
+   "date": "2026-12-27"
   },
   {
    "id": "2f19cfb944",
@@ -1257,125 +1263,67 @@
    "date": "2026-12-25"
   },
   {
-   "id": "6adcc81649",
-   "title": "Australia's Home Affairs Department hit in latest cyberattack",
-   "link": "https://www.dw.com/en/australia-s-home-affairs-department-hit-in-latest-cyberattack/a-80267318?maca=en-rss-en-top-1022-rdf",
-   "source": "Deutsche Welle",
-   "summary": "Australia's Home Affairs department has reported a \"cyber incident\" affecting \"non-core online services.\" The country has seen a recent wave of cyberattacks that have disrupted banking and breached confidential data.",
-   "image_url": "https://e3.365dm.com/26/11/1920x1080/skynews-cyber-attack-hacking_7410430.jpg?20261119125423",
-   "published": "2026-12-20T04:30:00+00:00",
-   "updated": "2026-12-20T09:43:45+00:00",
+   "id": "71e0430e2f",
+   "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+   "link": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "summary": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
+   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a752/live/b306f180-0143-11f2-a84a-8b8cbb0ee789.jpg",
+   "published": "2026-12-26T15:45:54+00:00",
+   "updated": "2026-12-27T08:36:45+00:00",
    "first_reported": {
-    "source": "Sky News",
-    "published": "2026-12-20T04:30:00+00:00"
+    "source": "New York Times",
+    "published": "2026-12-26T15:45:54+00:00"
    },
    "all_sources": [
+    "New York Times",
     "Sky News",
-    "BBC News",
+    "New York Post",
     "Deutsche Welle",
-    "Al Jazeera",
-    "The Independent"
+    "BBC News",
+    "Al Jazeera"
    ],
-   "source_count": 5,
-   "article_count": 5,
+   "source_count": 6,
+   "article_count": 6,
    "bias_breakdown": {
     "Lean Left": 3,
-    "Center": 2
-   },
-   "bias_bar": {
-    "left_pct": 60,
-    "center_pct": 40,
-    "right_pct": 0,
-    "left": 3,
-    "center": 2,
-    "right": 0,
-    "unrated": 0,
-    "total": 5
-   },
-   "blindspot": "right",
-   "is_blindspot": true,
-   "ownership_breakdown": {
-    "Government": 3,
-    "Telecom": 1,
-    "Individual": 1
-   },
-   "topic": "Tech",
-   "places": [
-    {
-     "name": "Australia",
-     "region": "Asia-Pacific"
-    }
-   ],
-   "region": "Asia-Pacific",
-   "score": 6.419,
-   "is_trending": true,
-   "bullet_points": [
-    "Australia's Home Affairs department has reported a \"cyber incident\" affecting \"non-core online services.",
-    "Australia's Department of Home Affairs says it is responding to a cyber attack, marking the latest incident in a spate of online hacks in the country.",
-    "Home affairs department takes down online forms as a precautionary measure."
-   ],
-   "date": "2026-12-20"
-  },
-  {
-   "id": "633d774ffe",
-   "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
-   "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "summary": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
-   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7db4/live/870e45c0-fbe8-11f1-a108-ebdb8a0af33b.jpg",
-   "published": "2026-12-19T19:45:26+00:00",
-   "updated": "2026-12-20T00:26:00+00:00",
-   "first_reported": {
-    "source": "The Independent",
-    "published": "2026-12-19T19:45:26+00:00"
-   },
-   "all_sources": [
-    "The Independent",
-    "BBC News",
-    "CBC News",
-    "Breitbart",
-    "Deutsche Welle"
-   ],
-   "source_count": 5,
-   "article_count": 5,
-   "bias_breakdown": {
-    "Lean Left": 2,
     "Center": 2,
-    "Right": 1
+    "Lean Right": 1
    },
    "bias_bar": {
-    "left_pct": 40,
-    "center_pct": 40,
-    "right_pct": 20,
-    "left": 2,
+    "left_pct": 50,
+    "center_pct": 33,
+    "right_pct": 17,
+    "left": 3,
     "center": 2,
     "right": 1,
     "unrated": 0,
-    "total": 5
+    "total": 6
    },
    "blindspot": null,
    "is_blindspot": false,
    "ownership_breakdown": {
     "Government": 3,
-    "Individual": 1,
-    "Other": 1
+    "Corporation": 1,
+    "Telecom": 1,
+    "Media Conglomerate": 1
    },
-   "topic": "Politics",
+   "topic": "Conflict",
    "places": [
     {
-     "name": "US",
-     "region": "Americas"
+     "name": "Nigeria",
+     "region": "Africa"
     }
    ],
-   "region": "Americas",
-   "score": 4.581,
+   "region": "Africa",
+   "score": 7.018,
    "is_trending": true,
    "bullet_points": [
-    "First lady Melania Trump challenged Rep. Thomas Massie (R-KY) on Saturday to quote one passage from the Epstein files supporting his claim that the records hold embarrassing information about her, writing that his \"accusations and innuendo are lies.\".",
-    "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
-    "In an unusual attack on a public figure by a U.S. president's wife, Melania Trump blasted a Republican lawmaker on Saturday for suggesting, without evidence, that the Jeffrey Epstein files contain embarrassing revelations about her."
+    "Crowd crushes at Christmas charity events in Nigeria have killed at least 39 people in two days.",
+    "Almost 40 people have been killed in two crushes in Nigeria over the Christmas period.",
+    "The tragedy comes one day after a stampede that killed 19 people during a Christmas charity event."
    ],
-   "date": "2026-12-20"
+   "date": "2026-12-27"
   },
   {
    "id": "2792a87f39",
@@ -1767,6 +1715,77 @@
     "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time."
    ],
    "date": "2026-12-23"
+  },
+  {
+   "id": "26385e3c64",
+   "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+   "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3022/live/8fa60800-ff9c-11f1-83aa-1be806eb3ef7.jpg",
+   "published": "2026-12-24T00:52:02+00:00",
+   "updated": "2026-12-24T14:36:36+00:00",
+   "first_reported": {
+    "source": "HuffPost",
+    "published": "2026-12-24T00:52:02+00:00"
+   },
+   "all_sources": [
+    "HuffPost",
+    "The Independent",
+    "New York Post",
+    "BBC News",
+    "Al Jazeera"
+   ],
+   "source_count": 5,
+   "article_count": 5,
+   "bias_breakdown": {
+    "Left": 1,
+    "Lean Left": 2,
+    "Center": 1,
+    "Lean Right": 1
+   },
+   "bias_bar": {
+    "left_pct": 60,
+    "center_pct": 20,
+    "right_pct": 20,
+    "left": 3,
+    "center": 1,
+    "right": 1,
+    "unrated": 0,
+    "total": 5
+   },
+   "blindspot": "right",
+   "is_blindspot": true,
+   "ownership_breakdown": {
+    "Government": 2,
+    "Corporation": 1,
+    "Individual": 1,
+    "Media Conglomerate": 1
+   },
+   "topic": "Tech",
+   "places": [
+    {
+     "name": "Ukraine",
+     "region": "Europe"
+    },
+    {
+     "name": "US",
+     "region": "Americas"
+    },
+    {
+     "name": "Russia",
+     "region": "Europe"
+    }
+   ],
+   "region": "Europe",
+   "score": 8.007,
+   "is_trending": true,
+   "bullet_points": [
+    "Elon Musk’s SpaceX company has offered an explanation for why its satellite systems restricted the speeds of Ukrainian drones fighting against Russia.",
+    "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+    "SpaceX defends Starlink limits in Ukraine, saying its use for military drone operations are against peaceful use policy."
+   ],
+   "date": "2026-12-24"
   }
  ]
 }
