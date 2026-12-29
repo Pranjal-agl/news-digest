@@ -1,20 +1,20 @@
 {
- "start": "2026-12-22",
- "end": "2026-12-28",
+ "start": "2026-12-23",
+ "end": "2026-12-29",
  "days": 7,
  "coverage": {
-  "left": 491,
-  "center": 246,
-  "right": 298,
-  "left_pct": 47,
-  "center_pct": 24,
+  "left": 502,
+  "center": 240,
+  "right": 296,
+  "left_pct": 48,
+  "center_pct": 23,
   "right_pct": 29
  },
  "stats": {
   "stories": 351,
-  "blindspots": 47,
-  "blindspot_left": 15,
-  "blindspot_right": 32
+  "blindspots": 48,
+  "blindspot_left": 14,
+  "blindspot_right": 34
  },
  "stories": [
   {
@@ -416,83 +416,6 @@
    "date": "2026-12-27"
   },
   {
-   "id": "8a82d65c93",
-   "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
-   "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
-   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d962/live/58cc9160-fe01-11f1-b16b-6d56b4275ee4.jpg",
-   "published": "2026-12-21T16:51:00+00:00",
-   "updated": "2026-12-22T14:34:14+00:00",
-   "first_reported": {
-    "source": "Sky News",
-    "published": "2026-12-21T16:51:00+00:00"
-   },
-   "all_sources": [
-    "Sky News",
-    "Fox News",
-    "New York Post",
-    "HuffPost",
-    "The Independent",
-    "The Hill",
-    "Al Jazeera",
-    "Washington Examiner",
-    "BBC News"
-   ],
-   "source_count": 9,
-   "article_count": 14,
-   "bias_breakdown": {
-    "Left": 1,
-    "Lean Left": 3,
-    "Center": 2,
-    "Lean Right": 2,
-    "Right": 1
-   },
-   "bias_bar": {
-    "left_pct": 45,
-    "center_pct": 22,
-    "right_pct": 33,
-    "left": 4,
-    "center": 2,
-    "right": 3,
-    "unrated": 0,
-    "total": 9
-   },
-   "blindspot": null,
-   "is_blindspot": false,
-   "ownership_breakdown": {
-    "Media Conglomerate": 3,
-    "Individual": 2,
-    "Government": 2,
-    "Telecom": 1,
-    "Corporation": 1
-   },
-   "topic": "Politics",
-   "places": [
-    {
-     "name": "Israel",
-     "region": "Middle East"
-    },
-    {
-     "name": "US",
-     "region": "Americas"
-    },
-    {
-     "name": "Iran",
-     "region": "Middle East"
-    }
-   ],
-   "region": "Middle East",
-   "score": 13.472,
-   "is_trending": true,
-   "bullet_points": [
-    "Israel's new prime minister, Gadi Eisenkot, is set to meet U.S. President Donald Trump on Tuesday in Florida.",
-    "President Trump will hold his first in-person meeting with new Israeli Prime Minister Gadi Eisenkot on Tuesday at Mar-a-Lago.",
-    "When Israeli Prime Minister Gadi Eisenkot meets President Donald Trump on Tuesday, he should remember a lesson Israel has learned repeatedly: Its survival cannot be entrusted even to its closest friends."
-   ],
-   "date": "2026-12-22"
-  },
-  {
    "id": "cfd4435eea",
    "title": "Trump is caught between China and Congress on chip control bill",
    "link": "https://www.cbc.ca/news/world/congress-chip-export-controls-bill-trump-china-9.7472479?cmp=rss",
@@ -787,6 +710,77 @@
     "Over 20 people lost their lives in a crowd crush at a military stadium in the Cameroon's capital of Yaounde, where thousands had gathered to attend a concert by the French-Congolese rap artist Tiakola."
    ],
    "date": "2026-12-28"
+  },
+  {
+   "id": "8a7da14a73",
+   "title": "Putin admits Russian missile crossed into Finland",
+   "link": "https://news.sky.com/story/putin-admits-russian-missile-crossed-into-finland-following-technical-malfunction-13628188",
+   "source": "Sky News",
+   "summary": "Russia’s President Vladimir Putin confirmed that a Russian cruise missile \"unintentionally\" crossed into Finnish airspace last week.",
+   "image_url": "https://e3.365dm.com/26/12/1920x1080/skynews-drone-finland-havukkamaki_7440630.jpg?20261223153735",
+   "published": "2026-12-28T18:39:00+00:00",
+   "updated": "2026-12-29T14:36:26+00:00",
+   "first_reported": {
+    "source": "Sky News",
+    "published": "2026-12-28T18:39:00+00:00"
+   },
+   "all_sources": [
+    "Sky News",
+    "CBC News",
+    "Deutsche Welle",
+    "BBC News",
+    "NPR",
+    "Breitbart",
+    "The Independent",
+    "The Hill"
+   ],
+   "source_count": 8,
+   "article_count": 10,
+   "bias_breakdown": {
+    "Lean Left": 4,
+    "Center": 3,
+    "Right": 1
+   },
+   "bias_bar": {
+    "left_pct": 50,
+    "center_pct": 38,
+    "right_pct": 12,
+    "left": 4,
+    "center": 3,
+    "right": 1,
+    "unrated": 0,
+    "total": 8
+   },
+   "blindspot": "right",
+   "is_blindspot": true,
+   "ownership_breakdown": {
+    "Government": 3,
+    "Telecom": 1,
+    "Independent": 1,
+    "Other": 1,
+    "Individual": 1,
+    "Media Conglomerate": 1
+   },
+   "topic": "Conflict",
+   "places": [
+    {
+     "name": "Russia",
+     "region": "Europe"
+    },
+    {
+     "name": "EU",
+     "region": "Europe"
+    }
+   ],
+   "region": "Europe",
+   "score": 11.774,
+   "is_trending": true,
+   "bullet_points": [
+    "Russia’s President Vladimir Putin confirmed that a Russian cruise missile \"unintentionally\" crossed into Finnish airspace last week.",
+    "Russian President Vladimir Putin admitted Monday that a missile from his country entered Finnish airspace before it was shot down, calling the deviation an “unintentional incident.",
+    "Russia's President Vladimir Putin said the missile crossed into Finland last week due to a \"technical malfunction\" in a rare admission for the usually defiant Russian leader."
+   ],
+   "date": "2026-12-29"
   },
   {
    "id": "fcb59055cf",
@@ -1408,133 +1402,72 @@
    "date": "2026-12-27"
   },
   {
-   "id": "b81dae90d9",
-   "title": "Two polar bears killed in Iceland after rare sighting in country",
-   "link": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
+   "id": "45689a68a3",
+   "title": "Pope welcomes Chow Chow puppy Max to Vatican",
+   "link": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
-   "summary": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said.",
-   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/407e/live/fa308d90-fd6b-11f1-b462-6bbda1ac84cb.jpg",
-   "published": "2026-12-21T18:58:37+00:00",
-   "updated": "2026-12-22T14:58:11+00:00",
+   "summary": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.",
+   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68b7/live/46137be0-036c-11f2-b462-6bbda1ac84cb.jpg",
+   "published": "2026-12-29T10:37:43+00:00",
+   "updated": "2026-12-29T15:53:59+00:00",
    "first_reported": {
-    "source": "BBC News",
-    "published": "2026-12-21T18:58:37+00:00"
+    "source": "Breitbart",
+    "published": "2026-12-29T10:37:43+00:00"
    },
    "all_sources": [
+    "Breitbart",
     "BBC News",
-    "Deutsche Welle",
-    "New York Post",
+    "CBC News",
     "The Independent",
-    "Daily Mail"
+    "The Hill",
+    "Washington Examiner"
    ],
-   "source_count": 5,
-   "article_count": 5,
+   "source_count": 6,
+   "article_count": 6,
    "bias_breakdown": {
-    "Lean Left": 1,
+    "Lean Left": 2,
     "Center": 2,
-    "Lean Right": 2
+    "Lean Right": 1,
+    "Right": 1
    },
    "bias_bar": {
-    "left_pct": 20,
-    "center_pct": 40,
-    "right_pct": 40,
-    "left": 1,
+    "left_pct": 34,
+    "center_pct": 33,
+    "right_pct": 33,
+    "left": 2,
     "center": 2,
     "right": 2,
     "unrated": 0,
-    "total": 5
+    "total": 6
    },
    "blindspot": null,
    "is_blindspot": false,
    "ownership_breakdown": {
     "Government": 2,
-    "Media Conglomerate": 2,
-    "Individual": 1
-   },
-   "topic": "Conflict",
-   "places": [],
-   "region": "Global",
-   "score": 7.573,
-   "is_trending": true,
-   "bullet_points": [
-    "Icelandic authorities have killed two polar bears, believed to be a mother and her cub, following an extensive search operation.",
-    "Icelandic police shot and killed a mother polar bear and her cub 125 miles north of Reykjavik after the pair likely drifted ashore from Greenland.",
-    "Polar bear sightings are rare in Iceland, where the animals are not native."
-   ],
-   "date": "2026-12-22"
-  },
-  {
-   "id": "cfd4435eea",
-   "title": "China, EU push back on new US chip export legislation",
-   "link": "https://thehill.com/policy/international/6296530-china-european-union-reaction-new-us-chip-export-bills/",
-   "source": "The Hill",
-   "summary": "Leaders from China and the European Union are pushing back against the package of bills passed by the House on Monday that crack down on advanced chip sales to U.S. adversaries, marking a rare alignment following weeks of controversy around Nvidia exports. European Council President António Costa took issue with the Multilateral Alignment of Technology...",
-   "image_url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP22091126158255-e1797949067421.jpg?w=900",
-   "published": "2026-12-22T01:29:00+00:00",
-   "updated": "2026-12-22T14:38:28+00:00",
-   "first_reported": {
-    "source": "Sky News",
-    "published": "2026-12-22T01:29:00+00:00"
-   },
-   "all_sources": [
-    "Sky News",
-    "Deutsche Welle",
-    "The Independent",
-    "The Hill",
-    "BBC News"
-   ],
-   "source_count": 5,
-   "article_count": 5,
-   "bias_breakdown": {
-    "Lean Left": 2,
-    "Center": 3
-   },
-   "bias_bar": {
-    "left_pct": 40,
-    "center_pct": 60,
-    "right_pct": 0,
-    "left": 2,
-    "center": 3,
-    "right": 0,
-    "unrated": 0,
-    "total": 5
-   },
-   "blindspot": "right",
-   "is_blindspot": true,
-   "ownership_breakdown": {
-    "Government": 2,
-    "Telecom": 1,
-    "Individual": 1,
+    "Individual": 2,
+    "Other": 1,
     "Media Conglomerate": 1
    },
-   "topic": "Tech",
+   "topic": "Culture",
    "places": [
+    {
+     "name": "Italy",
+     "region": "Europe"
+    },
     {
      "name": "US",
      "region": "Americas"
-    },
-    {
-     "name": "China",
-     "region": "Asia-Pacific"
-    },
-    {
-     "name": "EU",
-     "region": "Europe"
-    },
-    {
-     "name": "Netherlands",
-     "region": "Europe"
     }
    ],
-   "region": "Americas",
-   "score": 7.254,
+   "region": "Europe",
+   "score": 8.887,
    "is_trending": true,
    "bullet_points": [
-    "The US House of Representatives has approved legislation designed to prevent foreign adversaries from gaining access to US companies' most advanced computer chips.",
-    "Leaders from China and the European Union are pushing back against the package of bills passed by the House on Monday that crack down on advanced chip sales to U.S. adversaries, marking a rare alignment following weeks of controversy around Nvidia exports.",
-    "The measures aim to keep China from acquiring chips vital to the artificial intelligence industry."
+    "The Vatican confirmed Tuesday that Max, a fluffy, white chow chow puppy, was given to Pope Leo as a gift and is being cared for by members of the papal household.",
+    "Pope Leo XIV received a white chow chow puppy earlier this year, according to Vatican News.",
+    "Pope Leo XIV has a new pet dog – a fluffy white Chow Chow puppy anonymously given to him in the last few weeks, Italian media reported."
    ],
-   "date": "2026-12-22"
+   "date": "2026-12-29"
   },
   {
    "id": "26385e3c64",
@@ -1798,6 +1731,68 @@
     "Torrential rains have triggered floods and landslides in the Latin American country, destroying homes, blocking roads and burying people."
    ],
    "date": "2026-12-26"
+  },
+  {
+   "id": "8974edc348",
+   "title": "At least 14 elderly people killed in retirement home fire in Brazil",
+   "link": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "summary": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
+   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/38d2/live/b5e692a0-0113-11f2-a6a4-ffccd7c10ff2.jpg",
+   "published": "2026-12-26T12:10:29+00:00",
+   "updated": "2026-12-27T10:33:45+00:00",
+   "first_reported": {
+    "source": "BBC News",
+    "published": "2026-12-26T12:10:29+00:00"
+   },
+   "all_sources": [
+    "BBC News",
+    "New York Post",
+    "The Independent",
+    "Fox News",
+    "Al Jazeera"
+   ],
+   "source_count": 5,
+   "article_count": 5,
+   "bias_breakdown": {
+    "Lean Left": 2,
+    "Center": 1,
+    "Lean Right": 1,
+    "Right": 1
+   },
+   "bias_bar": {
+    "left_pct": 40,
+    "center_pct": 20,
+    "right_pct": 40,
+    "left": 2,
+    "center": 1,
+    "right": 2,
+    "unrated": 0,
+    "total": 5
+   },
+   "blindspot": null,
+   "is_blindspot": false,
+   "ownership_breakdown": {
+    "Government": 2,
+    "Media Conglomerate": 2,
+    "Individual": 1
+   },
+   "topic": "Conflict",
+   "places": [
+    {
+     "name": "Brazil",
+     "region": "Americas"
+    }
+   ],
+   "region": "Americas",
+   "score": 6.515,
+   "is_trending": true,
+   "bullet_points": [
+    "A fire broke out at a retirement home in southern Brazil on Christmas Day, killing at least 14 people.",
+    "A Christmas Day fire tore through a Porto Belo retirement home in southern Brazil, killing 14 people after oxygen cylinders for oxygen therapy fueled the spread.",
+    "A Christmas night fire killed 14 elderly residents and injured seven others at a nursing home in Porto Belo, Brazil."
+   ],
+   "date": "2026-12-27"
   }
  ]
 }
