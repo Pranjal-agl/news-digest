@@ -1,721 +1,753 @@
-# News Digest - 2026-12-29
+# News Digest - 2026-12-30
 
-**60 stories** · 31 covered by 2+ outlets · 13 blindspots (3 missed by the left, 10 missed by the right)
+**60 stories** · 35 covered by 2+ outlets · 15 blindspots (1 missed by the left, 14 missed by the right)
 
 Ranked by how widely each story was covered. Bias ratings: AllSides (outlet level).
 
 ---
 
-## 1. 🔍 Putin admits Russian missile crossed into Finland
+## 1. Russia and Ukraine exchange prisoners ahead of New Year ceasefires
 
-**Conflict** · Russia, EU · 8 sources · Coverage: L 50% · C 38% · R 12%
+**Conflict** · Russia, Ukraine, US · 10 sources · Coverage: L 50% · C 20% · R 30%
+
+- Russia and Ukraine have each exchanged 350 prisoners of war ahead of a planned New Year ceasefire, according to the Russian defence ministry.
+- Russia and Ukraine ‌each exchanged 350 of ​their military personnel ​in a prisoner swap, the Russian Ministry of Defence said, after the two countries carried out deadly strikes just hours before a U.S.-backed new year ceasefire is due to take effect.
+- President Donald Trump says that Russia and Ukraine are set to swap 1,400 more prisoners on Wednesday and Thursday as a scheduled ceasefire is set to commence on New Year's Eve.
+
+**Headlines by outlet:**
+
+- HuffPost (Left): [Russia And Ukraine Set To Swap 700 POWs As Kyiv Braces For A Major Missile Strike](https://www.huffpost.com/entry/russia-ukraine-set-swap-700-pows-as-kyiv-braces-major-missile-strike_n_6b33a66be4b08ac840965064)
+- Fox News (Right): [Russia, Ukraine to swap hundreds of prisoners despite unease before next ceasefire](https://www.foxnews.com/world/russia-ukraine-swap-hundreds-prisoners-despite-unease-before-next-ceasefire)
+- Breitbart (Right): [Russia, Ukraine to Swap 1,400 Prisoners This Week with Ceasefire Set for New Year's Eve](https://www.breitbart.com/politics/2026/12/29/russia-ukraine-to-swap-1400-prisoners-this-week-with-ceasefire-set-for-new-years-eve/)
+- Al Jazeera (Lean Left): [Russia and Ukraine begin prisoner swap, escalate attacks before ceasefire](https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss)
+- CBC News (Lean Left): [Russia, Ukraine start swap of prisoners after exchanging deadly strikes ahead of 48-hour truce](https://www.cbc.ca/news/world/russia-ukraine-attacks-truce-prisoner-exchange-9.7476964?cmp=rss)
+- BBC News (Center): [Russia and Ukraine carry out deadly strikes ahead of new year ceasefire](https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss)
+- Sky News (Lean Left): [Russia and Ukraine exchange prisoners ahead of New Year ceasefires](https://news.sky.com/story/russia-and-ukraine-exchange-prisoners-ahead-of-new-year-ceasefires-13628635)
+- Deutsche Welle (Center): [Russia and Ukraine POW exchange underway in Belarus](https://www.dw.com/en/russia-and-ukraine-pow-exchange-underway-in-belarus/a-80320855?maca=en-rss-en-top-1022-rdf)
+- Deutsche Welle (Center): [Trump has 'strong feeling' Putin wants to end war in Ukraine](https://www.dw.com/en/trump-has-strong-feeling-putin-wants-to-end-war-in-ukraine/live-80321708?maca=en-rss-en-top-1022-rdf)
+- Washington Examiner (Lean Right): [Trump announces New Year’s Eve Russia-Ukraine prisoner swap after call with Putin](https://www.washingtonexaminer.com/news/white-house/4847636/trump-announces-new-years-eve-russia-ukraine-prisoner-swap-after-call-with-putin/)
+- The Independent (Lean Left): [Ukraine-Russia war latest: Moscow and Kyiv trade strikes hours before New Year ceasefire](https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-kyiv-strikes-ceasefire-b3109894.html)
+
+## 2. German police suspect explosion that killed 4 in building collapse was deliberate
+
+**Crime & Justice** · Germany · 6 sources · Coverage: L 50% · C 33% · R 17%
+
+- German police suspect a resident deliberately caused a blast that brought down an apartment building - killing at least eight people.
+- Authorities said they were investigating a 56-year-old resident ​of the building on suspicion of causing a fatal ⁠explosion.
+- The 56-year-old suspect remains in hospital following the blast.
+
+**Headlines by outlet:**
+
+- Sky News (Lean Left): [Resident suspected of causing deliberate blast in fatal building collapse](https://news.sky.com/story/resident-suspected-of-causing-deliberate-blast-in-german-building-collapse-killing-at-least-eight-people-13628576)
+- Deutsche Welle (Center): [Leverkusen collapse kills eight as police investigate blast](https://www.dw.com/en/leverkusen-collapse-kills-eight-as-police-investigate-blast/a-79708217?maca=en-rss-en-top-1022-rdf)
+- New York Post (Lean Right): [German police suspect explosion that killed 4 in building collapse was deliberate](https://nypost.com/2026/12/30/world-news/german-police-suspect-explosion-that-killed-4-in-building-collapse-was-deliberate/)
+- BBC News (Center): [Resident investigated after eight killed in German building collapse](https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss)
+- Al Jazeera (Lean Left): [German police suspect Leverkusen explosion that killed eight was deliberate](https://www.aljazeera.com/news/2026/12/30/german-police-suspect-leverkusen-explosion-that-killed-eight-was-deliberate?traffic_source=rss)
+- The Independent (Lean Left): [Death toll from building collapse rises as German police seek to question suspect](https://www.independent.co.uk/news/world/europe/germany-leverkusen-building-collapse-suspect-b3110188.html)
+
+## 3. 🔍 Trump says US talking to Cuba 'on daily basis' after strikes
+
+**Conflict** · US, Cuba, Lebanon · 5 sources · Coverage: L 60% · C 20% · R 20%
+
+**Blindspot for the Right:** covered mostly by left-leaning outlets.
+
+- Germany has said the US strikes on Cuba have no basis in international law.
+- The regime in Tehran and its Lebanese terrorist proxy Hezbollah both condemned President Donald Trump’s limited strike on Cuba’s drone stockpile as a violation of international law, and urged other governments to join in the condemnation.
+- The attack has drawn international criticism, with UN chief Guterres saying it was in "violation of international law".
+
+**Headlines by outlet:**
+
+- New York Times (Lean Left): [Law Experts Condemn Strike on Cuba](https://www.nytimes.com/2026/12/29/world/americas/cuba-us-strikes-law-experts.html)
+- Breitbart (Right): [Iran and Hezbollah Accuse Trump of Violating International Law with Cuba Strike](https://www.breitbart.com/middle-east/2026/12/29/iran-and-hezbollah-accuse-trump-of-violating-international-law-with-cuba-strike/)
+- The Independent (Lean Left): [UK government refuses to back Trump’s Cuba strikes as international backlash grows](https://www.independent.co.uk/news/uk/politics/cuba-miliband-burnham-trump-uk-b3109499.html)
+- BBC News (Center): [Trump says US talking to Cuba 'on daily basis' after strikes](https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss)
+- Al Jazeera (Lean Left): [Germany questions legality of US strikes on Cuba](https://www.aljazeera.com/video/newsfeed/2026/12/30/germany-questions-legality-of-us-strikes-on-cuba?traffic_source=rss)
+
+## 4. 🔍 11-year-old boy becomes Buddhist leader in Mongolia - as China issues warning
+
+**World** · China · 5 sources · Coverage: L 60% · C 20% · R 20%
+
+**Blindspot for the Right:** covered mostly by left-leaning outlets.
+
+- An 11-year-old boy has become the highest-ranking Buddhist leader in Mongolia.
+- Mongolia held a ceremony Tuesday to anoint an 11-year-old boy as the leader of Mongolian Tibetan Buddhism, angering China.
+- The selection of leaders in Tibetan Buddhism is a closely contested political issue, with China on one side and the Dalai Lama on the other.
+
+**Headlines by outlet:**
+
+- NPR (Lean Left): [Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism](https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism)
+- Breitbart (Right): [China Furious After Mongolia Anoints 11-Year-Old American Boy Buddhist Leader](https://www.breitbart.com/national-security/2026/12/29/china-furious-after-mongolia-anoints-11-year-old-american-boy-buddhist-leader/)
+- BBC News (Center): [Eleven-year-old becomes Mongolia's top Buddhist leader](https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss)
+- Sky News (Lean Left): [11-year-old boy becomes Buddhist leader in Mongolia - as China issues warning](https://news.sky.com/story/boy-11-becomes-mongolias-top-buddhist-leader-13628579)
+- Al Jazeera (Lean Left): [Mongolia names 11-year-old boy as its highest Buddhist leader](https://www.aljazeera.com/video/newsfeed/2026/12/30/mongolia-names-11-year-old-boy-as-its-highest-buddhist-leader?traffic_source=rss)
+
+## 5. 🔍 Philomena Lee, whose search for son inspired Oscar-nominated film, dies
+
+**Culture** · Ireland · 4 sources · Coverage: L 75% · C 25% · R 0%
+
+**Blindspot for the Right:** covered mostly by left-leaning outlets.
+
+- Philomena Lee, the Irish mother whose search for her son inspired the Oscar-nominated film "Philomena," has died at 93
+- Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.
+- Tributes have been paid to Irish Mother and Baby Homes survivor and campaigner Philomena Lee, who has died at age 93.
+
+**Headlines by outlet:**
+
+- The Independent (Lean Left): [Tributes paid after Irish adoption rights campaigner Philomena Lee dies aged 93](https://www.independent.co.uk/news/world/europe/philomena-lee-death-judi-dench-b3109946.html)
+- Sky News (Lean Left): [Philomena Lee, whose search for son inspired Oscar-nominated film, dies](https://news.sky.com/story/philomena-lee-whose-search-for-son-inspired-oscar-nominated-film-dies-aged-93-13628620)
+- BBC News (Center): [Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee](https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss)
+- New York Times (Lean Left): [Philomena Lee, Who Helped Drive a Reckoning Over Ireland’s Forced Adoptions, Dies at 93](https://www.nytimes.com/2026/12/30/world/europe/philomena-lee-dead-ireland-adoption.html)
+- The Independent (Lean Left): [Philomena Lee, Irish mother who inspired Oscar-nominated film about the search for her son, has died](https://www.independent.co.uk/news/world/europe/irish-anthony-oscar-london-england-b3110201.html)
+
+## 6. 🔍 Bishop says more than 30 Christians beheaded in Mozambique
+
+**Conflict** · 4 sources · Coverage: L 0% · C 25% · R 75%
+
+**Blindspot for the Left:** covered mostly by right-leaning outlets.
+
+- At least 34 Christians were beheaded after armed men stormed a church in Mozambique as worshippers prayed, just days before Christmas.
+- Church leaders say at least 34 Christian men abducted during a pre-Christmas service in Manlia, Mozambique, were found beheaded as operations continue.
+- The brutal attacks on churches before Christmas came amid years of chaos and bloodshed by ISIS-sponsored jihadists.
+
+**Headlines by outlet:**
+
+- Daily Mail (Lean Right): [At least 34 Christians are beheaded while taking part in Christmas prayer session at church in latest Islamist massacre in Mozambique](https://www.dailymail.com/news/article-16399069/Christians-beheaded-taking-Christmas-prayer-session-church-latest-Islamist-massacre-Mozambique.html?ns_mchannel=rss&ns_campaign=1490&ito=1490)
+- New York Post (Lean Right): [ISIS attack where 34 Christians were beheaded came after Islamists told population: ‘Convert, pay or die’](https://nypost.com/2026/12/29/world-news/inside-the-bloody-isis-terror-campaign-beheading-mozambiques-christians/)
+- Fox News (Right): [Christians found beheaded in Mozambique after jihadists raid pre-Christmas church service](https://www.foxnews.com/world/christians-found-beheaded-mozambique-after-jihadists-raid-pre-christmas-church-service)
+- BBC News (Center): [Bishop says more than 30 Christians beheaded in Mozambique](https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss)
+
+## 7. Cuba weighs ‘military strike against US’ with Iran backing after Trump attack on Havana
+
+**Conflict** · US, Cuba, Iran · 4 sources · Coverage: L 25% · C 25% · R 50%
+
+- Cuba warned it may launch a military strike on the U.S. and cut diplomatic ties after Trump ordered airstrikes on a Havana shipyard.
+- Cuba's ambassador to Iran says Havana may launch a "military strike against the U.S." after U.S. airstrikes hit a Havana naval shipyard and cut ties.
+- Cuba’s ambassador to Iran said ‘we will launch a military strike against the US if necessary’ in the latest threat.
+
+**Headlines by outlet:**
+
+- Fox News (Right): [Cuba weighs ‘military strike against US’ with Iran backing after Trump attack on Havana](https://www.foxnews.com/world/cuba-weighs-military-strike-against-us-iran-backing-trump-havana)
+- New York Post (Lean Right): [Cuba weighs ‘military strike’ against US as Iran urges Havana to retaliate for Trump bombing drone facility](https://nypost.com/2026/12/29/world-news/cuba-weighs-military-strike-against-us-as-iran-urges-havana-to-retaliate-for-trump-bombing-drone-facility/)
+- BBC News (Center): [What reasons are US leaders giving for Cuba strikes?](https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss)
+- The Independent (Lean Left): [US-Cuba strikes latest: Havana threatens direct attack after Trump says Washington ‘will never apologize’](https://www.independent.co.uk/news/world/americas/us-cuba-trump-strikes-live-updates-attack-havana-b3109899.html)
+
+## 8. 🔍 Putin admits Russian missile crossed into Finland
+
+**Conflict** · Russia · 6 sources · Coverage: L 66% · C 17% · R 17%
 
 **Blindspot for the Right:** covered mostly by left-leaning outlets.
 
 - Russia’s President Vladimir Putin confirmed that a Russian cruise missile "unintentionally" crossed into Finnish airspace last week.
-- Russian President Vladimir Putin admitted Monday that a missile from his country entered Finnish airspace before it was shot down, calling the deviation an “unintentional incident.
-- Russia's President Vladimir Putin said the missile crossed into Finland last week due to a "technical malfunction" in a rare admission for the usually defiant Russian leader.
+- Russian President Vladimir Putin blamed a malfunction after a Kh-101 cruise missile breached Finland's airspace, but Alexander Stubb blames Moscow.
+- Russian President Vladimir Putin admitted on Monday that a Russian missile had violated Finland's airspace last week and he blamed the incident on a technical malfunction, the two nations said.
 
 **Headlines by outlet:**
 
+- HuffPost (Left): [Putin Admits Russian Missile Crossed Into Finland Last Week In An ‘Unintentional’ Incident](https://www.huffpost.com/entry/russia-missile-finland-accident-putin_n_6b3298a0e4b01dd576d78e8c)
 - Sky News (Lean Left): [Putin admits Russian missile crossed into Finland](https://news.sky.com/story/putin-admits-russian-missile-crossed-into-finland-following-technical-malfunction-13628188)
 - CBC News (Lean Left): [Putin apologizes to Finland president for Russian missile incursion, blames technical fault](https://www.cbc.ca/news/world/russia-putin-russian-cruise-missile-finland-9.7475785?cmp=rss)
-- Deutsche Welle (Center): [Putin 'apologizes' to Finland for Russian missile incursion](https://www.dw.com/en/putin-apologizes-to-finland-for-russian-missile-incursion/a-80309654?maca=en-rss-en-top-1022-rdf)
-- BBC News (Center): [Putin admits Russian cruise missile entered Finnish airspace](https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss)
-- NPR (Lean Left): [Putin admits Russian missile crossed into Finland in an 'unintentional' incident](https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile)
-- Breitbart (Right): [Oops: Putin Admits Russian Cruise Missile Crossed Into Finnish Airspace by Mistake](https://www.breitbart.com/europe/2026/12/29/oops-putin-admits-russian-cruise-missile-crossed-into-finnish-airspace-by-mistake/)
-- The Independent (Lean Left): [Finland to buy £66.7 million anti-drone radar system following Russian violation](https://www.independent.co.uk/news/world/europe/finland-anti-drone-radar-russia-airspace-b3109469.html)
-- The Hill (Center): [Putin admits Russian missile 'regrettably' violated Finnish airspace](https://thehill.com/policy/international/6305440-vladimir-putin-russia-missile-finland/)
-- The Independent (Lean Left): [Ukraine-Russia war latest: Putin threatened Europe with missile crossing into Finland, says UK](https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-finland-missile-b3109375.html)
-- The Independent (Lean Left): [Russia trying to ‘divide’ NATO allies over airspace violations, warns Poland](https://www.independent.co.uk/news/world/europe/russia-nato-allies-airspace-violations-b3109599.html)
+- BBC News (Center): [Finland's president tells BBC how Putin apologised for downed Russian missile](https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss)
+- New York Times (Lean Left): [Putin Apologized For Missile Over Finland. Here’s What We Know](https://www.nytimes.com/2026/12/29/world/europe/finland-russia-missile-putin-apology.html)
+- Fox News (Right): [Finland shoots down nuclear-capable Russian missile in first since WWII amid Putin warning](https://www.foxnews.com/world/finland-shoots-nuclear-capable-russian-missile-first-wwii-putin-warning)
 
-## 2. 🔍 Trump refuses to sign AI chip export bill - as he calls Taiwan part of China
+## 9. 🔍 Pope calls for urgent US-Cuba talks and respect for Cuban sovereignty
 
-**Politics** · China, US · 8 sources · Coverage: L 75% · C 0% · R 25%
+**Culture** · US, Cuba, Italy · 4 sources · Coverage: L 50% · C 50% · R 0%
 
 **Blindspot for the Right:** covered mostly by left-leaning outlets.
 
-- President Trump has said twice that Taiwan is a part of China.
-- President Trump had referred to Taiwan as “China” as he warned that a bill that tightened controls on the sale of advanced A.I. chips to China would be dangerous.
-- President Donald Trump referred to Taiwan as part of China, prompting the Taiwanese foreign ministry to argue that it is a separate country.
+- Pope Leo XIV calls for urgent talks between the United States and Cuba following U.S. military strikes on the island
+- Urgent talks between the United States and Cuba are needed following U.S. airstrikes on the island, ‌Pope Leo said during a weekly general audience at the Vatican in Rome on Wednesday, urging both sides to avoid steps that could ​further aggravate the situation.
+- The Vatican has a long history of trying to mediate between the US and Cuba.
 
 **Headlines by outlet:**
 
-- CBC News (Lean Left): [Trump says chips export control bill can become law, but he won't sign it](https://www.cbc.ca/news/world/trump-export-control-bill-signature-9.7475394?cmp=rss)
-- Sky News (Lean Left): [Trump refuses to sign AI chip export bill - as he calls Taiwan part of China](https://news.sky.com/story/trump-wont-sign-ai-chip-export-bill-over-china-concerns-but-it-will-become-law-anyway-13627980)
-- New York Post (Lean Right): [Trump’s ‘made in China’ comments about Taiwan chips spark policy debate](https://nypost.com/2026/12/28/tech/trumps-china-comments-about-taiwan-chips-spark-policy-debate/)
-- New York Times (Lean Left): [Taiwan Rejects Trump’s Claim that Island is Part of China](https://www.nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html)
-- New York Times (Lean Left): [Trump’s Remarks on Taiwan Hint at Major Policy Change](https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html)
-- Breitbart (Right): [Taiwan Challenges Trump After He Calls It Part of China in Post Opposing Export Controls on AI Chips](https://www.breitbart.com/asia/2026/12/28/taiwan-argues-back-after-trump-calls-it-part-of-china-in-post-opposing-export-controls-on-ai-chips/)
-- NPR (Lean Left): [China may prioritize relationship despite rhetoric on U.S. export-control bills](https://www.npr.org/2026/12/29/nx-s1-6093912/china-us-export-control-response)
-- Al Jazeera (Lean Left): [Trump snubs AI chip curbs, calls Taiwan part of China: What’s behind it?](https://www.aljazeera.com/news/2026/12/29/trump-snubs-ai-chip-curbs-calls-taiwan-part-of-china-whats-behind-it?traffic_source=rss)
-- The Independent (Lean Left): [Taiwan hits back at Trump’s ‘wrongful remarks’ about the island and China](https://www.independent.co.uk/news/world/americas/us-politics/trump-taiwan-china-president-lai-ching-te-b3109660.html)
+- The Independent (Lean Left): [Pope Leo XIV breaks silence on US strikes in Cuba with urgent plea](https://www.independent.co.uk/news/world/americas/pope-leo-cuba-us-strikes-b3110029.html)
+- CBC News (Lean Left): [Pope Leo says it's 'more urgent than ever' for U.S., Cuba to have serious talks following airstrikes](https://www.cbc.ca/news/world/pope-leo-cuba-u-s-airstrikes-9.7476961?cmp=rss)
+- The Hill (Center): [Pope calls for urgent US-Cuba talks and respect for Cuban sovereignty](https://thehill.com/policy/international/pope-leo-xiv-cuba-us-negotiations/)
+- Deutsche Welle (Center): [Pope Leo urges US and Cuba to end conflict through dialogue](https://www.dw.com/en/pope-leo-urges-us-and-cuba-to-end-conflict-through-dialogue/a-80320657?maca=en-rss-en-top-1022-rdf)
 
-## 3. Pope welcomes Chow Chow puppy Max to Vatican
+## 10. 🔍 Trump's Cuba oil shipping claims face skepticism from energy experts
 
-**Culture** · Italy, US · 6 sources · Coverage: L 34% · C 33% · R 33%
+**Politics** · Cuba, US, Mexico · 3 sources · Coverage: L 67% · C 33% · R 0%
+
+**Blindspot for the Right:** covered mostly by left-leaning outlets.
+
+- Experts say Cuba likely possesses some capability to disrupt shipping lanes but lacks the will to do so.
+- The Trump administration has pointed to Cuba’s position in a key shipping lane for U.S. oil and gas as part of the reasoning for its recent attack on the island nation, but it has not offered up significant details to show that Cuba was threatening Gulf of Mexico transportation.
+- Rising tensions in the waterways around Cuba, which carry a large share of U.S. energy shipments, could increase insurance and freight costs, according to analysts.
+
+**Headlines by outlet:**
+
+- New York Times (Lean Left): [Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route](https://www.nytimes.com/2026/12/29/business/trump-cuba-strikes-us-oil-gas-shipping.html)
+- The Hill (Center): [Trump's Cuba oil shipping claims face skepticism from energy experts](https://thehill.com/policy/energy-environment/6306869-cuba-attack-oil-shipping-gulf-trump-strikes/)
+- Al Jazeera (Lean Left): [‘Houthis of the Caribbean’: Could Cuba threaten shipping as the US claims?](https://www.aljazeera.com/news/2026/12/30/houthis-of-the-caribbean-could-cuba-threaten-shipping-as-the-us-claims?traffic_source=rss)
+
+## 11. 🔍 Award-Winning Australian Writer Denies Using A.I.
+
+**World** · Australia · 3 sources · Coverage: L 67% · C 33% · R 0%
+
+**Blindspot for the Right:** covered mostly by left-leaning outlets.
+
+- Kailum Graves won eight awards for his work in 2026.
+- Kailum Graves, who has won several literary awards this year, is under scrutiny for possible A.I. use in his writing.
+- The journal says it pulled stories by Kailum Graves due to "troubling" claims they were AI-generated.
+
+**Headlines by outlet:**
+
+- BBC News (Center): [AI allegations against award-winning Australian writer prompt magazine to remove stories](https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss)
+- The Independent (Lean Left): [Award-winning Australian writer faces scrutiny over suspected use of AI](https://www.independent.co.uk/news/world/australasia/kailum-graves-australia-author-ai-use-awards-b3109912.html)
+- New York Times (Lean Left): [Award-Winning Australian Writer Denies Using A.I.](https://www.nytimes.com/2026/12/30/world/australia/kailum-graves-writer-ai.html)
+
+## 12. Goalkeeper, baby son, mum and nanny die in fatal speedboat accident
+
+**Sports** · Brazil · 3 sources · Coverage: L 67% · C 0% · R 33%
+
+- Santos goalkeeper Diogenes Vinicius da Silva has died in a boating accident that also claimed the lives of his mother, baby son and the boy's nanny, the football club has confirmed.
+- Police in Brazil have confirmed the death of footballer Diogenes Vinicius da Silva, aged 25, after the speedboat accident which also killed his baby, mother and a nanny.
+- Diogenes became a regular starter in 2026, making 14 ‌league appearances during the season.
+
+**Headlines by outlet:**
+
+- Sky News (Lean Left): [Goalkeeper, baby son, mum and nanny die in fatal speedboat accident](https://news.sky.com/story/santos-goalkeeper-diogenes-vinicius-da-silva-missing-after-fatal-boating-accident-13628615)
+- Al Jazeera (Lean Left): [Santos goalkeeper Diogenes dies aged 25 after speedboat accident in Brazil](https://www.aljazeera.com/sports/2026/12/30/santos-goalkeeper-diogenes-missing-speedboat-accident-rio?traffic_source=rss)
+- Daily Mail (Lean Right): [Brazilian footballer Diogenes is confirmed dead by police: Neymar's team-mate killed in tragic speedboat accident which also claimed the lives of his baby son, mother and nanny](https://www.dailymail.com/sport/football/article-16401027/Brazilian-soccer-star-Diogenes-missing-horrifying-boat-accident-teammate-Neymar-pleads-miracle.html?ns_mchannel=rss&ns_campaign=1490&ito=1490)
+
+## 13. Most Americans oppose US airstrikes on Cuba: polls
+
+**Politics** · US, Cuba · 3 sources · Coverage: L 33% · C 0% · R 67%
+
+- A Washington Post poll found 58% oppose the Cuba airstrikes and 27% support them, while 45% back economic pressure to replace the regime.
+- Approval of America's precision strikes on Cuba is sharply divided on party lines, a recent survey from the Economist/YouGov revealed.
+- Both polls spotlighted a wide partisan divide.
+
+**Headlines by outlet:**
+
+- Breitbart (Right): [Poll on Cuba Strikes: Americans' Approval Sharply Divided on Party Lines](https://www.breitbart.com/politics/2026/12/29/poll-on-cuba-strikes-americans-approval-sharply-divided-on-party-lines/)
+- New York Post (Lean Right): [Most Americans oppose US airstrikes on Cuba: polls](https://nypost.com/2026/12/29/us-news/most-americans-oppose-us-airstrikes-on-cuba-polls/)
+- Breitbart (Right): [Poll: Americans Reject Cuba Strikes, Still Want Communist Regime Gone](https://www.breitbart.com/latin-america/2026/12/29/poll-americans-reject-cuba-strikes-want-communist-regime-gone/)
+- The Independent (Lean Left): [New poll spells disaster for Trump as just 13% of Americans strongly support Cuba attack](https://www.independent.co.uk/news/world/americas/us-politics/trump-cuba-poll-us-strikes-b3110125.html)
+
+## 14. 🔍 South Korea set to end year with no foreign adoptions, for first time in 70 years
+
+**World** · South Korea, Iran · 3 sources · Coverage: L 67% · C 33% · R 0%
+
+**Blindspot for the Right:** covered mostly by left-leaning outlets.
+
+- South Korea is set to end 2026 without sending a single child abroad for adoption, a first in seven decades, government officials said Tuesday, as it moves to shut down a foreign adoption program tarnished by widespread fraud and wrongful family separations.
+- Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption.
+- Iran warns that South Korea will face 'consequences' for expanding naval operations to areas nearer its shores.
+
+**Headlines by outlet:**
+
+- CBC News (Lean Left): [South Korea set to end year without any foreign adoptions for 1st time in decades](https://www.cbc.ca/news/world/south-korea-foreign-adoptions-drop-9.7476363?cmp=rss)
+- BBC News (Center): [South Korea set to end year with no foreign adoptions, for first time in 70 years](https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss)
+- Al Jazeera (Lean Left): [Why Iran has warned South Korea over naval operations near Hormuz](https://www.aljazeera.com/news/2026/12/30/why-iran-has-warned-south-korea-over-naval-operations-near-hormuz?traffic_source=rss)
+
+## 15. Pope welcomes Chow Chow puppy Max to Vatican
+
+**Culture** · 4 sources · Coverage: L 50% · C 25% · R 25%
 
 - The Vatican confirmed Tuesday that Max, a fluffy, white chow chow puppy, was given to Pope Leo as a gift and is being cared for by members of the papal household.
-- Pope Leo XIV received a white chow chow puppy earlier this year, according to Vatican News.
-- Pope Leo XIV has a new pet dog – a fluffy white Chow Chow puppy anonymously given to him in the last few weeks, Italian media reported.
+- Pope Leo XIV's new Chow Chow puppy Max bounds through the Vatican Gardens in photos, but the Holy See insists he's not the pontiff's personal pet.
+- The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.
 
 **Headlines by outlet:**
 
-- Breitbart (Right): [Vatican Chow Time: Pope Leo XIV Gets a Puppy Named Max](https://www.breitbart.com/europe/2026/12/29/vatican-chow-time-pope-leo-xiv-gets-a-puppy-named-max/)
 - BBC News (Center): [Pope welcomes Chow Chow puppy Max to Vatican](https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss)
 - CBC News (Lean Left): [Pope Leo's household has a new member of the fold: Max the chow chow puppy](https://www.cbc.ca/news/world/pope-household-puppy-vatican-max-chow-chow-9.7476205?cmp=rss)
-- The Independent (Lean Left): [Pope Leo welcomes new Chow Chow puppy at The Vatican for Christmas](https://www.independent.co.uk/news/world/europe/pope-leo-new-puppy-dog-b3109562.html)
-- The Hill (Center): [Pope Leo XIV welcomes new puppy to papal household](https://thehill.com/blogs/in-the-know/6305328-pope-leo-xiv-new-puppy-max/)
-- Washington Examiner (Lean Right): [Pope Leo has a new top dog: Meet Max](https://www.washingtonexaminer.com/news/world/4846591/pope-leo-new-dog-max/)
+- New York Times (Lean Left): [The Pope Got a Surprise Present: A Puppy](https://www.nytimes.com/2026/12/29/world/europe/pope-dog-vatican-max-chow-chow.html)
+- Fox News (Right): [Pope Leo XIV's Vatican household welcomes a 6-month-old Chow Chow puppy named Max](https://www.foxnews.com/world/pope-leo-xiv-vatican-household-welcomes-6-month-old-chow-chow-puppy-named-max)
 
-## 4. 🔍 What did Hasina achieve by trying to enter Bangladesh?
+## 16. UAE orders trial of flydubai co-pilot on hijacking and attempted murder charges
 
-**Politics** · India, Bangladesh · 5 sources · Coverage: L 60% · C 40% · R 0%
+**Crime & Justice** · UAE, Israel, US · 3 sources · Coverage: L 67% · C 0% · R 33%
+
+- Prosecutors said the accused had ‌prepared video material promoting ​al Qaeda.
+- Prosecutors say they discovered video material produced by the man intended to promote al-Qaeda.
+- The aborted plan to crash a flight from Dubai to Tel Aviv was inspired by the September 11, 2001, attacks ​on the US, UAE prosecutors believe.
+
+**Headlines by outlet:**
+
+- The Independent (Lean Left): [UAE orders trial of flydubai co-pilot on hijacking and attempted murder charges](https://www.independent.co.uk/news/world/middle-east/flydubai-copilot-court-case-dubai-b3110013.html)
+- New York Post (Lean Right): [UAE orders trial of flydubai co-pilot over suicide crash plan in Israel](https://nypost.com/2026/12/30/world-news/uae-orders-trial-of-flydubai-co-pilot-over-suicide-crash-plan-in-israel/)
+- Al Jazeera (Lean Left): [UAE orders trial of flydubai co-pilot for attempted murder and hijacking](https://www.aljazeera.com/news/2026/12/30/uae-orders-trial-of-flydubai-co-pilot-for-attempted-murder-and-hijacking?traffic_source=rss)
+
+## 17. 🔍 North Korean leader condemns US over Cuba, says nuclear weapons expansion protects his country
+
+**Conflict** · North Korea, US, Cuba · 3 sources · Coverage: L 67% · C 33% · R 0%
 
 **Blindspot for the Right:** covered mostly by left-leaning outlets.
 
-- Bangladesh's ousted prime minister Sheikh Hasina has failed to return home, where she faces the death penalty, after trying to enter from India.
-- Former Prime Minister Sheikh Hasina's attempt to return to Bangladesh from India has galvanized her supporters.
-- Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.
+- North Korean leader Kim Jong Un said on Tuesday the U.S. military strike on Cuba was "barbaric".
+- The North Korean leader said the American attack on Cuba provided his country with a fresh incentive to defend his country with a nuclear arsenal against U.S. “savagery.”
+- SEOUL, South Korea (AP) — North Korean leader Kim Jong Un vowed to further expand his nuclear forces and “permanently cement” the country as a nuclear weapons state, citing what he described as an international order destabilized by the “rogue state” United States, state media said Wednesday.
 
 **Headlines by outlet:**
 
-- Sky News (Lean Left): [Ousted PM vows to try again after failed attempt to return to Bangladesh](https://news.sky.com/story/ousted-bangladeshi-leader-threatened-with-death-penalty-blocked-from-crossing-border-to-home-country-13627998)
-- New York Times (Lean Left): [Bangladesh’s Former Leader Sheikh Hasina Attempts Return From Exile, Her Party Says](https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html)
-- BBC News (Center): [Hasina's foiled homecoming tests India's gamble on Bangladesh](https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss)
-- Al Jazeera (Lean Left): [What did Sheikh Hasina achieve by a failed attempt to return to Bangladesh?](https://www.aljazeera.com/news/2026/12/29/what-did-sheikh-hasina-achieve-by-a-failed-attempt-to-return-to-bangladesh?traffic_source=rss)
-- Deutsche Welle (Center): [Hasina's failed return poses a dilemma for India](https://www.dw.com/en/hasina-s-failed-return-poses-a-dilemma-for-india/a-80312937?maca=en-rss-en-top-1022-rdf)
-- Deutsche Welle (Center): [What did Hasina achieve by trying to enter Bangladesh?](https://www.dw.com/en/what-did-hasina-achieve-by-trying-to-enter-bangladesh/a-80315739?maca=en-rss-en-top-1022-rdf)
+- New York Times (Lean Left): [After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles](https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html)
+- The Hill (Center): [North Korean leader condemns US over Cuba, says nuclear weapons expansion protects his country](https://thehill.com/policy/international/north-korea-cuba-kim-jong-un-nuclear-expansion/)
+- The Independent (Lean Left): [Kim Jong Un blasts ‘barbaric’ US strike on Cuba as he puts nuclear missile units on combat alert for January](https://www.independent.co.uk/news/world/americas/us-politics/kim-jong-un-trump-cuba-us-strikes-b3109933.html)
 
-## 5. Ukrainian pilot among four killed in plane crash near Nigerian airport
+## 18. U.S. strike on Cuba draws criticism at UN Security Council emergency meeting
 
-**Conflict** · Nigeria, Ukraine · 4 sources · Coverage: L 25% · C 25% · R 50%
+**Politics** · US, Cuba, Mexico · 4 sources · Coverage: L 50% · C 25% · R 25%
 
-- An XE Jet plane crashed on approach to Owerri, Nigeria, killing four crew members.
-- Both the airline and airport authorities have urged the public not to speculate about the cause of the crash.
-- It is understood the VIP plane, operated by Nigerian airline XEJet, was due to land to pick up ex-Premier League star Jay-Jay Okocha.
+- Mike Waltz, the U.S. ambassador to the United Nations, firmly backed President Trump's strikes on Cuba at a U.N. Security Council emergency meeting Tuesday.
+- Mexican President Claudia Sheinbaum revealed that she asked the U.N. for permission to have one of her ambassadors speak before its Security Council to appeal for Cuba and to ask for the U.S. trade sanctions to be lifted.
+- He did his duty as commander in chief of the United States,” Waltz said.
 
 **Headlines by outlet:**
 
-- New York Post (Lean Right): [Plane crashes in Nigeria, killing 4](https://nypost.com/2026/12/29/world-news/plane-crashes-in-nigeria-killing-4/)
-- The Independent (Lean Left): [At least four dead after plane crash in Nigeria](https://www.independent.co.uk/news/world/africa/plane-crash-nigeria-jay-jay-okocha-b3109529.html)
-- Daily Mail (Lean Right): [Four killed in Nigerian plane crash 'as jet arrived to pick up former Premier League star'](https://www.dailymail.com/news/article-16399403/Four-killed-Nigerian-plane-crash-jet-former-Premier-League-star.html?ns_mchannel=rss&ns_campaign=1490&ito=1490)
-- BBC News (Center): [Ukrainian pilot among four killed in plane crash near Nigerian airport](https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss)
+- CBC News (Lean Left): [U.S. strike on Cuba draws criticism at UN Security Council emergency meeting](https://www.cbc.ca/news/world/livestory/trump-us-cuba-strike-international-response-9.7476232?cmp=rss)
+- Breitbart (Right): [Mexico Doubles Down on Cuba, Asks To Speak Before U.N. Security Council](https://www.breitbart.com/border/2026/12/29/mexico-doubles-down-on-cuba-asks-to-speak-before-u-n-security-council/)
+- The Hill (Center): [Live updates: Waltz defends Cuba strikes amid criticism at UN; Schumer sets 120th committee assignments](https://thehill.com/homenews/administration/6305223-live-updates-trump-cuba-strike/)
+- New York Times (Lean Left): [The U.S. strike on Cuba is roundly criticized at an emergency meeting of the U.N. Security Council.](https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/cuba-attack-un-security-council)
 
-## 6. 🔍 More than 100 international law experts say US military strikes on Cuba 'manifestly unlawful'
+## 19. 🔍 Watch live: Trump convenes Shield of the Americas leaders in Florida
 
-**Conflict** · US, Cuba, UK · 3 sources · Coverage: L 67% · C 33% · R 0%
+**Politics** · US, Argentina · 3 sources · Coverage: L 67% · C 33% · R 0%
 
 **Blindspot for the Right:** covered mostly by left-leaning outlets.
 
-- More than 100 international law experts have signed a letter condemning U.S. strikes against Cuba on Monday, calling it an act of aggression in clear violation of the United Nations charter.
-- Allies and adversaries largely condemned the attack and urged restraint, with some saying that the strikes violated international law.
-- More than 120 people, most of them faculty members at U.S. universities and law schools, signed a letter saying that the attack violated international law.
+- President Trump and Secretary of State Marco Rubio will host leaders from across Latin America at Trump's Mar-a-Lago resort in Florida for a meeting Tuesday of the Shield of the Americas coalition.
+- U.S. President Donald Trump is bringing together members of his Shield of the Americas coalition, a day after U.S. military strikes on the communist island exposed deep divisions across the Western Hemisphere.
+- Most leaders lavished praise on Mr. Trump.
 
 **Headlines by outlet:**
 
-- New York Times (Lean Left): [Here’s What World Leaders Are Saying About the U.S. Strike on Cuba](https://www.nytimes.com/2026/12/28/world/americas/cuba-strike-trump-world-reaction.html)
-- The Independent (Lean Left): [World leaders react after Donald Trump orders US strikes against Cuba](https://www.independent.co.uk/news/world/americas/donald-trump-cuba-strike-attack-uk-reaction-b3109498.html)
-- New York Times (Lean Left): [Law Experts Condemn Strike on Cuba](https://www.nytimes.com/2026/12/29/world/americas/cuba-us-strikes-law-experts.html)
-- The Hill (Center): [More than 100 international law experts say US military strikes on Cuba 'manifestly unlawful'](https://thehill.com/policy/defense/6305781-law-experts-condemn-us-cuba-strikes/)
-- The Independent (Lean Left): [UK government refuses to back Trump’s Cuba strikes as international backlash grows](https://www.independent.co.uk/news/uk/politics/cuba-miliband-burnham-trump-uk-b3109499.html)
+- The Hill (Center): [Watch live: Trump convenes Shield of the Americas leaders in Florida](https://thehill.com/homenews/administration/6306532-live-trump-latin-american-leaders-meeting/)
+- CBC News (Lean Left): [Trump meets Shield of the Americas leaders day after Cuba strikes | Hanomansing Live](https://www.cbc.ca/player/play/9.7476902?cmp=rss)
+- New York Times (Lean Left): [Trump Hosts Latin American Leaders in Florida a Day After Cuba Strike](https://www.nytimes.com/2026/12/29/world/americas/cuba-us-strike-trump-latin-american-leaders.html)
 
-## 7. Russia and Ukraine set to swap 700 POWs as Kyiv braces for a major missile strike
-
-**Conflict** · Ukraine, Russia · 4 sources · Coverage: L 50% · C 0% · R 50%
-
-- Russia and Ukraine will swap 700 POWs each this week, Davyd Arakhamia says, a day before the New Year's holiday ceasefire set for Dec. 31 to Jan. 2.
-- Russia and Ukraine plan to exchange 700 prisoners on Wednesday as Kyiv warns Moscow is preparing a massive missile strike ahead of holiday truces.
-- Kyiv and Moscow plan to exchange 700 prisoners each as Ukraine warns of another major attack before New Year's truce.
-
-**Headlines by outlet:**
-
-- CBC News (Lean Left): [Russian attacks kill 12 in Ukraine as drone crashes, incursions reported in neighbouring countries](https://www.cbc.ca/news/world/russia-ukraine-attacks-drones-9.7475319?cmp=rss)
-- New York Post (Lean Right): [Russia kills 4, cuts power in Kyiv during latest Ukraine bombing — days before second temporary truce](https://nypost.com/2026/12/28/world-news/russia-kills-4-in-ukraine-bombing-before-truce/)
-- New York Post (Lean Right): [Russia and Ukraine set to swap 700 POWs as Kyiv braces for a major missile strike](https://nypost.com/2026/12/29/world-news/russia-and-ukraine-set-to-swap-700-pows-as-kyiv-braces-for-major-missile-strike/)
-- Fox News (Right): [Russia, Ukraine to swap hundreds of prisoners despite unease before next ceasefire](https://www.foxnews.com/world/russia-ukraine-swap-hundreds-prisoners-despite-unease-before-next-ceasefire)
-- Al Jazeera (Lean Left): [Russian attacks kill three in Ukraine’s Zaporizhzhia before prisoner swap](https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap?traffic_source=rss)
-
-## 8. 🔍 Live updates: UN Security Council holds emergency meeting after Trump's Cuba strike
-
-**Politics** · US, Cuba, Russia · 3 sources · Coverage: L 67% · C 33% · R 0%
-
-**Blindspot for the Right:** covered mostly by left-leaning outlets.
-
-- The United Nations Security Council is holding an emergency meeting Tuesday requested by Russia and China to discuss the U.S. military strikes against Cuba.
-- The U.N. Security Council was holding an emergency session to discuss the U.S. attack in Havana.
-- A day after launching a strike against Cuba, President Trump is set to meet Tuesday with leaders of the Shield of the Americas, also known as the Americas Counter Cartel Coalition, in Mar-a-Lago in Florida.
-
-**Headlines by outlet:**
-
-- NPR (Lean Left): [U.N. Security Council to hold emergency meeting on Trump's Cuba attack](https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack)
-- The Hill (Center): [Watch live: UN Security Council weighs fallout from US strikes on Cuba](https://thehill.com/policy/international/6305490-watch-live-un-security-council-emergency-meeting-us-cuba-strikes/)
-- The Hill (Center): [Live updates: UN Security Council holds emergency meeting after Trump's Cuba strike](https://thehill.com/homenews/administration/6305223-live-updates-trump-cuba-strike/)
-- New York Times (Lean Left): [Live Updates: World Leaders Question U.S. Rationale in Cuba Attack](https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump)
-
-## 9. 🔍 Fact check: Old videos falsely linked to US attack on Cuba
-
-**Conflict** · Cuba, US · 3 sources · Coverage: L 67% · C 33% · R 0%
-
-**Blindspot for the Right:** covered mostly by left-leaning outlets.
-
-- CBC's Fact Check team reviews the old video circulating online and verifies real videos filmed in Havana.
-- The U.S. launched a military strike on Cuba early Monday morning, but that's not what this video shows.
-- Viral social media posts claim to show US strike on Cuba, featuring footage of explosions and burning streets.
-
-**Headlines by outlet:**
-
-- CBC News (Lean Left): [Fact check: Old video does not show U.S. strikes on Cuba](https://www.cbc.ca/player/play/9.7475864?cmp=rss)
-- Deutsche Welle (Center): [Fact check: Old videos falsely linked to US attack on Cuba](https://www.dw.com/en/fact-check-old-videos-falsely-linked-to-us-attack-on-cuba/a-80311775?maca=en-rss-en-top-1022-rdf)
-- New York Times (Lean Left): [How The New York Times Is Fact-Checking Trump on Cuba Strikes](https://www.nytimes.com/2026/12/29/insider/trump-cuba-strikes-fact-checking.html)
-
-## 10. ISIS terrorists behead at least 34 Christians kidnapped from church they then set fire to
-
-**Conflict** · 3 sources · Coverage: L 33% · C 0% · R 67%
-
-- Insurgents linked to ISIS beheaded at least 34 Christian men abducted from a Mozambique church service that was later burned to the ground.
-- At least 34 Christians were beheaded after armed men stormed a church in Mozambique as worshippers prayed, just days before Christmas.
-- A security source said Islamic State had claimed responsibility for the attack.
-
-**Headlines by outlet:**
-
-- New York Post (Lean Right): [ISIS terrorists behead at least 34 Christians kidnapped from church they then set fire to](https://nypost.com/2026/12/29/world-news/isis-linked-terrorists-behead-at-least-34-christians-kidnapped-from-mozambique-church-they-then-set-fire-to/)
-- The Independent (Lean Left): [At least 34 people dead after gunmen open fire in Mozambique church](https://www.independent.co.uk/news/world/africa/mozambique-niassa-church-attack-gunmen-b3109569.html)
-- Daily Mail (Lean Right): [At least 34 Christians are beheaded while taking part in Christmas prayer session at church in latest Islamist massacre in Mozambique](https://www.dailymail.com/news/article-16399069/Christians-beheaded-taking-Christmas-prayer-session-church-latest-Islamist-massacre-Mozambique.html?ns_mchannel=rss&ns_campaign=1490&ito=1490)
-
-## 11. Protests against the U.S. attack on Cuba break out in cities around the world.
-
-**Conflict** · US, Cuba · 3 sources · Coverage: L 67% · C 0% · R 33%
-
-- Protests erupt across US against attack on Cuba
-- Approximately 100 people gathered Monday night in front of San Antonio City Hall to protest U.S. military action in Cuba.
-- The protests come just hours after the Trump administration carried out precision military strikes on the island nation.
-
-**Headlines by outlet:**
-
-- New York Times (Lean Left): [Protests against the U.S. attack on Cuba break out in cities around the world.](https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/protests-against-the-us-attack-on-cuba-break-out-in-cities-around-the-world)
-- Breitbart (Right): [San Antonio Socialists Protest U.S. Military Action in Cuba](https://www.breitbart.com/border/2026/12/29/san-antonio-socialists-protest-u-s-military-action-in-cuba/)
-- Al Jazeera (Lean Left): [Protests erupt across US against attack on Cuba](https://www.aljazeera.com/video/newsfeed/2026/12/29/protests-erupt-across-us-against-attack-on-cuba?traffic_source=rss)
-
-## 12. 🔍 Chaos erupts in Miami and beyond as Cuban Americans split over Trump’s strikes on Cuba
-
-**Conflict** · US, Cuba · 3 sources · Coverage: L 100% · C 0% · R 0%
-
-**Blindspot for the Right:** covered mostly by left-leaning outlets.
-
-- Cuban Americans are responding to the news of U.S. military airstrikes on their homeland with a mix of boisterous celebration and fearful concern.
-- Hundreds of Cuban Americans gathered at historic celebration spots to demonstrate their support for military action to overthrow the island’s government.
-- Air attacks on Havana port site stir different reactions among Florida’s Cuban American community.
-
-**Headlines by outlet:**
-
-- New York Times (Lean Left): [Cuban Americans in Florida Respond With Jubilation to U.S. Strikes](https://www.nytimes.com/2026/12/28/world/americas/miami-cuba-strikes-reactions.html)
-- The Independent (Lean Left): [Chaos erupts in Miami and beyond as Cuban Americans split over Trump’s strikes on Cuba](https://www.independent.co.uk/news/world/americas/us-politics/cuban-americans-trump-military-strikes-b3109455.html)
-- Al Jazeera (Lean Left): [In Miami, US strikes on Cuba draw mixed emotions](https://www.aljazeera.com/news/2026/12/29/in-miami-us-strikes-on-cuba-draw-mixed-emotions?traffic_source=rss)
-
-## 13. Mongolia names 11-year-old as new spiritual leader — as centuries-old rite could heighten Chinese tensions
-
-**World** · China · 2 sources · Coverage: L 50% · C 0% · R 50%
-
-- Wearing ornate golden and red robes and surrounded by senior monks, the boy participated in a ceremony at the Gandantegchenling Monastery in Ulaanbaatar that was viewed by a packed crowd.
-- The boy has been recognised as the 10th reincarnation of a figure known as the Jebtsundamba Khutuktu.
-
-**Headlines by outlet:**
-
-- The Independent (Lean Left): [Why Mongolia’s new spiritual leader, aged 11, could raise tensions with China](https://www.independent.co.uk/news/world/asia/mongolia-spiritual-leader-china-dalai-lama-b3109446.html)
-- New York Post (Lean Right): [Mongolia names 11-year-old as new spiritual leader — as centuries-old rite could heighten Chinese tensions](https://nypost.com/2026/12/29/world-news/mongolia-enthrones-boy-11-as-its-new-spiritual-leader-clashing-with-china/)
-
-## 14. Raul Castro, 95, tells family to kill him if US moves to capture him on Cuban soil
-
-**Politics** · Cuba, US · 2 sources · Coverage: L 50% · C 0% · R 50%
-
-- Former Cuban President Raul Castro reportedly told his family to kill him if the United States tries to capture him alive on Cuban soil following the initial airstrikes.
-- Castro, the younger brother of the late Cuban dictator Fidel Castro, wants to prevent himself from being apprehended in a U.S. military operation similar to the one
-- Cuba’s foreign minister said the former president would ‘fight and die here if necessary.
-
-**Headlines by outlet:**
-
-- The Independent (Lean Left): [Raul Castro ‘tells family to kill him if US tries to take him alive’ after Havana attack](https://www.independent.co.uk/news/world/americas/raul-castro-cuba-us-forces-invasion-strikes-b3109563.html)
-- Washington Examiner (Lean Right): [Raul Castro, 95, tells family to kill him if US moves to capture him on Cuban soil](https://www.washingtonexaminer.com/news/world/4846516/raul-castro-prefers-death-cuba-us-capture/)
-
-## 15. Trump claims Cuba has ‘unbelievably sophisticated’ drones. They can be bought on Amazon
+## 20. Behind Trump’s Western Hemisphere Power Play
 
 **Politics** · US, Cuba · 2 sources · Coverage: L 50% · C 0% · R 50%
 
-- Experts tell Maira Butt that it is ‘inconceivable’ that Cuba could have posed a danger to US national security despite Trump’s claims that weapons in Havana posed a ‘direct threat to our homeland’.
-- President Trump ordered airstrikes on Havana on Monday after accusing Cuba of 'building and storing up powerful weapons' that could 'directly threaten the United States.'
+- A plurality of Democrats say the United States should not be the dominant power in the western hemisphere, an Economist/YouGov survey taken after the U.S. military action in Cuba revealed.
+- David E. Sanger, our White House and national security correspondent, explains how President Trump’s “Donroe Doctrine” expands that rationale to justify U.S. military action in Cuba and elsewhere.
+- The Monroe Doctrine once aimed to keep European powers out of the Americas.
 
 **Headlines by outlet:**
 
-- The Independent (Lean Left): [Trump claims Cuba has ‘unbelievably sophisticated’ drones. They can be bought on Amazon](https://www.independent.co.uk/news/world/americas/trump-cuba-drones-strikes-amazon-b3109541.html)
-- Daily Mail (Lean Right): [The 'unbelievably sophisticated' drones Trump claims Cuba has developed to attack US... which you can buy online for £150](https://www.dailymail.com/news/article-16399041/The-unbelievably-sophisticated-drones-Trump-claims-Cuba-developed-attack-US-you-buy-Amazon-50.html?ns_mchannel=rss&ns_campaign=1490&ito=1490)
+- Breitbart (Right): [Poll: Plurality of Democrats Say U.S. Should Not Be Dominant Power in Western Hemisphere](https://www.breitbart.com/politics/2026/12/29/poll-plurality-of-democrats-say-u-s-should-not-be-dominant-power-in-western-hemisphere/)
+- New York Times (Lean Left): [Behind Trump’s Western Hemisphere Power Play](https://www.nytimes.com/video/world/americas/100000011368705/behind-trumps-western-hemisphere-power-play.html)
 
-## 16. 🔍 US military strikes Iranian sea drone possibly trying 'to lay mines' in Strait of Hormuz
+## 21. European airports, hotels offering to help spooked pets ahead of New Year’s fireworks
 
-**Conflict** · US, Iran · 3 sources · Coverage: L 0% · C 33% · R 67%
+**World** · 2 sources · Coverage: L 50% · C 0% · R 50%
 
-**Blindspot for the Left:** covered mostly by right-leaning outlets.
-
-- The U.S. military said that it carried out a strike on an Iranian sea drone Monday that was possibly trying “to lay mines in the Strait of Hormuz.
-- CENTCOM released video showing U.S. forces destroying an Iranian sea drone suspected of a mine-laying operation in the Strait of Hormuz, a vital oil route.
-- U.S. forces destroyed another Iranian Islamic Revolutionary Guard Corps (IRGC) sea drone suspected of attempting to lay mines in the Strait of Hormuz on Monday, underscoring Washington’s efforts to secure the strategic waterway as President Donald Trump declared that the United States had “total control” of the strait.
+- The noise, flashes and even the smell of burnt pyrotechnics can provoke panic in some pets.
+- The blasts, bright lights and even the smell of burnt pyrotechnics can stir anxiety and fear in some animals, sending them into a frenzy of shaking, barking, hiding or trying to bolt off — as many pet owners know all too well.
 
 **Headlines by outlet:**
 
-- The Hill (Center): [US military strikes Iranian sea drone possibly trying 'to lay mines' in Strait of Hormuz](https://thehill.com/policy/defense/6305194-us-military-destroys-iranian-sea-drone/)
-- Fox News (Right): [US forces take out Iranian sea drone suspected of attempting to plant mines in critical waterway](https://www.foxnews.com/world/us-forces-take-out-iranian-sea-drone-suspected-attempting-plant-mines-critical-waterway)
-- Breitbart (Right): [U.S. Forces Destroy IRGC Sea Drone Suspected of Laying Mines in Strait of Hormuz](https://www.breitbart.com/politics/2026/12/28/u-s-forces-destroy-irgc-sea-drone-suspected-laying-mines-strait-hormuz/)
+- New York Post (Lean Right): [European airports, hotels offering to help spooked pets ahead of New Year’s fireworks](https://nypost.com/2026/12/30/world-news/european-airports-hotels-offering-to-help-spooked-pets-ahead-of-new-years-fireworks/)
+- The Independent (Lean Left): [Airports and hotels open to pets as a safe haven during New Year’s fireworks](https://www.independent.co.uk/news/world/europe/pets-airports-hotels-new-years-eve-fireworks-b3110193.html)
 
-## 17. Panic breaks out aboard tourist-packed Celebrity cruise ships sailing near Cuba after US strike
+## 22. Russia attacks Kyiv ahead of New Year ceasefire
 
-**Conflict** · Cuba, US · 2 sources · Coverage: L 50% · C 0% · R 50%
+**Conflict** · Ukraine, Russia, US · 2 sources · Coverage: L 50% · C 50% · R 0%
 
-- Some passengers aboard Celebrity Cruise ships were seemingly close enough to see US strikes on Port of Havana.
-- “[I]f a cruise ship were to be in the flight path of F35s out of Miami headed to bomb Cuba… do you divert course, or does anyone know?” one worried passenger asked on X.
-
-**Headlines by outlet:**
-
-- New York Post (Lean Right): [Panic breaks out aboard tourist-packed Celebrity cruise ships sailing near Cuba after US strike](https://nypost.com/2026/12/28/world-news/panic-breaks-out-aboard-tourist-packed-celebrity-cruise-ships-sailing-near-cuba-after-us-strike/)
-- The Independent (Lean Left): [Trump’s Cuba strikes alarmed Celebrity Cruise ship passengers just off Havana coast](https://www.independent.co.uk/news/world/americas/cuba-cruise-ship-havana-strikes-trump-b3109615.html)
-
-## 18. Scores of lucrative Polymarket bets placed hours before US attacked Cuba raise concerns: report
-
-**World** · US, Cuba · 2 sources · Coverage: L 50% · C 0% · R 50%
-
-- New Polymarket accounts bet on U.S. attack on Cuba hours before the missiles hit, and then withdraw profits "into the wind," analyst says
-- Polymarket has cited its efforts to detect and deter insider trading and its cooperation with law enforcement and regulators, including referring suspicious accounts to the authorities.
+- Russia struck the Ukrainian capital of Kyiv shortly after midnight.
+- At least nine regions of Ukraine reported major power cuts as Russia tried to break the backs of cities by shutting off heat and electricity.
+- Three people were hurt, hours before a US-brokered two-day truce is set to start.
 
 **Headlines by outlet:**
 
-- NPR (Lean Left): [Why well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading](https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading)
-- New York Post (Lean Right): [Scores of lucrative Polymarket bets placed hours before US attacked Cuba raise concerns: report](https://nypost.com/2026/12/29/world-news/lucrative-polymarket-bets-placed-before-us-strikes-on-cuba-report/)
+- Deutsche Welle (Center): [Russia attacks Kyiv ahead of New Year ceasefire](https://www.dw.com/en/russia-attacks-kyiv-ahead-of-new-year-ceasefire/a-80318087?maca=en-rss-en-top-1022-rdf)
+- New York Times (Lean Left): [Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce](https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html)
 
-## 19. One dead and five injured after California Sikh temple shooting
+## 23. 🔍 Why is Israel joining UNICEF’s board despite killing 21,000 children?
 
-**Crime & Justice** · 2 sources · Coverage: L 50% · C 50% · R 0%
+**World** · Israel, Gaza · 2 sources · Coverage: L 100% · C 0% · R 0%
 
-- Police say a shooting at a Sikh temple in northern California has left six people hospitalized
-- Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted.
+**Blindspot for the Right:** covered mostly by left-leaning outlets.
 
-**Headlines by outlet:**
-
-- The Independent (Lean Left): [One dead and five wounded in Sikh temple shooting as police reveal suspect has been released](https://www.independent.co.uk/news/world/americas/crime/california-sikh-temple-shooting-french-camp-b3109425.html)
-- BBC News (Center): [One dead and five injured after California Sikh temple shooting](https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss)
-
-## 20. 🔍 DOJ secures revocation of former US ambassador’s citizenship over decades of spying for Cuba
-
-**Crime & Justice** · US, Cuba · 2 sources · Coverage: L 0% · C 0% · R 100%
-
-**Blindspot for the Left:** covered mostly by right-leaning outlets.
-
-- The Justice Department announced Tuesday that a federal court stripped Victor Manuel Rocha, a former U.S. ambassador to Bolivia, of his citizenship for spying for Cuba for decades.
-- The Department of Justice (DOJ) secured a federal court judgment Monday revoking the naturalization of Victor Manuel Rocha, a former senior American government official who began secretly working for Cuban intelligence in 1973, before becoming a U.S. citizen in 1978.
-- The U.S. District Court for the Southern District of Florida entered a consent judgment Monday after Rocha admitted he had illegally obtained citizenship in 1978, five years
+- Israel will join UNICEF’s executive board from January 1st, despite killing nearly 22,000 Palestinian children.
+- Israel joins executive board of UN children's division, sparking outrage over grave violations against children in Gaza.
+- Girl, 10, is latest victim of Israel’s three-year war on besieged Palestinian territory.
 
 **Headlines by outlet:**
 
-- Breitbart (Right): [Former U.S. Ambassador Who Spied for Cuba Stripped of American Citizenship](https://www.breitbart.com/latin-america/2026/12/29/former-u-s-ambassador-spied-cuba-stripped-american-citizenship/)
-- Washington Examiner (Lean Right): [DOJ secures revocation of former US ambassador’s citizenship over decades of spying for Cuba](https://www.washingtonexaminer.com/news/justice/4846560/victor-manuel-rocha-cuban-spy-loses-us-citizenship/)
+- The Independent (Lean Left): [Gaza toll crosses 75,000 as Israel continues to launch attacks despite ceasefire](https://www.independent.co.uk/news/world/middle-east/gaza-israel-war-palestine-death-b3109911.html)
+- Al Jazeera (Lean Left): [Why is Israel joining UNICEF’s board despite killing 21,000 children?](https://www.aljazeera.com/news/2026/12/30/why-is-israel-joining-unicefs-board-despite-killing-21000-children?traffic_source=rss)
+- Al Jazeera (Lean Left): [Israel joining UNICEF board despite killing more than 20,000 children](https://www.aljazeera.com/video/newsfeed/2026/12/30/israel-joining-unicef-board-despite-killing-more-than-20000-children?traffic_source=rss)
 
-## 21. 🔍 What's the 'Donroe Doctrine,' the policy underpinning Trump's Cuba strikes?
+## 24. Kremlin 'threatens to destroy Elon Musk's Starlink satellites if Ukraine continues to use them to strike Russian troops'
+
+**Conflict** · Russia, Ukraine · 2 sources · Coverage: L 50% · C 0% · R 50%
+
+- Earlier this year Moscow officials are said to have warned the billionaire that if Kyiv continued to launch strikes using Starlink's technology, they could become legitimate targets.
+- Kyiv was furious after the Starshield service was slowed down last October, impacting its military operations.
+
+**Headlines by outlet:**
+
+- Daily Mail (Lean Right): [Kremlin 'threatens to destroy Elon Musk's Starlink satellites if Ukraine continues to use them to strike Russian troops'](https://www.dailymail.com/news/article-16401447/Kremlin-threatens-destroy-Elon-Musk-Starlink-satellites.html?ns_mchannel=rss&ns_campaign=1490&ito=1490)
+- The Independent (Lean Left): [Russia threatened Musk with strikes on Starlink satellites being used by Ukraine, says report](https://www.independent.co.uk/news/world/europe/russia-musk-starlink-ukraine-trump-b3110071.html)
+
+## 25. 🔍 Here’s the latest.
 
 **Politics** · US, Cuba · 2 sources · Coverage: L 100% · C 0% · R 0%
 
 **Blindspot for the Right:** covered mostly by left-leaning outlets.
 
-- As world leaders react to U.S. military strikes on Cuba, U.S. President Donald Trump has cited his administration's push to exert American dominance in the western hemisphere as part of his reasoning for the attack.
-- Trump and top administration officials offered a wide range of justifications for the attack on Cuba.
-
-**Headlines by outlet:**
-
-- CBC News (Lean Left): [What's the 'Donroe Doctrine,' the policy underpinning Trump's Cuba strikes?](https://www.cbc.ca/news/world/us-strikes-cuba-donroe-doctrine-9.7475552?cmp=rss)
-- The Independent (Lean Left): [All the reasons Trump team cited for Cuba attack - from drones to Monroe Doctrine](https://www.independent.co.uk/news/world/americas/us-politics/why-trump-attacked-cuba-drones-monroe-doctrine-b3109636.html)
-
-## 22. 🔍 Trump ends 2026 with 33% approval rating
-
-**Politics** · US · 2 sources · Coverage: L 0% · C 0% · R 100%
-
-**Blindspot for the Left:** covered mostly by right-leaning outlets.
-
-- President Donald Trump will close out 2026 with a 33% job approval rating, according to a national survey published Monday.
-- President Donald Trump's job approval stands at 33 percent approval to 64 percent disapproval in a national survey conducted in part by the Republican firm led by his own longtime chief pollster, AARP said Monday.
-- AARP’s bipartisan survey found that 64% of respondents disapprove of the president’s job performance, while 52% strongly disapprove.
-
-**Headlines by outlet:**
-
-- Breitbart (Right): [Trump's Own Chief Pollster Co-Authors Poll Showing Him 31 Points Underwater](https://www.breitbart.com/politics/2026/12/28/trump-chief-pollster-co-authors-poll-31-points-underwater/)
-- Washington Examiner (Lean Right): [Trump ends 2026 with 33% approval rating](https://www.washingtonexaminer.com/news/white-house/4846503/trump-ends-2026-33-percent-job-approval-rating/)
-
-## 23. Mark Kelly blasts Trump's 'half-baked' rationale for Cuba attack
-
-**Politics** · US, Cuba · 2 sources · Coverage: L 0% · C 50% · R 50%
-
-- Monday on MS NOW’s “Deadline,” Sen. Mark Kelly (D-AZ) said the Trump administration has no idea what it is doing “from the president on down.
-- Sen. Mark Kelly (D-Ariz.) is calling on Congress to investigate President Trump’s decision to authorize U.S. military strikes on Cuba, looking to prevent the Trump administration from escalating the conflict.
-- Kelly, who serves on the Senate Armed Services and Intelligence committees, wrote in an op-ed published by The New York Times on Tuesday that lawmakers...
-
-**Headlines by outlet:**
-
-- Breitbart (Right): [Kelly: Trump Administration Has 'No Idea What They're Doing from the President on Down'](https://www.breitbart.com/clips/2026/12/28/kelly-trump-administration-has-no-idea-what-theyre-doing-from-the-president-on-down/)
-- The Hill (Center): [Mark Kelly blasts Trump's 'half-baked' rationale for Cuba attack](https://thehill.com/homenews/senate/6305398-mark-kelly-donald-trump-rationale-cuba-strikes-criticism/)
-
-## 24. How stealth fighters pulled off raid that rocked Cuba in 23 minutes
-
-**Politics** · Cuba, US · 2 sources · Coverage: L 50% · C 0% · R 50%
-
-- After weeks of escalating threats, at 1.25am Florida time on Monday, Donald Trump finally gave the order from his Mar-a-Lago residence to strike Cuba.
-- Trump alleged that Cuba had ‘unbelievably sophisticated’ weapons that posed a ‘direct threat’ to the US.
-
-**Headlines by outlet:**
-
-- Daily Mail (Lean Right): [How stealth fighters pulled off raid that rocked Cuba in 23 minutes](https://www.dailymail.com/news/article-16398583/war-Americans-woke-news-conflict-year.html?ns_mchannel=rss&ns_campaign=1490&ito=1490)
-- The Independent (Lean Left): [Fighter jets, glide bombs and an order from Mar-a-Lago: How Trump’s strike on Cuba unfolded in the dead of night](https://www.independent.co.uk/news/world/americas/cuba-trump-strikes-florida-fighter-jets-havana-b3109475.html)
-
-## 25. 🔍 What Trump Wants in Cuba
-
-**Politics** · US, Cuba, Russia · 2 sources · Coverage: L 100% · C 0% · R 0%
-
-**Blindspot for the Right:** covered mostly by left-leaning outlets.
-
-- Donald Trump did not inform Vladimir Putin about his plans to attack Cuba in advance, the Kremlin said.
-- The U.S. strikes on Havana represent a major escalation in the president’s push for regional dominance.
-
-**Headlines by outlet:**
-
-- New York Times (Lean Left): [What Trump Wants in Cuba](https://www.nytimes.com/2026/12/28/world/cuba-us-strikes-trump-bangladesh.html)
-- The Independent (Lean Left): [US-Cuba strikes latest: China warns Trump to avoid ‘dangerous path’ of escalation after Havana attack](https://www.independent.co.uk/news/world/americas/us-cuba-trump-strikes-attack-havana-live-updates-b3109379.html)
-
-## 26. UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict
-
-**Migration** · Sudan, Ethiopia · 2 sources · Coverage: L 50% · C 50% · R 0%
-
-- Sudan says it has evidence RSF paramilitary has amassed fighters and weapons on its border with Ethiopia.
-- UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.
-
-**Headlines by outlet:**
-
-- BBC News (Center): [UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict](https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss)
-- Al Jazeera (Lean Left): [Why has Sudan’s army accused Ethiopia of supporting rebel RSF?](https://www.aljazeera.com/news/2026/12/29/why-has-sudans-army-accused-ethiopia-of-supporting-rebel-rsf?traffic_source=rss)
-
-## 27. US: Powerful storm kills several people on East Coast
-
-**Climate & Environment** · US · 2 sources · Coverage: L 50% · C 50% · R 0%
-
-- At least three people were killed Monday in a powerful storm that barreled through the East Coast.
-- More than 1,750 flights were canceled and nearly 700,000 homes and businesses were left without power as a powerful storm engulfed the US East Coast.
-
-**Headlines by outlet:**
-
-- Deutsche Welle (Center): [US: Powerful storm kills several people on East Coast](https://www.dw.com/en/us-powerful-storm-kills-several-people-on-east-coast/a-80311250?maca=en-rss-en-top-1022-rdf)
-- The Independent (Lean Left): [Three dead and over 1,750 US flights canceled as monster storm batters East Coast with 20-foot waves and snow](https://www.independent.co.uk/news/world/americas/east-coast-storm-virginia-snow-b3109481.html)
-
-## 28. India news: Seven Naga men shot dead in Manipur
-
-**World** · India · 2 sources · Coverage: L 50% · C 50% · R 0%
-
-- The Tangkhul Naga community in Manipur has alleged that the Naga men's vehicles were shot at by Kuki militants.
-- Former Manipur chief minister demands action after deadly ambush amid ongoing ethnic strife in the state.
-
-**Headlines by outlet:**
-
-- Deutsche Welle (Center): [India news: Seven Naga men shot dead in Manipur](https://www.dw.com/en/india-news-seven-naga-men-shot-dead-in-manipur/live-80311455?maca=en-rss-en-top-1022-rdf)
-- Al Jazeera (Lean Left): [Seven killed as ethnic violence flares in India’s Manipur](https://www.aljazeera.com/news/2026/12/29/seven-killed-as-ethnic-violence-flares-in-indias-manipur?traffic_source=rss)
-
-## 29. Satellite Images of Cuba Naval Facility Reveal More About Damage From Strikes
-
-**Conflict** · Cuba, US · 2 sources · Coverage: L 50% · C 0% · R 50%
-
-- The images of the aftermath of a U.S. airstrike on Cuba revealed damage to the warehouse where the Cuban regime was allegedly storing weapons.
-- The buildings appear to be warehouses, offices or possibly maintenance facilities.
-
-**Headlines by outlet:**
-
-- Breitbart (Right): [Images from Havana Show Limited Damage of Trump Cuba Strike](https://www.breitbart.com/national-security/2026/12/28/images-havana-show-limited-damage-trump-cuba-strike/)
-- New York Times (Lean Left): [Satellite Images of Cuba Naval Facility Reveal More About Damage From Strikes](https://www.nytimes.com/2026/12/28/world/americas/cuba-strikes-satellite-photos-damage.html)
-
-## 30. 🔍 Palestinian death toll hits 75,000 since Israel-Hamas war began, Gaza officials say
-
-**Conflict** · Gaza, Israel · 2 sources · Coverage: L 100% · C 0% · R 0%
-
-**Blindspot for the Right:** covered mostly by left-leaning outlets.
-
-- The Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza's Health Ministry said Monday.
-- The Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza's Health Ministry said Monday, as Israeli military operations continue under the new Israeli government of Prime Minister Gadi Eisenkot despite a fragile ceasefire.
-- Israel says that it's targeting Hamas and other militants who pose a threat and responding to ceasefire violations.
-
-**Headlines by outlet:**
-
-- CBC News (Lean Left): [Palestinian death toll hits 75,000 since Israel-Hamas war began, Gaza officials say](https://www.cbc.ca/news/world/gaza-death-toll-israel-hamas-war-9.7475553?cmp=rss)
-- NPR (Lean Left): [Palestinian death toll from the Israel-Hamas war has reached 75,000](https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza)
-
-## 31. Here’s the latest.
-
-**Conflict** · US, Cuba · 1 source · Coverage: L 100% · C 0% · R 0%
-
 - President Trump faces criticism of the U.S. strikes on Cuba both from world leaders — including right-wing allies in Latin America.
+- President Trump vowed to "drive Communism out of our hemisphere," at a meeting of Latin American allies on Tuesday evening, a day after the U.S. launched strikes on Cuba.
 - On Monday, several right-wing American allies — joining left-wing critics — expressed concern over U.S. military action in Havana.
 
 **Headlines by outlet:**
 
 - New York Times (Lean Left): [Strikes on Cuba Highlight Latin America’s Split Over U.S. Policy](https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-trump-latin-america.html)
 - New York Times (Lean Left): [Here’s the latest.](https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/heres-the-latest)
-- New York Times (Lean Left): [Some nations, including U.S. allies, take pains to soften criticism of the Cuba strikes.](https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/britain-france-australia-cuba-condemn)
+- NPR (Lean Left): [Trump promises a 'free Cuba' at meeting of Latin American allies](https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies)
 
-## 32. How we got here: 7 moments that explain US-Cuba relations
+## 26. Spain arrests man suspected of AI-powered cyberattack on traffic authority
 
-**Politics** · US, Cuba · 2 sources · Coverage: L 50% · C 50% · R 0%
+**Tech** · Spain, China · 2 sources · Coverage: L 50% · C 0% · R 50%
 
-- After a US strike on Cuba, we look back at seven key moments that turned the two neighbours into enemies.
-- Over the last year, President Trump and his aides have made no secret of their desire to see a change of government in Cuba.
-
-**Headlines by outlet:**
-
-- New York Times (Lean Left): [Key Moments Leading to the U.S. Strike on Cuba](https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-pressure-oil.html)
-- BBC News (Center): [How we got here: 7 moments that explain US-Cuba relations](https://www.bbc.co.uk/news/videos/cmkggngw9n96o?at_medium=RSS&at_campaign=rss)
-
-## 33. Hezbollah Has New Arms Smugglers. Here’s How We Met Them.
-
-**Conflict** · Lebanon, Syria, Iran · 1 source · Coverage: L 100% · C 0% · R 0%
-
-- We spent months meeting with jumpy weapons traders and bitter soldiers from Syria’s ousted Assad regime.
-- Bashar al-Assad’s fall in Syria was seen as a blow for the Lebanese militants and their backer, Iran.
-- A Times investigation found that Hezbollah used the wreckage of the regime to rebuild.
+- Spanish law enforcement officials on Tuesday detained a 21-year-old Chinese man suspected of being behind the recent cyberattack against Spain's Directorate-General for Traffic (DGT).
+- Police have ⁠not ruled out links to other cyberattacks on public bodies and strategic ⁠companies across Spain in recent weeks.
 
 **Headlines by outlet:**
 
-- New York Times (Lean Left): [Hezbollah Has New Arms Smugglers. Here’s How We Met Them.](https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-syria-reporting.html)
-- New York Times (Lean Left): [Hezbollah Rebuilt With Aid of Ousted Assad’s Regime’s Arms in Syria](https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html)
+- Breitbart (Right): [Spain: Chinese National Suspected of Hacking Traffic Authority Arrested](https://www.breitbart.com/europe/2026/12/30/spain-chinese-man-suspected-of-hacking-traffic-authority-arrested/)
+- The Independent (Lean Left): [Spain arrests man suspected of AI-powered cyberattack on traffic authority](https://www.independent.co.uk/news/world/europe/spain-dgt-cyber-hack-ai-b3110079.html)
 
-## 34. Cuba Strike Is Trump’s Latest Western Hemisphere Power Play
+## 27. India, Bangladesh spar over Hasina's bid to return
 
-**Conflict** · US, China, Cuba · 1 source · Coverage: L 100% · C 0% · R 0%
+**Politics** · Bangladesh, India · 2 sources · Coverage: L 50% · C 50% · R 0%
 
-- Xi Jinping could use President Trump’s claim to dominance over the Western Hemisphere to assert Chinese power in Asia.
-- The United States has used military force to assert dominance in the region, including by capturing Venezuela’s leader and launching deadly boat strikes.
+- Exiled Bangladeshi Prime Minister Sheikh Hasina's attempt to return to Dhaka has further strained tensions between India and Bangladesh.
+- Authorities say the operation is aimed at eliminating 'terrorism' after former PM's attempted return triggered violence.
 
 **Headlines by outlet:**
 
-- New York Times (Lean Left): [Cuba Strike Is Trump’s Latest Western Hemisphere Power Play](https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-western-hemisphere.html)
-- New York Times (Lean Left): [Trump’s Strike on Cuba Could Embolden China on Taiwan](https://www.nytimes.com/2026/12/29/world/asia/trump-cuba-taiwan-china.html)
+- Deutsche Welle (Center): [India, Bangladesh spar over Hasina's bid to return](https://www.dw.com/en/india-bangladesh-spar-over-hasina-s-bid-to-return/live-80318117?maca=en-rss-en-top-1022-rdf)
+- Al Jazeera (Lean Left): [Bangladesh launches security crackdown after Sheikh Hasina’s failed return](https://www.aljazeera.com/news/2026/12/30/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return?traffic_source=rss)
 
-## 35. Massive hidden lair spotted by satellites in Cuba amid rumors of rampant spying on Americans
+## 28. 🔍 Protesters hit streets around the world after U.S. strikes on Cuba
 
-**World** · Cuba, US · 1 source · Coverage: L 0% · C 0% · R 100%
+**Conflict** · US, Cuba, Chile · 2 sources · Coverage: L 100% · C 0% · R 0%
 
-- Satellite images have revealed a hidden 'spy station' in Cuba.
-- Its reach could extend far beyond the island's shores.
+**Blindspot for the Right:** covered mostly by left-leaning outlets.
 
-**Source:** [Daily Mail](https://www.dailymail.com/sciencetech/article-16397685/cuba-spying-satellite-bejucal-listening-post.html?ns_mchannel=rss&ns_campaign=1490&ito=1490) (Lean Right)
+- Demonstrations took place from Ottawa to Paris to Istanbul on Monday in response to overnight U.S. strikes on Cuban military facilities, with many demanding 'Hands off Cuba.' In Santiago, Chile, opposing groups of protesters faced off outside the U.S. Embassy; some condemned the Trump administration's actions while others called for the fall of Cuba's government.
+- Amsterdam became the latest city to see protests against US military intervention in Cuba
 
-## 36. Gallego says Cuba strikes give China justification to attack Taiwan
+**Headlines by outlet:**
 
-**Conflict** · China, Cuba, US · 1 source · Coverage: L 0% · C 100% · R 0%
+- CBC News (Lean Left): [Protesters hit streets around the world after U.S. strikes on Cuba](https://www.cbc.ca/player/play/9.7476113?cmp=rss)
+- Al Jazeera (Lean Left): [Amsterdam protesters condemn US military strikes on Cuba](https://www.aljazeera.com/video/newsfeed/2026/12/30/amsterdam-protesters-condemn-us-military-strikes-on-cuba?traffic_source=rss)
 
-- Sen. Ruben Gallego (D-Ariz.) warned Monday that U.S. strikes on Cuba could give China justification to attack Taiwan and undermine Washington’s ability to rally allies against Beijing.
-- “If we are using this excuse that there's potentially offensive weapons in a country, even though we had no intel that they were ever going to use it,...
+## 29. US: F-16 fighter jets collide on tarmac of Arizona airport
 
-**Source:** [The Hill](https://thehill.com/homenews/senate/6305810-china-taiwan-risk-cuba-intervention/) (Center)
+**World** · US, China · 2 sources · Coverage: L 50% · C 50% · R 0%
 
-## 37. German police suspect deliberate blast after deadly building collapse
+- The F-16 jets, which belong to the Taiwanese Air Force, were in Arizona for training exercises.
+- Tucson Airport Authority says its emergency crews responded after fires broke out on both aircraft.
+- Both pilots escaped without apparent injuries.
 
-**Crime & Justice** · Germany · 1 source · Coverage: L 100% · C 0% · R 0%
+**Headlines by outlet:**
 
-- Authorities said they were investigating a 56-year-old resident on suspicion of causing a fatal explosion.
+- Deutsche Welle (Center): [US: F-16 fighter jets collide on tarmac of Arizona airport](https://www.dw.com/en/us-f-16-fighter-jets-collide-on-tarmac-of-arizona-airport/a-80317757?maca=en-rss-en-top-1022-rdf)
+- The Independent (Lean Left): [Two Taiwanese F-16 jets catch fire after collision at Arizona airport](https://www.independent.co.uk/news/world/americas/taiwanese-f16-jets-fire-crash-tucson-airport-arizona-b3109947.html)
 
-**Source:** [The Independent](https://www.independent.co.uk/news/world/europe/germany-leverkusen-building-collapse-police-b3109674.html) (Lean Left)
+## 30. Cubans tell of anxiety and fears over what could follow US strikes
 
-## 38. Federal retirement program provides up to $1,000 a year for those who take up offer
+**Conflict** · US, Cuba · 2 sources · Coverage: L 50% · C 50% · R 0%
 
-**World** · US · 1 source · Coverage: L 0% · C 0% · R 100%
+- The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.
+- Fear grips a former fishing village under the shadow of the Christ of Havana statue
 
-- The federal government will offer direct matching contributions of up to $1,000 per person each year for lower- and moderate-income Americans, starting Jan. 1, 2027.
-- The Treasury Department will now deposit federal matching funds directly into a
-- A new IRS-administered program called the Saver’s Match replaces the existing nonrefundable Saver’s Credit for traditional retirement accounts.
+**Headlines by outlet:**
 
-**Source:** [Washington Examiner](https://www.washingtonexaminer.com/policy/finance-and-economy/4846553/federal-retirement-program-1000-annual-offer/) (Lean Right)
+- BBC News (Center): [Cubans tell of anxiety and fears over what could follow US strikes](https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss)
+- The Independent (Lean Left): [Fear grips Cuban village next to bombed shipyard as residents relive terrifying 3 a.m. US military strike](https://www.independent.co.uk/news/world/americas/trump-attack-cuba-havana-shipyard-b3109941.html)
 
-## 39. ‘Sex Contracts’ Scandal Roils Colombia and Gustavo Petro
+## 31. New Dune film to be released in China despite cancellation of premiere
 
-**Politics** · Colombia · 1 source · Coverage: L 100% · C 0% · R 0%
+**Culture** · China · 2 sources · Coverage: L 0% · C 100% · R 0%
 
-- Mr. Petro denied exchanging government jobs for sex.
-- The accusations come as a new conservative government targets opposition figures and critical journalists.
+- The third film in the successful sci-fi series will be screened in China following a Dalai Lama controversey involving the movie's costume manager.
+- The premiere was reportedly cancelled after the costume designer said an outfit was inspired by the exiled Tibetan leader, the Dalai Lama.
 
-**Source:** [New York Times](https://www.nytimes.com/2026/12/29/world/americas/colombia-sex-contracts-gustavo-petro.html) (Lean Left)
+**Headlines by outlet:**
 
-## 40. The hidden monopoly locking up America’s medical records
+- Deutsche Welle (Center): [Dune: Part Three to screen in China after delay due to Dali Lama row](https://www.dw.com/en/dune-part-three-to-screen-in-china-after-delay-due-to-dali-lama-row/a-80319130?maca=en-rss-en-top-1022-rdf)
+- BBC News (Center): [New Dune film to be released in China despite cancellation of premiere](https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss)
 
-**World** · 1 source · Coverage: L 0% · C 0% · R 100%
+## 32. Turkey says its Russian S-400s have left the country, clearing a key hurdle for F-35 jets
 
-- Imagine rushing to an emergency room with acute chest pain or a sudden neurological deficit, only to learn that the physician trying to save your life cannot see your medication list, your latest cardiac imaging, or the drug allergy recorded at a clinic 10 miles away.
-- Or imagine fighting a cancer diagnosis while your oncologist
+**World** · Turkey, Russia, US · 2 sources · Coverage: L 0% · C 100% · R 0%
 
-**Source:** [Washington Examiner](https://www.washingtonexaminer.com/op-eds/4845258/information-blocking-patient-records/) (Lean Right)
+- ANKARA, Turkey (AP) — Turkey’s Defense Ministry announced Wednesday that its Russian-made S-400 air defense systems have been removed from Turkish territory, potentially lifting a major obstacle to its acquisition of U.S.-made F-35 fighter jets.
+- The move could be pave the way for Turkey to buy US-made F-35 fighter jets.
+- The United States ousted NATO ally Turkey from the F-35 program in 2019 after the Turkish government bought the Russian...
 
-## 41. Follow the money before it leaves the country
+**Headlines by outlet:**
 
-**World** · 1 source · Coverage: L 0% · C 0% · R 100%
+- Deutsche Welle (Center): [Turkey's Russian S-400s out of country, clearing way for US F-35 deal](https://www.dw.com/en/turkey-s-russian-s-400s-out-of-country-clearing-way-for-us-f-35-deal/a-80318841?maca=en-rss-en-top-1022-rdf)
+- The Hill (Center): [Turkey says its Russian S-400s have left the country, clearing a key hurdle for F-35 jets](https://thehill.com/policy/defense/turkey-russia-s-400-f-35s/)
 
-- Feeding Our Future’s founder is serving 500 months for a $250 million scheme that billed taxpayers for feeding hungry children.
-- Tony Soprano gave his crew no-show jobs.
-- As a taxpayer, husband and father of three, I help cover tabs like that.
+## 33. 🔍 Fact check: Old video does not show U.S. strikes on Cuba
 
-**Source:** [Washington Examiner](https://www.washingtonexaminer.com/restoring-america/fairness-justice/4845652/trump-somalia-remittance-ban/) (Lean Right)
+**Conflict** · Cuba, US · 2 sources · Coverage: L 100% · C 0% · R 0%
 
-## 42. Fidel Castro's exiled daughter tells Cuba's leaders: 'Realize you have lost'
+**Blindspot for the Right:** covered mostly by left-leaning outlets.
 
-**Conflict** · Cuba, US · 1 source · Coverage: L 0% · C 100% · R 0%
+- The U.S. launched a military strike on Cuba early Monday morning, but that's not what this video shows.
+- CBC's Fact Check team reviews the old video circulating online and verifies real videos filmed in Havana.
+- Our reporters and visual investigations journalists are drawing on sources, photos, satellite imagery and other information to shed new light on the U.S. strikes in Cuba.
 
-- The exiled daughter of former Cuban leader Fidel Castro said she hopes the U.S. strikes in Havana on Monday will bring about lasting change for the country but cautioned that the limited military action may not bring about an end to the communist regime.
-- Alina Fernández spoke with CNN’s Kaitlan Collins after U.S. forces struck...
+**Headlines by outlet:**
 
-**Source:** [The Hill](https://thehill.com/policy/international/6305852-castro-daughter-havana-strikes/) (Center)
+- CBC News (Lean Left): [Fact check: Old video does not show U.S. strikes on Cuba](https://www.cbc.ca/player/play/9.7475864?cmp=rss)
+- New York Times (Lean Left): [How The New York Times Is Fact-Checking Trump on Cuba Strikes](https://www.nytimes.com/2026/12/29/insider/trump-cuba-strikes-fact-checking.html)
 
-## 43. Witness in Havana Recounts Moment U.S. Attacked
+## 34. US revokes citizenship of former ambassador charged with spying for Cuba: DOJ
 
-**World** · US, Cuba · 1 source · Coverage: L 100% · C 0% · R 0%
+**Crime & Justice** · US, Cuba · 2 sources · Coverage: L 0% · C 50% · R 50%
 
-- A music producer captured the sound of U.S. strikes targeting a naval shipyard in Havana from his balcony on Monday.
+- A former diplomat who admitted to spying for the Cuban government has officially been stripped of U.S. citizenship, the Department of Justice (DOJ) confirmed Tuesday.
+- The Department of Justice (DOJ) secured a federal court judgment Monday revoking the naturalization of Victor Manuel Rocha, a former senior American government official who began secretly working for Cuban intelligence in 1973, before becoming a U.S. citizen in 1978.
+- A federal judge on Dec. 23 granted the Trump administration’s request to revoke naturalization for Manuel Rocha after finding he misrepresented himself during the citizenship process, according to records from...
 
-**Source:** [New York Times](https://www.nytimes.com/video/world/americas/100000011368217/cuba-havana-us-attack-reaction.html) (Lean Left)
+**Headlines by outlet:**
 
-## 44. Beyond the price tag: British patients are choosing Albania to have surgery
+- Breitbart (Right): [Former U.S. Ambassador Who Spied for Cuba Stripped of American Citizenship](https://www.breitbart.com/latin-america/2026/12/29/former-u-s-ambassador-spied-cuba-stripped-american-citizenship/)
+- The Hill (Center): [US revokes citizenship of former ambassador charged with spying for Cuba: DOJ](https://thehill.com/homenews/administration/6306406-former-diplomat-cuban-spy-loses-citizenship/)
 
-**World** · UK · 1 source · Coverage: L 100% · C 0% · R 0%
+## 35. Netanyahu says reports he gave Trump intelligence on Cuba are ‘fake news’
 
-- A hip replacement in Tirana can cost around £6,000, compared with approximately £15,000 in the UK.
+**Politics** · US, Israel, Cuba · 1 source · Coverage: L 100% · C 0% · R 0%
 
-**Source:** [The Independent](https://www.independent.co.uk/news/world/europe/albania-surgery-nhs-hip-operation-tirana-b3109614.html) (Lean Left)
+- Sources had claimed Israeli intelligence indicated Cuba received Iranian drones and could attack Trump’s Mar-a-Lago residence.
+- Experts and lawmakers familiar with U.S. intelligence have cast doubt on that supposed national security threat.
 
-## 45. Trump autographed demolished East Wing bricks for staff while pushing taxpayer cash to White House ballroom: report
+**Headlines by outlet:**
 
-**Politics** · US · 1 source · Coverage: L 100% · C 0% · R 0%
+- The Independent (Lean Left): [Trump reportedly warned by Israeli intelligence of Iranian drones in Cuba that could attack Mar-a-Lago](https://www.independent.co.uk/news/world/americas/trump-israeli-intelligence-iran-drones-cuba-attack-b3109842.html)
+- The Independent (Lean Left): [Netanyahu says reports he gave Trump intelligence on Cuba are ‘fake news’](https://www.independent.co.uk/news/world/middle-east/netanyahu-trump-cuba-intelligence-strikes-b3110189.html)
 
-- The cost of the sprawling militarized ballroom project has ballooned to at least $660M, half of which taps taxpayer funding.
+## 36. Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio
 
-**Source:** [The Independent](https://www.independent.co.uk/news/world/americas/us-politics/trump-ballroom-payment-white-house-b3109597.html) (Lean Left)
+**Tech** · 1 source · Coverage: L 0% · C 100% · R 0%
 
-## 46. Federal agents capture Venezuelan linked to Maduro regime in bribery investigation
+- Alexandr Wang apologised for his language and said his comments had been taken "out of context".
 
-**Crime & Justice** · Venezuela, Colombia · 1 source · Coverage: L 0% · C 0% · R 100%
+**Source:** [BBC News](https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss) (Center)
 
-- Federal agents captured an alleged criminal accomplice of former dictator Nicolas Maduro’s toppled regime in another attempt to clean house in Venezuela, the Drug Enforcement Administration announced Monday evening.
-- Colombian-Venezuelan businessman Walid el Hage “is accused of laundering hundreds of millions of dollars linked to Venezuelan government bribery schemes,” DEA Administrator Terry Cole said in
+## 37. At least 14 US colleges and campuses to shut down in 2027. Here’s the affected locations
 
-**Source:** [Washington Examiner](https://www.washingtonexaminer.com/news/crime/4846521/federal-agents-capture-venezuelan-linked-maduro-regime-bribery-investigation/) (Lean Right)
+**World** · US · 1 source · Coverage: L 100% · C 0% · R 0%
 
-## 47. U.S. Attack on Cuba Comes After Year of Economic Crisis and Blackouts
+- Penn State has announced the closure of seven of its Commonwealth campuses in the 2026-2027 academic year.
 
-**Conflict** · Cuba, US · 1 source · Coverage: L 100% · C 0% · R 0%
+**Source:** [The Independent](https://www.independent.co.uk/news/world/americas/us-college-campus-closures-2027-list-b3110225.html) (Lean Left)
 
-- For months before Monday’s military strike, Cubans endured blackouts, food lines and soaring prices.
-- Those hardships also represent a threat to the Cuban government’s survival.
+## 38. Trump uses holidays as ‘cloak-and-dagger’ cover for Cuba, policing America’s backyard: Christian Datoc
 
-**Source:** [New York Times](https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-blackouts-food-economy.html) (Lean Left)
+**Politics** · US, Cuba · 1 source · Coverage: L 0% · C 0% · R 100%
 
-## 48. Thrill-seeker suffers 'worst three seconds of my life' after flying off one of the world's tallest water slides
+- Washington Examiner White House reporter Christian Datoc analyzed President Donald Trump’s strikes on Cuba, discussing the administration’s broader focus on Latin America.
+- “Ultimately, we’ve known Cuba was on the radar for a while now, possibly even dating back to last year,” Datoc said on C-Span’s Washington Journal on Wednesday.
+- The president announced a series of
 
-**World** · Brazil · 1 source · Coverage: L 0% · C 0% · R 100%
+**Source:** [Washington Examiner](https://www.washingtonexaminer.com/news/white-house/4847689/trump-uses-holidays-cloak-and-dagger-cover-cuba-christian-datoc/) (Lean Right)
 
-- Insurance broker Fabricio de Oliveira was filmed lifting clean off the chute and desperately flailing his arms to grab the edges as he hurtled down the 135ft-tall Insano attraction in north-east Brazil.
+## 39. Cuban insiders leaked weapons intelligence to US ahead of strike
 
-**Source:** [Daily Mail](https://www.dailymail.com/news/article-16399155/Thrill-seeker-worst-life-flying-worlds-tallest-slides.html?ns_mchannel=rss&ns_campaign=1490&ito=1490) (Lean Right)
+**Conflict** · Cuba, US · 1 source · Coverage: L 0% · C 0% · R 100%
 
-## 49. Trump rages over ‘Weakness and Disunity’ of his own country in morning-after-Cuba rant
+- U.S. forces relied on intelligence gathered from inside Cuba ahead of Monday’s precision airstrikes targeting a naval shipyard and military facility in the Port of Havana.
+- U.S. officials discovered that the Cuban regime was stockpiling a concentrated cache of offensive weaponry, including one-way aerial attack drones, underwater drones, and torpedoes, inside warehouses at the Havana
+
+**Source:** [Washington Examiner](https://www.washingtonexaminer.com/policy/national-security/4847643/cuba-insiders-leaked-weapon-intelligence-us/) (Lean Right)
+
+## 40. Rubio spent his whole life wanting change in Cuba. It may cost him the White House
 
 **Politics** · US, Cuba · 1 source · Coverage: L 100% · C 0% · R 0%
 
-- Trump used the same ‘Hope Certificate’ line on Dec. 21, a day after the Senate failed to advance the annual defense policy bill over disputes regarding language to curtail funding for the war.
+- Incoming Senate Foreign Relations Chair Chris Coons plans to summon Marco Rubio to testify on January 27, as Democrats and skeptical Republicans demand answers on whether Cuba posed an imminent threat.
 
-**Source:** [The Independent](https://www.independent.co.uk/news/world/americas/us-politics/trump-usa-weakness-disunity-cuba-strikes-b3109659.html) (Lean Left)
+**Source:** [The Independent](https://www.independent.co.uk/news/world/americas/us-politics/marco-rubio-cuba-strikes-trump-2028-election-b3109816.html) (Lean Left)
 
-## 50. Iran sees ‘misunderstandings’ with Baghdad on militia control
+## 41. Can AI replace India's traditional astrologers?
 
-**World** · Iran, Iraq, Lebanon · 1 source · Coverage: L 100% · C 0% · R 0%
+**Tech** · India · 1 source · Coverage: L 0% · C 100% · R 0%
 
-- Tensions have risen as Iraq attempts to disarm powerful Iran-backed armed groups, including Kataib Hezbollah.
+- ChatGPT and AI-powered astrology apps are challenging India's traditional astrologers.
+- But can technology replace the human trust at the heart of a centuries-old practice?
 
-**Source:** [Al Jazeera](https://www.aljazeera.com/news/2026/12/29/iran-sees-misunderstandings-with-baghdad-on-militia-control?traffic_source=rss) (Lean Left)
+**Source:** [Deutsche Welle](https://www.dw.com/en/can-ai-replace-india-s-traditional-astrologers/a-80321191?maca=en-rss-en-top-1022-rdf) (Center)
 
-## 51. Brigitte Bardot's widower blames 'emotional distress' after violent clash at the actress's memorial service - as he fights to keep her beloved childhood teddy bear
+## 42. Trump’s Strike on Cuba Could Embolden China on Taiwan
 
-**World** · 1 source · Coverage: L 0% · C 0% · R 100%
+**Politics** · China, US, Cuba · 1 source · Coverage: L 100% · C 0% · R 0%
 
-- Footage showed Bernard d'Ormale, 85, attacking the boss of the cinema legend's charity by plunging his walking stick into the stomach of Max Guazzini, 79.
+- President Trump has said twice that Taiwan is a part of China.
+- Xi Jinping could use President Trump’s claim to dominance over the Western Hemisphere to assert Chinese power in Asia.
+- President Trump is claiming the U.S. right to dominate the Western Hemisphere.
 
-**Source:** [Daily Mail](https://www.dailymail.com/news/article-16399591/Brigitte-Bardots-widower-blames-emotional-distress-violent-clash-actresss-memorial-service-fights-beloved-childhood-teddy-bear.html?ns_mchannel=rss&ns_campaign=1490&ito=1490) (Lean Right)
+**Headlines by outlet:**
 
-## 52. Who decides which African stories gain global visibility?
+- New York Times (Lean Left): [Trump’s Remarks on Taiwan Hint at Major Policy Change](https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html)
+- New York Times (Lean Left): [Trump’s Strike on Cuba Could Embolden China on Taiwan](https://www.nytimes.com/2026/12/29/world/asia/trump-cuba-taiwan-china.html)
+- New York Times (Lean Left): [Ripple Effects From the Cuba Strikes](https://www.nytimes.com/2026/12/29/world/cuba-strikes-taiwan-china-iran.html)
+
+## 43. Boss of Gucci owner apologises after saying they 'milk' big spenders like cows
 
 **World** · 1 source · Coverage: L 0% · C 100% · R 0%
 
-- As African literature reaches international audiences, a question remains: are African writers free to tell their stories on their own terms, or must they adapt them to meet foreign expectations?
+- Kering told media outlets the comments "do not reflect the substance or spirit of the discussion".
 
-**Source:** [Deutsche Welle](https://www.dw.com/en/who-decides-which-african-stories-gain-global-visibility/a-80313074?maca=en-rss-en-top-1022-rdf) (Center)
+**Source:** [BBC News](https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss) (Center)
 
-## 53. Spain's King Felipe asks conservative leader Feijoo to form government
+## 44. Indian airline SpiceJet extends flight suspensions as financial woes deepen
 
-**Politics** · Spain · 1 source · Coverage: L 0% · C 100% · R 0%
+**World** · India · 1 source · Coverage: L 100% · C 0% · R 0%
 
-- Spain's conservative opposition leader, Alberto Nunez Feijoo, is set to become the country's next prime minister after the far-right Vox party pledged its support for him.
+- SpiceJet has cancelled all flights from December 5 until January 21, but cofounder says talks are ongoing to save it.
 
-**Source:** [Deutsche Welle](https://www.dw.com/en/spain-s-king-felipe-asks-conservative-leader-feijoo-to-form-government/a-80316036?maca=en-rss-en-top-1022-rdf) (Center)
+**Source:** [Al Jazeera](https://www.aljazeera.com/news/2026/12/30/indian-airline-spicejet-extends-flight-suspensions-as-financial-woes-deepen?traffic_source=rss) (Lean Left)
 
-## 54. Wyoming Gov. Mark Gordon Declares Emergency After AI-Powered Cyberattacks on State Systems
+## 45. Trump’s claim that blocking 250-foot DC arch will bring harm and death trolled in new court filing
 
-**Tech** · 1 source · Coverage: L 0% · C 0% · R 100%
+**Politics** · US · 1 source · Coverage: L 100% · C 0% · R 0%
 
-- Wyoming Gov. Mark Gordon (R) declared a state of emergency Monday over a string of cyberattacks that hit state systems and vendors through December.
+- Veterans suing to block the arch said the DOJ’s national security argument is ‘nonsense’ and ‘an insult to the judiciary’.
 
-**Source:** [Breitbart](https://www.breitbart.com/tech/2026/12/29/wyoming-declares-emergency-after-ai-powered-cyberattacks-on-state-systems/) (Right)
+**Source:** [The Independent](https://www.independent.co.uk/news/world/americas/us-politics/trump-arch-dc-court-filing-b3110149.html) (Lean Left)
 
-## 55. The real-life Jungle Book! Bear and tiger fight on camera - with surprise twist just like the Disney classic
+## 46. Child rapists will undergo chemical castration under new crackdown on paedophiles in former Soviet nation
 
-**Culture** · India · 1 source · Coverage: L 0% · C 0% · R 100%
+**Human Rights** · 1 source · Coverage: L 0% · C 0% · R 100%
 
-- Tourists at the Kanha Tiger Reserve in India were left shocked when the two creatures went head-to-head in a Boxing Day brawl.
+- The crackdown was ordered by authoritarian president Emomali Rahmon, 74, amid mounting alarm over sexual attacks on children - including by their own relatives.
 
-**Source:** [Daily Mail](https://www.dailymail.com/news/article-16399497/Jungle-Book-bear-tiger-fight-surprise-twist.html?ns_mchannel=rss&ns_campaign=1490&ito=1490) (Lean Right)
+**Source:** [Daily Mail](https://www.dailymail.com/news/article-16402123/paedophiles-chemical-castration-Tajikistan.html?ns_mchannel=rss&ns_campaign=1490&ito=1490) (Lean Right)
 
-## 56. Wrongful death lawsuits accuse Ford of sitting on deadly carbon monoxide defect before two students died
+## 47. Expedition to Chernobyl: A Cultural Journey into the Exclusion Zone
 
-**Climate & Environment** · 1 source · Coverage: L 100% · C 0% · R 0%
+**World** · 1 source · Coverage: L 100% · C 0% · R 0%
 
-- Luke Reimer and Mary Mich, both 20-year-old juniors at the Franciscan University of Steubenville, were found dead inside Reimer's SUV in an open-air parking lot on Jan. 19, 2026.
+- Forty years after nuclear disaster, a man returns to the exclusion zone to preserve a disappearing culture amid war.
 
-**Source:** [The Independent](https://www.independent.co.uk/news/world/americas/ford-bronco-carbon-monoxide-lawsuit-b3109626.html) (Lean Left)
+**Source:** [Al Jazeera](https://www.aljazeera.com/video/witness/2026/12/30/expedition-to-chernobyl-a-cultural-journey-into-the-exclusion-zone-2?traffic_source=rss) (Lean Left)
 
-## 57. Burnham says Britain 'can't support' Trump's strike against Cuba after he faced severe pressure from Labour MPs to condemn US action
+## 48. If there’s a Phase 2 in Cuba, let Congress vote on it
 
-**Politics** · US, Cuba, UK · 1 source · Coverage: L 0% · C 0% · R 100%
+**Politics** · US, Cuba · 1 source · Coverage: L 0% · C 0% · R 100%
 
-- In a social media post, the Prime Minister wrote: 'We haven't seen evidence to justify US action in Cuba and can't support it.'
+- Hours later, President Donald Trump called it Phase 1 and said, “Phase 1 is not the end.
+- The administration says the site built and stored attack drones that could threaten Florida.
+- American F-35s bombed a shipyard in Havana early on Monday.
 
-**Source:** [Daily Mail](https://www.dailymail.com/news/article-16399059/Miliband-says-Britain-support-Trumps-strike-against-Cuba-seen-evidence-legal-amid-pressure-Labour-MPs-Burnham-condemn-US-President.html?ns_mchannel=rss&ns_campaign=1490&ito=1490) (Lean Right)
+**Source:** [Washington Examiner](https://www.washingtonexaminer.com/restoring-america/courage-strength-optimism/4847120/us-strikes-cuba-let-congress-vote/) (Lean Right)
 
-## 58. Vegas mom charged after her toddler accidentally shot with gun that fell out of purse
+## 49. Trump is building a route around Russia. Moscow’s spy chief praised the country that stayed out
+
+**Politics** · Russia, US · 1 source · Coverage: L 0% · C 0% · R 100%
+
+- Russia’s foreign intelligence chief does not hand out many compliments.
+- Speaking in Moscow, Sergei Naryshkin told security chiefs from former Soviet states that the West now has its sights on Armenia and wants it to share
+- On Dec. 17, he gave one to the country where I was born, the former Soviet republic of Georgia.
+
+**Source:** [Washington Examiner](https://www.washingtonexaminer.com/op-eds/4847147/georgia-china-relations-trump-route/) (Lean Right)
+
+## 50. Man stabbed by fellow moviegoer who wouldn’t stop talking during film: police
 
 **Crime & Justice** · 1 source · Coverage: L 100% · C 0% · R 0%
 
-- The gun went off on Christmas Eve while the tow year-old girl’s mother wrapped presents in the garage.
+- The two men did not know each other before the incident inside a Colorado movie theater, police said.
 
-**Source:** [The Independent](https://www.independent.co.uk/news/world/americas/crime/las-vegas-gunshot-child-karess-lloyd-b3109572.html) (Lean Left)
+**Source:** [The Independent](https://www.independent.co.uk/news/world/americas/crime/colorado-movie-theater-stabbing-arrest-b3110148.html) (Lean Left)
 
-## 59. Germany’s firewall flaming out
+## 51. Florida man didn’t like how his booze was bagged. Then he pulled a gun
 
-**World** · Germany · 1 source · Coverage: L 0% · C 0% · R 100%
+**World** · 1 source · Coverage: L 100% · C 0% · R 0%
 
-- Upon its return in 1989 as a single country after tearing down the Berlin Wall, Germany celebrated both the defeat of communism in the East and a victory for democracy in the West.
-- Yet, over the past few decades, while the country remains firmly reunited, it has also become far more politically polarized, along with
+- The suspect was heard laughing as police read out some of the charges being made against him.
 
-**Source:** [Washington Examiner](https://www.washingtonexaminer.com/op-eds/4845236/germany-afd-ban-firewall/) (Lean Right)
+**Source:** [The Independent](https://www.independent.co.uk/news/world/americas/crime/florida-gun-firearm-liquor-store-daytona-beach-b3110063.html) (Lean Left)
 
-## 60. Trump opened the Kennedy files in a day. Why will the Butler files take until 2038?
+## 52. Trump’s tariffs have been ‘abject failure’ in achieving any goals: Experts
 
-**Politics** · US · 1 source · Coverage: L 0% · C 0% · R 100%
+**Business** · US · 1 source · Coverage: L 100% · C 0% · R 0%
 
-- One week before he shot President Donald Trump at a rally in Butler, Pennsylvania, Thomas Crooks typed a question into Google: “how far away was oswald from kennedy.
-- More than two years later, the rest of us are still waiting for answers about Crooks.
-- The government can move quickly when it
+- After nearly two years of tariffs, none of the stated goals of more manufacturing, jobs and tax revenue have come true.
 
-**Source:** [Washington Examiner](https://www.washingtonexaminer.com/op-eds/4845919/thomas-crooks-fbi-butler-files-trump-assassination-attempt/) (Lean Right)
+**Source:** [Al Jazeera](https://www.aljazeera.com/economy/2026/12/30/trumps-tariffs-have-been-abject-failure-in-achieving-any-goals-experts?traffic_source=rss) (Lean Left)
+
+## 53. US strike on Havana in maps and images
+
+**Conflict** · US, Cuba · 2 sources · Coverage: L 50% · C 50% · R 0%
+
+- Satellite images showed at least one building had been almost entirely destroyed.
+- The buildings appear to be warehouses, offices or possibly maintenance facilities.
+
+**Headlines by outlet:**
+
+- New York Times (Lean Left): [Satellite Images of Cuba Naval Facility Reveal More About Damage From Strikes](https://www.nytimes.com/2026/12/28/world/americas/cuba-strikes-satellite-photos-damage.html)
+- BBC News (Center): [US strike on Havana in maps and images](https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss)
+
+## 54. Waltz says US knows who supplied Cuba with attack drones, declines to elaborate
+
+**Conflict** · US, Cuba · 1 source · Coverage: L 0% · C 100% · R 0%
+
+- Mike Waltz, the U.S. ambassador to the United Nations, suggested Tuesday that the Trump administration knows who supplied Cuba with certain components for alleged attack drones that officials believed could target the country, but he did not provide specifics.
+- “We know the difference in counter-drone warfare that, for example, the Ukrainians are trying to develop...
+
+**Source:** [The Hill](https://thehill.com/homenews/administration/6307498-mike-waltz-cuba-drones-military-strikes-justification/) (Center)
+
+## 55. Live updates: Trump pushes for 'free Cuba,' says Rubio is in 'good' talks with officials
+
+**Politics** · US, Cuba · 1 source · Coverage: L 0% · C 100% · R 0%
+
+- President Trump said Tuesday night that Secretary of State Marco Rubio is engaged in positive talks with officials in Cuba, less than 48 hours after the U.S. military struck a military facility and shipyard in Havana.
+- The president offered the update and defended his decision to launch strikes against Cuba during a meeting of the...
+
+**Source:** [The Hill](https://thehill.com/homenews/administration/6307249-live-updates-trump-cuba-120th-congress/) (Center)
+
+## 56. Tourist bypasses security and parachutes from Tower of Pisa
+
+**World** · 1 source · Coverage: L 100% · C 0% · R 0%
+
+- A man used a standard admission ticket to enter the Leaning Tower of Pisa before
+
+**Source:** [Al Jazeera](https://www.aljazeera.com/video/newsfeed/2026/12/30/tourist-bypasses-security-and-parachutes-from-tower-of-pisa?traffic_source=rss) (Lean Left)
+
+## 57. Which countries support US aggression towards Cuba, and why?
+
+**World** · US, Cuba · 1 source · Coverage: L 100% · C 0% · R 0%
+
+- Latin American support for Trump's strike on Cuba is down to transactional interests, observers say.
+
+**Source:** [Al Jazeera](https://www.aljazeera.com/news/2026/12/30/which-countries-support-us-aggression-towards-cuba-and-why?traffic_source=rss) (Lean Left)
+
+## 58. Mark Kelly: Cuba strikes 'like Iran all over again'
+
+**Conflict** · Cuba, Iran, US · 1 source · Coverage: L 0% · C 100% · R 0%
+
+- “I mean, this is like Iran all over again,” Kelly said in an appearance...
+- Sen. Mark Kelly (D-Ariz.) on Tuesday warned that the U.S. risks getting bogged down in another war following President Trump’s decision to strike Cuba, questioning what the administration hopes to accomplish after months of pressuring the communist regime to make concessions.
+
+**Source:** [The Hill](https://thehill.com/homenews/senate/6307487-mark-kelly-donald-trump-intelligence-cuba-strikes-iran-war-comparison/) (Center)
+
+## 59. Ben-Gvir’s appointment as head of Knesset child rights body draws criticism
+
+**World** · 1 source · Coverage: L 100% · C 0% · R 0%
+
+- Yair Fink, a Democrats party lawmaker, says appointment of 'convicted terrorist' as head of committee 'makes no sense'.
+
+**Source:** [Al Jazeera](https://www.aljazeera.com/news/2026/12/30/ben-gvir-appointment-head-of-knesset-child-rights-body-draws-criticism?traffic_source=rss) (Lean Left)
+
+## 60. January Supplemental Security direct payment up to $1,029 goes out in one day
+
+**World** · 1 source · Coverage: L 0% · C 0% · R 100%
+
+- The January 2027 Supplemental Security Income payments, worth up to $1,029 for an individual filer, will be sent to recipients in one day.
+- SSI payments are typically issued on the first day of each month, or on the last business day of the prior month if the first day falls on a federal holiday.
+
+**Source:** [Washington Examiner](https://www.washingtonexaminer.com/policy/finance-and-economy/4819587/january-supplemental-security-payment-one-day/) (Lean Right)
