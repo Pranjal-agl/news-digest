@@ -1,101 +1,22 @@
 {
- "start": "2026-12-24",
- "end": "2026-12-30",
+ "start": "2026-12-25",
+ "end": "2026-12-31",
  "days": 7,
  "coverage": {
-  "left": 505,
+  "left": 511,
   "center": 232,
-  "right": 281,
-  "left_pct": 50,
+  "right": 268,
+  "left_pct": 51,
   "center_pct": 23,
-  "right_pct": 28
+  "right_pct": 27
  },
  "stats": {
-  "stories": 350,
-  "blindspots": 56,
+  "stories": 348,
+  "blindspots": 57,
   "blindspot_left": 14,
-  "blindspot_right": 42
+  "blindspot_right": 43
  },
  "stories": [
-  {
-   "id": "a459231474",
-   "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
-   "link": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
-   "source": "NPR",
-   "summary": "Russia and Ukraine have accused each other of violating a two-day Christmas ceasefire. It is the first of three 48-hour holiday pauses planned, with others set for New Year's and Orthodox Christmas.",
-   "image_url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F12%2F87%2F6271b4094a57ab9f840861349890%2Fap26357481254003.jpg",
-   "published": "2026-12-23T12:57:43+00:00",
-   "updated": "2026-12-24T14:40:34+00:00",
-   "first_reported": {
-    "source": "HuffPost",
-    "published": "2026-12-23T12:57:43+00:00"
-   },
-   "all_sources": [
-    "HuffPost",
-    "Deutsche Welle",
-    "New York Post",
-    "Fox News",
-    "Sky News",
-    "CBC News",
-    "The Hill",
-    "New York Times",
-    "Al Jazeera",
-    "NPR",
-    "BBC News",
-    "Breitbart",
-    "The Independent"
-   ],
-   "source_count": 13,
-   "article_count": 22,
-   "bias_breakdown": {
-    "Left": 1,
-    "Lean Left": 6,
-    "Center": 3,
-    "Lean Right": 1,
-    "Right": 2
-   },
-   "bias_bar": {
-    "left_pct": 54,
-    "center_pct": 23,
-    "right_pct": 23,
-    "left": 7,
-    "center": 3,
-    "right": 3,
-    "unrated": 0,
-    "total": 13
-   },
-   "blindspot": null,
-   "is_blindspot": false,
-   "ownership_breakdown": {
-    "Government": 4,
-    "Media Conglomerate": 3,
-    "Corporation": 2,
-    "Telecom": 1,
-    "Independent": 1,
-    "Other": 1,
-    "Individual": 1
-   },
-   "topic": "Conflict",
-   "places": [
-    {
-     "name": "Ukraine",
-     "region": "Europe"
-    },
-    {
-     "name": "Russia",
-     "region": "Europe"
-    }
-   ],
-   "region": "Europe",
-   "score": 19.423,
-   "is_trending": true,
-   "bullet_points": [
-    "Russia and Ukraine have accused each other of violating a two-day Christmas ceasefire.",
-    "Authorities say a two-day Christmas ceasefire between Russia and Ukraine appears to be holding.",
-    "A ceasefire between Russia and Ukraine over Christmas, New Year and Orthodox Christmas would bring three brief pauses in fighting."
-   ],
-   "date": "2026-12-24"
-  },
   {
    "id": "b020779517",
    "title": "Here's what to know about the U.S. military strikes on Cuba",
@@ -173,6 +94,85 @@
     "Donald Trump said that further US military action against Cuba was unlikely, but warned Havana not to retaliate."
    ],
    "date": "2026-12-28"
+  },
+  {
+   "id": "3a0477e767",
+   "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+   "link": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+   "source": "NPR",
+   "summary": "Russia and Ukraine have accused each other of violating a two-day Christmas ceasefire. It is the first of three 48-hour holiday pauses planned, with others set for New Year's and Orthodox Christmas.",
+   "image_url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F12%2F87%2F6271b4094a57ab9f840861349890%2Fap26357481254003.jpg",
+   "published": "2026-12-23T19:18:06+00:00",
+   "updated": "2026-12-25T13:23:27+00:00",
+   "first_reported": {
+    "source": "New York Post",
+    "published": "2026-12-23T19:18:06+00:00"
+   },
+   "all_sources": [
+    "New York Post",
+    "Sky News",
+    "Fox News",
+    "The Hill",
+    "New York Times",
+    "NPR",
+    "CBC News",
+    "The Independent",
+    "Deutsche Welle",
+    "BBC News",
+    "Al Jazeera"
+   ],
+   "source_count": 11,
+   "article_count": 19,
+   "bias_breakdown": {
+    "Lean Left": 6,
+    "Center": 3,
+    "Lean Right": 1,
+    "Right": 1
+   },
+   "bias_bar": {
+    "left_pct": 55,
+    "center_pct": 27,
+    "right_pct": 18,
+    "left": 6,
+    "center": 3,
+    "right": 2,
+    "unrated": 0,
+    "total": 11
+   },
+   "blindspot": null,
+   "is_blindspot": false,
+   "ownership_breakdown": {
+    "Government": 4,
+    "Media Conglomerate": 3,
+    "Telecom": 1,
+    "Corporation": 1,
+    "Independent": 1,
+    "Individual": 1
+   },
+   "topic": "Conflict",
+   "places": [
+    {
+     "name": "Russia",
+     "region": "Europe"
+    },
+    {
+     "name": "Ukraine",
+     "region": "Europe"
+    },
+    {
+     "name": "US",
+     "region": "Americas"
+    }
+   ],
+   "region": "Europe",
+   "score": 15.916,
+   "is_trending": true,
+   "bullet_points": [
+    "Russia and Ukraine have accused each other of violating a two-day Christmas ceasefire.",
+    "A 48-hour Christmas ceasefire between Russia and Ukraine has so far held, despite accusations from both sides of violations on the frontline.",
+    "Russia and Ukraine have accused each other of multiple violations of the first of three holiday pauses in fighting, although the Kremlin on Friday said it was respecting the truce."
+   ],
+   "date": "2026-12-25"
   },
   {
    "id": "3a0477e767",
@@ -410,81 +410,6 @@
     "President Donald Trump says that Russia and Ukraine are set to swap 1,400 more prisoners on Wednesday and Thursday as a scheduled ceasefire is set to commence on New Year's Eve."
    ],
    "date": "2026-12-30"
-  },
-  {
-   "id": "c140547246",
-   "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-   "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
-   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bb3/live/841edd70-fe9a-11f1-b462-6bbda1ac84cb.jpg",
-   "published": "2026-12-22T22:33:21+00:00",
-   "updated": "2026-12-24T02:24:32+00:00",
-   "first_reported": {
-    "source": "Fox News",
-    "published": "2026-12-22T22:33:21+00:00"
-   },
-   "all_sources": [
-    "Fox News",
-    "CBC News",
-    "The Hill",
-    "NPR",
-    "BBC News",
-    "HuffPost",
-    "New York Post",
-    "New York Times"
-   ],
-   "source_count": 8,
-   "article_count": 8,
-   "bias_breakdown": {
-    "Left": 1,
-    "Lean Left": 3,
-    "Center": 2,
-    "Lean Right": 1,
-    "Right": 1
-   },
-   "bias_bar": {
-    "left_pct": 50,
-    "center_pct": 25,
-    "right_pct": 25,
-    "left": 4,
-    "center": 2,
-    "right": 2,
-    "unrated": 0,
-    "total": 8
-   },
-   "blindspot": null,
-   "is_blindspot": false,
-   "ownership_breakdown": {
-    "Media Conglomerate": 3,
-    "Government": 2,
-    "Corporation": 2,
-    "Independent": 1
-   },
-   "topic": "Politics",
-   "places": [
-    {
-     "name": "US",
-     "region": "Americas"
-    },
-    {
-     "name": "Israel",
-     "region": "Middle East"
-    },
-    {
-     "name": "Iran",
-     "region": "Middle East"
-    }
-   ],
-   "region": "Americas",
-   "score": 6.963,
-   "is_trending": true,
-   "bullet_points": [
-    "Trump said the U.S. had no “immediate plan” to take new action on Iran after discussing the topic with visiting Israeli Prime Minister Gadi Eisenkot.",
-    "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
-    "NPR's Leila Fadel speaks with Daniel Shapiro, former U.S. ambassador to Israel, about Tuesday's meeting between President Trump and new Israeli Prime Minister Gadi Eisenkot in Mar-a-Lago."
-   ],
-   "date": "2026-12-24"
   },
   {
    "id": "f116dfad2b",
@@ -852,6 +777,71 @@
    "date": "2026-12-29"
   },
   {
+   "id": "5b635e058d",
+   "title": "More than 60 people killed as avalanche buries village in Indian Kashmir",
+   "link": "https://www.dailymail.com/news/article-16403729/More-60-people-killed-avalanche-buries-village-Indian-Kashmir.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+   "source": "Daily Mail",
+   "summary": "More than 60 people are feared dead after an avalanche buried a remote village in Indian-administered Kashmir, the region's chief minister said on Thursday.",
+   "image_url": "https://i.dailymail.com/1s/2026/12/31/10/113361193-0-image-a-29_1798712272862.jpg",
+   "published": "2026-12-31T09:03:59+00:00",
+   "updated": "2026-12-31T14:57:28+00:00",
+   "first_reported": {
+    "source": "Al Jazeera",
+    "published": "2026-12-31T09:03:59+00:00"
+   },
+   "all_sources": [
+    "Al Jazeera",
+    "Deutsche Welle",
+    "New York Post",
+    "CBC News",
+    "NPR",
+    "BBC News",
+    "New York Times",
+    "Daily Mail"
+   ],
+   "source_count": 8,
+   "article_count": 9,
+   "bias_breakdown": {
+    "Lean Left": 4,
+    "Center": 2,
+    "Lean Right": 2
+   },
+   "bias_bar": {
+    "left_pct": 50,
+    "center_pct": 25,
+    "right_pct": 25,
+    "left": 4,
+    "center": 2,
+    "right": 2,
+    "unrated": 0,
+    "total": 8
+   },
+   "blindspot": null,
+   "is_blindspot": false,
+   "ownership_breakdown": {
+    "Government": 4,
+    "Media Conglomerate": 2,
+    "Independent": 1,
+    "Corporation": 1
+   },
+   "topic": "Conflict",
+   "places": [
+    {
+     "name": "India",
+     "region": "South Asia"
+    }
+   ],
+   "region": "South Asia",
+   "score": 11.294,
+   "is_trending": true,
+   "bullet_points": [
+    "At least 65 people have been killed after an avalanche buried a remote village in Kashmir’s Gurez Valley.",
+    "More than 60 people are feared dead after an avalanche buried a remote village in Indian-administered Kashmir, the region's chief minister said on Thursday.",
+    "At least 34 people were killed and dozens more possibly trapped after an avalanche struck a remote Himalayan community."
+   ],
+   "date": "2026-12-31"
+  },
+  {
    "id": "a710938c29",
    "title": "US warship spotted off Cuba coast sparks military strike fears",
    "link": "https://www.independent.co.uk/news/world/americas/cuba-us-hersel-warship-trump-b3108673.html",
@@ -1136,74 +1126,6 @@
    "date": "2026-12-28"
   },
   {
-   "id": "acd03341d5",
-   "title": "US and China agree to extend trade truce by six months",
-   "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
-   "published": "2026-12-23T21:55:20+00:00",
-   "updated": "2026-12-24T14:25:11+00:00",
-   "first_reported": {
-    "source": "The Hill",
-    "published": "2026-12-23T21:55:20+00:00"
-   },
-   "all_sources": [
-    "The Hill",
-    "Breitbart",
-    "Deutsche Welle",
-    "NPR",
-    "The Independent",
-    "BBC News"
-   ],
-   "source_count": 6,
-   "article_count": 6,
-   "bias_breakdown": {
-    "Lean Left": 2,
-    "Center": 3,
-    "Right": 1
-   },
-   "bias_bar": {
-    "left_pct": 33,
-    "center_pct": 50,
-    "right_pct": 17,
-    "left": 2,
-    "center": 3,
-    "right": 1,
-    "unrated": 0,
-    "total": 6
-   },
-   "blindspot": null,
-   "is_blindspot": false,
-   "ownership_breakdown": {
-    "Government": 2,
-    "Media Conglomerate": 1,
-    "Other": 1,
-    "Independent": 1,
-    "Individual": 1
-   },
-   "topic": "Business",
-   "places": [
-    {
-     "name": "US",
-     "region": "Americas"
-    },
-    {
-     "name": "China",
-     "region": "Asia-Pacific"
-    }
-   ],
-   "region": "Americas",
-   "score": 8.654,
-   "is_trending": true,
-   "bullet_points": [
-    "The trade truce between the U.S. and China has been extended by six months, the Trump administration announced Wednesday.",
-    "Trump has welcomed the extension of a fragile US-China trade truce.",
-    "Treasury Secretary Scott Bessent and U.S. Trade Representative Jameison Greer announced in a joint statement on X on Wednesday a six-month extension of the Busan Agreement, which keeps scheduled tariffs between the United States and China from taking effect until July 10, 2027."
-   ],
-   "date": "2026-12-24"
-  },
-  {
    "id": "dcda53e884",
    "title": "Pakistan: Suicide bombing at funeral kills at least 27 people",
    "link": "https://www.dw.com/en/pakistan-suicide-bombing-at-funeral-kills-at-least-27-people/a-80292052?maca=en-rss-en-top-1022-rdf",
@@ -1465,77 +1387,6 @@
    "date": "2026-12-30"
   },
   {
-   "id": "26385e3c64",
-   "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-   "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
-   "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3022/live/8fa60800-ff9c-11f1-83aa-1be806eb3ef7.jpg",
-   "published": "2026-12-24T00:52:02+00:00",
-   "updated": "2026-12-24T14:36:36+00:00",
-   "first_reported": {
-    "source": "HuffPost",
-    "published": "2026-12-24T00:52:02+00:00"
-   },
-   "all_sources": [
-    "HuffPost",
-    "The Independent",
-    "New York Post",
-    "BBC News",
-    "Al Jazeera"
-   ],
-   "source_count": 5,
-   "article_count": 5,
-   "bias_breakdown": {
-    "Left": 1,
-    "Lean Left": 2,
-    "Center": 1,
-    "Lean Right": 1
-   },
-   "bias_bar": {
-    "left_pct": 60,
-    "center_pct": 20,
-    "right_pct": 20,
-    "left": 3,
-    "center": 1,
-    "right": 1,
-    "unrated": 0,
-    "total": 5
-   },
-   "blindspot": "right",
-   "is_blindspot": true,
-   "ownership_breakdown": {
-    "Government": 2,
-    "Corporation": 1,
-    "Individual": 1,
-    "Media Conglomerate": 1
-   },
-   "topic": "Tech",
-   "places": [
-    {
-     "name": "Ukraine",
-     "region": "Europe"
-    },
-    {
-     "name": "US",
-     "region": "Americas"
-    },
-    {
-     "name": "Russia",
-     "region": "Europe"
-    }
-   ],
-   "region": "Europe",
-   "score": 8.007,
-   "is_trending": true,
-   "bullet_points": [
-    "Elon Musk’s SpaceX company has offered an explanation for why its satellite systems restricted the speeds of Ukrainian drones fighting against Russia.",
-    "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
-    "SpaceX defends Starlink limits in Ukraine, saying its use for military drone operations are against peaceful use policy."
-   ],
-   "date": "2026-12-24"
-  },
-  {
    "id": "6ef23ac791",
    "title": "Pope Leo XIV calls for peace around the world at Christmas mass",
    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pope-leo-xiv-calls-for-peace-around-the-world-at-christmas-mass?traffic_source=rss",
@@ -1788,6 +1639,130 @@
     "A Christmas night fire killed 14 elderly residents and injured seven others at a nursing home in Porto Belo, Brazil."
    ],
    "date": "2026-12-27"
+  },
+  {
+   "id": "f163061b81",
+   "title": "Israel: Pro-Netanyahu protesters clash with police in Tel Aviv",
+   "link": "https://www.dw.com/en/israel-pro-netanyahu-protesters-clash-with-police-in-tel-aviv/a-80299682?maca=en-rss-en-top-1022-rdf",
+   "source": "Deutsche Welle",
+   "summary": "Another protest against the new Israeli government has turned violent, with several police officers hurt in clashes. Former Prime Minister Benjamin Netanyahu has urged nonviolence but appealed for further rallies.",
+   "image_url": "https://i.cbc.ca/ais/15addf7e-487c-4227-8ddc-c8048f7f07ff,1798334665893/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C66%2C5259%2C2958%29%3B",
+   "published": "2026-12-26T20:42:45+00:00",
+   "updated": "2026-12-27T09:13:58+00:00",
+   "first_reported": {
+    "source": "HuffPost",
+    "published": "2026-12-26T20:42:45+00:00"
+   },
+   "all_sources": [
+    "HuffPost",
+    "CBC News",
+    "New York Times",
+    "BBC News",
+    "Deutsche Welle"
+   ],
+   "source_count": 5,
+   "article_count": 6,
+   "bias_breakdown": {
+    "Left": 1,
+    "Lean Left": 2,
+    "Center": 2
+   },
+   "bias_bar": {
+    "left_pct": 60,
+    "center_pct": 40,
+    "right_pct": 0,
+    "left": 3,
+    "center": 2,
+    "right": 0,
+    "unrated": 0,
+    "total": 5
+   },
+   "blindspot": "right",
+   "is_blindspot": true,
+   "ownership_breakdown": {
+    "Government": 3,
+    "Corporation": 2
+   },
+   "topic": "Politics",
+   "places": [
+    {
+     "name": "Israel",
+     "region": "Middle East"
+    }
+   ],
+   "region": "Middle East",
+   "score": 6.29,
+   "is_trending": true,
+   "bullet_points": [
+    "Netanyahu called on demonstrators to protest against Israel’s new government, before protesters clashed with police and blocked a main highway in Tel Aviv on Saturday.",
+    "Israeli police reported \"severe violence\" as they struggled to calm a massive protest against the new government early Sunday, after some of the thousands of people summoned by former prime minister Benjamin Netanyahu clashed with officers and spilled onto Tel Aviv's main highway.",
+    "Former Israeli Prime Minister Benjamin Netanyahu said rallies would continue until Gadi Eisenkot's new government was ousted."
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "id": "ac62ef8dfc",
+   "title": "What did Hasina achieve by trying to enter Bangladesh?",
+   "link": "https://www.dw.com/en/what-did-hasina-achieve-by-trying-to-enter-bangladesh/a-80315739?maca=en-rss-en-top-1022-rdf",
+   "source": "Deutsche Welle",
+   "summary": "Former Prime Minister Sheikh Hasina's attempt to return to Bangladesh from India has galvanized her supporters. But it is yet to be seen whether it will shake up Bangladeshi politics.",
+   "image_url": "https://e3.365dm.com/26/12/1920x1080/skynews-sheikh-hasina-bangladesh_7442847.jpg?20261228073206",
+   "published": "2026-12-28T06:25:00+00:00",
+   "updated": "2026-12-29T15:51:00+00:00",
+   "first_reported": {
+    "source": "Sky News",
+    "published": "2026-12-28T06:25:00+00:00"
+   },
+   "all_sources": [
+    "Sky News",
+    "New York Times",
+    "BBC News",
+    "Al Jazeera",
+    "Deutsche Welle"
+   ],
+   "source_count": 5,
+   "article_count": 6,
+   "bias_breakdown": {
+    "Lean Left": 3,
+    "Center": 2
+   },
+   "bias_bar": {
+    "left_pct": 60,
+    "center_pct": 40,
+    "right_pct": 0,
+    "left": 3,
+    "center": 2,
+    "right": 0,
+    "unrated": 0,
+    "total": 5
+   },
+   "blindspot": "right",
+   "is_blindspot": true,
+   "ownership_breakdown": {
+    "Government": 3,
+    "Telecom": 1,
+    "Corporation": 1
+   },
+   "topic": "Politics",
+   "places": [
+    {
+     "name": "India",
+     "region": "South Asia"
+    },
+    {
+     "name": "Bangladesh",
+     "region": "South Asia"
+    }
+   ],
+   "region": "South Asia",
+   "score": 7.645,
+   "is_trending": true,
+   "bullet_points": [
+    "Bangladesh's ousted prime minister Sheikh Hasina has failed to return home, where she faces the death penalty, after trying to enter from India.",
+    "Former Prime Minister Sheikh Hasina's attempt to return to Bangladesh from India has galvanized her supporters.",
+    "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka."
+   ],
+   "date": "2026-12-29"
   }
  ]
 }
