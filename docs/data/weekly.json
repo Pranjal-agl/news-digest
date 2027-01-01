@@ -1,20 +1,20 @@
 {
- "start": "2026-12-25",
- "end": "2026-12-31",
+ "start": "2026-12-26",
+ "end": "2027-01-01",
  "days": 7,
  "coverage": {
-  "left": 511,
-  "center": 232,
-  "right": 268,
+  "left": 513,
+  "center": 237,
+  "right": 265,
   "left_pct": 51,
   "center_pct": 23,
-  "right_pct": 27
+  "right_pct": 26
  },
  "stats": {
-  "stories": 348,
-  "blindspots": 57,
-  "blindspot_left": 14,
-  "blindspot_right": 43
+  "stories": 347,
+  "blindspots": 64,
+  "blindspot_left": 17,
+  "blindspot_right": 47
  },
  "stories": [
   {
@@ -94,85 +94,6 @@
     "Donald Trump said that further US military action against Cuba was unlikely, but warned Havana not to retaliate."
    ],
    "date": "2026-12-28"
-  },
-  {
-   "id": "3a0477e767",
-   "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
-   "link": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
-   "source": "NPR",
-   "summary": "Russia and Ukraine have accused each other of violating a two-day Christmas ceasefire. It is the first of three 48-hour holiday pauses planned, with others set for New Year's and Orthodox Christmas.",
-   "image_url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F12%2F87%2F6271b4094a57ab9f840861349890%2Fap26357481254003.jpg",
-   "published": "2026-12-23T19:18:06+00:00",
-   "updated": "2026-12-25T13:23:27+00:00",
-   "first_reported": {
-    "source": "New York Post",
-    "published": "2026-12-23T19:18:06+00:00"
-   },
-   "all_sources": [
-    "New York Post",
-    "Sky News",
-    "Fox News",
-    "The Hill",
-    "New York Times",
-    "NPR",
-    "CBC News",
-    "The Independent",
-    "Deutsche Welle",
-    "BBC News",
-    "Al Jazeera"
-   ],
-   "source_count": 11,
-   "article_count": 19,
-   "bias_breakdown": {
-    "Lean Left": 6,
-    "Center": 3,
-    "Lean Right": 1,
-    "Right": 1
-   },
-   "bias_bar": {
-    "left_pct": 55,
-    "center_pct": 27,
-    "right_pct": 18,
-    "left": 6,
-    "center": 3,
-    "right": 2,
-    "unrated": 0,
-    "total": 11
-   },
-   "blindspot": null,
-   "is_blindspot": false,
-   "ownership_breakdown": {
-    "Government": 4,
-    "Media Conglomerate": 3,
-    "Telecom": 1,
-    "Corporation": 1,
-    "Independent": 1,
-    "Individual": 1
-   },
-   "topic": "Conflict",
-   "places": [
-    {
-     "name": "Russia",
-     "region": "Europe"
-    },
-    {
-     "name": "Ukraine",
-     "region": "Europe"
-    },
-    {
-     "name": "US",
-     "region": "Americas"
-    }
-   ],
-   "region": "Europe",
-   "score": 15.916,
-   "is_trending": true,
-   "bullet_points": [
-    "Russia and Ukraine have accused each other of violating a two-day Christmas ceasefire.",
-    "A 48-hour Christmas ceasefire between Russia and Ukraine has so far held, despite accusations from both sides of violations on the frontline.",
-    "Russia and Ukraine have accused each other of multiple violations of the first of three holiday pauses in fighting, although the Kremlin on Friday said it was respecting the truce."
-   ],
-   "date": "2026-12-25"
   },
   {
    "id": "3a0477e767",
@@ -842,6 +763,76 @@
    "date": "2026-12-31"
   },
   {
+   "id": "f6fea3f23a",
+   "title": "Iran 'loaded, locked' against any renewed US strikes: foreign minister",
+   "link": "https://www.dw.com/en/iran-loaded-locked-against-any-renewed-us-strikes-foreign-minister/a-80324554?maca=en-rss-en-top-1022-rdf",
+   "source": "Deutsche Welle",
+   "summary": "Iranian Foreign Minister Abbas Araghchi has warned the US against further strikes following reports that President Donald Trump is weighing whether to resume major combat operations against Iran.",
+   "image_url": "https://i.cbc.ca/ais/35f29e61-c56d-4fb7-b44a-4d089eeb4410,1798716576873/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C287%2C5500%2C3093%29%3B",
+   "published": "2026-12-31T10:23:00+00:00",
+   "updated": "2027-01-01T06:13:43+00:00",
+   "first_reported": {
+    "source": "Deutsche Welle",
+    "published": "2026-12-31T10:23:00+00:00"
+   },
+   "all_sources": [
+    "Deutsche Welle",
+    "CBC News",
+    "BBC News",
+    "HuffPost",
+    "New York Times",
+    "The Hill",
+    "Fox News",
+    "Breitbart"
+   ],
+   "source_count": 8,
+   "article_count": 9,
+   "bias_breakdown": {
+    "Left": 1,
+    "Lean Left": 2,
+    "Center": 3,
+    "Right": 2
+   },
+   "bias_bar": {
+    "left_pct": 37,
+    "center_pct": 38,
+    "right_pct": 25,
+    "left": 3,
+    "center": 3,
+    "right": 2,
+    "unrated": 0,
+    "total": 8
+   },
+   "blindspot": null,
+   "is_blindspot": false,
+   "ownership_breakdown": {
+    "Government": 3,
+    "Corporation": 2,
+    "Media Conglomerate": 2,
+    "Other": 1
+   },
+   "topic": "Politics",
+   "places": [
+    {
+     "name": "US",
+     "region": "Americas"
+    },
+    {
+     "name": "Iran",
+     "region": "Middle East"
+    }
+   ],
+   "region": "Americas",
+   "score": 7.95,
+   "is_trending": true,
+   "bullet_points": [
+    "Iranian Foreign Minister Abbas Araghchi says Tehran is ready for war as Donald Trump reportedly weighs renewed military strikes against Iran.",
+    "Iranian Foreign Minister Abbas Araghchi has warned the US against further strikes following reports that President Donald Trump is weighing whether to resume major combat operations against Iran.",
+    "Iranian Foreign Minister Abbas Araghchi on Thursday warned the U.S. against renewing hostilities after The New York Times reported President Trump is considering fresh strikes, causing oil prices to jump."
+   ],
+   "date": "2027-01-01"
+  },
+  {
    "id": "a710938c29",
    "title": "US warship spotted off Cuba coast sparks military strike fears",
    "link": "https://www.independent.co.uk/news/world/americas/cuba-us-hersel-warship-trump-b3108673.html",
@@ -1126,71 +1117,76 @@
    "date": "2026-12-28"
   },
   {
-   "id": "dcda53e884",
-   "title": "Pakistan: Suicide bombing at funeral kills at least 27 people",
-   "link": "https://www.dw.com/en/pakistan-suicide-bombing-at-funeral-kills-at-least-27-people/a-80292052?maca=en-rss-en-top-1022-rdf",
-   "source": "Deutsche Welle",
-   "summary": "A suicide bomber blew himself up among mourners attending a funeral in the restive Khyber-Pakhtunkhwa province in northwestern Pakistan, in one of the deadliest attacks in the country in recent years.",
-   "image_url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4128x3096+0+0/resize/4128x3096!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fbd%2F24%2F60f4a21d4cc988610b01a8c1aaf4%2Fap26358333959409.jpg",
-   "published": "2026-12-24T11:13:06+00:00",
-   "updated": "2026-12-24T17:44:40+00:00",
+   "id": "31517e36bc",
+   "title": "7 members of same family among 18 killed in Israeli strikes across Gaza: health officials",
+   "link": "https://www.cbc.ca/news/world/israeli-strikes-gaza-january-1-9.7478867?cmp=rss",
+   "source": "CBC News",
+   "summary": "Israeli strikes in Gaza killed at least 18 people on New Year's Day, Palestinian officials said, the highest single-day death toll since Israeli Prime Minister Gadi Eisenkot took office more than three weeks ago.",
+   "image_url": "https://i.cbc.ca/ais/9bd9ef7e-12f3-4eeb-9803-962086fb84b1,1798799428754/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C255%2C4889%2C2750%29%3B",
+   "published": "2027-01-01T10:54:22+00:00",
+   "updated": "2027-01-01T16:15:29+00:00",
    "first_reported": {
-    "source": "NPR",
-    "published": "2026-12-24T11:13:06+00:00"
+    "source": "CBC News",
+    "published": "2027-01-01T10:54:22+00:00"
    },
    "all_sources": [
-    "NPR",
     "CBC News",
     "Deutsche Welle",
+    "Al Jazeera",
+    "New York Times",
     "BBC News",
-    "New York Post",
-    "New York Times"
+    "The Independent",
+    "New York Post"
    ],
-   "source_count": 6,
-   "article_count": 6,
+   "source_count": 7,
+   "article_count": 8,
    "bias_breakdown": {
-    "Lean Left": 3,
+    "Lean Left": 4,
     "Center": 2,
     "Lean Right": 1
    },
    "bias_bar": {
-    "left_pct": 50,
-    "center_pct": 33,
-    "right_pct": 17,
-    "left": 3,
+    "left_pct": 57,
+    "center_pct": 29,
+    "right_pct": 14,
+    "left": 4,
     "center": 2,
     "right": 1,
     "unrated": 0,
-    "total": 6
+    "total": 7
    },
-   "blindspot": null,
-   "is_blindspot": false,
+   "blindspot": "right",
+   "is_blindspot": true,
    "ownership_breakdown": {
-    "Government": 3,
-    "Independent": 1,
-    "Media Conglomerate": 1,
-    "Corporation": 1
+    "Government": 4,
+    "Corporation": 1,
+    "Individual": 1,
+    "Media Conglomerate": 1
    },
    "topic": "Conflict",
    "places": [
     {
-     "name": "Pakistan",
-     "region": "South Asia"
+     "name": "Israel",
+     "region": "Middle East"
     },
     {
-     "name": "Afghanistan",
-     "region": "South Asia"
+     "name": "Gaza",
+     "region": "Middle East"
+    },
+    {
+     "name": "Turkey",
+     "region": "Europe"
     }
    ],
-   "region": "South Asia",
-   "score": 3.897,
+   "region": "Middle East",
+   "score": 10.954,
    "is_trending": true,
    "bullet_points": [
-    "At least 27 people were killed and 20 wounded after a suicide bomber targeted a funeral in northwestern Pakistan, local officials said.",
-    "A suicide bomber blew himself up among mourners attending a funeral in the restive Khyber-Pakhtunkhwa province in northwestern Pakistan, in one of the deadliest attacks in the country in recent years.",
-    "A suspected suicide bombing at a funeral in the Khyber district of northwest Pakistan, along the border with Afghanistan, killed at least 19 people and wounded more than a dozen others on Thursday, police said."
+    "Israeli strikes in Gaza killed at least 18 people on New Year's Day, Palestinian officials said, the highest single-day death toll since Israeli Prime Minister Gadi Eisenkot took office more than three weeks ago.",
+    "Israeli strikes killed at least 14 people in Gaza, including seven from one family and a 4-year-old, health officials have said.",
+    "Attacks in Gaza have happened almost daily since Eisenkot took over as Prime Minister three weeks ago."
    ],
-   "date": "2026-12-25"
+   "date": "2027-01-01"
   },
   {
    "id": "71e0430e2f",
@@ -1387,73 +1383,136 @@
    "date": "2026-12-30"
   },
   {
-   "id": "6ef23ac791",
-   "title": "Pope Leo XIV calls for peace around the world at Christmas mass",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pope-leo-xiv-calls-for-peace-around-the-world-at-christmas-mass?traffic_source=rss",
-   "source": "Al Jazeera",
-   "summary": "Pope Leo XIV delivered a message of hope and peace during Christmas Eve Mass",
-   "image_url": "https://static.independent.co.uk/2026/12/24/22/2310718452..?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
-   "published": "2026-12-24T22:26:46+00:00",
-   "updated": "2026-12-25T14:29:32+00:00",
+   "id": "49cc5435ae",
+   "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
+   "link": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
+   "source": "NPR",
+   "summary": "At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said Thursday.",
+   "image_url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5724x3816+0+0/resize/5724x3816!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe2%2F88%2F712d5bae43a99d3e139def879a52%2Fap26365355706067.jpg",
+   "published": "2026-12-31T10:43:02+00:00",
+   "updated": "2027-01-01T16:06:53+00:00",
    "first_reported": {
-    "source": "The Independent",
-    "published": "2026-12-24T22:26:46+00:00"
+    "source": "CBC News",
+    "published": "2026-12-31T10:43:02+00:00"
    },
    "all_sources": [
-    "The Independent",
-    "New York Times",
-    "Al Jazeera",
+    "CBC News",
     "NPR",
-    "Deutsche Welle"
+    "New York Times",
+    "Deutsche Welle",
+    "Al Jazeera",
+    "BBC News"
    ],
-   "source_count": 5,
-   "article_count": 8,
+   "source_count": 6,
+   "article_count": 9,
    "bias_breakdown": {
     "Lean Left": 4,
-    "Center": 1
+    "Center": 2
    },
    "bias_bar": {
-    "left_pct": 80,
-    "center_pct": 20,
+    "left_pct": 67,
+    "center_pct": 33,
     "right_pct": 0,
     "left": 4,
-    "center": 1,
+    "center": 2,
     "right": 0,
     "unrated": 0,
-    "total": 5
+    "total": 6
    },
    "blindspot": "right",
    "is_blindspot": true,
    "ownership_breakdown": {
-    "Government": 2,
-    "Individual": 1,
-    "Corporation": 1,
-    "Independent": 1
+    "Government": 4,
+    "Independent": 1,
+    "Corporation": 1
    },
-   "topic": "Culture",
+   "topic": "Conflict",
    "places": [
     {
-     "name": "Ukraine",
-     "region": "Europe"
-    },
-    {
-     "name": "Gaza",
-     "region": "Middle East"
-    },
-    {
-     "name": "Sudan",
-     "region": "Africa"
+     "name": "India",
+     "region": "South Asia"
     }
    ],
-   "region": "Europe",
-   "score": 7.961,
+   "region": "South Asia",
+   "score": 9.411,
    "is_trending": true,
    "bullet_points": [
-    "Pope Leo XIV delivered a message of hope and peace during Christmas Eve Mass",
-    "Pope Leo XIV addressed the faithful at St. Peter’s Basilica and expressed hope that the “peace of Christmas” could spread across the world.",
-    "The pope said he hoped the \"peace of Christmas\" would spread around the world and warned of the dangers of artificial intelligence."
+    "At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said Thursday.",
+    "People in Indian-administered Kashmir have offered funeral prayers for victims of a devastating avalanche that killed at",
+    "At least 34 people were killed and dozens more possibly trapped after an avalanche struck a remote Himalayan community."
    ],
-   "date": "2026-12-25"
+   "date": "2027-01-01"
+  },
+  {
+   "id": "94b30081a1",
+   "title": "Trump reignites trade war by raising tariffs on Canadian cars and auto parts",
+   "link": "https://news.sky.com/story/donald-trump-reignites-trade-war-by-raising-tariffs-on-canadian-cars-and-auto-parts-13629038",
+   "source": "Sky News",
+   "summary": "US President Donald Trump has raised tariffs on cars imported from Canada in the latest round of a trade war the White House had launched against its neighbour.",
+   "image_url": "https://e3.365dm.com/27/01/1920x1080/skynews-trump-donald-trump_7445511.jpg?20270101074535",
+   "published": "2027-01-01T04:10:27+00:00",
+   "updated": "2027-01-01T14:16:47+00:00",
+   "first_reported": {
+    "source": "BBC News",
+    "published": "2027-01-01T04:10:27+00:00"
+   },
+   "all_sources": [
+    "BBC News",
+    "Sky News",
+    "Deutsche Welle",
+    "The Independent",
+    "Breitbart",
+    "Al Jazeera"
+   ],
+   "source_count": 6,
+   "article_count": 6,
+   "bias_breakdown": {
+    "Lean Left": 3,
+    "Center": 2,
+    "Right": 1
+   },
+   "bias_bar": {
+    "left_pct": 50,
+    "center_pct": 33,
+    "right_pct": 17,
+    "left": 3,
+    "center": 2,
+    "right": 1,
+    "unrated": 0,
+    "total": 6
+   },
+   "blindspot": null,
+   "is_blindspot": false,
+   "ownership_breakdown": {
+    "Government": 3,
+    "Telecom": 1,
+    "Individual": 1,
+    "Other": 1
+   },
+   "topic": "Business",
+   "places": [
+    {
+     "name": "US",
+     "region": "Americas"
+    },
+    {
+     "name": "Canada",
+     "region": "Americas"
+    },
+    {
+     "name": "China",
+     "region": "Asia-Pacific"
+    }
+   ],
+   "region": "Americas",
+   "score": 8.303,
+   "is_trending": true,
+   "bullet_points": [
+    "US President Donald Trump has raised tariffs on cars imported from Canada in the latest round of a trade war the White House had launched against its neighbour.",
+    "President Donald Trump raised tariffs on vehicles imported from Canada on Thursday in the latest round of an economic joust between the historic trading neighbours as the president works to shield U.S. industry, workers and national security.",
+    "Canada's Prime Minister Mark Carney slammed US President Donald Trump's move, saying the tariff hike violates a trade agreement."
+   ],
+   "date": "2027-01-01"
   },
   {
    "id": "a672124468",
@@ -1699,70 +1758,6 @@
     "Former Israeli Prime Minister Benjamin Netanyahu said rallies would continue until Gadi Eisenkot's new government was ousted."
    ],
    "date": "2026-12-27"
-  },
-  {
-   "id": "ac62ef8dfc",
-   "title": "What did Hasina achieve by trying to enter Bangladesh?",
-   "link": "https://www.dw.com/en/what-did-hasina-achieve-by-trying-to-enter-bangladesh/a-80315739?maca=en-rss-en-top-1022-rdf",
-   "source": "Deutsche Welle",
-   "summary": "Former Prime Minister Sheikh Hasina's attempt to return to Bangladesh from India has galvanized her supporters. But it is yet to be seen whether it will shake up Bangladeshi politics.",
-   "image_url": "https://e3.365dm.com/26/12/1920x1080/skynews-sheikh-hasina-bangladesh_7442847.jpg?20261228073206",
-   "published": "2026-12-28T06:25:00+00:00",
-   "updated": "2026-12-29T15:51:00+00:00",
-   "first_reported": {
-    "source": "Sky News",
-    "published": "2026-12-28T06:25:00+00:00"
-   },
-   "all_sources": [
-    "Sky News",
-    "New York Times",
-    "BBC News",
-    "Al Jazeera",
-    "Deutsche Welle"
-   ],
-   "source_count": 5,
-   "article_count": 6,
-   "bias_breakdown": {
-    "Lean Left": 3,
-    "Center": 2
-   },
-   "bias_bar": {
-    "left_pct": 60,
-    "center_pct": 40,
-    "right_pct": 0,
-    "left": 3,
-    "center": 2,
-    "right": 0,
-    "unrated": 0,
-    "total": 5
-   },
-   "blindspot": "right",
-   "is_blindspot": true,
-   "ownership_breakdown": {
-    "Government": 3,
-    "Telecom": 1,
-    "Corporation": 1
-   },
-   "topic": "Politics",
-   "places": [
-    {
-     "name": "India",
-     "region": "South Asia"
-    },
-    {
-     "name": "Bangladesh",
-     "region": "South Asia"
-    }
-   ],
-   "region": "South Asia",
-   "score": 7.645,
-   "is_trending": true,
-   "bullet_points": [
-    "Bangladesh's ousted prime minister Sheikh Hasina has failed to return home, where she faces the death penalty, after trying to enter from India.",
-    "Former Prime Minister Sheikh Hasina's attempt to return to Bangladesh from India has galvanized her supporters.",
-    "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka."
-   ],
-   "date": "2026-12-29"
   }
  ]
 }
