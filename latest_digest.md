@@ -1,729 +1,707 @@
-# News Digest - 2027-01-01
+# News Digest - 2027-01-02
 
-**60 stories** · 32 covered by 2+ outlets · 16 blindspots (4 missed by the left, 12 missed by the right)
+**60 stories** · 28 covered by 2+ outlets · 9 blindspots (3 missed by the left, 6 missed by the right)
 
 Ranked by how widely each story was covered. Bias ratings: AllSides (outlet level).
 
 ---
 
-## 1. 🔍 Russia, Ukraine enter 2-day New Year ceasefire and swap hundreds more prisoners
+## 1. The U.S. and Israel have launched new strikes against Iran
 
-**Conflict** · Ukraine, Russia · 9 sources · Coverage: L 56% · C 33% · R 11%
+**Conflict** · Iran, US, Israel · 11 sources · Coverage: L 46% · C 27% · R 27%
 
-**Blindspot for the Right:** covered mostly by left-leaning outlets.
-
-- Russia and Ukraine began a 48-hour ceasefire Thursday to mark the new year and swapped 700 more prisoners of war as part of the largest exchange since Moscow began its all-out invasion of its neighbour almost five years ago.
-- A planned New Year ceasefire between Russia and Ukraine has come into effect - after the two warring countries exchanged prisoners of war (POWs) for the second time in two days.
-- Following a 48-hour ceasefire around Christmas last week, another two-day truce started at midnight Moscow time.
+- The U.S. and Israel launched a new round of strikes on Iran.
+- The U.S. and Israel have launched joint strikes against Iran, targeting top officials and military sites.
+- The United States and Israel launched new military strikes against Iran on Friday, prompting a wave of Iranian attacks in response.
 
 **Headlines by outlet:**
 
-- Sky News (Lean Left): [New Year ceasefire between Russia and Ukraine takes effect - but violations reported](https://news.sky.com/story/new-year-ceasefire-between-russia-and-ukraine-takes-effect-after-two-sides-exchange-prisoners-of-war-13628815)
-- NPR (Lean Left): [Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners](https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire)
-- Deutsche Welle (Center): [Russia, Ukraine exchange 350 POWs each in latest swap](https://www.dw.com/en/russia-ukraine-exchange-350-pows-each-in-latest-swap/a-80325254?maca=en-rss-en-top-1022-rdf)
-- CBC News (Lean Left): [Russia and Ukraine enter 2-day New Year's ceasefire, swap hundreds more prisoners](https://www.cbc.ca/news/world/russia-ukraine-war-new-year-ceasefire-prisoner-swap-9.7477906?cmp=rss)
-- The Hill (Center): [Russia, Ukraine enter 2-day New Year ceasefire and swap hundreds more prisoners](https://thehill.com/policy/international/russia-ukraine-new-year-ceasefire-prisoner-swap-2026/)
-- BBC News (Center): [Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations](https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss)
-- New York Post (Lean Right): [Ukraine hails 2026 as the year it regained more territory from Russia than war’s previous 3 years combined](https://nypost.com/2026/12/31/world-news/ukraine-hails-2026-as-the-year-it-regained-more-territory-from-russia-than-wars-previous-3-years-combined/)
-- Al Jazeera (Lean Left): [Russia bookends ceasefires with attacks so Ukraine gets no respite](https://www.aljazeera.com/news/2027/1/1/russia-bookends-ceasefires-with-attacks-so-ukraine-gets-no-respite?traffic_source=rss)
-- The Independent (Lean Left): [Ukraine-Russia war latest: Kyiv and Moscow accuse each other of thousands of ceasefire violations over New Year](https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-putin-zelensky-frontline-gains-ceasefire-b3110927.html)
+- Deutsche Welle (Center): [US, Israel launch strikes on Iran, Trump and Israeli military say](https://www.dw.com/en/us-israel-launch-strikes-on-iran-trump-and-israeli-military-say/a-80333203?maca=en-rss-en-top-1022-rdf)
+- The Hill (Center): [US, Israel launch major new strikes against Iran](https://thehill.com/policy/defense/6312170-us-resumes-attacks-iran-trump/)
+- Breitbart (Right): [U.S., Israel Launch Major Strikes Against Iran — Supreme Leader Reportedly Targeted](https://www.breitbart.com/politics/2027/01/01/u-s-israel-launch-major-strikes-against-iran-supreme-leader-reportedly-targeted/)
+- NPR (Lean Left): [The U.S. and Israel have launched new strikes against Iran](https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran)
+- CBC News (Lean Left): [Trump holds news conference on U.S. and Israel's renewed war with Iran](https://www.cbc.ca/news/world/livestory/us-israel-strikes-iran-conflict-jan-2-9.7479106?cmp=rss)
+- The Independent (Lean Left): [Israel tried to kill Iran’s supreme leader in major new wave of strikes: report](https://www.independent.co.uk/news/world/middle-east/israel-iran-war-supreme-leader-trump-b3111223.html)
+- Breitbart (Right): [Schumer: Trump Thinks He Can 'Bomb His Way Out' of War with Iran amid Strikes on Islamic Republic](https://www.breitbart.com/politics/2027/01/01/schumer-trump-thinks-bomb-wayout-war-iran-strikes-islamic-republic/)
+- Breitbart (Right): [Renewed Iran Strikes Reportedly Include 'Mother of all Bombs' Weapon](https://www.breitbart.com/national-security/2027/01/01/renewed-iran-strikes-reportedly-include-mother-of-all-bombs-weapon/)
+- Al Jazeera (Lean Left): [Alerts issued as Iran attacks Gulf nations in response to US-Israel strikes](https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes?traffic_source=rss)
+- The Independent (Lean Left): [Trump’s 573-word Iran war statement in full after US and Israel launch new strikes](https://www.independent.co.uk/news/world/americas/us-politics/trump-iran-war-israel-strikes-statement-b3111250.html)
+- The Independent (Lean Left): [Iran targets Israel and Gulf countries after US-Israeli strikes kill senior leaders](https://www.independent.co.uk/news/world/middle-east/iran-attacks-israel-saudi-arabia-bahrain-kuwait-dubai-uae-war-b3111247.html)
+- Al Jazeera (Lean Left): [As US, Israel resume strikes on Iran, what happens next?](https://www.aljazeera.com/features/2027/1/2/as-us-israel-resume-strikes-on-iran-what-happens-next?traffic_source=rss)
+- Deutsche Welle (Center): [Iran retaliates after US, Israel launch new strikes](https://www.dw.com/en/iran-retaliates-after-us-israel-launch-new-strikes/live-80333504?maca=en-rss-en-top-1022-rdf)
+- New York Times (Lean Left): [Return to War](https://www.nytimes.com/2027/01/02/briefing/renewed-strikes-on-iran.html)
+- New York Times (Lean Left): [What sites have been targeted by the U.S., Israel and Iran?](https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-targets.html)
+- NPR (Lean Left): [Trump holds news conference on renewed attacks on Iran](https://www.npr.org/2027/01/02/nx-s1-6099132/trump-iran-attacks-news-conference)
+- Christian Science Monitor (Center): [U.S. and Israel target Iran’s leaders. Tehran retaliates across the Gulf region.](https://www.csmonitor.com/World/Middle-East/2027/0102/israel-iran-trump-war-tehran-gulf?icid=rss)
+- New York Post (Lean Right): [Israel launching ‘extensive strike’ targeting Iran’s largest nuclear site, IDF announces](https://nypost.com/2027/01/02/world-news/israel-launching-extensive-strike-on-irans-largest-nuclear-site-idf-announces/)
+- Al Jazeera (Lean Left): [An old enemy and new war: Israel returns to its decades old fight with Iran](https://www.aljazeera.com/news/2027/1/2/an-old-enemy-and-new-war-israel-returns-to-its-decades-old-fight-with-iran?traffic_source=rss)
+- The Independent (Lean Left): [Iran-US war latest: Trump says Tehran regime is ‘evil’ in rambling speech to justify new strikes](https://www.independent.co.uk/news/world/middle-east/iran-us-war-live-trump-israel-strikes-dubai-qatar-news-b3111245.html)
+- Fox News (Right): [Israel braces for prolonged Iran war but rules out regime change as military objective](https://www.foxnews.com/world/israel-braces-prolonged-iran-war-rules-out-regime-change-military-objective)
 
-## 2. 🔍 7 members of same family among 18 killed in Israeli strikes across Gaza: health officials
+## 2. US military drops 'Mother of All Bombs' for first time against Iran
 
-**Conflict** · Israel, Gaza, Turkey · 7 sources · Coverage: L 57% · C 29% · R 14%
+**Conflict** · US, Iran · 7 sources · Coverage: L 42% · C 29% · R 29%
+
+- The GBU-43 is the most powerful non-nuclear bomb in the US military arsenal.
+- The U.S. military dropped the so-called “Mother of All Bombs” — the U.S.'s largest non-nuclear bomb — on an Iranian island used by the Islamic Revolutionary Guard Corps (IRGC), the U.S. Central Command (Centcom) said late Friday.
+- US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.
+
+**Headlines by outlet:**
+
+- New York Post (Lean Right): [US drops ‘Mother of All Bombs’ on Iran for first time during fresh airstrikes](https://nypost.com/2027/01/01/us-news/us-drops-mother-of-all-bombs-on-iran-for-first-time/)
+- The Hill (Center): [US military drops 'Mother of All Bombs' for first time against Iran](https://thehill.com/policy/defense/6312471-us-mother-all-bombs-iran-irgc/)
+- Breitbart (Right): [U.S. Drops ‘Mother of All Bombs’ on Iran for First Time — Pickaxe Mountain Nuclear Site Reportedly Struck](https://www.breitbart.com/politics/2027/01/01/u-s-drops-mother-ofall-bombs-iran-first-time-pickaxe-mountain/)
+- New York Times (Lean Left): [What to Know about MOAB, the Massive Bomb Trump Says the U.S. Dropped on Iran](https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-moab-mother-of-all-bombs.html)
+- Al Jazeera (Lean Left): [Three reasons the US used the ‘Mother of All Bombs’ on Iran](https://www.aljazeera.com/video/newsfeed/2027/1/2/three-reasons-the-us-used-the-mother-of-all-bombs-on-iran?traffic_source=rss)
+- The Independent (Lean Left): [Use of ‘mother of all bombs’ marks turning point in Iran war](https://www.independent.co.uk/news/world/middle-east/us-bombs-iran-gbu43-b3111264.html)
+- BBC News (Center): [What we know about US and Israel's latest strikes on Iran](https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss)
+- BBC News (Center): [What is the 'Mother of All Bombs' and how powerful is this US weapon?](https://www.bbc.co.uk/news/articles/cx7vv79ge32yo?at_medium=RSS&at_campaign=rss)
+- New York Post (Lean Right): [What is the ‘MOAB’ the US dropped on Iran — and why has only Trump used it in combat?](https://nypost.com/2027/01/02/world-news/what-is-the-moab-the-21600-pound-bomb-the-us-dropped-on-iran/)
+
+## 3. 🔍 7 members of same family among 20 killed in Israeli strikes across Gaza: health officials
+
+**Conflict** · Israel, Gaza, Turkey · 6 sources · Coverage: L 67% · C 33% · R 0%
 
 **Blindspot for the Right:** covered mostly by left-leaning outlets.
 
-- Israeli strikes in Gaza killed at least 18 people on New Year's Day, Palestinian officials said, the highest single-day death toll since Israeli Prime Minister Gadi Eisenkot took office more than three weeks ago.
 - Israeli strikes killed at least 14 people in Gaza, including seven from one family and a 4-year-old, health officials have said.
-- Attacks in Gaza have happened almost daily since Eisenkot took over as Prime Minister three weeks ago.
+- Israeli strikes in Gaza killed at least 20 people on Friday, Palestinian officials said, the highest single-day death toll in the devastated territory since Gadi Eisenkot replaced Benjamin Netanyahu as Israeli prime minister more than three weeks ago.
+- The strikes killed a medic and his family, including two children, in their Gaza City home.
 
 **Headlines by outlet:**
 
-- CBC News (Lean Left): [7 members of same family among 18 killed in Israeli strikes across Gaza: health officials](https://www.cbc.ca/news/world/israeli-strikes-gaza-january-1-9.7478867?cmp=rss)
+- CBC News (Lean Left): [7 members of same family among 20 killed in Israeli strikes across Gaza: health officials](https://www.cbc.ca/news/world/israeli-strikes-gaza-january-1-9.7478867?cmp=rss)
 - Deutsche Welle (Center): [Family killed as Israeli strikes on Gaza continue](https://www.dw.com/en/family-killed-as-israeli-strikes-on-gaza-continue/a-80331052?maca=en-rss-en-top-1022-rdf)
-- Al Jazeera (Lean Left): [New Year attacks kill seven relatives of Al Jazeera reporter in Gaza](https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-attacks-kill-seven-relatives-of-al-jazeera-reporter-in-gaza?traffic_source=rss)
-- Al Jazeera (Lean Left): [Hundreds of thousands march in Istanbul in solidarity with Gaza](https://www.aljazeera.com/video/newsfeed/2027/1/1/hundreds-of-thousands-march-in-istanbul-in-solidarity-with-gaza-2?traffic_source=rss)
-- New York Times (Lean Left): [Israeli Strikes Kill 14 People in Gaza, Health Officials Say](https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html)
-- BBC News (Center): [Israeli attacks kill 14 Palestinians in Gaza, medics and witnesses say](https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss)
-- The Independent (Lean Left): [‘My hope for change in Gaza has faded already’](https://www.independent.co.uk/news/world/middle-east/gaza-floods-israel-children-hypothermia-b3109257.html)
-- New York Post (Lean Right): [Israeli strikes kill 18 in Gaza — highest daily death toll under PM Eisenkot](https://nypost.com/2027/01/01/world-news/israeli-strikes-kill-18-in-gaza-highest-daily-death-toll-under-pm-eisenkot/)
+- The Independent (Lean Left): [Israeli strikes in Gaza kill 20 in highest daily toll under Eisenkot](https://www.independent.co.uk/news/world/middle-east/israeli-strikes-gaza-ceasefire-eisenkot-b3111166.html)
+- BBC News (Center): [Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say](https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss)
+- New York Times (Lean Left): [Israeli Strikes Kill 18 People in Gaza, Health Officials Say](https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html)
+- Al Jazeera (Lean Left): [Jerusalem Daily: Israel kills people in Gaza and Iran](https://www.aljazeera.com/video/newsfeed/2027/1/2/jerusalem-daily-israel-kills-people-in-gaza-and-iran?traffic_source=rss)
 
-## 3. 🔍 India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir
+## 4. 🔍 Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations
 
-**Conflict** · India · 6 sources · Coverage: L 67% · C 33% · R 0%
+**Conflict** · Ukraine, Russia, US · 5 sources · Coverage: L 60% · C 20% · R 20%
 
 **Blindspot for the Right:** covered mostly by left-leaning outlets.
 
-- At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said Thursday.
-- People in Indian-administered Kashmir have offered funeral prayers for victims of a devastating avalanche that killed at
-- At least 34 people were killed and dozens more possibly trapped after an avalanche struck a remote Himalayan community.
+- Ukraine and Russia have accused each other of violating the latest truce thousands of times with drone attacks and shelling.
+- The U.S. military monitoring the Ukraine holiday ceasefire reports activity ongoing as both sides accuse each other of breaking the truce.
+- The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.
 
 **Headlines by outlet:**
 
-- CBC News (Lean Left): [At least 65 people killed in avalanche in Indian Kashmir amid worst snowfall in decades](https://www.cbc.ca/news/world/kashmir-avalanche-snow-people-killed-9.7477876?cmp=rss)
-- NPR (Lean Left): [India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir](https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir)
-- New York Times (Lean Left): [Deadly Avalanche Smothers Village in Kashmir, With Scores Feared Dead](https://www.nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html)
-- Deutsche Welle (Center): [India news: Race to find 34 people missing under snow in Kashmir](https://www.dw.com/en/india-news-race-to-find-34-people-missing-under-snow-in-kashmir/live-80329519?maca=en-rss-en-top-1022-rdf)
-- CBC News (Lean Left): [Deep snow, bad weather hamper rescue efforts after deadly avalanche in Kashmir](https://www.cbc.ca/news/world/kashmir-rescue-efforts-snow-avalanche-9.7478873?cmp=rss)
-- Al Jazeera (Lean Left): [Indian-administered Kashmir mourns avalanche victims](https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-msv-gurez-avalanche-kashmir-rescue?traffic_source=rss)
-- BBC News (Center): [News of Kashmir avalanche did not reach outside world for days, locals tell BBC](https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss)
-- Al Jazeera (Lean Left): [Kashmiri man mourns 28 family members killed in avalanche](https://www.aljazeera.com/video/newsfeed/2027/1/1/1-1-sv-gurez-avalanche-family-loss?traffic_source=rss)
-- New York Times (Lean Left): [Before Deadly Kashmir Avalanche, Villagers Warned of Danger Above Them](https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html)
+- BBC News (Center): [Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations](https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss)
+- Breitbart (Right): [Ukraine Ceasefire Monitoring Reports 'Activity at the Line of Contact' During Truce](https://www.breitbart.com/europe/2027/01/01/ukraine-ceasefire-monitoring-reports-activity-at-the-line-of-contact/)
+- Sky News (Lean Left): [Ukraine and Russia accuse each other of thousands of New Year truce violations](https://news.sky.com/story/ukraine-and-russia-accuse-each-other-of-thousands-of-new-year-truce-violations-13629101)
+- CBC News (Lean Left): [Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations](https://www.cbc.ca/news/world/russia-ukraine-war-new-years-day-ceasefire-9.7478906?cmp=rss)
+- The Independent (Lean Left): [Ukraine-Russia war latest: Putin’s forces strike ‘ship carrying military cargo’ in Black Sea after New Year truce ends](https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-putin-zelensky-casualties-truce-b3111286.html)
 
-## 4. Trump reignites trade war by raising tariffs on Canadian cars and auto parts
+## 5. Iranian Supreme Leader Mojtaba Khamenei believed to be killed in US-Israel strikes: reports
 
-**Business** · US, Canada, China · 6 sources · Coverage: L 50% · C 33% · R 17%
+**Conflict** · Iran, Israel, US · 4 sources · Coverage: L 50% · C 0% · R 50%
+
+- President Trump said there is a 50-50 to 70-30 chance Iran's Supreme Leader Mojtaba Khamenei was killed in recent U.S. military strikes.
+- Iranian Supreme Leader Mojtaba Khamenei is believed dead after a joint US-Israeli airstrike flattened his bunker in Mashhad, according to reports.
+- Three Israeli defense officials said that Israel assessed that the supreme leader, Ayatollah Mojtaba Khamenei, was assassinated.
+
+**Headlines by outlet:**
+
+- New York Post (Lean Right): [US and Israel strike Iran, target Mojtaba Khamenei in escalation after 10 months of fighting](https://nypost.com/2027/01/01/world-news/trump-orders-new-strikes-on-iran-escalating-war-after-10-months-of-fighting/)
+- Fox News (Right): [Israeli warplanes target Iran's Supreme Leader Mojtaba Khamenei's Mashhad bunker, other top regime officials](https://www.foxnews.com/world/israeli-warplanes-target-irans-supreme-leader-mojtaba-khameneis-mashhad-bunker-other-top-regime-officials)
+- New York Post (Lean Right): [Trump says there’s a ‘50-50, maybe 70-30’ chance Khamenei is dead](https://nypost.com/2027/01/01/world-news/trump-says-theres-a-50-50-maybe-70-30-chance-khamenei-is-dead/)
+- The Independent (Lean Left): [Mojtaba Khamenei: Iran’s supreme leader targeted by Trump after vanishing for a year](https://www.independent.co.uk/news/world/middle-east/iran-mojtaba-khamenei-supreme-leader-ayatollah-b3111265.html)
+- New York Post (Lean Right): [Iranian Supreme Leader Mojtaba Khamenei believed to be killed in US-Israel strikes: reports](https://nypost.com/2027/01/02/world-news/iranian-supreme-leader-mojtaba-khamenei-believed-to-be-killed-in-us-israel-strikes-reports/)
+- New York Times (Lean Left): [Live Updates: President Trump Addresses the Nation After Night of Heavy Strikes on Iran](https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes)
+
+## 6. WATCH LIVE: Trump gives update on new US-Israel strikes on Iran
+
+**Conflict** · US, Iran, Israel · 4 sources · Coverage: L 50% · C 0% · R 50%
+
+- President Donald Trump is holding a press conference at Mar-a-Lago at 9 a.m. on Saturday, hours after the United States and Israel conducted new military strikes in Iran.
+- President Donald Trump speaks to the media about the renewed military strikes against Iran that began Friday evening on Saturday, January 2.
+- Trump said the renewed strikes "dwarfed" the strikes on Iran that began the conflict in February.
+
+**Headlines by outlet:**
+
+- New York Times (Lean Left): [Trump says he will hold a news conference Saturday morning.](https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/trump-to-hold-a-news-conference-saturday-morning)
+- Washington Examiner (Lean Right): [WATCH LIVE: Trump gives update on new US-Israel strikes on Iran](https://www.washingtonexaminer.com/policy/defense/4850111/watch-live-trump-update-new-us-israel-strike-iran/)
+- Breitbart (Right): [Watch Live: Donald Trump Holds Press Conference on Renewed Iran Strikes](https://www.breitbart.com/middle-east/2027/01/02/watch-live-donald-trump-holds-press-conference-on-renewed-iran-strikes/)
+- Al Jazeera (Lean Left): [Trump touts scale of Iran strikes during Mar-a-Lago press conference](https://www.aljazeera.com/news/2027/1/2/trump-touts-scale-of-iran-strikes-during-mar-a-lago-press-conference?traffic_source=rss)
+
+## 7. Saudi Arabia shoots down 5 Iranian missiles as Tehran targets US Gulf allies
+
+**Conflict** · Saudi Arabia, Iran, US · 3 sources · Coverage: L 67% · C 0% · R 33%
+
+- The Saudi Defense Ministry said the projectiles were bound for Al-Kharj, a region southeast of Riyadh that is home to a military base housing American troops.
+- No deaths or injuries reported at any of the US embassy buildings as Tehran retaliates against US-Israeli strikes.
+- Missile and drone attacks by the Houthi militia of Yemen have killed and wounded dozens of people in Riyadh, and left scars on towers.
+
+**Headlines by outlet:**
+
+- New York Times (Lean Left): [Attacks Bring War Home to Saudi Arabia’s Capital, Stirring Fear and Resolve](https://www.nytimes.com/2027/01/01/world/middleeast/riyadh-saudi-arabia-houthi-attacks.html)
+- New York Times (Lean Left): [Saudi Arabia urges de-escalation.](https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/saudi-arabia-urges-de-escalation)
+- New York Post (Lean Right): [Saudi Arabia shoots down 5 Iranian missiles as Tehran targets US Gulf allies](https://nypost.com/2027/01/01/world-news/saudi-arabia-shoots-down-5-iranian-missiles-as-tehran-targets-us-gulf-allies/)
+- Al Jazeera (Lean Left): [US embassies in Saudi Arabia, Qatar, Iraq targeted in Iranian attacks](https://www.aljazeera.com/news/2027/1/2/us-embassies-in-saudi-arabia-qatar-iraq-targeted-in-iranian-attacks?traffic_source=rss)
+
+## 8. Avalanches kill at least 72 in remote part of Kashmir
+
+**World** · India · 3 sources · Coverage: L 67% · C 0% · R 33%
+
+- At least 72 people have died after a series of avalanches in a remote part of Indian-controlled Kashmir, officials have said.
+- Rescuers searched a third day after avalanches killed at least 72 people in Kashmir's remote Gurez Valley, police said.
+- Dozens of people have died or gone missing after avalanches buried a remote village in the Gurez valley this week.
+
+**Headlines by outlet:**
+
+- NPR (Lean Left): [Avalanches kill dozens in the Indian Himalayas](https://www.npr.org/2027/01/01/nx-s1-6097335/avalanches-kill-dozens-in-the-indian-himalayas)
+- Sky News (Lean Left): [Avalanches kill at least 72 in remote part of Kashmir](https://news.sky.com/story/at-least-72-people-die-in-avalanches-in-remote-part-of-kashmir-officials-say-13629319)
+- Fox News (Right): [Rescuers brave freezing cold in third day of searching after Kashmir avalanches kill 72](https://www.foxnews.com/world/rescuers-brave-freezing-cold-third-day-searching-after-kashmir-avalanches-kill-72)
+
+## 9. 🔍 US raises tariffs on Canadian vehicles, auto parts
+
+**Politics** · US, Canada · 4 sources · Coverage: L 75% · C 25% · R 0%
+
+**Blindspot for the Right:** covered mostly by left-leaning outlets.
 
 - US President Donald Trump has raised tariffs on cars imported from Canada in the latest round of a trade war the White House had launched against its neighbour.
-- President Donald Trump raised tariffs on vehicles imported from Canada on Thursday in the latest round of an economic joust between the historic trading neighbours as the president works to shield U.S. industry, workers and national security.
+- The decision by the White House to boost tariffs on Canadian autos comes as many Canadians say they would rather stand fast than give in to coercion.
 - Canada's Prime Minister Mark Carney slammed US President Donald Trump's move, saying the tariff hike violates a trade agreement.
 
 **Headlines by outlet:**
 
-- BBC News (Center): [Trump raises US auto tariffs on Canada in trade war escalation](https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss)
 - Sky News (Lean Left): [Trump reignites trade war by raising tariffs on Canadian cars and auto parts](https://news.sky.com/story/donald-trump-reignites-trade-war-by-raising-tariffs-on-canadian-cars-and-auto-parts-13629038)
 - Deutsche Welle (Center): [US raises tariffs on Canadian vehicles, auto parts](https://www.dw.com/en/us-raises-tariffs-on-canadian-vehicles-auto-parts/a-80329986?maca=en-rss-en-top-1022-rdf)
-- The Independent (Lean Left): [Trump raises tariffs on cars from Canada to 35% in latest protectionist move](https://www.independent.co.uk/news/world/americas/trump-canadian-auto-tariff-news-35-b3110994.html)
-- Breitbart (Right): [Trump Boosts Tariffs on Canadian Vehicle Imports to 35% from 25%](https://www.breitbart.com/politics/2027/01/01/trump-boosts-tariffs-on-canadian-vehicle-imports-to-35-from-25/)
-- Al Jazeera (Lean Left): [Trump raises Canada car tariffs: Why it’s a major escalation of trade war](https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war?traffic_source=rss)
+- New York Times (Lean Left): [Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada](https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html)
+- CBC News (Lean Left): [Democrats to combat tariffs in Congress, but have limited sway over Trump's auto rate hikes](https://www.cbc.ca/news/world/democrats-combat-tariffs-congress-9.7479037?cmp=rss)
 
-## 5. Iran 'loaded, locked' against any renewed US strikes: foreign minister
+## 10. 4 US embassies attacked across Middle East in retaliation against strikes on Iran: officials
 
-**Politics** · US, Iran · 8 sources · Coverage: L 37% · C 38% · R 25%
+**Conflict** · US, Iran, Saudi Arabia · 2 sources · Coverage: L 50% · C 0% · R 50%
 
-- Iranian Foreign Minister Abbas Araghchi says Tehran is ready for war as Donald Trump reportedly weighs renewed military strikes against Iran.
-- Iranian Foreign Minister Abbas Araghchi has warned the US against further strikes following reports that President Donald Trump is weighing whether to resume major combat operations against Iran.
-- Iranian Foreign Minister Abbas Araghchi on Thursday warned the U.S. against renewing hostilities after The New York Times reported President Trump is considering fresh strikes, causing oil prices to jump.
-
-**Headlines by outlet:**
-
-- Deutsche Welle (Center): [Iran 'loaded, locked' against any renewed US strikes: foreign minister](https://www.dw.com/en/iran-loaded-locked-against-any-renewed-us-strikes-foreign-minister/a-80324554?maca=en-rss-en-top-1022-rdf)
-- CBC News (Lean Left): ['Do not threaten us': Iran warns it's ready for return to war as Trump said to mull resuming strikes](https://www.cbc.ca/news/world/iran-war-trump-strikes-9.7477890?cmp=rss)
-- BBC News (Center): [Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes](https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss)
-- HuffPost (Left): [Iran Warns It Is ‘Ready’ For Renewed War As Trump Weighs Resuming Strikes](https://www.huffpost.com/entry/iran-warns-ready-return-war-trump-said-mull-resuming-strikes_n_6b364cd1e4b0a1b65003dd99)
-- New York Times (Lean Left): [Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes](https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html)
-- The Hill (Center): [Iran warns US against renewed strikes as oil prices jump](https://thehill.com/policy/international/6309563-iran-warning-renewed-strikes-retaliation-oil-prices/)
-- Fox News (Right): [Iran declares it's 'ready for war' as Trump reportedly weighs renewed military strikes](https://www.foxnews.com/world/iran-declares-its-ready-war-trump-reportedly-weighs-renewed-military-strikes)
-- Breitbart (Right): [More Threats from Iran: Top Diplomat Says 'Prepared for War' with U.S.](https://www.breitbart.com/middle-east/2026/12/31/more-threats-iran-top-diplomat-says-prepared-war-with-u-s/)
-- BBC News (Center): ['Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes](https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss)
-
-## 6. Trump signs legislation banning Chinese cars through 2042
-
-**Politics** · US, China · 4 sources · Coverage: L 25% · C 50% · R 25%
-
-- President Trump signed a bill Wednesday that would ban Chinese cars through at least 2042, after receiving bipartisan support in Congress to help the U.S. auto industry and protect national security.
-- President Donald Trump signed a bill late Wednesday night effectively banning Chinese cars from being sold in the U.S. until at least 2042.
-- Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?
+- Four American embassies came under attack across the Middle East Saturday as Iran retaliated against a fresh wave of US and Israeli strikes, according to officials and news reports.
+- Debris from Iran’s attacks killed at least...
+- Gulf and global airlines have delayed and cancelled flights to, from and within the region.
 
 **Headlines by outlet:**
 
-- BBC News (Center): [Trump signs legislation to ban Chinese cars from US market](https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss)
-- Breitbart (Right): [Trump Signs Bill Banning Chinese Car Sales from U.S. Until at Least 2042](https://www.breitbart.com/politics/2026/12/31/trump-signs-bill-banning-chinese-car-sales-from-u-s-until-at-least-2042/)
-- BBC News (Center): [Why has the US banned Chinese cars?](https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss)
-- The Hill (Center): [Trump signs legislation banning Chinese cars through 2042](https://thehill.com/homenews/administration/6310107-trump-chinese-car-ban-national-security/)
-- The Independent (Lean Left): [China vows to retaliate for US law banning Chinese cars from roads](https://www.independent.co.uk/news/world/americas/us-politics/cars-made-in-china-retaliation-trump-us-law-b3111074.html)
+- Al Jazeera (Lean Left): [New wave of US-Iran strikes disrupts air travel across Middle East](https://www.aljazeera.com/news/2027/1/2/new-wave-of-us-iran-strikes-disrupts-air-travel-across-middle-east?traffic_source=rss)
+- New York Post (Lean Right): [4 US embassies attacked across Middle East in retaliation against strikes on Iran: officials](https://nypost.com/2027/01/02/world-news/us-embassies-attacked-across-middle-east-in-retaliation-against-strikes-on-iran-officials/)
 
-## 7. 🔍 New Year’s 2027: Celebrations Around the World
+## 11. How fresh attacks on Iran by US and Israel have unfolded
 
-**World** · New Zealand · 4 sources · Coverage: L 50% · C 50% · R 0%
+**Conflict** · Israel, Iran, Saudi Arabia · 2 sources · Coverage: L 50% · C 50% · R 0%
 
-**Blindspot for the Right:** covered mostly by left-leaning outlets.
-
-- From the Pacific islands to New York's Times Square, people around the world bid farewell to 2026 and welcomed 2027.
-- See how people across the globe ushered in the new year.
-- People around the world ushered in 2027 with a riot of colour - see some of the best pictures.
+- The attacks have sparked a new wave of hostilities across the Gulf, as explosions are heard in Dubai, Qatar, Bahrain, Saudi Arabia, while Israel, Jordan and Kuwait say they are responding to missile threats.
 
 **Headlines by outlet:**
 
-- CBC News (Lean Left): [World welcomes 2027 with fireworks and celebration](https://www.cbc.ca/news/world/new-years-celebrations-2027-9.7478548?cmp=rss)
-- BBC News (Center): [Fireworks, drones and bell tolling at new year celebrations across the world](https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss)
-- New York Times (Lean Left): [New Year’s 2027: Celebrations Around the World](https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html)
-- Deutsche Welle (Center): [New Year's Eve: How the world ushered in 2027](https://www.dw.com/en/new-year-s-eve-how-the-world-ushered-in-2027/live-80324032?maca=en-rss-en-top-1022-rdf)
-- BBC News (Center): [In pictures: World rings in new year with spectacular celebrations](https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss)
+- New York Times (Lean Left): [Jordan says it is facing a missile attack.](https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/jordan-says-it-is-facing-a-missile-attack)
+- New York Times (Lean Left): [Kuwait says it is intercepting missile attacks from Iran.](https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/kuwait-says-it-is-intercepting-missile-attacks-from-iran)
+- BBC News (Center): [How fresh attacks on Iran by US and Israel have unfolded](https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss)
 
-## 8. 'A flood of emotions' - One year on from deadly Swiss ski resort fire
+## 12. 🔍 Pope Leo calls for peace and salvation in New Year's message
 
-**Climate & Environment** · 3 sources · Coverage: L 34% · C 33% · R 33%
-
-- Families, friends, strangers and authorities are marking the somber anniversary of a deadly nightclub inferno that broke out as young revelers rang in 2026 in a Swiss Alpine resort.
-- Survivors and bereaved families gather in Crans-Montana, a year after a blaze which killed 41 people during new year celebrations.
-- As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.
-
-**Headlines by outlet:**
-
-- New York Post (Lean Right): [Mourners gather at Swiss Alpine ski resort to mark anniversary of nightclub fire that left 41 dead](https://nypost.com/2027/01/01/world-news/mourners-mark-anniversary-of-deadly-swiss-new-years-fire-at-crans-montana-ski-resort/)
-- BBC News (Center): ['A flood of emotions' - One year on from deadly Swiss ski resort fire](https://www.bbc.co.uk/news/videos/cmlyygv2xp23o?at_medium=RSS&at_campaign=rss)
-- BBC News (Center): ['Every step we take is a victory': One year on from deadly Swiss ski resort fire](https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss)
-- The Independent (Lean Left): [Mourners mark anniversary of deadly nightclub fire at Swiss ski resort](https://www.independent.co.uk/news/world/europe/switzerland-bar-fire-ski-resort-le-constellation-b3111012.html)
-
-## 9. Gucci Parent Company CEO Apologizes for Saying Brand's Top Spenders Were Milked 'Like Cows'
-
-**Business** · Italy · 4 sources · Coverage: L 25% · C 25% · R 50%
-
-- Luca de Meo, CEO of Kering, the parent company of Italian luxury fashion house Gucci, apologized Wednesday for calling the brand’s wealthiest clients “crazies” who could be milked “like cows” in leaked remarks.
-- Kering CEO Luca de Meo has apologized for comments made to Gucci employees, describing luxury consumers as being “milked like cows.”.
-- Fashion insiders have called on shoppers to boycott the brand as the luxury company is plunged into crisis over the scandal, according to The Times.
-
-**Headlines by outlet:**
-
-- BBC News (Center): [Boss of Gucci owner apologises after saying they 'milk' big spenders like cows](https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss)
-- HuffPost (Left): [Kering CEO Apologizes For Saying Gucci’s Biggest Spenders Were Milked ‘Like Cows’](https://www.huffpost.com/entry/italy-fashion-gucci-backlash_n_6b357b6ce4b0a1b65003bdbb)
-- Breitbart (Right): [Gucci Parent Company CEO Apologizes for Saying Brand's Top Spenders Were Milked 'Like Cows'](https://www.breitbart.com/europe/2026/12/31/gucci-parent-company-ceo-apologizes-for-saying-brands-top-spenders-were-milked-like-cows/)
-- Daily Mail (Lean Right): [Gucci boss urged to resign after insulting top customers - who contribute 30% of revenue - as 'cows to be milked'](https://www.dailymail.com/news/article-16405297/Gucci-boss-urged-resign-customers-cows.html?ns_mchannel=rss&ns_campaign=1490&ito=1490)
-
-## 10. 🔍 Pope urges peace and salvation for world dominated by 'worship of power'
-
-**Culture** · 4 sources · Coverage: L 100% · C 0% · R 0%
+**Culture** · US · 3 sources · Coverage: L 67% · C 33% · R 0%
 
 **Blindspot for the Right:** covered mostly by left-leaning outlets.
 
 - Pope Leo XIV opened the new year on Friday by calling for peace and salvation for a world dominated by the "worship of power" and thirst for technological progress.
+- The first US pope said neither "the worship of power" nor accelerating technological progress can guarantee the salvation the world needs.
 - The pope celebrated the new year with a call for harmony in a world he described as too often focused on “the worship of power.”
-- Celebrating Mass at St Peter’s Basilica, Pope Leo warned against the ‘worship of power’ in his New Year’s Day address.
 
 **Headlines by outlet:**
 
 - NPR (Lean Left): [Pope urges peace and salvation for world dominated by 'worship of power'](https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message)
-- The Independent (Lean Left): [Pope calls for peace and salvation in New Year’s homily](https://www.independent.co.uk/news/world/europe/pope-leo-xiv-world-day-of-peace-b3111034.html)
+- Deutsche Welle (Center): [Pope Leo calls for peace and salvation in New Year's message](https://www.dw.com/en/pope-leo-calls-for-peace-and-salvation-in-new-year-s-message/a-80332013?maca=en-rss-en-top-1022-rdf)
 - New York Times (Lean Left): [As Conflicts Rage Globally, Pope Leo XIV Appeals for Peace](https://www.nytimes.com/2027/01/01/world/europe/pope-peace-day-homily.html)
-- Al Jazeera (Lean Left): [Pope Leo warns against ‘worship of power’ in New Year address](https://www.aljazeera.com/video/newsfeed/2027/1/1/pope-leo-warns-against-worship-of-power-in-new-year-address?traffic_source=rss)
 
-## 11. 🔍 Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country
-
-**Politics** · Cuba, US · 3 sources · Coverage: L 67% · C 33% · R 0%
-
-**Blindspot for the Right:** covered mostly by left-leaning outlets.
-
-- President Trump says he expects the Castro family "would be leaving" Cuba and "all options" remain on the table.
-- President Donald Trump also threatens ‘all options are open’ if talks with Havana fail following Monday’s attack.
-- Castro stepped down as Communist Party leader in 2021 but remains influential in Cuba's political sphere.
-
-**Headlines by outlet:**
-
-- BBC News (Center): [Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country](https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss)
-- The Independent (Lean Left): [US-Cuba strikes latest: Trump says Castros could leave and that he is working to get stranded Americans out](https://www.independent.co.uk/news/world/americas/cuba-trump-strikes-havana-live-updates-b3110941.html)
-- Al Jazeera (Lean Left): [Cuba’s Castro makes first address since US attack](https://www.aljazeera.com/news/2027/1/1/cubas-castro-makes-first-address-since-us-attack?traffic_source=rss)
-
-## 12. Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations
-
-**Conflict** · Ukraine, Russia, US · 2 sources · Coverage: L 50% · C 0% · R 50%
-
-- Russian attacks across Ukraine killed six people and wounded 15 after the start of a U.S.-brokered ceasefire to mark the New Year's holiday, Ukraine's General Staff said Friday.
-- Russia was accused of breaking the US-backed holiday cease-fire with Ukraine on Thursday after one of its drones killed a child, officials said.
-
-**Headlines by outlet:**
-
-- New York Post (Lean Right): [Child killed by Russian drone in violation of holiday cease-fire, Ukraine says](https://nypost.com/2026/12/31/world-news/child-killed-by-russian-drone-in-violation-of-holiday-cease-fire-ukraine-says/)
-- CBC News (Lean Left): [Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations](https://www.cbc.ca/news/world/russia-ukraine-war-new-years-day-ceasefire-9.7478906?cmp=rss)
-
-## 13. Trump celebrates New Year at Mar-a-Lago by complaining Iran military official stole his war term
-
-**Politics** · US, Iran · 2 sources · Coverage: L 50% · C 0% · R 50%
-
-- President Donald Trump is meeting with Cabinet members at Mar-a-Lago to discuss Iran.
-- ‘They copied my term,’ Trump complained about an idiom that dates back to the late 1700s.
-
-**Headlines by outlet:**
-
-- Fox News (Right): [Trump convenes national security meeting at Mar-a-Lago to weigh Iran move](https://www.foxnews.com/world/trump-convenes-cabinet-level-national-security-meeting-iran-mar-a-lago)
-- The Independent (Lean Left): [Trump celebrates New Year at Mar-a-Lago by complaining Iran military official stole his war term](https://www.independent.co.uk/news/world/americas/us-politics/trump-new-year-mar-a-lago-iran-b3111075.html)
-
-## 14. 🔍 Revealed: Russian woman, 23, wanted for hacking supermarket freezers across Europe
-
-**World** · Russia, US · 2 sources · Coverage: L 0% · C 0% · R 100%
-
-**Blindspot for the Left:** covered mostly by right-leaning outlets.
-
-- The United States and other Western governments believe the hacking group is sponsored by the Russian government via its federal youth agency.
-- Last year, hundreds of food stores on the continent descended into chaos after they were targeted by cyber attackers who shut down their refrigeration systems.
-
-**Headlines by outlet:**
-
-- New York Post (Lean Right): [Glamorous Russian hacker, 23, wanted for supermarket freezer attack that spoiled millions worth of food](https://nypost.com/2026/12/31/world-news/glamorous-russian-hacker-23-wanted-for-supermarket-freezer-attack-that-spoiled-millions-in-food/)
-- Daily Mail (Lean Right): [Revealed: Russian woman, 23, wanted for hacking supermarket freezers across Europe](https://www.dailymail.com/news/article-16405709/Russian-woman-hacking-supermarket-freezers.html?ns_mchannel=rss&ns_campaign=1490&ito=1490)
-
-## 15. 🔍 Lebanon Says 24 Security Officers Hurt in Hezbollah Protests
-
-**Conflict** · Lebanon, Iran · 2 sources · Coverage: L 100% · C 0% · R 0%
-
-**Blindspot for the Right:** covered mostly by left-leaning outlets.
-
-- Lebanese army says two people were arrested in connection with Thursday's Hezbollah protests in Beirut.
-- The Lebanese army said that army personnel and police officers were attacked, as a monthlong standoff between the government and Hezbollah, the Iran-backed militia, intensifies.
-
-**Headlines by outlet:**
-
-- Al Jazeera (Lean Left): [Lebanon says 24 soldiers, security personnel, wounded by protesters](https://www.aljazeera.com/news/2027/1/1/lebanon-says-24-soldiers-security-personnel-wounded-by-protesters?traffic_source=rss)
-- New York Times (Lean Left): [Lebanon Says 24 Security Officers Hurt in Hezbollah Protests](https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html)
-
-## 16. 🔍 US intelligence did not believe there was imminent threat from Cuban drones before airstrike
-
-**Conflict** · US, Cuba · 2 sources · Coverage: L 100% · C 0% · R 0%
-
-**Blindspot for the Right:** covered mostly by left-leaning outlets.
-
-- US Intelligence agencies stopped short of warning of an imminent threat from Cuban drones before the Havana airstrike, a letter to Congress has said.
-- U.S. intel agencies have briefed Congress on Cuba’s drone program but didn't assess an imminent threat before President Donald Trump's strike
-
-**Headlines by outlet:**
-
-- Sky News (Lean Left): [US intelligence did not believe there was imminent threat from Cuban drones before airstrike](https://news.sky.com/story/us-intelligence-did-not-believe-there-was-imminent-threat-from-cuban-drones-before-havana-airstrike-13629086)
-- The Independent (Lean Left): [Intel agencies brief Congress on Cuba drone program but didn't assess imminent threat before strike](https://www.independent.co.uk/news/world/americas/donald-trump-cuba-congress-intel-washington-b3111106.html)
-
-## 17. Iran says revenge for Khamenei killing is 'certain' as Trump weighs Tehran 'dust-off'
-
-**Conflict** · Iran, US, Israel · 3 sources · Coverage: L 33% · C 0% · R 67%
-
-- Iran's military leaders say revenge for former Supreme Leader Ali Khamenei's killing is "certain," warning U.S. strikes would trigger unlimited war.
-- The developments came as President Donald Trump is reportedly weighing new strikes on Iran.
-- An early salvo of the Israeli and American attack killed Ayatollah Ali Khamenei and top military officials.
-
-**Headlines by outlet:**
-
-- New York Times (Lean Left): [How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War](https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html)
-- Fox News (Right): [Iran says revenge for Khamenei killing is 'certain' as Trump weighs Tehran 'dust-off'](https://www.foxnews.com/world/tehran-says-revenge-khamenei-killing-certain-trump-weighs-iran-dust-off)
-- New York Post (Lean Right): [Iran says revenge for Khamenei killing is ‘certain’ as Trump weighs Tehran ‘dust-off’](https://nypost.com/2027/01/01/world-news/iran-warns-revenge-for-killing-khamenei-certain-as-trump-weighs-tehran-attack/)
-
-## 18. 🔍 Iran to Host Talks With Regional Powers as Trump Weighs Strikes
-
-**Politics** · Iran, US, Saudi Arabia · 2 sources · Coverage: L 100% · C 0% · R 0%
-
-**Blindspot for the Right:** covered mostly by left-leaning outlets.
-
-- Qatar’s Emir spoke with Trump on Thursday as Washington sent mixed messages about renewed strikes on Iran.
-- The Iranian Foreign Ministry said it would meet with officials from Egypt, Pakistan, Qatar, Saudi Arabia and Turkey in Tehran, as President Trump considers renewing attacks after months of stalemate.
-
-**Headlines by outlet:**
-
-- Al Jazeera (Lean Left): [Iran to host meeting with five regional countries: Why it matters](https://www.aljazeera.com/news/2027/1/1/iran-to-host-meeting-with-five-regional-countries-why-it-matters?traffic_source=rss)
-- New York Times (Lean Left): [Iran to Host Talks With Regional Powers as Trump Weighs Strikes](https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html)
-
-## 19. Tornado hits LA as powerful storm upends California New Year celebrations
-
-**Climate & Environment** · 2 sources · Coverage: L 50% · C 50% · R 0%
-
-- Another powerful winter storm battered California on New Year's Day with downpours that flooded streets and caused mudslides across southern areas, while more blinding snow fell in the mountains.
-- Los Angeles cancelled its main New Year's Eve celebration, and northern California ski resorts closed their lifts and slopes as a powerful, multi-day El Nino-fuelled storm system drenched the state and unleashed blizzards in the Sierra Nevada mountains.
-- Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.
-
-**Headlines by outlet:**
-
-- CBC News (Lean Left): [Flood, avalanche warnings posted as California braces for year-end storms](https://www.cbc.ca/news/world/california-storm-snow-flood-9.7477861?cmp=rss)
-- BBC News (Center): [Tornado hits LA as powerful storm upends California New Year celebrations](https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss)
-- CBC News (Lean Left): [New Year starts in California with more drenching rains and blizzard conditions in mountains](https://www.cbc.ca/news/world/storms-california-tornado-9.7478860?cmp=rss)
-
-## 20. 🔍 Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce
-
-**Conflict** · Ukraine, Russia · 2 sources · Coverage: L 100% · C 0% · R 0%
-
-**Blindspot for the Right:** covered mostly by left-leaning outlets.
-
-- Fighting continued on parts of the front line, but the truce largely held for civilians in Ukrainian and Russian cities.
-- At least nine regions of Ukraine reported major power cuts as Russia tried to break the backs of cities by shutting off heat and electricity.
-
-**Headlines by outlet:**
-
-- New York Times (Lean Left): [Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce](https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html)
-- Al Jazeera (Lean Left): [Ukraine reports six civilians killed during new year truce with Russia](https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia?traffic_source=rss)
-
-## 21. 🔍 37 flights slated to take off in 2027 will ‘literally travel back in time’ — and celebrate New Year’s twice
-
-**World** · 2 sources · Coverage: L 0% · C 0% · R 100%
-
-**Blindspot for the Left:** covered mostly by right-leaning outlets.
-
-- “Tomorrow, passengers on 37 flights will literally travel back in time by crossing the International Date Line to celebrate New Year’s Eve TWICE!
-- Eighteen passenger planes and 19 cargo jets cross time zones to arrive a day earlier, allowing travelers and crews to ring in the New Year twice.
-
-**Headlines by outlet:**
-
-- New York Post (Lean Right): [37 flights slated to take off in 2027 will ‘literally travel back in time’ — and celebrate New Year’s twice](https://nypost.com/2026/12/31/world-news/37-flights-slated-to-take-off-in-2027-will-literally-travel-back-in-time-and-celebrate-new-years-twice/)
-- Fox News (Right): [New Year’s twice: 37 flights cross the clock from 2027 back to 2026](https://www.foxnews.com/world/new-years-twice-37-flights-cross-clock-2027-2026)
-
-## 22. Former Trump staffer: Vance needs to weigh in on Cuba strikes or resign
-
-**Politics** · US, Cuba · 2 sources · Coverage: L 50% · C 50% · R 0%
-
-- Former Trump campaign staffer Caroline Sunshine blasted Vice President Vance for his notable silence about the U.S. strikes on Cuba, demanding that he should either come out in support of the operation or resign from the administration.
-- “Alright, so President Trump struck Cuba, and where’s JD Vance?
-- ‘I think the vice president should put out a statement in the next 24 hours telling us if he supports the strike,’ the former aide said in a video on X.
-
-**Headlines by outlet:**
-
-- The Hill (Center): [Former Trump staffer: Vance needs to weigh in on Cuba strikes or resign](https://thehill.com/homenews/administration/6309476-caroline-sunshine-jd-vance-cuba-strikes-silence/)
-- The Independent (Lean Left): [Former Trump staffer says JD Vance must pipe up on Cuba strikes or step down](https://www.independent.co.uk/news/world/americas/us-politics/jd-vance-cuba-strikes-trump-caroline-sunshine-b3110929.html)
-
-## 23. Trump bans money transfers to Somalia in latest crackdown
-
-**Politics** · US, Somalia · 3 sources · Coverage: L 34% · C 33% · R 33%
-
-- President Trump signed an executive order banning money transfers to Somalia to protect taxpayer money and stop funding terrorism.
-- President Trump announced plans to ban U.S. cash transfers to Somalia, arguing without evidence that the money benefited terrorists.
-- President Trump on Wednesday signed an executive order banning money transfers from the U.S. to Somalia, citing national security concerns despite warnings that the move could threaten a financial lifeline for families in the East African nation.
-
-**Headlines by outlet:**
-
-- New York Times (Lean Left): [Trump Considers Blocking Somalis From Sending Money Home](https://www.nytimes.com/2026/12/30/world/africa/somalia-trump-remittances-cash.html)
-- The Hill (Center): [Trump bans money transfers to Somalia in latest crackdown](https://thehill.com/policy/international/6309840-trump-signs-somalia-remittance-ban/)
-- Breitbart (Right): [President Trump Signs Executive Order Banning Money Transfers to Somalia, Fighting 'Decades-Long National Security Threat'](https://www.breitbart.com/africa/2026/12/31/president-trump-signs-executive-order-banning-money-transfers-somalia-fighting-decades-long-national-security-threat/)
-
-## 24. 🔍 Tour bus crashes in Turkey, killing 23 and injuring 25
-
-**World** · Turkey · 3 sources · Coverage: L 67% · C 33% · R 0%
-
-**Blindspot for the Right:** covered mostly by left-leaning outlets.
-
-- Turkish state media reported 23 people were killed and 26 injured after a tour bus fell off the shoulder of the Tortum highway near the city of Erzurum in northeastern Turkey early Thursday morning.
-- In icy conditions, a passenger bus broke through barriers and rolled some 50 yards down a snowy bank.
-- The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope.
-
-**Headlines by outlet:**
-
-- CBC News (Lean Left): [Bus crash in eastern Turkey kills 23, state media reports](https://www.cbc.ca/news/world/fatal-bus-crash-turkey-9.7477855?cmp=rss)
-- BBC News (Center): [Tour bus crashes in Turkey, killing 23 and injuring 25](https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss)
-- New York Times (Lean Left): [Tour Bus Crash in Turkey Kills at Least 23](https://www.nytimes.com/2026/12/31/world/europe/turkey-bus-crash.html)
-
-## 25. Cuba releases dissident who was detained after US strikes
-
-**Conflict** · Cuba, US · 3 sources · Coverage: L 67% · C 0% · R 33%
-
-- The communist Castro regime released missing Cuban dissident Manuel Cuesta Morúa hours after the United Nations Committee on Enforced Disappearances (CED) approved an urgent motion demanding to know his whereabouts, Cuba-focused outlets reported.
-- His arrest shortly after US military strikes raised concerns of a renewed crackdown on Cuba's dissident community.
-- Manuel Cuesta Morúa was one of seven activists and religious leaders who civil society groups said were detained by Cuban authorities after the U.S. strike on a Cuban military base.
-
-**Headlines by outlet:**
-
-- Breitbart (Right): [Cuba Puts Dissident Under House Arrest After U.N. Denounces Disappearance](https://www.breitbart.com/latin-america/2026/12/31/cuban-regime-places-missing-dissident-manuel-cuesta-morua-under-house-arrest/)
-- The Independent (Lean Left): [Cuba releases dissident who was detained after US strikes](https://www.independent.co.uk/news/world/americas/cuba-dissident-detained-manuel-cuesta-morua-us-strikes-b3110809.html)
-- HuffPost (Left): [Cuba Releases Opposition Activist Detained After U.S. Strike, Places Him Under House Arrest](https://www.huffpost.com/entry/cuba-releases-opposition-activist-detained-after-us-strike-house-arrest_n_6b36b0a8e4b0282f1354b911)
-
-## 26. 🔍 California court rejects Gov. Gavin Newsom's bid to commute every death sentence in the state
+## 13. 🔍 California court rejects Gov. Gavin Newsom's bid to commute every death sentence in the state
 
 **Crime & Justice** · 2 sources · Coverage: L 100% · C 0% · R 0%
 
 **Blindspot for the Right:** covered mostly by left-leaning outlets.
 
 - The California Supreme Court on Thursday rejected Gov. Gavin Newsom's request to commute hundreds of prisoners' death sentences to life in prison without the possibility of parole.
-- California Gov. Gavin Newsom has opted the state into the new federal school choice scholarship program that launches Jan. 1
+- The Democrat wanted to push the bid through before leaving office in January.
 
 **Headlines by outlet:**
 
-- The Independent (Lean Left): [Newsom opts California into federal school choice program dividing Democrats](https://www.independent.co.uk/news/world/americas/gavin-newsom-democrats-california-josh-shapiro-republicans-b3110899.html)
 - CBC News (Lean Left): [California court rejects Gov. Gavin Newsom's bid to commute every death sentence in the state](https://www.cbc.ca/news/world/newsom-death-sentences-court-rejects-9.7478834?cmp=rss)
+- The Independent (Lean Left): [California Supreme Court squashes Newsom’s plan to commute 382 death sentences](https://www.independent.co.uk/news/world/americas/us-politics/california-gavin-newsom-death-penalty-b3111246.html)
 
-## 27. 🔍 Treasury Secretary Scott Bessent says US worked with Thailand to strand IRGC-linked travelers
+## 14. Severe storm washes out New Year celebrations across California
 
-**World** · Thailand, US, Iran · 2 sources · Coverage: L 0% · C 0% · R 100%
+**Climate & Environment** · 3 sources · Coverage: L 33% · C 67% · R 0%
+
+- Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.
+- A powerful storm battered California, triggering flash floods, mudslides, power outages and heavy snowfall.
+- The extreme weather has also forced the unprecedented postponement of the Rose Bowl Game and its annual parade.
+
+**Headlines by outlet:**
+
+- The Independent (Lean Left): [Rose Bowl postponed for first time ever as severe storm batters California](https://www.independent.co.uk/news/world/americas/rose-bowl-game-postponed-moved-saturday-california-b3111164.html)
+- BBC News (Center): [Rose Bowl halted for first time as tornado and heavy rain slam LA](https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss)
+- Deutsche Welle (Center): [Severe storm washes out New Year celebrations across California](https://www.dw.com/en/severe-storm-washes-out-new-year-celebrations-across-california/a-80333176?maca=en-rss-en-top-1022-rdf)
+
+## 15. 🔍 Iran was weeks away from securing chemical weapons materials, like aerosolized fentanyl, Trump says
+
+**Politics** · US, Iran · 2 sources · Coverage: L 0% · C 0% · R 100%
 
 **Blindspot for the Left:** covered mostly by right-leaning outlets.
 
-- Treasury Secretary Scott Bessent posted video of Iranian travelers clashing at a Thai airport, saying the U.S. stranded IRGC members and families.
-- Treasury Secretary Scott Bessent used video and social media this week to send a message to Iranian revolutionary guard members, warning that they and their families would be stranded on an “exotic vacation” if they traveled to Thailand.
+- Trump said the intelligence would make clear why he “had an absolute duty to act.”
+- Newly declassified intelligence on Iran will make clear to Congress and the world that "I had an absolute duty to act," President Donald Trump said Friday in a statement announcing renewed U.S. strikes on the Islamic Republic.
 
 **Headlines by outlet:**
 
-- Fox News (Right): [Treasury Secretary Scott Bessent says US worked with Thailand to strand IRGC-linked travelers](https://www.foxnews.com/world/treasury-secretary-scott-bessent-us-worked-thailand-strand-irgc-linked-travelers)
-- Breitbart (Right): [Scott Bessent Trolls Iranian Revolutionary Guard with Video of Cancelled Thailand Flights](https://www.breitbart.com/middle-east/2026/12/31/scott-bessent-trolls-iranian-revolutionary-guard-with-video-of-cancelled-thailand-flights/)
+- Breitbart (Right): [Trump on Iran Strikes: Declassified Intel Shows 'Absolute Duty to Act'](https://www.breitbart.com/politics/2027/01/01/trump-iran-strikes-declassified-intelligence-absolute-duty-to-act/)
+- New York Post (Lean Right): [Iran was weeks away from securing chemical weapons materials, like aerosolized fentanyl, Trump says](https://nypost.com/2027/01/01/world-news/iran-was-weeks-away-from-securing-chemical-weapons-materials-like-aerosolized-fentanyl-before-bombing-trump/)
 
-## 28. 🔍 Dramatic video shows military plane slamming into buildings near Ecuador airport
+## 16. 🔍 Trump gets Iran strikes in under the wire as Democrats try to rein in his war powers
 
-**Conflict** · 2 sources · Coverage: L 0% · C 0% · R 100%
+**Conflict** · Iran, US · 2 sources · Coverage: L 0% · C 0% · R 100%
 
 **Blindspot for the Left:** covered mostly by right-leaning outlets.
 
-- An Ecuadorian Air Force plane crashed into a commercial building on Wednesday after it lost control during a landing procedure, killing two officials and leaving at least three injured.
-- Ecuador's Ministry of National Defense confirmed the Beechcraft King Air 350i crash in Cuenca Wednesday, the second crash there in under three months.
+- House Democrats will advance binding legislation early next week to end the "reckless and costly war of choice in Iran," incoming House Speaker Hakeem Jeffries (D-NY) vowed Friday, roughly half an hour after President Donald Trump announced renewed strikes on the country.
+- Incoming House Speaker Hakeem Jeffries (D-NY) has pledged to hold a vote on ending the 10-month-old conflict within his first 100 hours wielding the gavel.
 
 **Headlines by outlet:**
 
-- Fox News (Right): [Dramatic video shows military plane slamming into buildings near Ecuador airport](https://www.foxnews.com/world/dramatic-video-shows-military-plane-slamming-buildings-near-ecuador-airport)
-- Breitbart (Right): [Ecuador Air Force Plane Crashes into Building, Killing Two](https://www.breitbart.com/latin-america/2026/12/31/ecuador-air-force-plane-crashes-into-building-killing-two/)
+- New York Post (Lean Right): [Trump gets Iran strikes in under the wire as Democrats try to rein in his war powers](https://nypost.com/2027/01/01/us-news/trump-gets-iran-strikes-in-under-the-wire-as-democrats-try-to-rein-in-his-war-powers/)
+- Breitbart (Right): [Jeffries Vows Binding Bill to End Iran War Minutes After Trump Announces It](https://www.breitbart.com/politics/2027/01/01/jeffries-vows-binding-bill-to-end-iran-war-minutes-after-trump-announces-it/)
 
-## 29. Al Jazeera cameraman killed in drone strike on hotel in Sudan
+## 17. UK pulls embassy staff from Iran amid tensions
 
-**Conflict** · Sudan, Ethiopia · 2 sources · Coverage: L 50% · C 50% · R 0%
+**Politics** · Iran, UK, US · 2 sources · Coverage: L 50% · C 50% · R 0%
 
-- Eltayib Hassan, a cameraman, was among three civilians killed in drone strikes, as clashes between Sudan and Ethiopia risk a wider conflict between the two countries.
-- Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.
-
-**Headlines by outlet:**
-
-- BBC News (Center): [Al Jazeera cameraman killed in drone strike on hotel in Sudan](https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss)
-- New York Times (Lean Left): [Al Jazeera Journalist Killed in Strikes on Sudan Hotel](https://www.nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html)
-
-## 30. Iran media broadcasts video that depicts Trump's assassination
-
-**Politics** · Iran, US · 2 sources · Coverage: L 50% · C 0% · R 50%
-
-- Iranian state media has broadcast a video that depicts Donald Trump being assassinated.
-- Iranian state media is running a video, apparently generated with artificial intelligence (AI), that depicts an Iranian assassin stalking and murdering President Donald Trump at the White House and his residence in Mar-a-Lago, Florida.
+- The United Kingdom has pulled embassy staff from Iran because of the "security situation," amid growing concerns about a potential new wave of strikes by the U.S. "Our embassy continues to operate remotely," according to a notice published Friday.
+- Reports claimed the US president discussed Iran with the new ⁠Israeli ​prime ⁠minister ​Gadi Eisenkot on ⁠Thursday.
+- "We continue to advise against all travel to Iran.
 
 **Headlines by outlet:**
 
-- Sky News (Lean Left): [Iran media broadcasts video that depicts Trump's assassination](https://news.sky.com/story/iran-media-broadcasts-video-that-depicts-trumps-assassination-13628818)
-- Breitbart (Right): [Iranian Media Airs Apparent AI Video of Assassin Stalking Trump](https://www.breitbart.com/middle-east/2026/12/31/iranian-media-airs-apparent-ai-video-of-assassin-stalking-trump/)
+- The Hill (Center): [UK pulls embassy staff from Iran amid tensions](https://thehill.com/policy/international/6311920-uk-pulls-embassy-staff-iran/)
+- The Independent (Lean Left): [UK pulls diplomatic staff from Iran as Trump ‘weighs major new strikes’](https://www.independent.co.uk/news/world/middle-east/trump-iran-uk-diplomatic-staff-strikes-b3111152.html)
 
-## 31. Snapchat owner agrees to pay up to $500m in US child safety settlement
+## 18. Truck explosion in New York City injures eight people
 
-**World** · US · 2 sources · Coverage: L 0% · C 50% · R 50%
+**World** · 2 sources · Coverage: L 50% · C 50% · R 0%
 
-- Snap has agreed to pay up to $500 million to settle claims from a coalition of state attorneys general over children's and teenagers' use of Snapchat, the company disclosed in a filing made on Wednesday.
-- The firm said it would introduce features such as daily screen-time limits to teens in some US states.
-
-**Headlines by outlet:**
-
-- BBC News (Center): [Snapchat owner agrees to pay up to $500m in US child safety settlement](https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss)
-- Breitbart (Right): [Snap to Pay $500 Million in Teen Safety Settlement with State Attorneys General](https://www.breitbart.com/tech/2026/12/31/snap-to-pay-500-million-in-teen-safety-settlement-with-state-attorneys-general/)
-
-## 32. Americans should consider leaving Cuba, US Embassy says
-
-**World** · US, Cuba · 2 sources · Coverage: L 50% · C 50% · R 0%
-
-- ‘All Americans in Cuba should limit their visibility in public spaces and consider sheltering in place,’ the US embassy said in a security alert.
-- The U.S. Embassy in Havana issued a security alert Wednesday to Americans in Cuba, warning them to consider departing or sheltering in place after U.S. strikes briefly paused most flights in and out of the country.
-- All Americans in Cuba should limit their visibility...
+- Authorities believe the explosion was accidental and there was no evidence of ‘nefarious intent’.
+- The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.
 
 **Headlines by outlet:**
 
-- The Hill (Center): [Americans should consider leaving Cuba, US Embassy says](https://thehill.com/policy/international/6309429-us-cuba-strikes-americans-travel-advisory/)
-- The Independent (Lean Left): [US embassy urges Americans to consider fleeing Cuba as thousands stranded by Trump strikes](https://www.independent.co.uk/news/world/americas/us-politics/us-embassy-cuba-trump-strikes-b3110533.html)
+- BBC News (Center): [Truck explosion in New York City injures eight people](https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss)
+- The Independent (Lean Left): [NYC explosion that injured several people caused by man cooking in box truck, police say](https://www.independent.co.uk/news/world/americas/new-york-city-box-truck-explosion-cause-b3111195.html)
 
-## 33. The year ahead: What the world can expect in 2027
+## 19. 🔍 Pope Leo expresses 'deep sorrow' at kidnapping, slaughter of Christians in Mozambique
 
-**World** · US, Iran, Venezuela · 1 source · Coverage: L 100% · C 0% · R 0%
+**Culture** · 2 sources · Coverage: L 0% · C 0% · R 100%
 
-- There is growing uncertainty that diplomatic talks will help prevent another escalation between Iran and the U.S. And, NPR international correspondents weigh in on what to keep an eye on this year.
-- As a new year begins, what's next for the world?
-- It closed with another one in Latin America, this time targeting Cuba.
+**Blindspot for the Left:** covered mostly by right-leaning outlets.
+
+- Pope Leo XIV has denounced the massacre of 34 Christians in Mozambique, but declined to identify the attackers and their jihadist motivations.
+- Pope Leo XIV expressed deep sorrow over attacks on Christian communities in northern Mozambique, appealing to authorities to protect religious freedom.
 
 **Headlines by outlet:**
 
-- NPR (Lean Left): [The year ahead: What the world can expect in 2027](https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027)
-- NPR (Lean Left): [Trump weighs new attacks on Iran. And, what the world can expect for the year ahead](https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027)
+- Fox News (Right): [Pope Leo expresses 'deep sorrow' at kidnapping, slaughter of Christians in Mozambique](https://www.foxnews.com/world/pope-leo-expresses-deep-sorrow-kidnapping-slaughter-christians-mozambique)
+- Breitbart (Right): [Pope Denounces Beheading of African Christians Without Identifying the Attackers' Jihadist Motivation](https://www.breitbart.com/faith/2027/01/01/pope-denounces-beheading-african-christians-without-identifying-attackers-jihadist-motivation/)
 
-## 34. California man gets caught in tornado after losing home in Eaton Fire
+## 20. Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt
+
+**World** · US · 2 sources · Coverage: L 50% · C 50% · R 0%
+
+- The series of shootings across Texas included several children being hurt by gunfire that fell from the sky.
+- Multiple children were among the victims as Americans celebrated the start of 2027.
+
+**Headlines by outlet:**
+
+- BBC News (Center): [Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt](https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss)
+- The Independent (Lean Left): [Celebratory gunfire leads to deaths and injuries across US on New Year’s](https://www.independent.co.uk/news/world/americas/crime/new-years-shooting-celebratory-gunfire-houston-nashville-b3111145.html)
+
+## 21. 🔍 US intelligence did not believe there was imminent threat from Cuban drones before airstrike
+
+**Conflict** · US, Cuba, China · 2 sources · Coverage: L 100% · C 0% · R 0%
+
+**Blindspot for the Right:** covered mostly by left-leaning outlets.
+
+- US Intelligence agencies stopped short of warning of an imminent threat from Cuban drones before the Havana airstrike, a letter to Congress has said.
+- A letter to US Congress said Cuba has accelerated its drone development and is relying heavily on China.
+
+**Headlines by outlet:**
+
+- Sky News (Lean Left): [US intelligence did not believe there was imminent threat from Cuban drones before airstrike](https://news.sky.com/story/us-intelligence-did-not-believe-there-was-imminent-threat-from-cuban-drones-before-havana-airstrike-13629086)
+- The Independent (Lean Left): [US intelligence did not believe Cuban drones posed imminent threat before strike on Havana](https://www.independent.co.uk/news/world/americas/us-politics/cuba-military-drones-china-congress-briefing-trump-b3111124.html)
+
+## 22. What the U.S.'s Protect College Sports Act means for Canadian athletes
+
+**Politics** · US, Canada · 2 sources · Coverage: L 50% · C 0% · R 50%
+
+- U.S. President Donald Trump is expected to sign the Protect College Sports Act into law on Jan. 4, a bill he has supported previously that Congress passed recently and would impact Canadian athletes in the NCAA.
+- USA Hockey has come out in favor of the cap on foreign athletes as the college sports world continues to debate the Protect College Sports Act.
+
+**Headlines by outlet:**
+
+- CBC News (Lean Left): [What the U.S.'s Protect College Sports Act means for Canadian athletes](https://www.cbc.ca/sports/ncaa-protect-college-sports-act-explainer-9.7477519?cmp=rss)
+- Breitbart (Right): [USA Hockey Endorses 20% Cap on Foreign Student Athletes](https://www.breitbart.com/sports/2027/01/01/usa-hockey-endorses-20-cap-foreign-student-athletes/)
+
+## 23. Kashmir villagers tell BBC they dug for avalanche survivors for days
+
+**World** · India · 2 sources · Coverage: L 50% · C 50% · R 0%
+
+- Local people were left to search for survivors on their own as mobile networks were down and roads blocked.
+- Indian rescuers have found five survivors and more than 40 bodies so far.
+- Some residents of the area said the local government had ignored pleas to build barriers on a nearby ridge.
+
+**Headlines by outlet:**
+
+- BBC News (Center): [Kashmir villagers tell BBC they dug for avalanche survivors for days](https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss)
+- New York Times (Lean Left): [Before Deadly Kashmir Avalanche, Villagers Warned of Danger Above Them](https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html)
+
+## 24. Iran to Host Talks With Regional Powers as Trump Weighs Strikes
+
+**Conflict** · Iran, US, Saudi Arabia · 2 sources · Coverage: L 50% · C 0% · R 50%
+
+- Iranian Foreign Minister Abbas Araghchi says Tehran is ready for war as Donald Trump reportedly weighs renewed military strikes against Iran.
+- The Iranian Foreign Ministry said it would meet with officials from Egypt, Pakistan, Qatar, Saudi Arabia and Turkey in Tehran, as President Trump considers renewing attacks after months of stalemate.
+
+**Headlines by outlet:**
+
+- Fox News (Right): [Iran declares it's 'ready for war' as Trump reportedly weighs renewed military strikes](https://www.foxnews.com/world/iran-declares-its-ready-war-trump-reportedly-weighs-renewed-military-strikes)
+- New York Times (Lean Left): [Iran to Host Talks With Regional Powers as Trump Weighs Strikes](https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html)
+
+## 25. Canada’s New Oil Pipeline Worries Indigenous Groups
+
+**Politics** · Canada, US · 1 source · Coverage: L 100% · C 0% · R 0%
+
+- A decade ago, a small oil spill off Canada’s Pacific Coast devastated an Indigenous community.
+- Canada, squeezed by the Trump administration and pressured by Alberta, its oil-rich province, is putting aside environmental concerns and planning a major pipeline to export more oil to Asia.
+- Many Canadians back the prime minister’s plan to sell more oil to Asia via a pipeline to the Pacific coast.
+
+**Headlines by outlet:**
+
+- New York Times (Lean Left): [Why Canada Wants a New Oil Pipeline](https://www.nytimes.com/video/world/canada/100000010947031/why-canada-wants-a-new-oil-pipeline.html)
+- New York Times (Lean Left): [Canada Pushes a Pacific Oil Pipeline. Coastal Communities Push Back.](https://www.nytimes.com/2027/01/02/world/canada/carney-oil-pipeline-indigenous-opposition.html)
+- New York Times (Lean Left): [Canada’s New Oil Pipeline Worries Indigenous Groups](https://www.nytimes.com/video/world/canada/100000011275779/canadas-new-oil-pipeline-worries-indigenous-groups.html)
+
+## 26. 'A flood of emotions' - One year on from deadly Swiss ski resort fire
+
+**Climate & Environment** · 2 sources · Coverage: L 50% · C 50% · R 0%
+
+- Survivors and bereaved families gather in Crans-Montana, a year after a blaze which killed 41 people during new year celebrations.
+- As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.
+- Sparklers ignited acoustic foam on the ceiling of the bar, triggering a blaze that swept through the space within seconds.
+
+**Headlines by outlet:**
+
+- BBC News (Center): ['A flood of emotions' - One year on from deadly Swiss ski resort fire](https://www.bbc.co.uk/news/videos/cmlyygv2xp23o?at_medium=RSS&at_campaign=rss)
+- BBC News (Center): ['Every step we take is a victory': One year on from deadly Swiss ski resort fire](https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss)
+- The Independent (Lean Left): [Mourners mark anniversary of deadly nightclub fire at Swiss ski resort](https://www.independent.co.uk/news/world/europe/switzerland-bar-fire-ski-resort-le-constellation-b3111012.html)
+
+## 27. What to know about some of Iran’s nuclear sites.
+
+**World** · Iran · 1 source · Coverage: L 100% · C 0% · R 0%
+
+
+**Headlines by outlet:**
+
+- New York Times (Lean Left): [Iraq’s military command reports attacks on sites belonging to a militia linked to Iran.](https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/iraqs-military-command-reports-attacks-on-sites-belonging-to-a-militia-linked-to-iran)
+- New York Times (Lean Left): [What to know about some of Iran’s nuclear sites.](https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes/iran-nuclear-sites-natanz-fordo-isfahan)
+
+## 28. Photos: Iranians rally against new wave of US and Israeli strikes
+
+**Conflict** · Iran, Israel, US · 1 source · Coverage: L 100% · C 0% · R 0%
+
+- Explosions in Tehran, Mashhad and Isfahan provoke fears of escalation as Iran vows retaliation for new attacks.
+- Demonstrations erupt across Tehran as citizens accuse US and Israel of violating Iran's sovereignty with recent attacks.
+
+**Headlines by outlet:**
+
+- Al Jazeera (Lean Left): [Photos: Iranians rally against new wave of US and Israeli strikes](https://www.aljazeera.com/gallery/2027/1/2/photos-tehran-protests-erupt-against-us-and-israeli-strikes-on-iran?traffic_source=rss)
+- Al Jazeera (Lean Left): [Photos: Aftermath of US-Israeli strikes on Iran](https://www.aljazeera.com/gallery/2027/1/2/photos-aftermath-of-us-israeli-strikes-on-iran?traffic_source=rss)
+
+## 29. Cuba says drones destroyed by US were 'purely defensive'
+
+**Conflict** · Cuba, US · 2 sources · Coverage: L 0% · C 100% · R 0%
+
+- The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.
+- A Cuban official said Friday the drones the U.S. military targeted in its attack on a Havana shipyard earlier this week were solely for defensive use.
+- Lázaro Hernández Gómez, director of the Granma Military Industrial Enterprise complex, told reporters during a walkthrough of the site the technology was "purely defensive. …
+
+**Headlines by outlet:**
+
+- BBC News (Center): [Cuba says drones targeted in US strikes were for defensive use](https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss)
+- The Hill (Center): [Cuba says drones destroyed by US were 'purely defensive'](https://thehill.com/policy/international/6312090-cuban-official-drones-defensive-u-s-strike/)
+
+## 30. Trump signs legislation banning Chinese cars through 2042
+
+**Politics** · US, China · 2 sources · Coverage: L 0% · C 100% · R 0%
+
+- President Trump signed a bill Wednesday that would ban Chinese cars through at least 2042, after receiving bipartisan support in Congress to help the U.S. auto industry and protect national security.
+- China on Friday threatened to take countermeasures against a new U.S. law banning the import, manufacture and sale of Chinese cars for 15 years.
+- Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?
+
+**Headlines by outlet:**
+
+- BBC News (Center): [Why has the US banned Chinese cars?](https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss)
+- The Hill (Center): [Trump signs legislation banning Chinese cars through 2042](https://thehill.com/homenews/administration/6310107-trump-chinese-car-ban-national-security/)
+- The Hill (Center): [China threatens countermeasures after Trump signs car import ban](https://thehill.com/policy/international/6311971-china-threatens-us-car-ban/)
+
+## 31. Trump, don’t let Beijing write America’s Taiwan policy
+
+**Politics** · China, US · 1 source · Coverage: L 0% · C 0% · R 100%
+
+- A Chinese blockade of Taiwan, where most of the world’s advanced chips are made, would be a heart
+- Dealer lots sat empty, new pickups waited months for parts, and used-car prices jumped by roughly 40%.
+- The culprit was a shortage of computer chips that cost a few dollars apiece.
+
+**Source:** [Washington Examiner](https://www.washingtonexaminer.com/op-eds/4850032/trump-taiwan-policy-chips/) (Lean Right)
+
+## 32. Iran’s budget reveals whose survival matters most
+
+**Business** · Iran, US · 1 source · Coverage: L 0% · C 0% · R 100%
+
+- Iran’s leaders want Washington to believe they can outlast a confrontation with the United States.
+- Their budget for the coming year tells a more useful story than any speech from Tehran.
+- The government is moving to shield its military from a falling currency, while part of its promised support for bread depends on money it
+
+**Source:** [Washington Examiner](https://www.washingtonexaminer.com/op-eds/4850052/iran-military-budget-2027/) (Lean Right)
+
+## 33. JD Vance skewered for ‘pathetic’ response to Trump’s Iran strikes
+
+**Conflict** · Iran, US · 1 source · Coverage: L 100% · C 0% · R 0%
+
+- Vance was previously taking the lead on the Iranian negotiations, the administration said.
+
+**Source:** [The Independent](https://www.independent.co.uk/news/world/americas/us-politics/jd-vance-trump-iran-strikes-b3111322.html) (Lean Left)
+
+## 34. Here’s the latest.
 
 **World** · 1 source · Coverage: L 100% · C 0% · R 0%
 
-- Neil Smith was inside his trailer when a twister with 75 mph (120 kph) winds tore through Altadena.
 
-**Source:** [The Independent](https://www.independent.co.uk/news/world/americas/altadena-tornado-neil-smith-california-weather-storm-b3111115.html) (Lean Left)
+**Source:** [New York Times](https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes/heres-the-latest) (Lean Left)
 
-## 35. Europe's crucial elections: What to expect in 2027
+## 35. Iraq’s US embassy targeted in Iranian drone attacks
 
-**Politics** · EU · 1 source · Coverage: L 0% · C 100% · R 0%
+**Conflict** · Iran, Iraq, US · 1 source · Coverage: L 100% · C 0% · R 0%
 
-- Several European countries are holding elections in 2027.
-- Far-right parties could be the big winners.
+- Smoke and flames rose from the US embassy in Baghdad after it was targeted in five Iranian drone attacks.
 
-**Source:** [Deutsche Welle](https://www.dw.com/en/europe-s-crucial-elections-what-to-expect-in-2027/a-80282488?maca=en-rss-en-top-1022-rdf) (Center)
+**Source:** [Al Jazeera](https://www.aljazeera.com/video/newsfeed/2027/1/2/iraqs-us-embassy-targeted-in-iranian-drone-attacks?traffic_source=rss) (Lean Left)
 
-## 36. Uber driver scammed 90-year-old woman out of $25K for a short ride to her hair salon, police say
-
-**Crime & Justice** · 1 source · Coverage: L 100% · C 0% · R 0%
-
-- Daniel Cantu was arrested on a charge of exploitation of an elderly person or disabled adult, a second-degree felony.
-
-**Source:** [The Independent](https://www.independent.co.uk/news/world/americas/crime/uber-driver-scammed-woman-ride-hair-salon-b3111081.html) (Lean Left)
-
-## 37. Hong Kong's incredible NYE drone display that amazed the world - featuring a martial arts display and flying phoenix
-
-**Conflict** · China · 1 source · Coverage: L 0% · C 0% · R 100%
-
-- From a martial arts display to a spectacular flying phoenix, thousands of synchronised drones lit up the night sky in China and Hong Kong as the world said goodbye to 2026 and rang in the new year.
-
-**Source:** [Daily Mail](https://www.dailymail.com/news/article-16405717/Hong-Kongs-NYE-drone-display-amazed-world-featuring-martial-arts-display-flying-phoenix.html?ns_mchannel=rss&ns_campaign=1490&ito=1490) (Lean Right)
-
-## 38. Homelessness needs a performance review
-
-**World** · US · 1 source · Coverage: L 0% · C 0% · R 100%
-
-- I’ve served as an expert witness on fiduciary duty, and the question I’d put to anyone spending other people’s money is short: What does it buy?
-- Washington has backed one homelessness strategy since 2013, and it’s overdue for an audit.
-- An old line defines insanity as doing the same thing over and over while expecting
-
-**Source:** [Washington Examiner](https://www.washingtonexaminer.com/op-eds/4848272/housing-first-policy-hud-supreme-court/) (Lean Right)
-
-## 39. Franklin expedition wreck dives paused: What it means for the mystery
-
-**World** · Canada · 1 source · Coverage: L 100% · C 0% · R 0%
-
-- Canada has paused dives on the lost Arctic ships as storms and thinning ice threaten the wrecks.
-
-**Source:** [Al Jazeera](https://www.aljazeera.com/features/longform/2027/1/1/franklin-expedition-wreck-dives-paused-what-it-means-for-the-mystery?traffic_source=rss) (Lean Left)
-
-## 40. Lauren Boebert says she won’t join OnlyFans despite getting inundated with requests from ‘perverts’
-
-**World** · 1 source · Coverage: L 100% · C 0% · R 0%
-
-- The ousted MAGA firebrand said she would ‘never’ join the adult content site.
-
-**Source:** [The Independent](https://www.independent.co.uk/news/world/americas/us-politics/lauren-boebert-onlyfans-cameo-b3111097.html) (Lean Left)
-
-## 41. UK wipes out smoking sales for entire generation as groundbreaking ban goes into effect
-
-**World** · UK · 1 source · Coverage: L 0% · C 0% · R 100%
-
-- “Smoking has claimed millions of lives in our country and left millions more addicted,” Health Secretary Yvette Cooper said.
-
-**Source:** [New York Post](https://nypost.com/2027/01/01/world-news/uk-lifetime-smoking-ban-is-now-in-effect-for-entire-generation/) (Lean Right)
-
-## 42. Declassified intelligence reveals Cuba's aerial and maritime drone buildup before US strikes
-
-**Conflict** · Cuba, US, China · 1 source · Coverage: L 0% · C 0% · R 100%
-
-- Cuba is building aerial and underwater drones with Chinese tech, declassified intelligence says, as Havana expands military cooperation with Nicaragua.
-
-**Source:** [Fox News](https://www.foxnews.com/world/declassified-intelligence-reveals-cubas-aerial-maritime-drone-buildup-us-strikes) (Right)
-
-## 43. Europe's New Year's Eve firework thugs: Yobs leave multiple people injured and clash with police in countries including Germany, Belgium and Switzerland
-
-**Crime & Justice** · Germany · 1 source · Coverage: L 0% · C 0% · R 100%
-
-- As revellers welcomed 2027, scenes of disorder erupted on the streets of Europe, with yobs launching fireworks at party-goers and clashing with police.
-
-**Source:** [Daily Mail](https://www.dailymail.com/news/article-16405411/Europes-New-Years-Eve-firework-thugs-Yobs-leave-multiple-people-injured-clash-police-countries-including-Germany-Belgium-Switzerland.html?ns_mchannel=rss&ns_campaign=1490&ito=1490) (Lean Right)
-
-## 44. Lame-duck Trump and a Democrat Congress: What to watch in 2027 US politics
+## 36. US Senate oath-of-office ceremonies to include historic Quran and an Ojibwe Bible
 
 **Politics** · US · 1 source · Coverage: L 100% · C 0% · R 0%
 
-- Al Jazeera examines what to expect in the year ahead as the US girds for a new era in politics and looks ahead to 2028.
+- ‘There is a lot of symbolism there,’ El-Sayed said.
 
-**Source:** [Al Jazeera](https://www.aljazeera.com/news/2027/1/1/lame-duck-trump-and-a-democrat-congress-what-to-watch-in-2027-us-politics?traffic_source=rss) (Lean Left)
+**Source:** [The Independent](https://www.independent.co.uk/news/world/americas/us-politics/congress-swearing-in-quran-ojibwe-el-sayed-flanagan-b3111327.html) (Lean Left)
 
-## 45. Nancy Mace overcharged thousands in housing expenses, House Ethics report finds
+## 37. Turkiye tells Iran ready to help restart diplomacy after US-Israeli strikes
 
-**World** · US · 1 source · Coverage: L 0% · C 0% · R 100%
+**Conflict** · Israel, Iran, US · 1 source · Coverage: L 100% · C 0% · R 0%
 
-- Rep. Nancy Mace (R-SC) likely violated congressional rules by overcharging thousands in reimbursement funds to pay for expenses related to her Washington residence, according to a House Ethics Committee report.
-- The report, released Thursday, centers on Mace’s use of a congressional program intended to reimburse housing costs for lawmakers’ Washington residences.
+- Turkish foreign minister expresses concern about attacks by all sides, pushes for dialogue to prevent escalation.
 
-**Source:** [Washington Examiner](https://www.washingtonexaminer.com/news/house/4849650/nancy-mace-overcharged-thousands-housing-expenses-ethics-report/) (Lean Right)
+**Source:** [Al Jazeera](https://www.aljazeera.com/news/2027/1/2/turkiye-tells-iran-ready-to-help-restart-diplomacy-after-us-israeli-strikes?traffic_source=rss) (Lean Left)
 
-## 46. A solar storm could bring dazzling northern lights to this US state
+## 38. US-Israeli strikes hit Karbala religious site, killing 11 worshippers
 
-**Climate & Environment** · US · 1 source · Coverage: L 100% · C 0% · R 0%
+**Conflict** · Israel, US, Iraq · 1 source · Coverage: L 100% · C 0% · R 0%
 
-- The storm is tied to a burst of energy from the sun’s coronal hole.
+- A reported US-Israeli strike hit a religious site in the Iraqi city of Karbala killing 11
 
-**Source:** [The Independent](https://www.independent.co.uk/news/world/americas/northern-lights-solar-storm-nasa-us-states-b3111069.html) (Lean Left)
+**Source:** [Al Jazeera](https://www.aljazeera.com/video/newsfeed/2027/1/2/us-israeli-strikes-hit-karbala-religious-site-killing-11-worshippers?traffic_source=rss) (Lean Left)
 
-## 47. Cuba says 'responsible dialogue' possible after Trump strikes
+## 39. Why Trump’s Cuba and Iran strikes are one fight
 
-**Politics** · US, Cuba · 1 source · Coverage: L 0% · C 100% · R 0%
+**Conflict** · Iran, US, Cuba · 1 source · Coverage: L 0% · C 0% · R 100%
 
-- Cuban Deputy Foreign Minister Carlos Fernández de Cossío on Thursday said there is potential for his country and the U.S. to hold "responsible" talks after the Trump administration launched strikes on a shipyard in Havana earlier this week.
-- Cossío told The Associated Press that "there’s the possibility of a structured, serious and responsible dialogue," but...
+- Trump’s Cuba and Iran strikes expose one enemy web at America’s doorstep.
+- Read why strength, allies, and action matter now.
 
-**Source:** [The Hill](https://thehill.com/policy/international/6311517-cuba-dialogue-possible-trump-strikes/) (Center)
+**Source:** [Washington Examiner](https://www.washingtonexaminer.com/op-eds/4850077/cuba-iran-strikes-are-one-fight/) (Lean Right)
 
-## 48. Trump preaches ‘unity’ on New Year’s Day: America ready to ‘rock and roll’
+## 40. Iranians brace for wider war as US, Israel strike
 
-**Politics** · US · 1 source · Coverage: L 0% · C 0% · R 100%
+**Conflict** · Israel, US · 1 source · Coverage: L 0% · C 100% · R 0%
 
-- President Donald Trump called for bipartisanship in a brief New Year’s Day statement on Friday.
-- With new Democratic majorities set to take control of Congress on Sunday, the president is facing what could be one of the most difficult periods of his political career.
-- Incoming House Speaker Hakeem Jeffries (D-NY) and Senate Majority Leader Chuck
+- Iranians tell DW of a sleepless night and fears of further destruction but also hopes that renewed fighting could finally bring an end to months of uncertainty.
 
-**Source:** [Washington Examiner](https://www.washingtonexaminer.com/news/white-house/4849648/trump-preaches-unity-new-years-day-america-ready-rock-roll/) (Lean Right)
+**Source:** [Deutsche Welle](https://www.dw.com/en/iranians-brace-for-wider-war-as-us-israel-strike/a-80335544?maca=en-rss-en-top-1022-rdf) (Center)
 
-## 49. ‘Antsy’ Democrats hit unexpected roadblock before new Congress is sworn in
+## 41. In Iran, Airstrikes Bring a Familiar Sense of Fear and Dread
+
+**World** · Iran, Israel, US · 1 source · Coverage: L 100% · C 0% · R 0%
+
+- Iranians woke up to explosions in the early hours of Saturday, as sites across the country were attacked by the United States and Israel.
+
+**Source:** [New York Times](https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-mood-iranians.html) (Lean Left)
+
+## 42. February Supplemental Security direct payment up to $1,029 goes out in 30 days
+
+**World** · 1 source · Coverage: L 0% · C 0% · R 100%
+
+- The February 2027 Supplemental Security Income payments, worth up to $1,029 for an individual filer, will be sent to recipients in 30 days.
+- SSI payments are typically issued on the first day of each month, or on the last business day of the prior month if the first day falls on a federal holiday.
+
+**Source:** [Washington Examiner](https://www.washingtonexaminer.com/policy/finance-and-economy/4822078/february-supplemental-security-payment-30-days/) (Lean Right)
+
+## 43. Trump has broken the Ayatollahs’ bones. He shouldn’t help them stand up
+
+**Politics** · US, Israel · 1 source · Coverage: L 0% · C 0% · R 100%
+
+- If the campaign that President Donald Trump and Israel resumed on the first day of 2027 ends only with a few missile sites and another round of talks, history will file it under unfinished business.
+- If it ends the power and the wealth of the mafia that has
+- Wars are remembered for what they end.
+
+**Source:** [Washington Examiner](https://www.washingtonexaminer.com/op-eds/4850080/iran-cuba-ties-us-national-security/) (Lean Right)
+
+## 44. Jeremy Bowen: Successful wars have clear strategic objectives - this one hasn't
+
+**World** · Israel, Iran, US · 1 source · Coverage: L 0% · C 100% · R 0%
+
+- The United States and Israel have reignited their war against Iran.
+- But what is the objective of this conflict?
+
+**Source:** [BBC News](https://www.bbc.co.uk/news/articles/c5399x2vlkvwo?at_medium=RSS&at_campaign=rss) (Center)
+
+## 45. Gulf States Are Under Fire Again, Despite Efforts to Hold Trump Back
+
+**Politics** · US, Iran · 1 source · Coverage: L 100% · C 0% · R 0%
+
+- America’s Arab allies spent months urging President Trump not to attack Iran again, only to find themselves bearing the brunt of Iranian retaliatory strikes.
+
+**Source:** [New York Times](https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-trump-persian-gulf-allies.html) (Lean Left)
+
+## 46. Trump lets chip export bill become law without his signature
+
+**Politics** · US, China · 1 source · Coverage: L 0% · C 100% · R 0%
+
+- Despite criticizing the export curbs aimed at China, US President Donald Trump has allowed a bipartisan initiative to control US chip exports to become law.
+
+**Source:** [Deutsche Welle](https://www.dw.com/en/trump-lets-chip-export-bill-become-law-without-his-signature/a-80335341?maca=en-rss-en-top-1022-rdf) (Center)
+
+## 47. Missiles over occupied West Bank as Iran retaliates for US-Israeli strikes
+
+**Conflict** · Gaza, Iran, Israel · 1 source · Coverage: L 100% · C 0% · R 0%
+
+- As Iran retaliates, Palestinians in the occupied West Bank face missile and debris threats with few shelters.
+
+**Source:** [Al Jazeera](https://www.aljazeera.com/video/newsfeed/2027/1/2/missiles-over-occupied-west-bank-as-iran-retaliates-for-us-israeli-strikes?traffic_source=rss) (Lean Left)
+
+## 48. Who will Iraq’s militias obey now that Trump struck Iran again?
+
+**Politics** · Iraq, US, Iran · 1 source · Coverage: L 0% · C 0% · R 100%
+
+- Washington must not confuse the willingness of Iran-backed militias to negotiate with Baghdad with a genuine willingness to surrender their weapons.
+- Recent developments in Iraq suggest that these groups may have been buying time, waiting to see what the Trump administration would do after the New Year before deciding how far they were prepared to
+
+**Source:** [Washington Examiner](https://www.washingtonexaminer.com/op-eds/4850026/iraq-militia-disarmament-loyalty-test/) (Lean Right)
+
+## 49. Trump is setting fire to the Middle East with the sweaty delight of an arsonist
 
 **Politics** · US · 1 source · Coverage: L 100% · C 0% · R 0%
 
-- Some of Democrats' newest lawmakers had to win over another key constituency before taking office — Washington landlords.
+- Trump is a lame duck president from next week and he’s making sure that Congress is too busy trying to control his conflicts than impeach him Sam Kiley, World affairs editor, explains.
 
-**Source:** [The Independent](https://www.independent.co.uk/news/world/americas/us-politics/new-congress-2027-sworn-in-when-democrats-apartments-b3111095.html) (Lean Left)
+**Source:** [The Independent](https://www.independent.co.uk/news/world/middle-east/trump-iran-war-israel-congress-senate-b3111280.html) (Lean Left)
 
-## 50. Tens of thousands rally in Istanbul in support of Palestine
+## 50. Attacked Again, Iran Is Likely to Escalate, Not Back Down, Experts Say
 
-**World** · Turkey, Israel, Gaza · 1 source · Coverage: L 100% · C 0% · R 0%
+**World** · Iran, Israel, US · 1 source · Coverage: L 100% · C 0% · R 0%
 
-- Fourth New Year's Day rally in Turkiye calls for end to Israel's genocidal war in Gaza.
+- Iran’s leaders hope to make the conflict “so painful for everyone that the U.S. and Israel would not do this again,” one analyst said.
 
-**Source:** [Al Jazeera](https://www.aljazeera.com/news/2027/1/1/tens-of-thousands-rally-in-istanbul-in-support-of-palestine?traffic_source=rss) (Lean Left)
+**Source:** [New York Times](https://www.nytimes.com/2027/01/02/world/middleeast/iran-likely-to-escalate-experts-say.html) (Lean Left)
 
-## 51. Europe enacts ban on Russia’s liquefied natural gas in major blow to Putin’s war effort
+## 51. How heavy-drinking Ernest Hemingway hunted Nazis in wartime Cuba: FBI files
 
-**Conflict** · Russia, EU, Ukraine · 1 source · Coverage: L 0% · C 0% · R 100%
+**World** · Cuba, US · 1 source · Coverage: L 0% · C 0% · R 100%
 
-- The European Union’s ban on Russian liquefied natural gas went into effect on New Year’s Day, cutting off one of Russia’s largest energy markets as the war in Ukraine barrels toward its fifth year.
-- The EU accounted for roughly 80% of all exports from Russia’s Arctic Yamal LNG plant over the past year, and while
+- During World War II, celebrated novelist Ernest Hemingway wanted to do his part for the US and become a spy for the American government while he was living in Cuba.
 
-**Source:** [Washington Examiner](https://www.washingtonexaminer.com/news/world/4849642/europe-enacts-total-ban-russia-liquefied-natural-gas-major-blow-putin-war/) (Lean Right)
+**Source:** [New York Post](https://nypost.com/2027/01/02/world-news/how-ernest-hemingway-hunted-nazis-in-wartime-cuba-fbi-files/) (Lean Right)
 
-## 52. Chaos erupts during Netherlands’ first NYE under fireworks ban
+## 52. How Trump calculated it was time to launch strikes against Iran again
 
-**Crime & Justice** · Netherlands · 1 source · Coverage: L 100% · C 0% · R 0%
+**Politics** · US, Iran · 1 source · Coverage: L 100% · C 0% · R 0%
 
-- Dozens were arrested in Rotterdam on NYE as people attacked police with fireworks.
+- Trump enters 'lame duck' era of his presidency - bringing an anticlimactic end to his last two years in the White House.
 
-**Source:** [Al Jazeera](https://www.aljazeera.com/video/newsfeed/2027/1/1/chaos-erupts-during-netherlands-first-nye-under-fireworks-ban?traffic_source=rss) (Lean Left)
+**Source:** [Al Jazeera](https://www.aljazeera.com/features/2027/1/2/how-trump-calculated-it-was-time-to-launch-strikes-against-iran-again?traffic_source=rss) (Lean Left)
 
-## 53. Doctors Without Borders calls out Israel’s UNICEF board appointment
+## 53. WH declassified documents show devastating impact of potential Iranian biological, chemical attack
 
-**Health** · Israel · 1 source · Coverage: L 100% · C 0% · R 0%
+**Conflict** · Israel, Iran, US · 1 source · Coverage: L 0% · C 0% · R 100%
 
-- Doctors Without Borders President Isabelle Defourny has criticised Israel's appointment to UNICEF's executive board.
+- The declassified intelligence reports, released by the White House on Saturday, estimated the magnitude of any biological weapon attack by the Islamic regime on Tel Aviv, Israel.
 
-**Source:** [Al Jazeera](https://www.aljazeera.com/video/newsfeed/2027/1/1/doctors-without-borders-calls-out-israels-unicef-board-appointment?traffic_source=rss) (Lean Left)
+**Source:** [New York Post](https://nypost.com/2027/01/02/world-news/wh-declassified-documents-show-devastating-impact-of-potential-iranian-attack/) (Lean Right)
 
-## 54. As war drags on, what are Russians' hopes and fears for 2027?
+## 54. New Year's Eve: How the world ushered in 2027
 
-**Conflict** · Russia · 1 source · Coverage: L 0% · C 100% · R 0%
+**World** · 2 sources · Coverage: L 0% · C 50% · R 50%
 
-- The BBC's Steve Rosenberg speaks to people in Moscow to get their thoughts on the year ahead.
+- From the Pacific islands to New York's Times Square, people around the world bid farewell to 2026 and welcomed 2027.
+- Global traditions took center stage as crowds rang in 2027, marking the start of a year featuring the Women's World Cup and the 50th anniversary of "Star Wars."
+- Look back at the celebrations as they unfolded with DW's coverage from around the globe.
 
-**Source:** [BBC News](https://www.bbc.co.uk/news/videos/cwj0092nq370o?at_medium=RSS&at_campaign=rss) (Center)
+**Headlines by outlet:**
 
-## 55. Family rush to rescue coffin as floods sweep away funeral vehicle in Peru
+- Fox News (Right): [World rings in 2027 as celebrations span the globe from the Pacific to Times Square](https://www.foxnews.com/world/world-rings-2027-celebrations-span-globe-pacific-times-square)
+- Deutsche Welle (Center): [New Year's Eve: How the world ushered in 2027](https://www.dw.com/en/new-year-s-eve-how-the-world-ushered-in-2027/live-80324032?maca=en-rss-en-top-1022-rdf)
 
-**Climate & Environment** · Peru · 1 source · Coverage: L 100% · C 0% · R 0%
+## 55. Stashing weapons and learning to fly drones – how Estonians are preparing for war
 
-- Relatives and neighbours waded through waist-deep floodwaters in Tambogrande, northern Peru, to retrieve a coffin
+**Conflict** · Russia · 1 source · Coverage: L 100% · C 0% · R 0%
 
-**Source:** [Al Jazeera](https://www.aljazeera.com/video/newsfeed/2027/1/1/family-rush-to-rescue-coffin-as-floods-sweep-away-funeral-vehicle-in-peru?traffic_source=rss) (Lean Left)
+- As Estonia’s defence minister warns that conflict with Russia could come as early as 2028 and the country shuts its borders with its eastern neighbour, Annabel Grossman reports from Tallinn on the measures ordinary citizens are taking to defend their country.
 
-## 56. From Manicures to Munitions: Ukraine’s Drone Makers Find a Hidden Weapon
+**Source:** [The Independent](https://www.independent.co.uk/news/world/europe/estonian-civil-defence-weapons-drones-b3105719.html) (Lean Left)
 
-**Conflict** · Ukraine · 1 source · Coverage: L 100% · C 0% · R 0%
+## 56. Trump strikes Iran: Three scenarios for what happens next
 
-- Ukraine’s booming defense industry has been looking to recruit more women.
-- Beauticians with their fine motor skills, it turns out, provide a great talent pool.
+**Conflict** · US, Iran · 1 source · Coverage: L 100% · C 0% · R 0%
 
-**Source:** [New York Times](https://www.nytimes.com/2027/01/01/world/europe/ukraine-drones-russia-war.html) (Lean Left)
+- Donald Trump’s latest strikes marked a major escalation in the conflict after months of stalemate.
 
-## 57. The border war you don’t know about: Texas and Mexico are fighting over who controls tiny islands
+**Source:** [The Independent](https://www.independent.co.uk/news/world/middle-east/trump-iran-strikes-regime-change-war-b3111276.html) (Lean Left)
 
-**Conflict** · Mexico, US · 1 source · Coverage: L 100% · C 0% · R 0%
+## 57. Florida Democrats walk political tightrope over Trump's Cuba strikes
 
-- The tiny islands in the Rio Grande River have long been the subject of sovereignty disputes between the state of Texas, the U.S. government and Mexico, Rhian Lubin reports.
+**Conflict** · Cuba, US · 1 source · Coverage: L 0% · C 100% · R 0%
 
-**Source:** [The Independent](https://www.independent.co.uk/news/world/americas/us-politics/rio-grande-islands-texas-mexico-dispute-b3107259.html) (Lean Left)
+- Florida Democrats are navigating a delicate line over how to respond to the Trump administration's military intervention in Cuba, with many of them opposing the president’s strike on the island but wary of alienating Cuban Americans who want to see political change.
+- Many members of the Cuban diaspora cheered the news of President Trump’s strike...
 
-## 58. European beach spot sees 94% tourism jump — despite level 2 travel advisory
+**Source:** [The Hill](https://thehill.com/homenews/state-watch/6310738-florida-democrats-trump-cuba-strike/) (Center)
 
-**World** · EU · 1 source · Coverage: L 0% · C 0% · R 100%
+## 58. Taiwan's vice president visits Austria amid China tensions
 
-- Albania welcomed 11.9 million international visitors in 2025, offering Mediterranean vacations with prices 47% below the EU average.
+**Politics** · China · 1 source · Coverage: L 0% · C 100% · R 0%
 
-**Source:** [New York Post](https://nypost.com/2027/01/01/world-news/europe-beach-spot-sees-tourism-jump-despite-travel-advisory/) (Lean Right)
+- Vice President Hsiao Bi-khim described the trip as "cultural diplomacy" after she returned to Taipei on Saturday.
+- Beijing often reacts sharply to any meetings between Taiwanese leaders and foreign officials.
 
-## 59. Venezuelan Illegal Alien Charged in Texas for Sex With Horse, ICE Lodges Detainer
+**Source:** [Deutsche Welle](https://www.dw.com/en/taiwan-s-vice-president-visits-austria-amid-china-tensions/a-80334913?maca=en-rss-en-top-1022-rdf) (Center)
 
-**Crime & Justice** · Venezuela · 1 source · Coverage: L 0% · C 0% · R 100%
+## 59. Our favorite photos of 2026: A year of distinctive Monitor work
 
-- Immigration and Customs Enforcement officers in West Texas filed an immigration detainer with the Ector County Sheriff's Office against a Venezuelan illegal alien charged with bestiality.
-- Ector County is currently participating in the ICE 287(g) program.
+**World** · 1 source · Coverage: L 0% · C 100% · R 0%
 
-**Source:** [Breitbart](https://www.breitbart.com/border/2027/01/01/venezuelan-illegal-alien-charged-in-texas-for-sex-with-horse-ice-lodges-detainer/) (Right)
+- From scenes of everyday life to portraits and landscapes, Monitor photographers produced standout images in 2026.
 
-## 60. Predictions for 2027: AI, presidential race, Trump and Iran
+**Source:** [Christian Science Monitor](https://www.csmonitor.com/World/2027/0102/favorite-photos-2026?icid=rss) (Center)
 
-**Politics** · Iran, US · 1 source · Coverage: L 0% · C 100% · R 0%
+## 60. Germany news: Industry expects surge in electric vehicle sales
 
-- In a special New Year's Day edition of “Whole Hog Politics,” The Hill’s senior vice president of editorial content, Bill Sammon, and political editor, Chris Stirewalt, share their predictions for 2027 — including on potential disruptions from artificial intelligence, a government shutdown, President Trump's approval rating, the ongoing Iran war and the emerging 2028 presidential...
+**World** · Germany, Israel, Iran · 1 source · Coverage: L 0% · C 100% · R 0%
 
-**Source:** [The Hill](https://thehill.com/newsletters/whole-hog-politics/whole-hog-politics-live-briefing/6296416-2027-predictions-ai-trump-iran-2028-presidential-election-discussion/) (Center)
+- Germany's auto industry forecasts a 31% rise in electric car registrations in 2027.
+- Meanwhile, after new US-Israeli strikes on Iran, Berlin has warned against further escalation.
+
+**Source:** [Deutsche Welle](https://www.dw.com/en/germany-news-industry-expects-surge-in-electric-vehicle-sales/live-80334754?maca=en-rss-en-top-1022-rdf) (Center)
